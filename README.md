@@ -1,4 +1,6 @@
-# PhonoLab
+# Svarachanam
+
+Formerly PhonoLab. The project name is a user-coined blend of Sanskrit *svara* and *rachanam*.
 
 An extensible, offline-capable, multilingual phonetic auditory training platform built around genuine human pronunciation recordings, data-driven language packs, accessible design, and scientifically informed auditory learning methods.
 

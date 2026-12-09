@@ -1,6 +1,6 @@
-# Project Vision — PhonoLab
+# Project Vision — Svarachanam
 
-PhonoLab is an extensible, offline-capable, multilingual phonetic auditory training platform designed to help learners perceive and distinguish subtle phonological contrasts across world languages.
+Svarachanam is an extensible, offline-capable, multilingual phonetic auditory training platform designed to help learners perceive and distinguish subtle phonological contrasts across world languages.
 
 ## Core Principles
 

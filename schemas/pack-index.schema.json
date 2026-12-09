@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "PhonoLab Pack Index",
+  "title": "Svarachanam Pack Index",
   "type": "object",
   "required": ["schemaVersion", "packs"],
   "additionalProperties": false,

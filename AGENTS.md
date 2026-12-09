@@ -1,6 +1,6 @@
 # AGENTS.md — Mandatory Multi-Agent Continuity Rules
 
-PhonoLab is developed collaboratively across multiple AI agents (**Gemini Task Mode**, **ChatGPT**, **OpenAI Codex**, **Google Antigravity**) and human maintainers. **GitHub is the single permanent source of truth.** No agent may rely on another agent's private conversation history to understand or continue the project.
+Svarachanam is developed collaboratively across multiple AI agents (**Gemini Task Mode**, **ChatGPT**, **OpenAI Codex**, **Google Antigravity**) and human maintainers. **GitHub is the single permanent source of truth.** No agent may rely on another agent's private conversation history to understand or continue the project.
 
 ## Mandatory Pre-Work Checklist (Before Modifying Any File)
 

@@ -32,7 +32,7 @@
 ## 3. Sandbox Workspace Layout & Persistence Findings
 
 - **Tested in-session:** Files from Phase 00A (`phonolab-capability-probe/`, downloaded audio, installed packages, and output ZIP) persisted across turns within the same Gemini conversation. Both the conversation workspace and `$HOME` reside on the same 20 GiB `/dev/vdb` volume (~20 GiB free, 7.8 GiB RAM, 2 vCPUs).
-- **Reusable tools vs. project dependencies:** Reusable binaries (`uv`, `gh`, `node`, `npm`, `npx`, `git-lfs`) are installed under `$HOME/.local/` (`$HOME/.local/bin` and `$HOME/.local/opt`), separate from project-local dependencies in `phonolab/.venv/` and `phonolab/node_modules/`.
+- **Reusable tools vs. project dependencies:** Reusable binaries (`uv`, `gh`, `node`, `npm`, `npx`, `git-lfs`) are installed under `$HOME/.local/` (`$HOME/.local/bin` and `$HOME/.local/opt`), separate from project-local dependencies in `svarachanam/.venv/` and `svarachanam/node_modules/`.
 - **Cross-session persistence:** Persistence across *separate* conversations cannot be verified from within one session and should be treated as **not guaranteed** (conversation-scoped). Always commit to Git and export a bundle/push to GitHub at the end of each milestone.
 
 ## 4. Reproducible Bootstrap

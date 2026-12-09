@@ -27,3 +27,7 @@
 - **Windows PowerShell bootstrap (`scripts/bootstrap.ps1`):** Authored to standard PowerShell 5.1+ syntax without admin requirements, but cannot be executed inside a Linux container; must be verified on Windows.
 - **Physical audible playback:** Headless Chromium runs muted with no audio hardware.
 - **Service Worker / PWA offline caching:** Deferred to Phase 02/03 and requires a non-blocked `https://` or `http://localhost` browser origin.
+
+## Repository publication checkpoint — 2026-12-09
+- User PowerShell output confirmed `git fsck --full` and successful initial push of main. ChatGPT GitHub connector independently resolved main to `282254d6bd8d6e0883b457ef28a6cfbdce863de8` before the rename.
+- Runtime/browser regression suite after rename: not yet rerun. Original Phase 00B results above are historical, not evidence of post-rename execution.

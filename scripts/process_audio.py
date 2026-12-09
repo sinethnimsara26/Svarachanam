@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Reproducible audio inspection and peak-normalization pipeline for PhonoLab.
+Reproducible audio inspection and peak-normalization pipeline for Svarachanam.
 Requires: Python 3, numpy, scipy, ffmpeg, ffprobe.
 """
 import argparse

@@ -1,5 +1,5 @@
 [project]
-name = "phonolab"
+name = "svarachanam"
 version = "0.1.0"
 description = "Extensible, offline-capable, multilingual phonetic auditory training platform."
 readme = "README.md"

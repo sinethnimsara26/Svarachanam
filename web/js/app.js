@@ -140,14 +140,14 @@ async function renderItem(item) {
     await verifyAudioDecode(audioUrl);
     els.playBtn.disabled = false;
     els.playbackStatus.textContent = "Audio verified and ready to play.";
-    window.__PHONOLAB_STATE__ = {
+    window.__SVARACHANAM_STATE__ = {
       ready: true,
       packId: state.pack.id,
       categoryId: state.category.id,
       itemId: item.id,
       audioUrl,
       decodedDurationSec: state.decodedBufferDuration,
-      playCount: window.__PHONOLAB_STATE__?.playCount || 0,
+      playCount: window.__SVARACHANAM_STATE__?.playCount || 0,
     };
   } catch (err) {
     els.playBtn.disabled = true;
@@ -191,15 +191,15 @@ async function handlePlay() {
     els.playBtnLabel.textContent = "Playing…";
     els.playbackStatus.textContent = `Playing "${state.item.orthography}" (${state.item.transliteration})…`;
     await els.audioEl.play();
-    if (window.__PHONOLAB_STATE__) {
-      window.__PHONOLAB_STATE__.playCount += 1;
-      window.__PHONOLAB_STATE__.lastPlaySucceeded = true;
+    if (window.__SVARACHANAM_STATE__) {
+      window.__SVARACHANAM_STATE__.playCount += 1;
+      window.__SVARACHANAM_STATE__.lastPlaySucceeded = true;
     }
   } catch (err) {
     els.playBtnLabel.textContent = "Play Pronunciation";
     els.playbackStatus.textContent = `Playback error: ${err.message}`;
-    if (window.__PHONOLAB_STATE__) {
-      window.__PHONOLAB_STATE__.lastPlayError = err.message;
+    if (window.__SVARACHANAM_STATE__) {
+      window.__SVARACHANAM_STATE__.lastPlayError = err.message;
     }
   }
 }
@@ -244,7 +244,7 @@ async function init() {
   } catch (err) {
     setStatus(els.manifestStatus, `Load failed: ${err.message}`, "error");
     els.playbackStatus.textContent = err.message;
-    console.error("PhonoLab init error:", err);
+    console.error("Svarachanam init error:", err);
   }
 }
 

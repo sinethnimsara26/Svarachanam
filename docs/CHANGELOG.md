@@ -2,6 +2,11 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Repository publication and rename — 2026-12-09
+- Published original three Phase 00B commits to public GitHub repository `sinethnimsara26/Svarachanam`.
+- Renamed current application, package identifiers, bootstrap labels, and test hooks from PhonoLab to Svarachanam; original history and archived artifact names remain intact.
+- Updated handoff and recorded remaining GitHub integration, software license, and Windows verification tasks.
+
 ## [0.1.0-phase-00b] — 2026-12-09
 ### Added
 - Dedicated `phonolab/` foundation repository with `.gitignore`, `.gitattributes`, `AGENTS.md`, `CONTRIBUTING.md`, and complete `docs/` suite.

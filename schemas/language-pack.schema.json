@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "PhonoLab Language Pack Manifest",
+  "title": "Svarachanam Language Pack Manifest",
   "type": "object",
   "required": ["schemaVersion", "id", "language", "version", "categories"],
   "properties": {

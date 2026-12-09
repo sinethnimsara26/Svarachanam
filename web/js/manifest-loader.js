@@ -1,5 +1,5 @@
 /**
- * Minimal, data-driven language pack loader for PhonoLab.
+ * Minimal, data-driven language pack loader for Svarachanam.
  * New languages and sound categories are added via JSON manifests under data/
  * without modifying core application logic.
  */

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Cross-platform environment checker for PhonoLab (Linux & Windows).
+Cross-platform environment checker for Svarachanam (Linux & Windows).
 Checks required and optional tools, verifies minimum versions, and reports clearly.
 """
 import argparse
@@ -52,7 +52,7 @@ def version_ok(semver, min_ver):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Verify PhonoLab development environment.")
+    parser = argparse.ArgumentParser(description="Verify Svarachanam development environment.")
     parser.add_argument("--json", action="store_true", help="Emit JSON output.")
     args = parser.parse_args()
 
@@ -101,7 +101,7 @@ def main():
     if args.json:
         print(json.dumps(report, indent=2))
     else:
-        print(f"PhonoLab Environment Check ({report['platform']})")
+        print(f"Svarachanam Environment Check ({report['platform']})")
         print("\nRequired tools:")
         for name, info in required.items():
             status = "OK" if info["found"] and version_ok(info["semver"], MIN_VERSIONS.get(name)) else "FAIL"
@@ -115,7 +115,7 @@ def main():
             for f in failures:
                 print(f"  - {f}")
         else:
-            print("\nAll required tools meet PhonoLab minimum requirements.")
+            print("\nAll required tools meet Svarachanam minimum requirements.")
 
     sys.exit(0 if report["passed"] else 1)
 

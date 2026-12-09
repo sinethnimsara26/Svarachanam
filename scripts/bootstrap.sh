@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Idempotent, unprivileged bootstrap script for PhonoLab on Linux / macOS.
+# Idempotent, unprivileged bootstrap script for Svarachanam on Linux / macOS.
 # Does not require sudo or root privileges and avoids machine-specific paths.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -11,7 +11,7 @@ if [ -d "${HOME}/.local/bin" ]; then
   export PATH="${HOME}/.local/bin:${PATH}"
 fi
 
-echo "==> PhonoLab Bootstrap (POSIX)"
+echo "==> Svarachanam Bootstrap (POSIX)"
 echo "    Repository root: ${REPO_ROOT}"
 
 cd "${REPO_ROOT}"

@@ -1,6 +1,6 @@
-# Contributing to PhonoLab
+# Contributing to Svarachanam
 
-Thank you for contributing to PhonoLab. Both human contributors and AI development agents must follow these standards.
+Thank you for contributing to Svarachanam. Both human contributors and AI development agents must follow these standards.
 
 ## Workflow
 

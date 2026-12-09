@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Idempotent, unprivileged bootstrap script for PhonoLab on Windows.
+    Idempotent, unprivileged bootstrap script for Svarachanam on Windows.
 .DESCRIPTION
     Verifies required tools (Git, Python >=3.11, uv, Node.js >=20, npm, FFmpeg),
     installs locked Python and JavaScript dependencies without administrator rights,
@@ -13,7 +13,7 @@ $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $RepoRoot = Resolve-Path (Join-Path $ScriptDir "..")
 Set-Location $RepoRoot
 
-Write-Host "==> PhonoLab Bootstrap (Windows PowerShell)" -ForegroundColor Cyan
+Write-Host "==> Svarachanam Bootstrap (Windows PowerShell)" -ForegroundColor Cyan
 Write-Host "    Repository root: $RepoRoot"
 
 # Resolve Python launcher

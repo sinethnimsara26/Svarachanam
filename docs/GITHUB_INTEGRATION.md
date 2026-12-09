@@ -1,5 +1,7 @@
 # GitHub Integration & Credential-Free Git Bundle Workflow
 
+**Current repository:** https://github.com/sinethnimsara26/Svarachanam — public; initial history published successfully. Public clone/fetch needs no credentials. Gemini write access remains unverified. The Phase 00B bundle commands below are historical initialization instructions; do not rerun them on the existing clone.
+
 ## 1. Evaluation of All 6 GitHub Connection Methods in Gemini Task Mode
 
 | # | Method | Repo Discovery | Private Repo Read | Clone / Fetch | Branch / Commit | Push / PR | Security & Status in Gemini Task Mode |
@@ -14,8 +16,8 @@
 ## 2. Direct Write Access Verdict & Authorization Guidance
 
 - **Is secure direct GitHub write access supported in Gemini Task Mode today?** **No.** Consumer Gemini's official GitHub Connected App is strictly read-only, and no built-in scoped GitHub App write-authorization flow is exposed to the remote sandbox. Passing Personal Access Tokens (PATs) or SSH private keys in chat is prohibited for security.
-- **If you want read-only context import in future Gemini chats:** Use Gemini web app **+ (Add file) → Import code** and paste the PhonoLab repository URL. If the repository is private, Gemini will prompt you to link your GitHub account via Google Connected Apps (manageable/revocable anytime in GitHub **Settings → Applications → Authorized OAuth Apps** and Gemini **Settings → Connected Apps**).
-- **For write access (pushing commits & PRs):** Use the **Credential-Free Git Bundle Workflow** below (for Gemini Task Mode) alongside your authenticated local Windows Git/GitHub CLI or other agents that have explicit fine-grained GitHub App repository permissions scoped solely to `phonolab`.
+- **If you want read-only context import in future Gemini chats:** Use Gemini web app **+ (Add file) → Import code** and paste the Svarachanam repository URL. If the repository is private, Gemini will prompt you to link your GitHub account via Google Connected Apps (manageable/revocable anytime in GitHub **Settings → Applications → Authorized OAuth Apps** and Gemini **Settings → Connected Apps**).
+- **For write access (pushing commits & PRs):** Use the **Credential-Free Git Bundle Workflow** below (for Gemini Task Mode) alongside your authenticated local Windows Git/GitHub CLI or other agents that have explicit fine-grained GitHub App repository permissions scoped solely to `svarachanam`.
 
 ## 3. Credential-Free Git Bundle Workflow (Windows PowerShell)
 
@@ -25,21 +27,21 @@
 2. **First-time initialization** (creating your local Git repo from the bundle and pushing to a new empty GitHub repository):
    ```powershell
    # Clone directly from the verified Git bundle (preserves full commit history)
-   git clone C:\Downloads\phonolab-phase-00b.bundle C:\Projects\phonolab
-   cd C:\Projects\phonolab
+   git clone C:\Downloads\phonolab-phase-00b.bundle $HOME\Projects\Svarachanam
+   cd $HOME\Projects\Svarachanam
 
    # Verify commit history
    git log --oneline --graph --decorate
 
    # Point origin to your authenticated GitHub repository (replace <YOUR-USER>)
-   git remote set-url origin https://github.com/<YOUR-USER>/phonolab.git
+   git remote set-url origin https://github.com/sinethnimsara26/Svarachanam.git
 
    # Push main branch cleanly (no force-push)
    git push -u origin main
    ```
 3. **Importing subsequent checkpoint bundles into an existing local repo** (e.g., `phase-01.bundle` on branch `phase-01/tamil-malayalam-retroflex`):
    ```powershell
-   cd C:\Projects\phonolab
+   cd $HOME\Projects\Svarachanam
 
    # Verify bundle integrity before importing
    git bundle verify C:\Downloads\phase-01.bundle

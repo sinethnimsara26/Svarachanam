@@ -53,7 +53,7 @@ def _build_driver():
     return webdriver.Chrome(options=options)
 
 
-def test_phonolab_browser_e2e():
+def test_svarachanam_browser_e2e():
     httpd = ThreadedServer(("127.0.0.1", 0), QuietHandler)
     port = httpd.server_address[1]
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
@@ -69,20 +69,20 @@ def test_phonolab_browser_e2e():
             driver.get(file_url)
 
         wait = WebDriverWait(driver, 15)
-        wait.until(lambda d: "PhonoLab" in d.title)
+        wait.until(lambda d: "Svarachanam" in d.title)
         wait.until(lambda d: "ok" in d.find_element(By.ID, "manifest-status").get_attribute("class"))
         assert driver.find_element(By.ID, "item-orthography").text == "அரசு"
 
         wait.until(lambda d: "ok" in d.find_element(By.ID, "audio-decode-badge").get_attribute("class"))
-        state = driver.execute_script("return window.__PHONOLAB_STATE__;")
+        state = driver.execute_script("return window.__SVARACHANAM_STATE__;")
         assert state["ready"] is True
         assert state["decodedDurationSec"] > 1.0
 
         play_btn = wait.until(EC.element_to_be_clickable((By.ID, "play-btn")))
         play_btn.click()
-        wait.until(lambda d: d.execute_script("return window.__PHONOLAB_STATE__?.playCount || 0;") >= 1)
+        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__?.playCount || 0;") >= 1)
         time.sleep(0.25)
-        state_after = driver.execute_script("return window.__PHONOLAB_STATE__;")
+        state_after = driver.execute_script("return window.__SVARACHANAM_STATE__;")
         assert state_after["lastPlaySucceeded"] is True
 
         severe = [e for e in driver.get_log("browser") if e.get("level") == "SEVERE"]

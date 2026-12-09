@@ -10,7 +10,7 @@
 - **GitHub Releases:**
   - Individual release assets up to `2 GiB` per file, with no Git-clone bloat and generous public download bandwidth for versioned audio-pack archives.
 
-## 2. PhonoLab Tiered Storage Separation (100% Free Workflow)
+## 2. Svarachanam Tiered Storage Separation (100% Free Workflow)
 
 | Asset Category | Where Stored | Committed to Git? | Rationale |
 | :--- | :--- | :---: | :--- |

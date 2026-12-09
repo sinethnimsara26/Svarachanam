@@ -5,3 +5,5 @@
 - **Phase 01 — Tamil & Malayalam Nasal/Lateral Retroflex Contrast Pack (Next):** Curate openly licensed multi-speaker minimal pairs/contrasts (e.g., `/n̪, n, ɳ/` and `/l, ɭ, ɻ/`) from Lingua Libre / Wikimedia Commons / OpenSLR SLR65 & SLR63, normalize and acoustically verify tokens, and author validated language packs.
 - **Phase 02 — Auditory Training Engine:** Implement AX/ABX/2AFC discrimination and identification drills, HVPT speaker-variability scheduling, local progress persistence (`IndexedDB`), and accessible keyboard/screen-reader flows.
 - **Phase 03 — Offline PWA & Additional Languages:** Add Service Worker + Cache API offline pack downloads, export/import progress, and onboard additional language packs via data files only.
+
+- **Repository publication / rebrand (2026-12-09):** Svarachanam public repository established and original Phase 00B history published. Next: verify Gemini read/write workflow, then Phase 01.
