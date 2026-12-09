@@ -1,0 +1,10 @@
+# Architectural & Process Decision Records
+
+| ID | Date | Status | Decision | Rationale |
+| :--- | :--- | :--- | :--- | :--- |
+| **ADR-001** | 2026-12-09 | Accepted | **Data-driven JSON language packs (`web/data/`)** | Allows adding new languages and phoneme contrasts without changing core HTML/CSS/JS logic (`REQ-001`). |
+| **ADR-002** | 2026-12-09 | Accepted | **Genuine human recordings only (zero TTS)** | Phonetic auditory training requires authentic articulatory and acoustic cues from native speakers (`REQ-002`). |
+| **ADR-003** | 2026-12-09 | Accepted | **Use `uv` + `pyproject.toml` + `uv.lock` for Python isolation** | Creates fast, lockfile-pinned `.venv` environments on both Windows and Linux—including Debian containers lacking `python3.11-venv`. |
+| **ADR-004** | 2026-12-09 | Accepted | **Use Chromium + Selenium for in-sandbox E2E browser testing (skip redundant Playwright download)** | Chromium `156.0.8078.114` and ChromeDriver are pre-installed; installing Playwright's bundled browser would duplicate ~300 MB of binaries without bypassing the sandbox's `http://127.0.0.1` policy. |
+| **ADR-005** | 2026-12-09 | Accepted | **GitHub as permanent source of truth + portable Git bundle fallback** | Gemini Task Mode has no official direct GitHub write connector; portable Git bundles allow credential-free, history-preserving handoff to the user's authenticated local Git repo. |
+| **ADR-006** | 2026-12-09 | Accepted | **Free-tier audio storage split (Git for small samples/metadata, Releases/scripts for large corpora, no default Git LFS)** | Keeps repository clones fast and avoids exhausting GitHub's free Git LFS bandwidth/storage quota while preserving 100% reproducibility. |

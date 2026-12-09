@@ -1,0 +1,40 @@
+# AGENTS.md — Mandatory Multi-Agent Continuity Rules
+
+PhonoLab is developed collaboratively across multiple AI agents (**Gemini Task Mode**, **ChatGPT**, **OpenAI Codex**, **Google Antigravity**) and human maintainers. **GitHub is the single permanent source of truth.** No agent may rely on another agent's private conversation history to understand or continue the project.
+
+## Mandatory Pre-Work Checklist (Before Modifying Any File)
+
+1. **Retrieve Latest Repository State:** Pull/fetch the latest `main` branch (or import the latest verified Git bundle if operating offline/credential-free).
+2. **Read Core State Documents in Order:**
+   - `docs/CURRENT_STATE.md`
+   - `docs/HANDOFF.md`
+   - `docs/USER_REQUIREMENTS.md`
+   - `docs/DECISIONS.md`
+   - `docs/KNOWN_ISSUES.md`
+   - `docs/USER_FEEDBACK.md`
+3. **Avoid Repeating Completed Work:** Verify what is already implemented and tested in `docs/CHANGELOG.md` and `docs/TEST_RESULTS.md`.
+4. **Preserve Earlier User Decisions:** Never silently reverse architectural, licensing, or workflow decisions recorded in `docs/DECISIONS.md`. Propose changes explicitly and record approved updates as new Decision Records (`ADR-XXX`).
+
+## Branching, Commits & History Rules
+
+- **Dedicated Development Branches:** Work on a descriptive branch (e.g., `phase-01/tamil-retroflex-pack`, `fix/KI-001-audio-preload`) rather than committing directly to `main` once shared remotes are active.
+- **No History Rewriting:** Never force-push (`git push --force`), rebase shared branches, or squash away attribution/checkpoint history on shared branches.
+- **Meaningful Commits:** Use concise, scoped commit messages (e.g., `infra: add uv/npm bootstrap scripts and JSON schemas`) referencing relevant issue (`KI-XXX`) or feedback (`FB-XXX`) IDs.
+- **Zero Credentials in Repository:** Never commit or log personal access tokens, SSH private keys, passwords, or authenticated remote URLs.
+
+## Testing & Verification Rules
+
+- **Run Tests Before Committing:** Execute `npm run validate:schemas` and `uv run pytest` (or equivalent phase-specific checks) before every commit.
+- **No Unverified Bug Closure:** Never mark a user-reported bug (`FB-XXX`) or known issue (`KI-XXX`) as resolved solely because code was edited. Record the exact verification command, environment, and observed output in `docs/TEST_RESULTS.md` and `docs/KNOWN_ISSUES.md`.
+- **Honest Test Reporting:** Explicitly distinguish between **Passed**, **Failed**, **Blocked by Sandbox**, and **Not Yet Tested**. Never report an unexecuted test as passing.
+- **Reproducible Checkpoints:** Verify that `scripts/bootstrap.sh` (or `scripts/bootstrap.ps1`) and the test suite succeed cleanly before declaring a checkpoint complete.
+
+## Documentation & Identifier Rules
+
+- **Update Docs Every Batch:** Every completed work batch must update `docs/CURRENT_STATE.md`, `docs/CHANGELOG.md`, `docs/TEST_RESULTS.md`, and `docs/HANDOFF.md`.
+- **Stable Identifiers:**
+  - Architectural Decisions: `ADR-001`, `ADR-002`, … in `docs/DECISIONS.md`
+  - Known Issues: `KI-001`, `KI-002`, … in `docs/KNOWN_ISSUES.md`
+  - User Feedback: `FB-001`, `FB-002`, … in `docs/USER_FEEDBACK.md`
+  - Never renumber or delete closed IDs; transition their status instead.
+- **Architecture Guardrail:** Do not silently alter the core architecture (data-driven manifests, offline capability, genuine human recordings, zero-TTS policy) without explicit user approval and an ADR entry.

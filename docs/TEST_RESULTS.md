@@ -1,0 +1,29 @@
+# Test Results — Phase 00B Infrastructure Verification
+
+**Execution Date:** 2026-12-09  
+**Environment:** Debian GNU/Linux 12 (`x86_64`), Python `3.11.2`, `uv 0.13.13`, Node.js `v22.24.0`, `npm 10.9.9`, FFmpeg `5.1.9`, Chromium `156.0.8078.114`
+
+## 1. Tests Passed (Actually Executed)
+
+| Test Area | Command / Mechanism | Observed Result |
+| :--- | :--- | :--- |
+| **Environment Check** | `python3 scripts/check-environment.py` | **PASSED** — All 7 required tools (`git`, `python`, `uv`, `node`, `npm`, `ffmpeg`, `ffprobe`) verified above minimum versions; 4 optional tools (`gh`, `git-lfs`, `chromium`, `chromedriver`) verified. |
+| **Idempotent Bootstrap** | `unset BASH_ENV && bash scripts/bootstrap.sh` (executed twice) | **PASSED** — Run 1 & Run 2 exited `0`; `uv sync --frozen` checked 31 packages in `0.23 ms`; `npm ci` + `npm run validate:schemas` passed. |
+| **JSON Schema Validation (AJV + Python)** | `npm run validate:schemas` & `pytest tests/test_schemas_and_assets.py` | **PASSED** — `web/data/pack-index.json` and `web/data/packs/tam-in-sample.json` valid under Draft-07 schemas. |
+| **Local HTTP Serving** | `pytest tests/test_schemas_and_assets.py::test_local_http_serving_all_assets` | **PASSED** — All 8 web/manifest/audio assets served with HTTP `200` on `127.0.0.1`. |
+| **Audio & Linguistic Analysis** | `pytest tests/test_audio_analysis.py` | **PASSED** — `soundfile 0.14.0` (`62,068` samples, `44,100 Hz`, peak `-1.00 dBFS`, zero clipping), `praat-parselmouth 0.4.7` (`1.4074 s`, mean F0 `220.2 Hz`, `69` voiced frames), `pydub 0.25.1`, and `ffmpeg` decode (`rc=0`). |
+| **Browser E2E Automation** | `pytest tests/test_browser_e2e.py` (Chromium + Selenium `4.54.0`) | **PASSED** (via `file://` fallback) — Page loaded, Tamil manifest loaded (`அரசு`), Web Audio API decoded (`1.4074 s`), Play button succeeded (`playCount=1`), `0` `SEVERE` console errors. |
+| **Git Init, Commits & Bundle Round-Trip** | `git init`, `git commit`, `git bundle create`, `git bundle verify`, `git clone <bundle> <tmp>` | **PASSED** — Verified bundle integrity and exact commit SHA/history match in fresh cloned temp directory. |
+
+## 2. Tests Failed
+- **None** in the final Phase 00B checkpoint.
+- *(Historical installation note: `python3 -m venv` failed in Phase 00A due to missing `python3.11-venv`; permanently resolved in Phase 00B by installing `uv 0.13.13`.)*
+
+## 3. Tests Blocked by the Sandbox
+- **Chromium over `http://127.0.0.1`:** Blocked by sandbox Chromium enterprise URL blocklist policy (`"This page is blocked"`, tracked as `KI-001`). Workaround: `tests/test_browser_e2e.py` falls back to `file://` with `--allow-file-access-from-files`.
+- **Authenticated `gh` / `git push` to GitHub:** Intentionally blocked / unauthenticated because no official write-capable GitHub OAuth flow exists in Gemini Task Mode and credentials are never shared in chat.
+
+## 4. Features Not Yet Tested
+- **Windows PowerShell bootstrap (`scripts/bootstrap.ps1`):** Authored to standard PowerShell 5.1+ syntax without admin requirements, but cannot be executed inside a Linux container; must be verified on Windows.
+- **Physical audible playback:** Headless Chromium runs muted with no audio hardware.
+- **Service Worker / PWA offline caching:** Deferred to Phase 02/03 and requires a non-blocked `https://` or `http://localhost` browser origin.
