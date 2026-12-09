@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "packs": [
+    {
+      "id": "tam-in-sample",
+      "name": "Tamil (Verification Sample)",
+      "nativeName": "தமிழ்",
+      "bcp47": "ta-IN",
+      "manifestPath": "./data/packs/tam-in-sample.json"
+    }
+  ]
+}

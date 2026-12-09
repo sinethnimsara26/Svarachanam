@@ -1,0 +1,19 @@
+# Normalize line endings across Linux cloud agents and Windows local machines
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+
+# Binary audio & media files
+*.wav binary
+*.flac binary
+*.ogg binary
+*.opus binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.zip binary
+
+# NOTE: Git LFS is intentionally NOT enabled by default for small sample WAVs
+# so cloning works on free tiers without consuming Git LFS bandwidth quotas.
+# See docs/AUDIO_STORAGE_STRATEGY.md before enabling LFS tracking rules.

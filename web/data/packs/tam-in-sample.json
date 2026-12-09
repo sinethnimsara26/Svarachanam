@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tam-in-sample",
+  "language": {
+    "name": "Tamil",
+    "nativeName": "தமிழ்",
+    "iso639_3": "tam",
+    "bcp47": "ta-IN",
+    "script": "Tamil"
+  },
+  "version": "0.1.0-probe",
+  "description": "Minimal verification language pack demonstrating data-driven loading of native pronunciation audio and phonetic metadata.",
+  "categories": [
+    {
+      "id": "lexical-tap-and-sibilant",
+      "label": "Alveolar Tap & Medial Sibilant Sample",
+      "description": "Demonstrates native Tamil pronunciation with intervocalic tap /ɾ/ and medial sibilant /s/ in everyday lexical context.",
+      "items": [
+        {
+          "id": "tam-arasu-001",
+          "orthography": "அரசு",
+          "transliteration": "arasu",
+          "ipa": "/ɐɾɐsu/",
+          "gloss": "government; state; king; sacred fig tree",
+          "phoneticFocus": ["ɐ", "ɾ", "s", "u"],
+          "audio": {
+            "normalizedPath": "./assets/audio/tam_arasu_normalized.wav",
+            "originalPath": "./assets/audio/tam_arasu_original.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 1.407,
+            "normalizedPeakDbfs": -1.0,
+            "normalizedRmsDbfs": -16.72,
+            "originalPeakDbfs": -2.46,
+            "originalRmsDbfs": -18.18
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-அரசு.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81.wav",
+            "contributor": "Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "500a805ecf58c4a3dc5170d625b5b729062fb8d2"
+          }
+        }
+      ]
+    }
+  ]
+}

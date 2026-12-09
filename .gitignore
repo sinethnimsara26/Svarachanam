@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Local OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large downloaded datasets & regenerable build/audio caches (never commit to Git)
+datasets/raw/
+datasets/cache/
+dist/
+build/
+tmp/
+*.bundle
+*.zip
+
+# Secrets & local env overrides (never commit)
+.env
+.env.*
+*.pem
+*.key
