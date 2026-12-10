@@ -1,0 +1,22 @@
+# Rust-first ownership and purity audit
+
+## Target
+Rust owns production domain logic: phonetic category/contrast model, schema/domain validation, audio DSP and normalization, stimulus eligibility, scheduling, randomization, quiz scoring, progress-domain calculations and reusable data tooling. Prefer a portable Rust library with native CLI and a WebAssembly interface for offline browser use, subject to an architecture decision and feasibility testing. Do not add a server solely to make the backend Rust. Do not duplicate algorithms across Rust and JavaScript.
+
+HTML/CSS remain appropriate for accessible rendering. Keep JavaScript/TypeScript thin: DOM, accessibility, browser audio APIs, WASM bindings, IndexedDB/Cache/Service Worker integration and other browser APIs. Python, FFmpeg, Praat, Selenium and existing Node tooling can serve development, acquisition, scientific verification and temporary migration needs; a third-party executable or dependency is not automatically a purity violation. Keep them out of required end-user runtime where possible. New non-Rust production logic requires a documented justification, bounded scope, alternatives and migration/review trigger.
+
+## Baseline (2026-12-10)
+No production Rust core has been established at the last checked main checkpoint. Existing Phase 00B JavaScript player, Python audio pipeline and Python/Node tests are legitimate prototype/development infrastructure. Phase 01A already running may finish its bounded pilot; do not initiate a parallel rewrite. After reviewing Phase 01A, plan a small Rust core migration with behavioral parity tests. Do not delete working scripts before replacements are verified. No arbitrary LOC percentage target: audit domain ownership and dependency boundaries, not generated code, assets or markup.
+
+| Layer | Current known implementation | Target | Status |
+| --- | --- | --- | --- |
+| Audio processing | Python prototype + FFmpeg | Rust DSP/core, external tools allowed for verification | Transitional |
+| Phonetic model | JSON schemas and JS loading | Rust validated domain model, JSON interchange | Transitional |
+| Learning engine | Not implemented | Rust core | Pending |
+| Browser UI | HTML/CSS/JS | HTML/CSS + thin browser glue | Allowed |
+| Research/test tooling | Python/Node/Selenium/Praat | Keep justified developer tools | Allowed |
+
+## Per-turn audit
+Append one short dated entry with changed logic, owning language, exception/debt IDs if any, evidence, and next migration step. Record new exceptions as RP-001 etc.; do not report a purity percentage unless measured and defined.
+
+- 2026-12-10 — Policy checkpoint: documentation only; no runtime change. Baseline main ea84b74; Phase 01A implementation unreviewed. No purity score claimed.
