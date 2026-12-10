@@ -21,3 +21,6 @@
 | **ADR-016** | 2026-12-10 | Supersedes ADR-014 | **Single balanced dark interface and multilingual branding** | Goal #013 retains the glare and accessibility requirements. Remove appearance presets, use browser-native scaling, adopt icon-first control labels and display the coined स्वरचनम् as text. Await hands-on review of comfort and distance readability. |
 | **ADR-017** | 2026-12-10 | Accepted | **Retain pilot derivatives pending listening review** | Goal #014 found no routing fault. Weighted mean matching changes the N gap by only 0.20 dB; p80 matching increases other gaps. No asset changes or runtime gain compensation. |
 | **ADR-018** | 2026-12-10 | Accepted | **Devanagari-only visible wordmark** | Supersedes the dual-name presentation under ADR-016. Keep Svarachanam for metadata and identifiers and retain the existing icon. |
+
+| **ADR-019** | 2026-12-10 | Accepted | **Protect speech; investigate nuisance cues separately** | FB-025/026, REQ-018. Annotate speech boundaries, audition edge cleanup and conservative denoising only if justified. No automatic energy-gate trimming or scored eligibility change. |
+| **ADR-020** | 2026-12-10 | Accepted | **ChatGPT-first repository workload and genuine SVG** | FB-027/028, REQ-016/017. Save Codex allowance; reserve it for local work and unresolved implementation. Broad UI/motion polish deferred. |

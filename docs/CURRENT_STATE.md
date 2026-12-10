@@ -2,11 +2,11 @@
 
 - **Last Updated:** 2026-12-10
 - **Checkpoint for review:** Goal #013 visual redesign on `prototype/v0.1-review` ([PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)), based on `2a131efcf17982adaab38e08e6d346e3714bb646`.
-- **Active Agent:** Codex, prioritized while its allowance is available (FB-005, ADR-008).
+- **Active Agent:** ChatGPT for repository-side work; Codex for local verification and remaining implementation (REQ-017, ADR-020).
 
 ## What Is Built & Verified
 - The browser runs the Rust validator and eligibility logic through WASM. Sound library, side-by-side N/L comparison and unscored blind listening are available, with large text, keyboard navigation and bundled playback.
-- The live prototype uses one balanced dark theme, icon-first controls and Svarachanam · स्वरचनम् branding. Browser zoom remains available. The earlier accessibility ZIP predates this redesign. Visual comfort remains open for hands-on verification.
+- The live prototype uses one balanced dark theme, icon-first controls and स्वरचनम् branding. Browser zoom remains available. The earlier accessibility ZIP predates this redesign. Visual comfort remains open for hands-on verification.
 - The reusable Windows review address is [http://127.0.0.1:8765/](http://127.0.0.1:8765/), served directly from the prototype checkout. See [the preview workflow](DEVELOPMENT_ENVIRONMENT.md#persistent-windows-review-preview).
 - Goal #014 retained the audio after measuring all 14 WAVs and verifying the live playback paths. Compare the N pair for hands-on review. See the [loudness audit](AUDIO_LOUDNESS_AUDIT.md). The visible wordmark is now स्वरचनम्, with more prominent control icons and layered dark panels.
 - Both packs are available for exploratory listening. All six pilot recordings remain excluded from scored identification, matched-pair discrimination and speaker-independent evaluation. Explicit pair links and speaker splits are unavailable in the current format.
@@ -27,3 +27,6 @@
 - Formal open-source software license selection remains pending; preserve third-party audio licensing.
 - Additional matched Tamil pairs, Tamil auditory verification, and the full Tamil/Malayalam retroflex dataset.
 - Service Worker / PWA offline caching (planned for Phase 02/03; cannot be tested in sandbox Chromium due to `http://127.0.0.1` policy).
+
+## DEV-009 checkpoint
+Independent six-clip edge audit found measurable nuisance-cue candidates. Training audio unchanged; protected speech boundaries and candidate audition pending. True SVG brand/favicon and authored chevrons implemented, local browser acceptance pending. Broader hierarchy/clunkiness and animation complaints recorded and deferred. Next: Goal #015, local tool validation, boundary annotation and controlled cleanup candidates.

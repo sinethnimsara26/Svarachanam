@@ -60,3 +60,9 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - Used `git show` to read `prompts/PROMPT-014.md` at archive commit `bd4dbcd99aff8aa1160f6877320f7434f9a7c11b`. Worked on `prototype/v0.1-review` from `fe2ba77d9ad901dfb11c585998fc8694c7e03325`.
 - Measured all 14 WAVs, checked live hashes and cache/player behavior, evaluated two gain-only simulations, and retained the audio. See the [audit](AUDIO_LOUDNESS_AUDIT.md), FB-020 and ADR-017.
 - Kept the ear icon and refined the header, control icons and static glass-like surfaces. Updated the six closeout records and relevant feedback, requirements, UI standard, decisions, sources, issues and handoff. Checked attribution, dataset, roadmap, environment, storage, workflow and architecture. No changes needed in those records. Next: maintainer listens to the N pair in Compare.
+
+## DEV-009 — 2026-12-10 — ChatGPT edge QA and true SVG
+- Base 13a7183fe569ea090d3d3f66277605b6a0a0ee5c, review branch prototype/v0.1-review; FB-025–030, KI-007, REQ-016–018, ADR-019/020.
+- Retrieved actual six normalized WAVs through GitHub, decoded PCM16 and calculated edge/frame RMS. Added read-only Python reproduction script and audit report; Python wrapper not executed. Research references and staged cleanup plan recorded. Audio unchanged.
+- Replaced runtime PNG brand/favicon and CSS-drawn selector/disclosure glyphs with true SVG assets. Existing control sprite retained. Source substitution assertions passed; Windows/browser tests NOT RUN.
+- Updated six mandatory records and feedback, issues, requirements, standards, contract, AGENTS, decisions, sources and brand attribution. Dataset, architecture, environment, roadmap, vision, workflow and storage unaffected by scoped changes. No new production dependency or DSP logic. Next Goal #015: local testing, boundary/noise annotation and candidate audition. No Codex credits consumed.

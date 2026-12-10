@@ -1,6 +1,6 @@
 # Source Attribution & Audio Provenance
 
-The [Svarachanam mark](../web/assets/icons/svarachanam.png) was generated with Codex's built-in image tool and optimized as a local PNG. The [interface symbols](../web/assets/icons/ui.svg) were authored for this project. See SRC-009 in the [source register](SOURCE_REGISTER.md) for the prompt and method.
+The [current listening mark](../web/assets/icons/svarachanam.svg) is a hand-authored vector approximation of the earlier generated PNG (SRC-009, SRC-015). The PNG remains historical, not referenced by the runtime. The selector/disclosure chevron is original SVG geometry. The [interface symbols](../web/assets/icons/ui.svg) were authored for this project. See SRC-009 in the [source register](SOURCE_REGISTER.md) for the prompt and method.
 
 ## Tamil listening pilot (`tam-in-pilot`)
 

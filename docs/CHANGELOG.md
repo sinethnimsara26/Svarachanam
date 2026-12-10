@@ -59,3 +59,8 @@ All notable checkpoints and verified changes are recorded here.
 ## [0.0.1-phase-00a] — 2026-12-09
 ### Added
 - Initial capability probe verifying sandbox OS/resources, Wikimedia Commons Tamil audio (`அரசு`), peak normalization (`-1.00 dBFS`), minimal data-driven player, and Chromium E2E test.
+
+## DEV-009 — 2026-12-10
+- Independent edge-noise measurements, QA script and staged cleanup plan; original and training audio unchanged.
+- True SVG brand/favicon and authored selector/disclosure indicators; local verification pending.
+- Credit-aware workload split and remaining UI feedback recorded.

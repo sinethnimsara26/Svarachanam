@@ -7,3 +7,6 @@
 - **Next:** Listen to the N pair in both orders at fixed volume using the [review procedure](AUDIO_LOUDNESS_AUDIT.md#hands-on-review). Check the revised interface on the intended display. Keep subjective audio and visual feedback open.
 
 The existing Python pipeline is the transitional reference for a later Rust parity plan. Native Tamil auditory review and TV acceptance remain open. The pilot has one contributor and is available for unscored listening. Acquisition commands are in [Dataset Status](DATASET_STATUS.md). Gemini integration and the optional Windows self-hosted runner are deferred.
+
+## DEV-009 next action
+Fetch latest descendant of 13a7183fe569ea090d3d3f66277605b6a0a0ee5c on `prototype/v0.1-review`. Use docs/AUDIO_EDGE_NOISE_AUDIT.md and scripts/audit_edge_noise.py; do not repeat the full #014 audit. Goal #015: local toolkit checks, speech-boundary annotation, controlled candidate generation/audition and SVG checks. No training audio promotion without protected speech evidence and listening review. Broader clunkiness, icon hierarchy and motion polish deferred. Preserve stable localhost preview.

@@ -47,3 +47,6 @@ Run relevant tests (baseline suite when feasible, targeted checks for docs-only 
 
 ## Credit budget
 No broad re-research, repeated tool installation, duplicate reports, blanket rewrites or unnecessary full corpus downloads. Use compact changes and bounded tests. Read only relevant additional files. Final response: branch/SHA, changes, actual tests, blockers, exact next step. The append-only log is the audit index, not a duplicate of all registers.
+
+## Credit-aware workload split
+REQ-017: ChatGPT performs repository-side analysis, actual code edits, research, documentation and review when feasible. Codex handles local installations, Windows execution, browser/server/hardware verification and remaining implementation. Use pinned checkpoints and numbered Goals; don't repeat verified work. Enforce REQ-016 for authored icons.

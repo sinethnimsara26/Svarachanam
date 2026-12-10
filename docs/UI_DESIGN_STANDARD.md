@@ -20,3 +20,6 @@ User requirement REQ-012. Follow the established accessibility principles of the
 For UI changes record viewport/zoom and input method, contrast checks, keyboard focus/navigation, overflow/clipping, audio/playback errors, and screenshots where useful. Test at representative mobile, desktop and 1080p TV dimensions; physical TV viewing and subjective legibility require user verification, not just a screenshot. Do not declare a visual complaint resolved without evidence. Log deviations in feedback/issues and rationale in decisions.
 
 Goal #013 evidence is in [Test Results](TEST_RESULTS.md). Brightness comfort and distance readability still require hands-on review (FB-011, KI-005).
+
+## True SVG rule
+REQ-016: every authored icon must be genuine SVG vector geometry (inline, local sprite, local SVG image or SVG mask); no raster wrappers, emoji, icon fonts or CSS border glyphs. Native browser/OS accessibility affordances exempt. Keep readable labels and visible focus. SVG compliance is not icon-first visual acceptance. FB-029/030 remain open for later hierarchy and motion refinements.

@@ -117,3 +117,8 @@ The first Windows Chrome run reached pilot recording selection and failed only o
 ## Repository publication checkpoint — 2026-12-09
 - User PowerShell output confirmed `git fsck --full` and successful initial push of main. ChatGPT GitHub connector independently resolved main to `282254d6bd8d6e0883b457ef28a6cfbdce863de8` before the rename.
 - Runtime/browser regression suite after rename: not yet rerun. Original Phase 00B results above are historical, not evidence of post-rename execution.
+
+## DEV-009 — repository-side checks
+- PASS: six normalized WAV blobs fetched and decoded in JS; first/last window RMS and 20 ms energy gate measurements recorded in AUDIO_EDGE_NOISE_AUDIT.md. First-gate N values 240/320 ms.
+- PASS: static source assertions for SVG brand/favicon references and SVG selector/disclosure replacements. Existing control sprite retained.
+- NOT RUN: new Python CLI reproduction, full regression suite, local browser/forced-color/visual validation, human audition and protected speech boundaries. Container direct Git network unavailable (DNS); GitHub connector worked. No audio or WASM changed.

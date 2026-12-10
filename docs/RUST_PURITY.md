@@ -28,3 +28,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - 2026-12-10 — DEV-007 changes presentation, removes stored appearance-mode reads and adds local brand assets. Existing Rust/WASM domain logic, playback lifecycle and recording data are retained. RP-001 remains open.
 
 - 2026-12-10 — DEV-008 uses Python/SciPy and FFmpeg only to measure existing WAVs and simulate candidate gains. No production audio math or new dependencies. Rust/WASM, assets, eligibility and playback code remain intact. RP-001 remains open.
+
+- 2026-12-10 — DEV-009: Python script is read-only developer QA, not production normalization. SVG/CSS presentation only. No production ownership changes; RP-001 remains open. Future reusable cleanup DSP is Rust-first, external analysis tools permitted.
