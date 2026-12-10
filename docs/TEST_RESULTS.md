@@ -1,5 +1,11 @@
 # Test Results
 
+## Persistent Windows preview — 2026-12-10
+
+- Started the existing server as a detached process bound to `127.0.0.1:8765`. The page returned HTTP 200 and the WASM asset returned `application/wasm`. Existing build assets were reused.
+- Two targeted Selenium/Chrome checks passed against the detached listener with `SVARACHANAM_REVIEW_URL=http://127.0.0.1:8765/`. They exercised WASM initialization, sample and all six pilot recordings, Dark and large-text defaults, and preference persistence. The index and both pack schemas passed `npm run validate:schemas`.
+- Opened the same URL in Brave and observed the loaded Svarachanam page with Dark selected, Large text on, and the playback control enabled.
+
 ## Prototype v0.1 accessibility revision — 2026-12-10
 
 - Rebuilt `Svarachanam-v0.1-accessibility.zip` with the locked WASM build. The launcher passed clean Windows extraction and loopback verification. WASM, manifests and all 14 recordings match the prior ZIP byte for byte. ZIP SHA-256 `586afdd86cc186336458da02fe385c8444c64992d8f9543a3d426bd9cf408fb7`.

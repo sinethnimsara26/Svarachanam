@@ -2,6 +2,10 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Persistent local preview — 2026-12-10
+
+- Documented and launched reusable loopback review on port 8765 directly from the checkout. Subsequent edits can be reviewed by refreshing Brave.
+
 ## Prototype v0.1 accessibility revision — 2026-12-10
 
 - Defaulted to Dark and large text, with optional Night and muted Light themes. Enlarged controls, secondary text, IPA, Sinhala and playback icons, and strengthened keyboard focus.

@@ -40,3 +40,9 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - Defaulted to Dark and large text, added persisted Night and muted Light, enlarged type and controls, and strengthened focus. Regenerated the Windows ZIP. Rust/WASM, manifests, recordings and launcher matched the original ZIP byte for byte.
 - Updated the six closeout records, design standard, feedback, decision, issue and review guide. Checked AGENTS, contract, requirements, architecture, roadmap, environment, sources, attribution, dataset, vision, storage and GitHub workflow. No changes needed in those records.
 - Next: use the revised ZIP to review brightness, distance readability and comfort. Keep FB-011 and KI-005 open.
+
+## DEV-006 — 2026-12-10 — Local review preview
+
+- Branch `prototype/v0.1-review`, base `16791f2f08421fb6e72b32027a4538206ae8175a`. FB-012. Hosted the existing prototype checkout as a detached Windows loopback process at port 8765 and opened it in Brave.
+- Two targeted browser checks and three schema checks passed. Recorded the reusable workflow in [Development Environment](DEVELOPMENT_ENVIRONMENT.md). Left the listener running for refresh-based review.
+- Updated the six mandatory records, environment and feedback. Checked the remaining policy, architecture, decision, issue, attribution, dataset and workflow registers. No runtime code, manifests, recordings or policies changed.

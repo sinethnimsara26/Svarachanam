@@ -1,5 +1,30 @@
 # Development Environment Specification & Verification
 
+## Persistent Windows review preview
+
+Use [http://127.0.0.1:8765/](http://127.0.0.1:8765/) for hands-on review. The background server serves the checkout's `web/` directory directly. Keep the same checkout and URL in subsequent batches so the reviewer can refresh Brave and retain display preferences. Rebuild the web bindings with `scripts/build-prototype.ps1` when the generated files are absent or Rust/WASM changes. Reload the page to pick up HTML, CSS, JS and data edits.
+
+Check `Get-NetTCPConnection -LocalPort 8765 -State Listen` and verify that the running server responds with the expected page and WASM. Reuse the existing Svarachanam listener. If another application uses the port, identify it before taking action. When no listener exists, run this from the review checkout:
+
+```powershell
+$python = (py -3 -c 'import sys; print(sys.executable)').Trim()
+$script = (Resolve-Path scripts/serve-prototype.py).Path
+$log = Join-Path ([IO.Path]::GetTempPath()) 'svarachanam-preview'
+$options = @{
+    FilePath = $python
+    ArgumentList = @('-u', ('"{0}"' -f $script), '--port', '8765', '--no-browser')
+    WorkingDirectory = (Get-Location).Path
+    WindowStyle = 'Hidden'
+    RedirectStandardOutput = "$log.stdout.log"
+    RedirectStandardError = "$log.stderr.log"
+    PassThru = $true
+}
+$preview = Start-Process @options
+$preview.Id | Set-Content "$log.pid"
+```
+
+The background process is independent of the launcher window and Codex turn. Restart it if Windows stops it, the checkout moves, or the server script changes. Open the verified address in Brave. For browser regressions against the live listener, set `SVARACHANAM_REVIEW_URL` to the same URL.
+
 ## Prototype build and verification
 
 Review requires an existing Python 3.9+ installation and a WASM-capable desktop browser. Build tools stay on the development machine. From the repository root in PowerShell, with the locked workspace and matching wasm-bindgen 0.2.130 CLI available:
