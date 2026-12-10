@@ -1,8 +1,8 @@
 # Multi-Agent Handoff
 
-- **Checkpoint:** Reviewable prototype v0.1 (`2026-12-10`).
+- **Checkpoint:** Prototype v0.1 accessibility revision (`2026-12-10`), based on `561acf3378e9d3eeda565604652e9dde2633c568`.
 - **Review branch:** `prototype/v0.1-review`, based on `902762b216a50bed089b21893275098b6bb9065d` from [PR #4](https://github.com/sinethnimsara26/Svarachanam/pull/4), which incorporates [PR #3](https://github.com/sinethnimsara26/Svarachanam/pull/3). Both were open at the start.
-- **Review:** Extract `Svarachanam-v0.1-prototype.zip` and double-click `Start-Svarachanam.cmd`. See the [review guide](PROTOTYPE_REVIEW.md) and [build commands](DEVELOPMENT_ENVIRONMENT.md#prototype-build-and-verification).
-- **Next:** User hands-on review of navigation at viewing distance, audio and expected-label reveal. Record concrete feedback before starting another development batch.
+- **Review:** Extract `Svarachanam-v0.1-accessibility.zip` and double-click `Start-Svarachanam.cmd`. See the [review guide](PROTOTYPE_REVIEW.md) and [build commands](DEVELOPMENT_ENVIRONMENT.md#prototype-build-and-verification).
+- **Next:** User hands-on review of brightness, distance readability and keyboard or remote use. Keep FB-011 open until that review.
 
 The existing Python pipeline is the transitional reference for a later Rust parity plan. Native Tamil auditory review and TV acceptance remain open. The pilot has one contributor and is available for unscored listening. Acquisition commands are in [Dataset Status](DATASET_STATUS.md). Gemini integration and the optional Windows self-hosted runner are deferred.

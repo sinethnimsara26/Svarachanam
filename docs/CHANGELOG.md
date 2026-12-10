@@ -2,6 +2,10 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Prototype v0.1 accessibility revision — 2026-12-10
+
+- Defaulted to Dark and large text, with optional Night and muted Light themes. Enlarged controls, secondary text, IPA, Sinhala and playback icons, and strengthened keyboard focus.
+
 ## Prototype v0.1 — 2026-12-10
 
 - Connected Rust WASM pack validation and eligibility to the browser. Added the accessible library, N/L comparisons and unscored blind listening with Rust-owned selection, playback gating and answer reveal.

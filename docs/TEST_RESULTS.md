@@ -1,5 +1,12 @@
 # Test Results
 
+## Prototype v0.1 accessibility revision — 2026-12-10
+
+- Rebuilt `Svarachanam-v0.1-accessibility.zip` with the locked WASM build. The launcher passed clean Windows extraction and loopback verification. WASM, manifests and all 14 recordings match the prior ZIP byte for byte. ZIP SHA-256 `586afdd86cc186336458da02fe385c8444c64992d8f9543a3d426bd9cf408fb7`.
+- `npm run validate:schemas` passed all three documents. The clean-ZIP check ran `uv run --frozen pytest --tb=short` with 27 passing, 0 failed and 0 skipped. The existing pydub warning remains (KI-002).
+- Chrome at 390×844, 1280×900 and 1920×1080 confirmed dark surfaces, at least 4.5:1 contrast on tested text, controls at least 80 CSS px high in large mode, keyboard focus, no horizontal overflow and no clipped selected labels in tested views. An early layout check caught a narrow contrast label. The final revision uses compact IPA options and passed. Theme and text size persisted after reload.
+- Captured mobile, desktop and 1080p Dark screenshots. User comfort and physical TV/remote review remain pending (FB-011, KI-005).
+
 ## Prototype v0.1 — 2026-12-10
 
 Windows 11, Rust/Cargo 1.99.0, wasm-bindgen 0.2.130, Python 3.12.16 for the regression suite, Node 24.21.0, and headless Chrome via Selenium.

@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="large" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
   <title>Svarachanam</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./css/styles.css">
@@ -16,13 +17,23 @@
         <span class="mark" aria-hidden="true">▂▅▇▅▂</span>
         <div><h1>Svarachanam</h1><p>Tamil sound practice</p></div>
       </div>
-      <button type="button" id="tv-mode" class="quiet" aria-pressed="false">Large text</button>
+      <div class="preferences">
+        <div class="theme-field">
+          <label for="theme">Theme</label>
+          <select id="theme">
+            <option value="dark" selected>Dark</option>
+            <option value="light">Light</option>
+            <option value="night">Night</option>
+          </select>
+        </div>
+        <button type="button" id="tv-mode" class="quiet" aria-pressed="true">Large text on</button>
+      </div>
     </div>
   </header>
   <main class="shell">
     <nav class="modes" aria-label="Practice mode">
-      <button type="button" data-mode="library" aria-pressed="true" disabled>Sound library</button>
-      <button type="button" data-mode="compare" aria-pressed="false" disabled>Sound comparison</button>
+      <button type="button" data-mode="library" aria-pressed="true" disabled><span class="nav-full">Sound library</span><span class="nav-short">Library</span></button>
+      <button type="button" data-mode="compare" aria-pressed="false" disabled><span class="nav-full">Sound comparison</span><span class="nav-short">Compare</span></button>
       <button type="button" data-mode="blind" aria-pressed="false" disabled>Blind listening</button>
     </nav>
     <p id="load-status" role="status">Loading the practice engine and language packs…</p>

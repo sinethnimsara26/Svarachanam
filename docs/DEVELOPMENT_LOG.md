@@ -33,3 +33,10 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - Passed the locked build, format, Clippy, 16 Rust tests, three schema checks and 27 Python/Selenium tests with browser workflows on the extracted package. Fixed and verified exclusive loopback port binding on Windows. See [Test Results](TEST_RESULTS.md) for layout, audio and browser evidence.
 - Updated all six mandatory records plus architecture, decisions, feedback, known issues, sources, attribution, dataset, roadmap, environment and UI evidence. Checked AGENTS, engineering contract, requirements, vision, GitHub workflow and storage policy. No changes needed in those records.
 - Next: user hands-on review. Native Tamil verification, scientific scoring, DSP migration, multilingual expansion and PWA support remain open.
+
+## DEV-005 — 2026-12-10 — Accessibility correction for review
+
+- Branch `prototype/v0.1-review`, base `561acf3378e9d3eeda565604652e9dde2633c568`. FB-011 and ADR-014.
+- Defaulted to Dark and large text, added persisted Night and muted Light, enlarged type and controls, and strengthened focus. Regenerated the Windows ZIP. Rust/WASM, manifests, recordings and launcher matched the original ZIP byte for byte.
+- Updated the six closeout records, design standard, feedback, decision, issue and review guide. Checked AGENTS, contract, requirements, architecture, roadmap, environment, sources, attribution, dataset, vision, storage and GitHub workflow. No changes needed in those records.
+- Next: use the revised ZIP to review brightness, distance readability and comfort. Keep FB-011 and KI-005 open.

@@ -9,7 +9,7 @@ Choose **Tamil (Listening Pilot)** under Language pack. The verification sample 
 - **Sound library** has all six pilot recordings, normalized and original playback, and a source details panel.
 - **Sound comparison** has two curated pairs, ordinary and retroflex N and L.
 - **Blind listening** is exploratory and unscored. Listen through the recording, choose a sound, then read the expected label. Replay is available.
-- **Large text** enlarges the practice interface. Use Tab and Shift+Tab, Enter/Space, and arrow keys between controls. Use Up/Down in select menus and Left/Right to move between controls. Escape stops playback.
+- **Dark and large text** are on at first launch. Use Theme for extra-dark Night or muted Light. Your settings are remembered on the same local URL. Use Tab and Shift+Tab, Enter/Space, and arrow keys between controls. Use Up/Down in select menus and Left/Right to move between controls. Escape stops playback.
 
 The recordings and Rust WASM are bundled and served locally. Opening an external attribution link requires internet access. The prototype has no PWA installation or offline cache. Expected labels await native Tamil auditory review. Sinhala guides are approximate. The review is limited to the bundled Tamil material and does not assess mastery or speaker-independent performance.
 

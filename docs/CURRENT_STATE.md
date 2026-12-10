@@ -1,12 +1,12 @@
 # Current State
 
 - **Last Updated:** 2026-12-10
-- **Checkpoint for review:** Prototype v0.1 on `prototype/v0.1-review`, based on `902762b216a50bed089b21893275098b6bb9065d` from [Rust foundation PR #4](https://github.com/sinethnimsara26/Svarachanam/pull/4).
+- **Checkpoint for review:** Prototype v0.1 accessibility revision on `prototype/v0.1-review` ([PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)), based on prototype checkpoint `561acf3378e9d3eeda565604652e9dde2633c568`.
 - **Active Agent:** Codex, prioritized while its allowance is available (FB-005, ADR-008).
 
 ## What Is Built & Verified
 - The browser runs the Rust validator and eligibility logic through WASM. Sound library, side-by-side N/L comparison and unscored blind listening are available, with large text, keyboard navigation and bundled playback.
-- A clean extraction of `Svarachanam-v0.1-prototype.zip` launched on Windows and passed the browser checks without external host resolution. The review runtime uses installed Python 3.9+ and a browser.
+- The accessibility review ZIP is `Svarachanam-v0.1-accessibility.zip`. Dark and large text are the fresh-launch defaults. Night, Light and text size are adjustable in the header. FB-011 remains open for hands-on verification.
 - Both packs are available for exploratory listening. All six pilot recordings remain excluded from scored identification, matched-pair discrimination and speaker-independent evaluation. Explicit pair links and speaker splits are unavailable in the current format.
 - Prototype v0.1 passed 16 Rust tests, 27 Python/browser tests and validation for the index and both packs. See [Test Results](TEST_RESULTS.md).
 - Phase 01A adds SoundFile/FFmpeg validation, configurable speech-active RMS normalization, peak protection, strict processing reports, and a reproducible Wikimedia Commons acquisition script.

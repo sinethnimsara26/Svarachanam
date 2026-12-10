@@ -90,7 +90,9 @@ function selection(id, label, names, current, change) {
     render();
     byId(id)?.focus({ preventScroll: true });
   });
-  selectors.append(element("label", label, { for: id }), input);
+  const field = element("div", "", { class: "field" });
+  field.append(element("label", label, { for: id }), input);
+  selectors.append(field);
 }
 
 function heading(title, description) {
@@ -144,8 +146,10 @@ function showDetails(item) {
 function renderLibrary(manifest) {
   const category = manifest.categories[categoryIndex];
   const item = category.items[recordingIndex];
-  selection("category", "Sound category", manifest.categories.map((cat) => cat.label), categoryIndex,
-    (i) => { categoryIndex = i; recordingIndex = 0; });
+  if (manifest.categories.length > 1) {
+    selection("category", "Sound category", manifest.categories.map((cat) => cat.label), categoryIndex,
+      (i) => { categoryIndex = i; recordingIndex = 0; });
+  }
   selection("recording", "Recording", category.items.map((entry) => entry.orthography), recordingIndex,
     (i) => { recordingIndex = i; });
   heading("Sound library", "Browse native recordings and review their source audio.");
@@ -174,7 +178,8 @@ function renderLibrary(manifest) {
 }
 
 function contrastSelection(contrasts) {
-  selection("contrast", "Contrast", contrasts.map((contrast) => contrast.label), contrastIndex,
+  selection("contrast", "Contrast", contrasts.map((contrast) =>
+    contrast.sounds.map((sound) => "/" + sound.ipa + "/").join(" and ")), contrastIndex,
     (i) => { contrastIndex = i; pairIndex = 0; });
   return contrasts[contrastIndex];
 }
@@ -332,11 +337,23 @@ function largeText(enabled) {
   textToggle.setAttribute("aria-pressed", String(enabled));
   textToggle.textContent = enabled ? "Large text on" : "Large text";
 }
-try { largeText(localStorage.getItem("svarachanam-large") === "true"); } catch { /* Private storage is optional. */ }
+try { largeText(localStorage.getItem("svarachanam-large") !== "false"); } catch { /* Keep the HTML default. */ }
 textToggle.addEventListener("click", () => {
   const enabled = textToggle.getAttribute("aria-pressed") !== "true";
   largeText(enabled);
   try { localStorage.setItem("svarachanam-large", String(enabled)); } catch { /* Keep the current setting. */ }
+});
+
+const themeSelect = byId("theme");
+function theme(value) {
+  const selected = ["dark", "light", "night"].includes(value) ? value : "dark";
+  document.documentElement.dataset.theme = selected;
+  themeSelect.value = selected;
+}
+try { theme(localStorage.getItem("svarachanam-theme")); } catch { /* Keep the HTML default. */ }
+themeSelect.addEventListener("change", () => {
+  theme(themeSelect.value);
+  try { localStorage.setItem("svarachanam-theme", themeSelect.value); } catch { /* Keep the current theme. */ }
 });
 
 const directions = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowDown: [0, 1], ArrowUp: [0, -1] };

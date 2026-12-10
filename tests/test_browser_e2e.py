@@ -236,50 +236,97 @@ def test_default_launch_dispatches_actual_loopback_url(monkeypatch):
     assert opened == [f"http://127.0.0.1:{ports[0]}/"]
 
 
-def test_mobile_desktop_tv_layout_and_large_text(chrome, local):
+def test_mobile_desktop_tv_layout_default_dark_and_preferences(chrome, local):
+    go(chrome, local)
+    chrome.execute_script("localStorage.clear()")
     go(chrome, local)
     screenshots = os.environ.get("SVARACHANAM_SCREENSHOTS")
+
     def metrics(width, height):
         chrome.execute_cdp_cmd("Emulation.setDeviceMetricsOverride",
                                {"width": width, "height": height, "deviceScaleFactor": 1, "mobile": False})
 
-    def check(minimum):
-        sizes = chrome.execute_script("""
+    def check(minimum, dark=True):
+        result = chrome.execute_script("""
+          const style = getComputedStyle;
+          const root = document.documentElement;
           const visible = [...document.querySelectorAll('button, select')].filter(e => e.getClientRects().length);
-          return [innerWidth, document.documentElement.scrollWidth,
-                  Math.min(...visible.map(e => e.getBoundingClientRect().height))];
-        """)
-        assert sizes[1] <= sizes[0]
-        assert sizes[2] >= minimum
-        text_contrast = chrome.execute_script("""
-          const button = document.querySelector('.primary');
-          const styles = getComputedStyle(button);
-          const lightness = value => value.match(/[0-9]+/g).map(Number).map(c => c / 255)
+          const luminance = value => value.match(/[0-9.]+/g).slice(0, 3).map(c => Number(c) / 255)
             .map(c => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
             .reduce((out, c, i) => out + c * [0.2126, 0.7152, 0.0722][i], 0);
-          const values = [lightness(styles.color), lightness(styles.backgroundColor)];
-          return (Math.max(...values) + 0.05) / (Math.min(...values) + 0.05);
+          const ratio = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+          const nodes = [...visible, ...document.querySelectorAll('aside label, .guide, .ipa, .sinhala, .subtitle, option')];
+          const background = node => {
+            while (style(node).backgroundColor === 'rgba(0, 0, 0, 0)') node = node.parentElement;
+            return luminance(style(node).backgroundColor);
+          };
+          const canvas = document.createElement('canvas').getContext('2d');
+          const clippedSelects = [...document.querySelectorAll('select')]
+            .filter(select => select.getClientRects().length && select.selectedOptions.length)
+            .filter(select => {
+              const { fontWeight, fontSize, fontFamily, paddingLeft, paddingRight } = style(select);
+              canvas.font = [fontWeight, fontSize, fontFamily].join(' ');
+              const available = select.clientWidth - parseFloat(paddingLeft) - parseFloat(paddingRight) - 18;
+              return canvas.measureText(select.selectedOptions[0].text).width > available;
+            }).map(select => select.id);
+          return {
+            width: innerWidth, scrollWidth: root.scrollWidth,
+            minHeight: Math.min(...visible.map(e => e.getBoundingClientRect().height)),
+            minContrast: Math.min(...nodes.map(e => ratio(luminance(style(e).color), background(e)))),
+            maxSurface: Math.max(...[root, ...document.querySelectorAll('header, aside, .practice, .pair-card, .recording, select, option')].map(background)),
+            scheme: style(root).colorScheme,
+            clippedSelects,
+          };
         """)
-        assert text_contrast >= 4.5
+        assert result["scrollWidth"] <= result["width"], result
+        assert result["minHeight"] >= minimum, result
+        assert result["minContrast"] >= 4.5, result
+        assert not result["clippedSelects"], result
+        if dark:
+            assert result["scheme"] == "dark" and result["maxSurface"] <= 0.08, result
+        return result["maxSurface"]
 
-    def capture(name):
+    def capture(name, show_practice=False):
         if screenshots:
+            if show_practice:
+                chrome.execute_script("document.querySelector('#practice').scrollIntoView()")
             assert chrome.save_screenshot(str(Path(screenshots) / name))
+            chrome.execute_script("window.scrollTo(0, 0)")
 
     try:
+        assert find(chrome, "theme").get_property("value") == "dark"
+        assert find(chrome, "tv-mode").get_attribute("aria-pressed") == "true"
         metrics(1280, 900)
-        check(56)
-        capture("Svarachanam-desktop.png")
+        dark_max = check(80)
+        assert chrome.execute_script("return parseFloat(getComputedStyle(document.documentElement).fontSize)") == 30
+        capture("Svarachanam-Dark-desktop.png")
         metrics(390, 844)
         choose(chrome, "compare")
-        check(56)
-        find(chrome, "tv-mode").click()
-        check(72)
+        check(80)
+        capture("Svarachanam-Dark-mobile.png", show_practice=True)
         metrics(1920, 1080)
-        check(72)
-        capture("Svarachanam-TV.png")
-        choose(chrome, "blind")
-        capture("Svarachanam-blind-listening.png")
+        check(80)
+        chrome.execute_script("document.querySelector('#compare-0').focus()")
+        find(chrome, "compare-0").send_keys(Keys.ARROW_RIGHT)
+        assert chrome.switch_to.active_element.get_attribute("id") == "compare-1"
+        assert chrome.execute_script("""
+            const focus = getComputedStyle(document.activeElement);
+            return document.activeElement.matches(':focus-visible') && focus.outlineWidth === '4px';
+        """)
+        capture("Svarachanam-Dark-TV.png")
+        Select(find(chrome, "theme")).select_by_value("night")
+        assert check(80) < dark_max
+        chrome.refresh()
+        wait_for(chrome, lambda d: find(d, "item-orthography").is_displayed())
+        assert find(chrome, "theme").get_property("value") == "night"
+        Select(find(chrome, "theme")).select_by_value("light")
+        check(80, dark=False)
         find(chrome, "tv-mode").click()
+        chrome.refresh()
+        wait_for(chrome, lambda d: find(d, "item-orthography").is_displayed())
+        assert find(chrome, "theme").get_property("value") == "light"
+        assert find(chrome, "tv-mode").get_attribute("aria-pressed") == "false"
+        check(64, dark=False)
     finally:
+        chrome.execute_script("localStorage.clear()")
         chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})
