@@ -88,3 +88,6 @@ All notable checkpoints and verified changes are recorded here.
 
 ## DEV-014 — 2026-12-11
 - Recorded edge-only listening failure; added reproducible experimental FFT denoising generator and method notes. No training audio changed.
+
+## DEV-016 — 2026-12-11
+- Recorded partial DFN3 noise improvement and reported channel imbalance; planned routing verification before additional processing. No runtime or asset changes.

@@ -42,3 +42,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - DEV-014: Python/FFmpeg trial generator is developer-only QA, not production DSP or required runtime. No domain ownership changes; RP-001 remains open. Future accepted production cleanup requires Rust-first plan.
 
 - **DEV-015 / Goal #018:** Python orchestrates review-only FFmpeg and the upstream Rust DeepFilterNet CLI. Browser JS supplies experimental audition and hash-bound feedback. Production Rust ownership, WASM and eligibility unchanged.
+
+- DEV-016: documentation-only review, no production DSP or ownership changes. Future diagnostics are QA-only; RP-001 remains open.

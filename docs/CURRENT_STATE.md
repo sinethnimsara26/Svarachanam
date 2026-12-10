@@ -49,3 +49,6 @@ The maintainer retracted the prior positive conclusion after realizing A/B were 
 
 ## DEV-014 — stronger cleanup needed
 Goal #017 delivered clear direct comparison and timed audition, but no new derivative. Maintainer reports both current normalized and edge-only versions sound identical and noise persists. Next Goal #018: actual full-recording denoising candidates, simple direct audition and independent measurements. ChatGPT authored a reusable FFT trial generator and synthetic-tested its processing function. Real WAV generation/browser review pending. Preserve shipped assets and unscored status.
+
+## DEV-016 — listening review and proposed next gate
+Goal #018 delivered real FFT and DeepFilterNet 3 candidates. Maintainer reports DFN3 is closest to suppressing the noise but some remains; newer trials also reportedly sound left/right imbalanced. No production acceptance. Next proposed work: verify mono source/served/decoded channel integrity and stereo render equality; provide simple centered reference and channel/path comparison; then, only after routing is understood, bounded DFN3 strength variants using existing binary and both N tokens. If stronger treatment compromises speech or leaves distracting cue, consider a cleaner native replacement. No new Goal issued yet. UI hierarchy/motion still deferred.

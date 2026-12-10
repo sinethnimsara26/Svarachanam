@@ -24,3 +24,7 @@ KI-007 remains open after Goal #017. Suspected early and late regions are descri
 DEV-014: FB-035 rejects the edge-only method as ineffective for the audible retroflex background cue. Keep KI-007 open. Stronger review-only full-recording FFT and offline enhancement trials planned; exact event remains unconfirmed. No training promotion.
 
 KI-007 remains open after Goal #018. The edge-only method failed the maintainer's comparison. The [new trials](AUDIO_DENOISE_TRIALS.md) use stronger treatment and may alter speech. Acoustic changes alone do not establish that the recognizable cue is gone.
+
+| **KI-008** | Open (Playback quality) | High | Reported left/right presentation imbalance in newer QA trials (FB-037). Goal #018 reports mono PCM16 candidates; QA source uses a common gain and direct destination connection, no explicit pan. Actual device output and rendered L/R equality not independently tested. Verify source, HTTP bytes, decoded channels, isolated stereo rendering and device-path comparison. No arbitrary balance correction. |
+
+DEV-016: DeepFilterNet 3 is the user's closest audible improvement so far, but the cue persists. KI-007 remains open. Separate the playback-channel investigation from noise suppression before further trials.

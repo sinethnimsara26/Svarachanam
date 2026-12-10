@@ -163,3 +163,7 @@ Prior informal positive audition (DEV-011) is withdrawn because the listener con
 ## DEV-014 — ChatGPT preparation
 - PASS (synthetic only): fft_trial ran two actual FFmpeg filters on a seeded tone/noise fixture; same length, finite changed output, bounded delay 1102 samples, unity gain; four invalid inputs rejected. Synthetic first-100-ms RMS reductions 8.32 and 16.98 dB. Not Tamil speech evidence. Published source recheck uses explicit exception instead of tested local assertion.
 - NOT RUN: full generator on repository WAVs (direct container DNS unavailable), Windows regression and headless playback, neural enhancement, subjective/phonetic review. No training audio or WASM modified.
+
+## DEV-016 — subjective review / source inspection
+- Goal #018 report and current code inspected by ChatGPT. Codex reports 39 regression tests, three schema checks and six final focused tests; not independently rerun. Report says mono 44.1 kHz candidates; QA graph uses shared gain 0.8 and direct destination, no explicit pan. These are not device-output measurements.
+- Maintainer reports DFN3 closest to removing noise, residual cue and left/right imbalance in newer trials. No variant-specific channel measurements or phonetic acceptance. Channel-render tests, actual device-path comparison and further denoising NOT RUN. Documentation only.
