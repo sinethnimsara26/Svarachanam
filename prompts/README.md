@@ -41,6 +41,7 @@ This is a public repository: no secrets, private transcripts, machine-specific p
 | [#12](PROMPT-012.md) | Launch local preview | Codex | Original body | User reports running; result pending |
 | [#13](PROMPT-013.md) | Balanced low-vision redesign, multilingual branding, new icon and reuse-first rule | Codex | Full issued Goal | Implemented in PR #5 at fe2ba77; follow-up visual/audio review in #14 |
 | [#14](PROMPT-014.md) | Perceptual loudness investigation and targeted visual polish | Codex | Full issued Goal | Implemented at 13a7183; audio follow-up #15 |
-| [#15](PROMPT-015.md) | Local noise cleanup pilot, listening review and SVG verification | Codex | Full issued Goal | Ready for assignment |
+| [#15](PROMPT-015.md) | Local noise cleanup pilot, listening review and SVG verification | Codex | Full issued Goal | Paused after preview launch; cleanup pending; superseded by #16 |
+| [#16](PROMPT-016.md) | Recover unfinished audio QA; CLI/headless testing and scoped MCP | Codex | Full issued Goal | Ready for assignment |
 
-Next unused prompt number: **#16**. Prompt #15 is ready for assignment. No assignment #16 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
+Next unused prompt number: **#17**. Prompt #16 is ready for assignment. No assignment #17 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
