@@ -1,5 +1,11 @@
 # Source Attribution & Audio Provenance
 
+## Tamil listening pilot (`tam-in-pilot`)
+
+Sriveenkat (`User:Sriveenkat`, Lingua Libre speaker `Q909934`) spoke and recorded பனி, பணி, மணம், பல்லி, பள்ளி, and நீலம். Wikimedia Commons distributes each file under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [pilot manifest](../web/data/packs/tam-in-pilot.json) gives each source title and link, attribution, source checksum, and processing history.
+
+The bundled originals are byte-identical to the source WAVs. Derivatives use constant-gain speech-active RMS normalization and PCM16 encoding, with source and change information embedded in the RIFF tags. Each derivative is also distributed under CC BY-SA 4.0.
+
 ## Bundled Verification Recording (`tam-in-sample`)
 
 - **Language:** Tamil (`tam` / `ta-IN`)

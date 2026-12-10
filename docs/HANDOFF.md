@@ -1,16 +1,7 @@
 # Multi-Agent Handoff
 
-- **Completed Checkpoint:** Phase 00B — Shared Development Infrastructure & GitHub Integration (`2026-12-09`)
-- **Prepared By:** Gemini Task Mode; handoff updated by ChatGPT
-- **Next Phase:** Phase 01 — Tamil & Malayalam Nasal and Lateral Retroflex Contrast Pack
+- **Checkpoint:** Phase 01A audio pipeline and six-recording Tamil listening pilot (`2026-12-10`).
+- **Development branch:** `phase-01a/audio-pipeline-pilot`
+- **Next task:** Have a native Tamil reviewer listen to the six clips, record the actual contrast labels, and flag ambiguous tokens before any scored use. Then seek matching `மனம்` and `நீளம்` clips and an additional speaker.
 
-## Immediate Next Steps for Human Maintainer
-1. Initial push is complete. Sync the existing Windows checkout using `git pull --ff-only`.
-2. Verify Gemini can clone/fetch the public repository and investigate supported scoped write access. Use the bundle fallback if unavailable.
-3. Windows bootstrap and local browser testing remain pending; do not treat this as a blocker for cloud development.
-
-## Immediate Next Steps for the Next AI Agent (Phase 01)
-1. Follow [`AGENTS.md`](../AGENTS.md): read `CURRENT_STATE.md`, `DECISIONS.md`, `KNOWN_ISSUES.md`, and `AUDIO_STORAGE_STRATEGY.md`.
-2. Create branch `phase-01/tamil-malayalam-retroflex` from `main`.
-3. Build a reproducible Wikimedia Commons / Lingua Libre query & download script targeting Tamil (`tam`) and Malayalam (`mal`) nasal (`/n̪, n, ɳ/`) and lateral (`/l, ɭ, ɻ/`) retroflex minimal pairs/contrasts.
-4. Use documented speech-active loudness normalization with clipping protection; peak normalization alone is insufficient, verify acoustic quality with `praat-parselmouth` and `soundfile`, record full attribution in `docs/SOURCE_ATTRIBUTION.md`, and validate all manifests with `npm run validate:schemas` and `uv run pytest`.
+The acquisition and validation commands are in [Dataset Status](DATASET_STATUS.md). Use Codex while its allowance is available and keep each batch bounded. Gemini integration and the optional Windows self-hosted runner are deferred.

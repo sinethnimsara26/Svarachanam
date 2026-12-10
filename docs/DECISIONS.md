@@ -10,3 +10,4 @@
 | **ADR-006** | 2026-12-09 | Accepted | **Free-tier audio storage split (Git for small samples/metadata, Releases/scripts for large corpora, no default Git LFS)** | Keeps repository clones fast and avoids exhausting GitHub's free Git LFS bandwidth/storage quota while preserving 100% reproducibility. |
 
 | **ADR-007** | 2026-12-09 | Accepted | **Rename project to Svarachanam; public GitHub source of truth** | User selected the coined Sanskrit-inspired name and public development. Preserve existing history; keep private learning data and credentials out of the repository. |
+| **ADR-008** | 2026-12-10 | Accepted | **Prioritize Codex while its allowance is available** | Keep batches credit-efficient through bounded investigation, dependency reuse, targeted edits, and concise reporting. Gemini integration and Windows runner setup are deferred. |

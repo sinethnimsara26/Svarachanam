@@ -4,6 +4,8 @@ const state = {
   index: null,
   pack: null,
   category: null,
+  renderVersion: 0,
+  packVersion: 0,
   item: null,
   useOriginal: false,
   decodedBufferDuration: null,
@@ -14,6 +16,8 @@ const els = {
   manifestStatus: document.getElementById("manifest-status"),
   packSelect: document.getElementById("pack-select"),
   categorySelect: document.getElementById("category-select"),
+  recordingField: document.getElementById("recording-field"),
+  recordingSelect: document.getElementById("recording-select"),
   decodeBadge: document.getElementById("audio-decode-badge"),
   orthography: document.getElementById("item-orthography"),
   transliteration: document.getElementById("item-transliteration"),
@@ -55,27 +59,33 @@ async function verifyAudioDecode(audioUrl) {
   if (!state.audioContext) {
     state.audioContext = new AudioCtx();
   }
-  const decoded = await state.audioContext.decodeAudioData(arrayBuffer.slice(0));
+  return state.audioContext.decodeAudioData(arrayBuffer);
+}
+
+function showDecodedAudio(decoded) {
   state.decodedBufferDuration = decoded.duration;
   setStatus(
     els.decodeBadge,
     `Decoded (${decoded.duration.toFixed(2)}s, ${decoded.sampleRate} Hz)`,
     "ok"
   );
-  return decoded;
 }
 
 function renderMetadata(item) {
   els.metadataList.innerHTML = "";
   const rows = [
     ["Word", `${item.orthography} (${item.transliteration})`],
-    ["IPA", item.ipa],
+    ...(item.ipa ? [["IPA", item.ipa]] : []),
+    ...(item.phoneticLabelStatus === "expected-from-transcription"
+      ? [["Phonetic labels", "Expected from transcription. Auditory review pending."]]
+      : []),
     ["Format", `${item.audio.format} (${item.audio.codec}, ${item.audio.sampleRateHz} Hz, ${item.audio.channels} ch)`],
     ["Normalized Levels", `Peak ${item.audio.normalizedPeakDbfs} dBFS / RMS ${item.audio.normalizedRmsDbfs} dBFS`],
     ["Original Levels", `Peak ${item.audio.originalPeakDbfs} dBFS / RMS ${item.audio.originalRmsDbfs} dBFS`],
     ["Contributor", item.attribution.contributor],
     ["License", item.attribution.license, item.attribution.licenseUrl],
     ["Source", item.attribution.fileTitle, item.attribution.sourceUrl],
+    ...(item.attribution.changes ? [["Processing", item.attribution.changes]] : []),
   ];
 
   for (const [label, value, href] of rows) {
@@ -109,6 +119,9 @@ function renderMetadata(item) {
 }
 
 async function renderItem(item) {
+  const renderVersion = ++state.renderVersion;
+  els.playBtn.disabled = true;
+  els.playBtnLabel.textContent = "Play Pronunciation";
   state.item = item;
   els.orthography.textContent = item.orthography;
   els.orthography.setAttribute("lang", state.pack.language.bcp47 || "und");
@@ -137,7 +150,9 @@ async function renderItem(item) {
     : `Source: Normalized (${item.audio.normalizedPeakDbfs} dBFS)`;
 
   try {
-    await verifyAudioDecode(audioUrl);
+    const decoded = await verifyAudioDecode(audioUrl);
+    if (renderVersion !== state.renderVersion) return;
+    showDecodedAudio(decoded);
     els.playBtn.disabled = false;
     els.playbackStatus.textContent = "Audio verified and ready to play.";
     window.__SVARACHANAM_STATE__ = {
@@ -150,6 +165,7 @@ async function renderItem(item) {
       playCount: window.__SVARACHANAM_STATE__?.playCount || 0,
     };
   } catch (err) {
+    if (renderVersion !== state.renderVersion) return;
     els.playBtn.disabled = true;
     setStatus(els.decodeBadge, `Audio error: ${err.message}`, "error");
     els.playbackStatus.textContent = "Unable to decode audio file.";
@@ -160,13 +176,20 @@ async function renderItem(item) {
 async function selectCategory(categoryId) {
   const cat = state.pack.categories.find((c) => c.id === categoryId) || state.pack.categories[0];
   state.category = cat;
+  els.recordingSelect.replaceChildren(...cat.items.map((item) =>
+    new Option(`${item.orthography} (${item.transliteration})`, item.id)
+  ));
+  els.recordingField.hidden = cat.items.length < 2;
   await renderItem(cat.items[0]);
 }
 
 async function selectPack(packId) {
   const entry = state.index.packs.find((p) => p.id === packId) || state.index.packs[0];
   setStatus(els.manifestStatus, `Loading ${entry.name}…`);
-  state.pack = await loadLanguagePack(entry.manifestPath);
+  const packVersion = ++state.packVersion;
+  const pack = await loadLanguagePack(entry.manifestPath);
+  if (packVersion !== state.packVersion) return;
+  state.pack = pack;
 
   els.categorySelect.innerHTML = "";
   for (const cat of state.pack.categories) {
@@ -228,6 +251,11 @@ els.categorySelect.addEventListener("change", (e) => {
   selectCategory(e.target.value).catch((err) => {
     setStatus(els.decodeBadge, `Error: ${err.message}`, "error");
   });
+});
+
+els.recordingSelect.addEventListener("change", (e) => {
+  const item = state.category.items.find((recording) => recording.id === e.target.value);
+  if (item) renderItem(item).catch(() => {}); // renderItem displays decode failures.
 });
 
 async function init() {
