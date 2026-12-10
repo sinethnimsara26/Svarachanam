@@ -30,3 +30,6 @@ Initial informal listening feedback is favorable for edge cleanup, with minor ba
 
 ## DEV-012 — retraction and Goal #017 assignment
 Feedback FB-033/034: prior favorable audition withdrawn; retroflex background cue still present. Do not expand dataset or promote any cleaned candidate. Goal #017 will repair the QA workflow and isolate the cue, generate defensible review-only alternatives and provide clearly labeled direct comparison. No implication of hearing difficulty from prior same-word audition. All pending UI complaints remain tracked.
+
+## DEV-014 — current assignment preparation
+FB-035 confirms the edge-only comparison did not audibly resolve background noise. Use Goal #018 and scripts/generate_denoise_trials.py; do not spend another batch on diagnosis alone. Deliver actual moderate/strong FFT and one bounded advanced speech-enhancement trial if supported, plus clearly labeled comparison. See AUDIO_DENOISE_TRIALS.md. Do not promote any derivative or close KI-007 before user review. No desktop automation, broad UI work or dataset expansion.

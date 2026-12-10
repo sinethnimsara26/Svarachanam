@@ -38,3 +38,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - DEV-012: documentation-only correction, no new production logic or debt. RP-001 remains open.
 
 - **DEV-013 / Goal #017:** Python reads existing QA assets for a narrower acoustic audit. Web Audio schedules exact windows in the developer-only QA page. No Rust source, WASM, training selection or production audio processing changed.
+
+- DEV-014: Python/FFmpeg trial generator is developer-only QA, not production DSP or required runtime. No domain ownership changes; RP-001 remains open. Future accepted production cleanup requires Rust-first plan.

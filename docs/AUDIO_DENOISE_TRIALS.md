@@ -1,0 +1,17 @@
+# Goal #018 — stronger denoising trial design
+
+The maintainer's clarified review of both current-normalized and edge-only options found them audibly identical, with no improvement of the distracting retroflex background cue. This is a failure of the existing edge-only treatment to solve the reported problem, not proof of identical PCM. No exact noise-only region or event identity is yet established.
+
+## Ready implementation
+
+`uv run --frozen python scripts/generate_denoise_trials.py`
+
+After existing edge QA generation, the new helper writes two genuinely different full-recording FFT candidates for each of the two N words, with residuals and a separate `web/qa/generated/denoise_review.json`. It uses FFmpeg afftdn moderate (nr=12, nf=-55) and strong (nr=24, nf=-48), generic white-noise assumptions and fixed floor. These parameters are exploratory engineering choices, not a measured stationary noise profile or a predicted exact attenuation of the nuisance cue. Inputs are hash-verified; no originals or shipped derivatives are overwritten. Pad, estimate filter delay by bounded correlation, crop aligned output to exact original length, apply attenuation only if needed for sample headroom, record parameters, gains, hashes, metrics and Praat tracks. Signed residue is saved as float and any attenuation recorded. The alignment check is a coarse guard, not proof of phonetic preservation. A true-peak and full speech comparison still need local verification.
+
+Synthetic execution in ChatGPT's Linux environment: both filters ran on a one-second 44.1 kHz tone with an amplitude envelope and seeded additive noise; each returned finite, changed samples of identical length, measured lag 1102 samples, correlation >0.999, unity gain. First-100-ms RMS dropped 8.32 dB and 16.98 dB respectively. Four invalid-input cases (silence, nonfinite, stereo, out-of-range) rejected. This is a synthetic smoke test of fft_trial, NOT measurements or listening of the Tamil clips. The published generator has an additional explicit final source-check exception replacing the local assertion. Full generator/Windows/browser tests not yet run. Container network DNS prevented direct raw GitHub WAV download.
+
+## Further method
+
+Try a bounded stronger speech-enhancement comparison (official DeepFilterNet offline CLI, or equivalent verified local implementation). Verify version and code/model licenses, supported Windows binary or lightweight fallback, offline execution, 48 kHz input requirements, deterministic delay compensation and sample-rate conversions. No cloud upload. No large dependency/model installation spree. Reference: https://github.com/Rikorose/DeepFilterNet and https://github.com/Rikorose/DeepFilterNet/releases. FFmpeg options: https://ffmpeg.org/ffmpeg-filters.html#afftdn. Research caution: https://pubmed.ncbi.nlm.nih.gov/42721005/ — enhancement may alter acoustic phonetic measurements. A model result is a trial, not approved training audio.
+
+If denoising cannot eliminate the cue without objectionable speech changes, replace the problematic source with another verified appropriately licensed native pair rather than endlessly processing it. Goal #018 delivers playable alternatives, not a dataset expansion. Both words must be processed using the same settings per pair variant. Preserve original/normalized and existing edge-only candidate, unscored eligibility, SVG rule and CLI/headless workflow.

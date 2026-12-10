@@ -81,3 +81,6 @@ All notable checkpoints and verified changes are recorded here.
 
 ## DEV-012 — 2026-12-11
 - Corrected retracted listening feedback and recorded QA usability defect; no runtime or audio changes.
+
+## DEV-014 — 2026-12-11
+- Recorded edge-only listening failure; added reproducible experimental FFT denoising generator and method notes. No training audio changed.

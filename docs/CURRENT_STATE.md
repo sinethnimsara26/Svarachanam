@@ -42,3 +42,6 @@ The Goal #016 QA lab received positive informal feedback: most background cues w
 
 ## DEV-012 — corrected listening review (supersedes DEV-011)
 The maintainer retracted the prior positive conclusion after realizing A/B were two versions of one word. Retroflex recording still has the flagged background cue. No cleaned audio accepted, no valid N-discrimination result, no expansion or promotion. Next Goal #017: fix QA clarity, isolate the residual noise and deliver actual review-only candidates or explicit replacement recommendation. Preserve originals and shipped assets.
+
+## DEV-014 — stronger cleanup needed
+Goal #017 delivered clear direct comparison and timed audition, but no new derivative. Maintainer reports both current normalized and edge-only versions sound identical and noise persists. Next Goal #018: actual full-recording denoising candidates, simple direct audition and independent measurements. ChatGPT authored a reusable FFT trial generator and synthetic-tested its processing function. Real WAV generation/browser review pending. Preserve shipped assets and unscored status.

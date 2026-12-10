@@ -20,3 +20,5 @@ DEV-011: initial maintainer audition reports substantial improvement in backgrou
 DEV-012 correction: FB-032 favorable review was retracted; FB-033 reports the retroflex cue persists. KI-007 remains open at high priority. The exact version played is not established. QA usability defect: same-token A/B was mistaken for cross-token comparison (FB-034); fix before gathering further acceptance evidence.
 
 KI-007 remains open after Goal #017. Suspected early and late regions are described in the [fine-time audit](AUDIO_EDGE_QA.md#goal-017-investigation). The unchanged interior can be auditioned with exact start/end times from the current or edge-only version. The audible cue and its source are still unconfirmed.
+
+DEV-014: FB-035 rejects the edge-only method as ineffective for the audible retroflex background cue. Keep KI-007 open. Stronger review-only full-recording FFT and offline enhancement trials planned; exact event remains unconfirmed. No training promotion.

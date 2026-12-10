@@ -152,3 +152,7 @@ The first Windows Chrome run reached pilot recording selection and failed only o
 
 ## DEV-012 — correction
 Prior informal positive audition (DEV-011) is withdrawn because the listener confused same-word A/B with cross-word contrast. Retroflex background cue reportedly persists; exact version/time not confirmed. Source inspection establishes existing A/B workflow and protected window only. No new tests run, no acoustic or subjective acceptance claimed.
+
+## DEV-014 — ChatGPT preparation
+- PASS (synthetic only): fft_trial ran two actual FFmpeg filters on a seeded tone/noise fixture; same length, finite changed output, bounded delay 1102 samples, unity gain; four invalid inputs rejected. Synthetic first-100-ms RMS reductions 8.32 and 16.98 dB. Not Tamil speech evidence. Published source recheck uses explicit exception instead of tested local assertion.
+- NOT RUN: full generator on repository WAVs (direct container DNS unavailable), Windows regression and headless playback, neural enhancement, subjective/phonetic review. No training audio or WASM modified.
