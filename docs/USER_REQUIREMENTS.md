@@ -23,3 +23,5 @@
 - **REQ-016 (True SVG icons):** All authored UI icons (brand, favicon, controls, selectors, disclosure) must use actual SVG vector geometry, not raster embedded in SVG, emoji, icon fonts or CSS-drawn glyphs. Browser/OS native accessibility affordances exempt.
 - **REQ-017 (Credit-aware workload split):** ChatGPT performs repository-side research, implementation, documentation and review when feasible; Codex handles local tools, builds, runtime verification and remaining implementation. Avoid duplicating verified work.
 - **REQ-018 (Nuisance-cue control):** Audit and minimize unrelated noise/padding cues while preserving speech, originals and provenance. Require listening review and eligibility checks before scored use.
+
+- **REQ-019 (Programmatic local verification):** Use CLI, scoped MCP and isolated headless test browsers. Keep preview access on loopback and avoid automation in desktop sessions and personal profiles. Deliver usable QA materials and verified gate evidence before closing an assignment.

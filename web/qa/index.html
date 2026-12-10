@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Audio QA · Svarachanam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/svarachanam.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="./qa.css">
+  <script type="module" src="./qa.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="qa-link" href="../"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#library"></use></svg>Practice</a>
+    </div>
+  </header>
+  <main class="shell qa">
+    <h1>Audio QA</h1>
+    <p>Experimental listening trials. Training recordings are unchanged.</p>
+    <p id="load" role="status">Loading review audio…</p>
+    <div id="lab" hidden>
+      <label for="token">Trial word</label>
+      <select id="token"></select>
+      <section aria-labelledby="comparison">
+        <h3 id="comparison">Blind comparison</h3>
+        <p>Play both versions at the same setting and record any differences before revealing their identities.</p>
+        <div class="qa-actions">
+          <button type="button" data-play="A"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play A</button>
+          <button type="button" data-play="B"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play B</button>
+          <button type="button" id="replay" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Replay</button>
+          <button type="button" id="stop" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg>Stop</button>
+        </div>
+        <p id="audio" role="status"></p>
+        <form id="feedback">
+          <div class="qa-ratings">
+            <label>Less edge noise<select name="noise"></select></label>
+            <label>Sounds louder<select name="loudness"></select></label>
+            <label>More natural<select name="naturalness"></select></label>
+            <label>Sounds clipped<select name="clipped"></select></label>
+          </div>
+          <div class="qa-actions">
+            <button type="submit" id="save"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg>Save feedback</button>
+            <button type="button" id="reveal" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#answer"></use></svg>Reveal versions</button>
+          </div>
+        </form>
+        <p id="saved" role="status"></p>
+        <p id="mapping" hidden></p>
+        <div class="qa-actions">
+          <button type="button" data-play="original"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#original"></use></svg>Original reference</button>
+          <button type="button" data-play="leading"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Removed start</button>
+          <button type="button" data-play="trailing"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Removed end</button>
+        </div>
+        <p>Removed material plays at the same gain. It may be quiet.</p>
+        <p id="credit"></p>
+      </section>
+      <section aria-labelledby="diagnostics">
+        <h3 id="diagnostics">Acoustic diagnostics</h3>
+        <label for="plot-token">Recording</label>
+        <select id="plot-token"></select>
+        <p id="timing" role="status"></p>
+        <figure>
+          <canvas id="plot" width="840" height="370" role="img" aria-label="Waveform, 20 ms energy, and wideband and narrowband spectrograms"></canvas>
+          <figcaption>Waveform, 20 ms energy, wideband (0–8 kHz), narrowband (0–4 kHz). Time in milliseconds. Dashed lines mark the protected interval where a trial exists.</figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

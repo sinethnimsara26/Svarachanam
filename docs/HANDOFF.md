@@ -1,5 +1,13 @@
 # Multi-Agent Handoff
 
+## Goal #016 · DEV-010
+
+Read `prompts/PROMPT-016.md` with `git show 720a6b0b0bbd5bd8928e408d68b96fa4cce8baf4:prompts/PROMPT-016.md` without switching branches. Branch `prototype/v0.1-review`, baseline `a87c303d4a9bc7eab7cdd1707cff05de177b1ba0`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Goal #015 stopped after launch and its audio work was recovered here.
+
+Use the [local lab](http://127.0.0.1:8765/qa/) and the [reproduction and audition procedure](AUDIO_EDGE_QA.md). Regenerate ignored audio after a fresh checkout. Keep the loopback listener and use headless tests. The next review action is maintainer audition of the two N trials and their residues at fixed gain. No training promotion or issue closure without that evidence.
+
+## Earlier checkpoints
+
 - **Checkpoint:** Goal #013 visual redesign (`2026-12-10`), based on `2a131efcf17982adaab38e08e6d346e3714bb646`. Assignment: `prompts/PROMPT-013.md` at archive commit `000e757c460cb0be6833facb1f7bdfcf6c7c3444`. Read via `git show` without switching branches.
 - **Review branch:** `prototype/v0.1-review`, based on `902762b216a50bed089b21893275098b6bb9065d` from [PR #4](https://github.com/sinethnimsara26/Svarachanam/pull/4), which incorporates [PR #3](https://github.com/sinethnimsara26/Svarachanam/pull/3). Both were open at the start.
 - **Review:** Refresh [http://127.0.0.1:8765/](http://127.0.0.1:8765/) in Brave. Reuse the existing checkout and listener according to [the persistent preview workflow](DEVELOPMENT_ENVIRONMENT.md#persistent-windows-review-preview). The [ZIP review guide](PROTOTYPE_REVIEW.md) remains available for portable review.

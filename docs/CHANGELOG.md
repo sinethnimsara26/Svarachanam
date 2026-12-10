@@ -1,5 +1,11 @@
 # Changelog
 
+## Goal #016 · 2026-12-11
+
+- Add a loopback audio QA lab with per-token randomized listening trials, separately playable original and removed edges, and local feedback.
+- Add reproducible acoustic traces and PCM-preserving edge trials outside the training pack, with generation and headless regression checks.
+- Make CLI and scoped headless verification the standard for local work.
+
 All notable checkpoints and verified changes are recorded here.
 
 ## Goal #014 — 2026-12-10

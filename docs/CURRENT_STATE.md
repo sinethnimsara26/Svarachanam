@@ -1,8 +1,8 @@
 # Current State
 
-- **Last Updated:** 2026-12-10
-- **Checkpoint for review:** Goal #013 visual redesign on `prototype/v0.1-review` ([PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)), based on `2a131efcf17982adaab38e08e6d346e3714bb646`.
-- **Active Agent:** ChatGPT for repository-side work; Codex for local verification and remaining implementation (REQ-017, ADR-020).
+## Current review checkpoint · 2026-12-11
+
+Goal #016 builds on DEV-009 at `a87c303d4a9bc7eab7cdd1707cff05de177b1ba0` on [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Goal #015 ended after launch verification; #016 supersedes its unfinished assignment. The [audio QA lab](http://127.0.0.1:8765/qa/) presents real review-only candidates and edge residue for two Tamil words, with acoustic plots for all six. Training assets and eligibility remain as shipped. KI-006/007 and subjective visual review remain open.
 
 ## What Is Built & Verified
 - The browser runs the Rust validator and eligibility logic through WASM. Sound library, side-by-side N/L comparison and unscored blind listening are available, with large text, keyboard navigation and bundled playback.

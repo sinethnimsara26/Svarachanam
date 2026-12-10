@@ -24,3 +24,5 @@
 
 | **ADR-019** | 2026-12-10 | Accepted | **Protect speech; investigate nuisance cues separately** | FB-025/026, REQ-018. Annotate speech boundaries, audition edge cleanup and conservative denoising only if justified. No automatic energy-gate trimming or scored eligibility change. |
 | **ADR-020** | 2026-12-10 | Accepted | **ChatGPT-first repository workload and genuine SVG** | FB-027/028, REQ-016/017. Save Codex allowance; reserve it for local work and unresolved implementation. Broad UI/motion polish deferred. |
+
+| **ADR-021** | 2026-12-11 | Accepted | **CLI and isolated browser verification** | REQ-019, FB-031. Headless locators exercise the real app without interrupting the user's personal session. Scope MCP to loopback as an accidental-navigation guard; use an intercepting Selenium test for actual request enforcement. Static generated QA audio avoids adding an execution endpoint. |

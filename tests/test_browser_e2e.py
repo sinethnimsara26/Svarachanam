@@ -1,3 +1,4 @@
+from contextlib import contextmanager
 import importlib.util
 import json
 import os
@@ -66,12 +67,14 @@ def chrome():
     options = Options()
     options.binary_location = chromium
     for argument in (
-        "--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu",
+        "--headless=new", "--disable-dev-shm-usage", "--disable-gpu",
         "--no-proxy-server", "--mute-audio", "--window-size=1280,900",
         "--disable-background-networking", "--disable-extensions",
         "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1",
     ):
         options.add_argument(argument)
+    if hasattr(os, "geteuid") and os.geteuid() == 0:
+        options.add_argument("--no-sandbox")
     options.set_capability("goog:loggingPrefs", {"browser": "ALL", "performance": "ALL"})
     driver_path = shutil.which("chromedriver")
     driver = webdriver.Chrome(options=options, service=Service(driver_path) if driver_path else Service())
@@ -427,3 +430,136 @@ def test_mobile_desktop_tv_layout_branding_and_single_dark_theme(chrome, local):
     finally:
         chrome.execute_script("localStorage.clear()")
         chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})
+
+
+
+@contextmanager
+def restrict_test_requests(chrome, base):
+    """Intercept every browser request, including each redirect hop."""
+    from urllib.parse import urlsplit
+    from urllib.request import urlopen
+    from websocket import WebSocketTimeoutException, create_connection
+
+    address = chrome.capabilities["goog:chromeOptions"]["debuggerAddress"]
+    assert address.startswith(("127.0.0.1:", "localhost:"))
+    with urlopen(f"http://{address}/json/list", timeout=5) as reply:
+        pages = json.load(reply)
+    target_id = chrome.current_window_handle
+    target = next(page for page in pages if page["id"] == target_id)
+    socket = create_connection(target["webSocketDebuggerUrl"], timeout=5, suppress_origin=True)
+    socket.send(json.dumps({"id": 1, "method": "Fetch.enable", "params": {"patterns": [{"urlPattern": "*"}]}}))
+    assert json.loads(socket.recv()) == {"id": 1, "result": {}}
+    socket.settimeout(.25)
+    origin = urlsplit(base)
+    denied = []
+    done = threading.Event()
+
+    def intercept():
+        serial = 1
+        while not done.is_set():
+            try:
+                event = json.loads(socket.recv())
+            except WebSocketTimeoutException:
+                continue
+            if event.get("method") != "Fetch.requestPaused":
+                continue
+            params = event["params"]
+            target = urlsplit(params["request"]["url"])
+            arguments = {"requestId": params["requestId"]}
+            if (target.scheme, target.netloc) == (origin.scheme, origin.netloc):
+                command = "Fetch.continueRequest"
+            else:
+                denied.append(target.geturl())
+                command = "Fetch.failRequest"
+                arguments["errorReason"] = "BlockedByClient"
+            serial += 1
+            socket.send(json.dumps({"id": serial, "method": command, "params": arguments}))
+
+    thread = threading.Thread(target=intercept, daemon=True)
+    thread.start()
+    try:
+        yield denied
+    finally:
+        done.set()
+        thread.join(timeout=2)
+        socket.close()
+
+
+def test_live_edge_qa(chrome, local):
+    from urllib.request import urlopen
+    import hashlib
+
+    base = os.environ.get("SVARACHANAM_REVIEW_URL", local[0])
+    url = base + "qa/"
+    if not (WEB / "qa/generated/review.json").is_file():
+        if os.environ.get("SVARACHANAM_REVIEW_URL"):
+            pytest.fail("Generate live QA assets before testing")
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from generate_edge_qa import generate
+        generate(WEB / "qa/generated")
+    for relative in ("", "qa/", "qa/qa.js", "qa/generated/review.json", "wasm/svarachanam_wasm_bg.wasm"):
+        path = WEB / (relative + "index.html" if relative.endswith("/") or not relative else relative)
+        with urlopen(base + relative, timeout=5) as reply:
+            assert reply.status == 200 and reply.read() == path.read_bytes()
+    review = json.loads((WEB / "qa/generated/review.json").read_text(encoding="utf-8"))
+    for row in review["records"]:
+        for key in ("baseline", "original", "candidate", "leading", "trailing"):
+            if key not in row:
+                continue
+            with urlopen(url + row[key]["path"] if not row[key]["path"].startswith("../")
+                         else base + row[key]["path"][3:], timeout=5) as reply:
+                assert reply.headers.get_content_type() in {"audio/wav", "audio/x-wav"}
+                assert hashlib.sha256(reply.read()).hexdigest() == row[key]["sha256"]
+    with restrict_test_requests(chrome, base) as denied:
+        chrome.get_log("browser")
+        chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": """
+            { const NativeAudio = window.Audio;
+            window.qaPlayers = [];
+            window.Audio = function (...args) {
+              const audio = new NativeAudio(...args);
+              qaPlayers.push(audio);
+              return audio;
+            }; }
+        """})
+        chrome.get(url)
+        wait_for(chrome, lambda d: find(d, "lab").is_displayed())
+        assert chrome.execute_script("return getComputedStyle(document.documentElement).colorScheme") == "dark"
+        assert find(chrome, "mapping").get_attribute("textContent") == ""
+        for side in ("A", "B"):
+            assert chrome.find_element(By.CSS_SELECTOR, f'[data-play="{side}"]').accessible_name == f"Play {side}"
+        assert "chevron-down.svg" in find(chrome, "token").value_of_css_property("background-image")
+        chrome.execute_cdp_cmd("Emulation.setEmulatedMedia", {"features": [{"name": "forced-colors", "value": "active"}]})
+        try:
+            assert find(chrome, "token").value_of_css_property("background-image") == "none"
+            assert find(chrome, "token").value_of_css_property("appearance") == "auto"
+        finally:
+            chrome.execute_cdp_cmd("Emulation.setEmulatedMedia", {"features": []})
+        assert not find(chrome, "reveal").is_enabled()
+        chrome.find_element(By.TAG_NAME, "body").send_keys(Keys.TAB)
+        assert chrome.execute_script("return document.activeElement.matches(':focus-visible')")
+        for width, height in ((360, 800), (1280, 900), (1920, 1080)):
+            chrome.set_window_size(width, height)
+            assert chrome.execute_script("return document.documentElement.scrollWidth <= innerWidth")
+        for index in range(2):
+            Select(find(chrome, "token")).select_by_index(index)
+            wait_for(chrome, lambda d: "Protected" in find(d, "timing").text)
+            for label in ("A", "B", "original", "leading", "trailing"):
+                chrome.find_element(By.CSS_SELECTOR, f'[data-play="{label}"]').click()
+                wait_for(chrome, lambda d: find(d, "audio").text == "Playback finished.")
+            assert chrome.execute_script("return qaPlayers.every(a => a.volume === .8 && a.paused)")
+            assert find(chrome, "mapping").get_attribute("textContent") == ""
+            chrome.find_element(By.CSS_SELECTOR, "#feedback button[type=submit]").click()
+            assert not find(chrome, "save").is_enabled()
+            find(chrome, "reveal").click()
+            assert "normalized baseline" in find(chrome, "mapping").text
+            assert "experimental edge candidate" in find(chrome, "mapping").text
+        chrome.find_element(By.CSS_SELECTOR, '[data-play="A"]').click()
+        chrome.find_element(By.CSS_SELECTOR, '[data-play="B"]').click()
+        assert chrome.execute_script("return qaPlayers.slice(0,-1).every(a => a.paused)")
+        find(chrome, "stop").click()
+        assert find(chrome, "audio").text == "Playback stopped."
+        find(chrome, "replay").click()
+        wait_for(chrome, lambda d: find(d, "audio").text == "Playback finished.")
+        assert chrome.execute_script("return Object.keys(JSON.parse(localStorage.getItem('svarachanam-edge-feedback'))).length") == 2
+        assert not denied
+        assert not [entry for entry in chrome.get_log("browser") if entry["level"] == "SEVERE"]

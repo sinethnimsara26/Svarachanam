@@ -34,3 +34,7 @@ tmp/
 .env.*
 *.pem
 *.key
+
+# Local generated audio QA
+/web/qa/generated/
+/.codex/config.toml

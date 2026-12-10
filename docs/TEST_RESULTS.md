@@ -1,5 +1,20 @@
 # Test Results
 
+## Goal #016 · 2026-12-11
+
+| Gate | Observed result |
+| --- | --- |
+| A · Local toolkit and audit | **PASS.** `uv run --frozen python scripts/audit_edge_noise.py` verified six normalized hashes and emitted the 20 ms traces. FFmpeg/FFprobe N-127142-g12b7b9891b-20261003, afftdn and ebur128 are available. NumPy 2.5.5, SciPy 1.18.1, SoundFile 0.14.0, Parselmouth 0.4.7 / Praat 6.1.38. Python 3.12.16 test environment, uv 0.13.13, Node 24.21.0, npm 11.19.0 and Cargo 1.99.0. |
+| B · Diagnostics and trials | **PASS.** Generator verified 12 pilot hashes and produced six diagnostics, two experimental candidates and four residues. PCM round-trip, unchanged protected PCM, full-scale sample count, sample alignment and input rejection passed. FFprobe confirmed mono PCM16 at 44.1 kHz. Candidate B **NOT RUN** because a noise-only profile was not established. |
+| C · Listening lab | **PASS.** Exact `/qa/` route presented both blind comparisons, originals and all residues. Tested playback completion, matched output controls, interruption and replay, keyboard focus, saved feedback and gated reveal. |
+| D · Headless and HTTP | **PASS.** 34 pytest cases passed with the existing pydub audioop deprecation warning. Three AJV documents and Windows bootstrap passed. Test target `SVARACHANAM_REVIEW_URL=http://127.0.0.1:8765/`, Selenium 4.54.0 / Chrome 158.0.8127.108 / ChromeDriver 158.0.8127.107. HTTP identity, application WAV decode, resize and no foreign browser requests or severe QA console errors passed. Initial Selenium BiDi interception stalled and was superseded by passing Chrome Fetch interception. Playwright MCP package 0.0.86 passed direct stdio tool discovery (25 tools), QA navigation and snapshot. Codex did not discover the project-local entry in this session. |
+| E · SVG and preservation | **PASS.** Brand/favicon, selectors, disclosure and control sprite reference/geometry guard. QA select uses the SVG in ordinary colors and the native affordance in forced colors. Library, Compare and Blind passed with live WASM and original eligibility. No changed shipped WAVs, manifests or Rust sources. WASM SHA-256 `7fcf266f201bad545859ac39471a041550f1a8691e027e19e74e7b27814c4c22` before and after. |
+| F · Records | **PASS.** Updated the six mandatory records and relevant registers, including the incomplete #015 history, test fallback and CLI/headless policy. |
+| G · Review checkpoint | Publication evidence comes from the branch head and [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). |
+| H · Preview | **PASS.** PID 21400 serves the verified review checkout on `127.0.0.1:8765`. Reused the live listener without personal desktop interaction. |
+
+**NOT RUN:** Standalone Praat and Audacity were checked for availability. Praat v7.0.03 and Audacity 4.0.2 distributions were available; neither was needed or installed. No model download, Rust rebuild or Rust test run. Physical audio audition, native Tamil review, noise-cue acceptance and physical TV acceptance remain open.
+
 ## Goal #014 — 2026-12-10
 
 - **Pass:** `npm run validate:schemas` validated all three documents. Python/Selenium suite against the live loopback preview passed 30 tests, with one existing `audioop` warning. Three focused checks passed again after the final mobile label and audit handling refinements.

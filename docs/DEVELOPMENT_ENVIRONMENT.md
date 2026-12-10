@@ -101,3 +101,15 @@ node crates/svarachanam-wasm/tests/smoke.mjs
 - **Linux / macOS:** `bash scripts/bootstrap.sh` (in the Gemini sandbox, run `unset BASH_ENV && bash scripts/bootstrap.sh` due to `KI-003`).
 - **Windows (PowerShell):** `.\scripts\bootstrap.ps1` (unprivileged; requires Git, Python 3.11+, `uv`, Node.js 20+ LTS, and FFmpeg on `PATH`).
 - **Idempotency:** Verified by running `scripts/bootstrap.sh` twice consecutively; both runs exited `0` without reinstalling cached packages.
+
+## Headless audio QA
+
+Generate local data with `uv run --frozen python scripts/generate_edge_qa.py` and use the existing listener at [http://127.0.0.1:8765/qa/](http://127.0.0.1:8765/qa/). The lab and its generated data stay on loopback. Use a separate test browser profile. See [the lab procedure](AUDIO_EDGE_QA.md).
+
+For a trusted Windows review checkout, create or extend the local .codex/config.toml with the entry below. This scopes Microsoft Playwright MCP 0.0.86 to an isolated, sandboxed, headless Chrome and loopback origins over stdio. The allowlist does not secure arbitrary navigation or redirects. Use only the loopback lab, with no personal profile or unrestricted file access. The live Selenium test intercepts requests and blocks foreign origins. The pinned MCP package was verified directly through stdio when the current Codex client did not discover the project entry. If a client supports trusted project configuration, enable only the named `svarachanam_browser` entry. To disable, remove that stanza from the local project configuration or disable it in that client's configuration. Global settings need no changes.
+
+```toml
+[mcp_servers.svarachanam_browser]
+command = "cmd.exe"
+args = ["/d", "/c", "npx.cmd", "-y", "@playwright/mcp@0.0.86", "--headless", "--isolated", "--sandbox", "--browser", "chrome", "--block-service-workers", "--allowed-origins", "http://127.0.0.1:8765;http://localhost:8765"]
+```

@@ -1,0 +1,10 @@
+.qa { padding-block: 1rem 2rem; }
+.qa p { margin-block: .4rem; }
+.qa label { display: block; font-weight: 700; }
+.qa section { margin-block: .8rem; padding: .8rem; background: var(--surface); border: 1px solid var(--divider); border-radius: .68rem; }
+.qa-actions, .qa-ratings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: .45rem; margin-block: .65rem; }
+.qa-actions .icon, .qa-link .icon { width: 1.25em; height: 1.25em; flex: none; }
+.qa figure { margin: .4rem 0; }
+.qa canvas { display: block; width: 100%; height: auto; }
+.qa figcaption { color: var(--muted); font-size: .9rem; }
+.qa [role="status"]:empty { display: none; }

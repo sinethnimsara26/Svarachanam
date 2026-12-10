@@ -45,3 +45,7 @@ Read [docs/ENGINEERING_CONTRACT.md](docs/ENGINEERING_CONTRACT.md) before every d
 Inspect existing implementation and history before building new components. Prefer authorized reuse when it saves effort and maintenance. For costly gaps, bound the search and verify license, compatibility, maintenance, accessibility and integration cost. Record sources, versions, rationale and attribution. Use private projects for design principles only unless redistribution is authorized. Preserve Rust ownership.
 
 Enforce REQ-016 genuine SVG icons and REQ-017 credit-aware workload split. Reuse ChatGPT's repository work; assign Codex only remaining implementation/local verification.
+
+## Programmatic local verification
+
+REQ-019 and ADR-021 require CLI and isolated headless browser automation for local project work. Keep project MCP tools scoped and loopback-only. Leave the maintainer's desktop, browser profile and unrelated applications alone.

@@ -50,3 +50,7 @@ No broad re-research, repeated tool installation, duplicate reports, blanket rew
 
 ## Credit-aware workload split
 REQ-017: ChatGPT performs repository-side analysis, actual code edits, research, documentation and review when feasible. Codex handles local installations, Windows execution, browser/server/hardware verification and remaining implementation. Use pinned checkpoints and numbered Goals; don't repeat verified work. Enforce REQ-016 for authored icons.
+
+## Local execution
+
+Use CLI, explicitly scoped project MCP and isolated headless browser automation for local work. Keep the preview and browser test traffic loopback-only. Intercept browser test requests and reject non-loopback URLs including redirect targets. Keep automation out of personal browser profiles and desktop sessions. Record actual tool results and any CLI/test fallback. Use the acceptance gates of the active numbered Goal. A reachable home page is only evidence of preview availability.

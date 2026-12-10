@@ -21,3 +21,7 @@ The v0.1 review ZIP includes these same originals and derivatives, this attribut
 - **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**) — https://creativecommons.org/licenses/by-sa/4.0
 - **Original SHA-1 Checksum:** `500a805ecf58c4a3dc5170d625b5b729062fb8d2`
 - **Derivative Modification (`web/assets/audio/tam_arasu_normalized.wav`):** Peak-normalized linearly (`+1.46 dB` / `1.1824x`) to `-1.00 dBFS` with zero clipping and RIFF INFO attribution tags embedded via FFmpeg; redistributed under **CC BY-SA 4.0**.
+
+## Goal #016 review-only derivatives
+
+The local QA generator uses normalized tam-001 and tam-002 as inputs. It writes two edge-edited WAVs and four exact difference excerpts with half-cosine edge ramps and no global gain change. These derivatives retain Sriveenkat / Lingua Libre attribution and CC BY-SA 4.0. The generated report provides the corresponding Commons and license URLs plus source and derivative hashes. See [the QA notes](AUDIO_EDGE_QA.md).

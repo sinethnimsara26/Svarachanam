@@ -165,3 +165,4 @@ dialog::backdrop { background: #070909c7; }
   select { appearance: auto; background-image: none; padding-inline-end: .68rem; }
   summary::after { background-color: ButtonText; mask: url("../assets/icons/chevron-down.svg") center / contain no-repeat; }
 }
+.qa-link { display: inline-flex; align-items: center; gap: .42rem; min-height: 56px; color: var(--link); }

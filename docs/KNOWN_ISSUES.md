@@ -12,3 +12,5 @@ Maintain stable `KI-XXX` identifiers. Never delete closed issues; mark them `Res
 | **KI-006** | Open (Perceptual review) | Medium | **N-pair perceived loudness differs.** Compare /n/ and /ɳ/ on the local preview and play the two cards at fixed volume. File integrity and equal playback settings passed. The perceptual cause remains unconfirmed. See FB-020 and the [audit](AUDIO_LOUDNESS_AUDIT.md). |
 
 | **KI-007** | Open (Stimulus quality) | High | Recording-specific background/edge timing may reveal answers independently of phoneme. FB-026; [edge audit](AUDIO_EDGE_NOISE_AUDIT.md). Confirm speech bounds and audition candidates before promotion; keep unscored. |
+
+KI-006/007 remain open after DEV-010. The [review-only trials](AUDIO_EDGE_QA.md) allow audition of both baselines, candidates and residues. No inference of perceptual loudness matching, native-phonetic preservation or scored eligibility has been made.
