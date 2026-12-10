@@ -1,5 +1,16 @@
 # Test Results
 
+## Phase 01A integration closeout — 2026-12-10
+
+Reused Windows 11 dependencies (Python 3.12.16, uv 0.13.13, Node.js 24.21.0, npm 11.19.0, FFmpeg and headless Chrome/Selenium).
+
+| Check | Result |
+| :--- | :--- |
+| `npm run validate:schemas` | Passed for the index and both packs. |
+| `uv run --frozen pytest --tb=short` | 21 passed, 0 failed, 0 skipped. Confirmed Chrome sample and pilot playback and all 12 pilot WAVs' existence, decoding, checksums and attribution. One existing `audioop` deprecation warning (KI-002). |
+| Integration audit | Both exact parent checkpoints preserved. Phase 01A non-documentation content unchanged, required records present, canonical IDs unique, references checked, and no unresolved conflict markers, caches or credential strings found in the reviewed diff. |
+| Unexecuted | Native Tamil auditory review and low-vision/TV acceptance testing. Live downloads were not repeated for this integration. |
+
 ## Phase 01A — 2026-12-10
 
 Windows 11, Python 3.12.16, uv 0.13.13, Node.js 24.21.0, npm 11.19.0, FFmpeg N-127142-g12b7b9891b, and headless Chrome via Selenium 4.54.0.

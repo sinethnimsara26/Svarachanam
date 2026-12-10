@@ -13,3 +13,7 @@
 - **REQ-008 (Cross-Platform Dev Environment):** Bootstrap and test scripts must run unprivileged on both Linux cloud sandboxes and Windows local machines.
 - **REQ-009 (Zero-Cost Free Workflow):** Prioritize completely free storage, tooling, and hosting; do not commit multi-gigabyte speech corpora to Git history.
 - **REQ-010 (Credential Hygiene):** Never embed secrets, PATs, or passwords in code, scripts, Git URLs, logs, or chat.
+
+- **REQ-011 (Rust-first core):** Production phonetic, audio, validation, learning, persistence-domain and other application logic must be implemented primarily in Rust. Browser integration and build tooling may use narrow, documented exceptions. Preserve offline-first web operation; no mandatory server. Track migration debt in `docs/RUST_PURITY.md`.
+- **REQ-012 (Low-vision and TV-first design):** Prioritize large, bold, high-contrast text, large accessible controls, distance readability, keyboard and directional navigation, and responsive phone/desktop/TV layouts. The established language-reader accessibility principles are the reference, not its private content or assets. See `docs/UI_DESIGN_STANDARD.md`.
+- **REQ-013 (Turn-by-turn accountability):** Follow `docs/ENGINEERING_CONTRACT.md`, recording development, complaints, sources, rationale, tests, Rust exceptions and handoffs on every development turn, including blocked work. Minimize unnecessary compute, repeated work and documentation churn.

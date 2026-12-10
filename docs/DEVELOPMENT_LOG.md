@@ -1,0 +1,19 @@
+# Development log (append-only)
+
+One compact entry per development turn. Do not rewrite prior entries. Suggested fields: date/turn ID, agent, branch/base, request/linked IDs, changed files and outcome, tests and blockers, all-register review, next exact action. Use stable DEV IDs. No private chain-of-thought or transcript copies.
+
+## DEV-001 — 2026-12-10 — Engineering standards
+- Agent: ChatGPT; base: ea84b74cc4ea4ef1febc268595ab38529a46827b; branch: policy/rust-first-accessible-development.
+- Request: REQ-011, REQ-012, REQ-013 / FB-006, FB-007, FB-008; Rust-first production core, TV/low-vision interface and strict continuity records.
+- Work: establish engineering contract, Rust ownership audit, UI standard, source register and development log; link rules from AGENTS and record requirements/decisions/feedback.
+- Evidence: inspected existing GitHub documents and last checked main commit; documentation-only change, runtime tests not run. Phase 01A is running independently; this policy does not claim its implementation complete.
+- Register review: new standards and relevant requirements, decisions, feedback, source index and log updated; existing dataset, attribution, environment, architecture, roadmap and issue records remain unchanged. CURRENT_STATE, CHANGELOG, TEST_RESULTS and HANDOFF are intentionally left to the in-flight Phase 01A branch to avoid competing edits; integrate policy and record this documentation checkpoint there after current batch review. This one-time transition exception is not a standing exemption from the new closeout contract.
+- Next: review Phase 01A outcome, reconcile policy branch into the shared project, run relevant checks, plan incremental Rust implementation with parity tests.
+
+## DEV-002 — 2026-12-10 — Phase 01A integration closeout
+
+- Codex. Branch `integration/phase-01a-closeout`, main base `ea84b74cc4ea4ef1febc268595ab38529a46827b`. Preserved both Git parents, PR #2 `9dcbee99d57468b1e3ef7fb91e8ece48071d88ea` and PR #1 `83a5b35eee924f2120814aa69d0472798a636ba6`.
+- Reconciled IDs because the two branches independently assigned ADR-008 and FB-005. Kept the credit-efficiency IDs from PR #2. Mapped PR #1's Rust, accessibility and evidence decisions to ADR-009, ADR-010 and ADR-011 and feedback to FB-006, FB-007 and FB-008. Updated the affected register links and only the identifier reference in DEV-001. Preserved entry content and REQ-011–013.
+- All six mandatory closeout records updated. Adopted PR #1's AGENTS entrypoint, engineering contract, UI standard and user requirements as authored. Updated the decision, feedback and source registers, architecture status and roadmap. Checked the dataset, attribution, known issues, vision, environment, GitHub workflow and storage records with no further changes needed. Runtime, tests and audio match PR #2.
+- Evidence is recorded in [Test Results](TEST_RESULTS.md). Six clips from one contributor, two complete pairs and two unmatched words. Native Tamil auditory review and full low-vision/TV acceptance remain pending. No dataset expansion, Rust implementation or UI changes in this batch.
+- Next: record native Tamil auditory judgments for the six pilot clips before scored use.

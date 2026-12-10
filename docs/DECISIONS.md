@@ -11,3 +11,6 @@
 
 | **ADR-007** | 2026-12-09 | Accepted | **Rename project to Svarachanam; public GitHub source of truth** | User selected the coined Sanskrit-inspired name and public development. Preserve existing history; keep private learning data and credentials out of the repository. |
 | **ADR-008** | 2026-12-10 | Accepted | **Prioritize Codex while its allowance is available** | Keep batches credit-efficient through bounded investigation, dependency reuse, targeted edits, and concise reporting. Gemini integration and Windows runner setup are deferred. |
+| **ADR-009** | 2026-12-10 | Accepted | **Rust-first production core; thin browser glue** | User explicitly requires Rust-first backend. Preserve existing Python pilot as transitional; design Rust native/WASM boundaries before migration, keep offline operation and document exceptions. |
+| **ADR-010** | 2026-12-10 | Accepted | **Low-vision and TV-distance UI** | User requires the accessibility principles of the existing language reader, with high contrast, large readable controls and distance-friendly navigation. |
+| **ADR-011** | 2026-12-10 | Accepted | **Mandatory development-turn evidence and registers** | User requires reliable complaint, development, source, rationale, Rust purity and handoff records to prevent multi-agent drift while conserving credits. |
