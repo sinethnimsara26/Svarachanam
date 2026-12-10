@@ -62,12 +62,16 @@
           <button type="button" id="play-candidate" data-version="candidate"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Edge-only cleanup (#016)</span></button>
           <button type="button" data-version="original"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#original"></use></svg><span>Original reference</span></button>
         </div>
+        <div class="qa-actions" id="denoise-versions" data-navigation></div>
+        <p id="denoise-availability" role="status"></p>
         <p id="cleanup-availability" role="status"></p>
         <p>Removed material from edge-only cleanup (#016)</p>
         <div class="qa-actions" data-navigation>
           <button type="button" data-version="leading"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Removed start</span></button>
           <button type="button" data-version="trailing"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Removed end</span></button>
         </div>
+        <div class="qa-actions" id="denoise-residues" data-navigation></div>
+        <p class="qa-note" id="residue-note"></p>
         <form id="feedback">
           <label for="feedback-version">Version for feedback</label>
           <select id="feedback-version"></select>

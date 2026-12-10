@@ -47,3 +47,5 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-035** | 2026-12-11 | Open; edge-only treatment rejected | With the corrected QA interface, maintainer compared current normalized and edge-only options; both sound identical to them and background cue persists. Requests stronger noise reduction. | DEV-014, KI-007; no accepted cleanup; Goal #018. |
 
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.
+
+FB-035 remains open. Goal #018 supplies moderate FFT, strong FFT and DeepFilterNet 3 for both N recordings and signed residues. Await listening review of the newer candidates; the rejected edge-only comparison is retained as a reference.

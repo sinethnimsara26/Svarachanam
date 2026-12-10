@@ -1,5 +1,9 @@
 # Current State
 
+## Goal #018 review checkpoint · 2026-12-11
+
+[Audio QA](http://127.0.0.1:8765/qa/) presents actual FFT moderate, FFT strong and DeepFilterNet 3 candidates for both N words. Each has a signed residue. FFT moderate is the default shared version. The edge-only treatment failed the maintainer's test; FB-035 and KI-007 remain open pending audition of the new treatments. Production WAVs, pack, WASM and eligibility are preserved. [Trial measurements](AUDIO_DENOISE_TRIALS.md)
+
 ## Goal #017 review checkpoint · 2026-12-11
 
 The [live QA lab](http://127.0.0.1:8765/qa/) opens with labeled ordinary and retroflex word cards at the same experimental edge-only version. A separate section compares processing versions of one word. Timed audition and local marks help locate the persistent retroflex background cue. No second cleanup was justified by the current evidence. [Acoustic findings and review procedure](AUDIO_EDGE_QA.md)

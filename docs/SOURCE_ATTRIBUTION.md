@@ -25,3 +25,7 @@ The v0.1 review ZIP includes these same originals and derivatives, this attribut
 ## Goal #016 review-only derivatives
 
 The local QA generator uses normalized tam-001 and tam-002 as inputs. It writes two edge-edited WAVs and four exact difference excerpts with half-cosine edge ramps and no global gain change. These derivatives retain Sriveenkat / Lingua Libre attribution and CC BY-SA 4.0. The generated report provides the corresponding Commons and license URLs plus source and derivative hashes. See [the QA notes](AUDIO_EDGE_QA.md).
+
+## Goal #018 experimental derivatives
+
+The six generated denoise candidates and six signed residues derive from normalized tam-001 and tam-002 by Sriveenkat via Lingua Libre / Wikimedia Commons. They carry CC BY-SA 4.0. Changes are FFT fixed-floor suppression or DeepFilterNet 3 enhancement, aligned to the original recording duration, with the signed source-minus-candidate difference exported separately. The [checkpoint inventory](denoise-018-checkpoints.json) records exact attribution and input/output hashes. No source or production derivative changed.

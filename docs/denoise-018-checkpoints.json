@@ -1,0 +1,269 @@
+{
+  "method": "FFT trials using generic fixed noise-floor assumptions; not verified noise profiles or guaranteed phonetic preservation",
+  "ffmpeg": "ffmpeg version N-127142-g12b7b9891b-20261003 Copyright (c) 2000-2026 the FFmpeg developers",
+  "records": [
+    {
+      "baseline_measurements": {
+        "active_rms_dbfs": -20.000005761369554,
+        "active_k_rms_db_re_fs": -19.084552386704782,
+        "true_peak_dbtp": -4.5
+      },
+      "id": "tam-001",
+      "word": "பனி",
+      "original_sha256": "3ce1df3a8ed48d0e7db34d2bb710996692fb29b140a6edcc46a6cbb1c06789fc",
+      "baseline_sha256": "7d463d278741ea6af06f527bbec0244514da0ec94898a902a4712d33b6f8e169",
+      "attribution": {
+        "sourceProject": "Lingua Libre / Wikimedia Commons",
+        "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பனி.wav",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%A9%E0%AE%BF.wav",
+        "commonsMediaId": "M138575626",
+        "contributor": "Sriveenkat",
+        "speakerId": "Lingua Libre:Q909934",
+        "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha1Original": "c220d25bf97e93e8f8873dda6171139f46c38eef",
+        "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+      },
+      "variants": {
+        "fft_moderate": {
+          "comparison": {
+            "full_residue_rms_dbfs": -65.66808729787724,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 0.30000000000001137,
+              "f2": 0.39999999999997726,
+              "f3": 3.800000000000182
+            }
+          },
+          "path": "generated/tam-001-fft_moderate.wav",
+          "sha256": "20cd87925556581b43d6f6277cfcf7211626921e36f5eedfcdfd5fd72a569a6b",
+          "residue_path": "generated/tam-001-fft_moderate-residue.wav",
+          "residue_sha256": "6cbf2df9b805280eebecd9cb5d393f917a2d6e59beb3ccaba2920c2db4065387",
+          "residue_gain": 1.0,
+          "evidence": {
+            "filter": "afftdn=nr=12:nf=-55:nt=w:tn=0",
+            "delay_samples": 1102,
+            "similarity": 0.9999690448003797,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 38388,
+            "sample_rate_hz": 44100,
+            "active_rms_dbfs": -20.000863593672005,
+            "active_k_rms_db_re_fs": -19.086284840070597,
+            "true_peak_dbtp": -4.5,
+            "samples_at_or_past_full_scale": 0
+          },
+          "status": "experimental; speech may be modified; no promotion"
+        },
+        "fft_strong": {
+          "comparison": {
+            "full_residue_rms_dbfs": -60.24913653422303,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 1.1000000000000227,
+              "f2": 8.950000000000273,
+              "f3": 14.850000000000136
+            }
+          },
+          "path": "generated/tam-001-fft_strong.wav",
+          "sha256": "ce969c9ff0ac68f28343e828b4e7b0b74fab8d124fff134bb91c82bf0a35291b",
+          "residue_path": "generated/tam-001-fft_strong-residue.wav",
+          "residue_sha256": "f2a06cef34006554c33bb28710bf60e61f2e60b4e8a3d5edae997b95985474d2",
+          "residue_gain": 1.0,
+          "evidence": {
+            "filter": "afftdn=nr=24:nf=-48:nt=w:tn=0",
+            "delay_samples": 1102,
+            "similarity": 0.9998922125509757,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 38388,
+            "sample_rate_hz": 44100,
+            "active_rms_dbfs": -20.002946741169936,
+            "active_k_rms_db_re_fs": -19.09041295928151,
+            "true_peak_dbtp": -4.5,
+            "samples_at_or_past_full_scale": 0
+          },
+          "status": "experimental; speech may be modified; no promotion"
+        },
+        "deepfilter": {
+          "comparison": {
+            "full_residue_rms_dbfs": -53.44306528091834,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 1.549999999999983,
+              "f2": 1.3999999999999773,
+              "f3": 2.599999999999909
+            }
+          },
+          "path": "generated/tam-001-deepfilter.wav",
+          "sha256": "777a3c656420bba3146d5375ab95f99850d65cc628d0a48afb1e646bb1d28dc5",
+          "residue_path": "generated/tam-001-deepfilter-residue.wav",
+          "residue_sha256": "1b36adb7acc719f0df077903f0b465bdc23059d46a37b243d5248856b7c37035",
+          "residue_gain": 1.0,
+          "evidence": {
+            "model": "DeepFilterNet3 embedded",
+            "attenuation_limit_db": 18,
+            "cli_delay_compensated": true,
+            "work_rate_hz": 48000,
+            "resampling": "SciPy polyphase 160/147 and 147/160",
+            "delay_samples": 0,
+            "similarity": 0.9997600569400958,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 38388,
+            "sample_rate_hz": 44100,
+            "active_rms_dbfs": -20.207409701272937,
+            "active_k_rms_db_re_fs": -19.29337777514187,
+            "true_peak_dbtp": -4.7,
+            "samples_at_or_past_full_scale": 0
+          },
+          "status": "experimental; speech may be modified; no promotion"
+        }
+      }
+    },
+    {
+      "baseline_measurements": {
+        "active_rms_dbfs": -19.999995886385534,
+        "active_k_rms_db_re_fs": -19.284608190989843,
+        "true_peak_dbtp": -4.0
+      },
+      "id": "tam-002",
+      "word": "பணி",
+      "original_sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+      "baseline_sha256": "ce86f5a9e7bfe994242962cd8316ac6bdf523195bf5b1d5f75d1c5f6961412bc",
+      "attribution": {
+        "sourceProject": "Lingua Libre / Wikimedia Commons",
+        "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பணி.wav",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%A3%E0%AE%BF.wav",
+        "commonsMediaId": "M135875539",
+        "contributor": "Sriveenkat",
+        "speakerId": "Lingua Libre:Q909934",
+        "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha1Original": "bbc635061670c4e7be565df328b4705fb00cb247",
+        "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+      },
+      "variants": {
+        "fft_moderate": {
+          "comparison": {
+            "full_residue_rms_dbfs": -64.78559764934568,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 0.30000000000001137,
+              "f2": 6.599999999999909,
+              "f3": 2.699999999999818
+            }
+          },
+          "path": "generated/tam-002-fft_moderate.wav",
+          "sha256": "2e2dba4bb15ce3d128818dcc9db6e1475aa6f09534e63c701bcf6384cdad4e35",
+          "residue_path": "generated/tam-002-fft_moderate-residue.wav",
+          "residue_sha256": "5c3330e1aa3a9e1c953a2cd3f08c7f64758f3f263e36afa9839ea6fb9b99d7f2",
+          "residue_gain": 1.0,
+          "evidence": {
+            "filter": "afftdn=nr=12:nf=-55:nt=w:tn=0",
+            "delay_samples": 1102,
+            "similarity": 0.999957111698272,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 45684,
+            "sample_rate_hz": 44100,
+            "active_rms_dbfs": -20.000539763033323,
+            "active_k_rms_db_re_fs": -19.285733382554394,
+            "true_peak_dbtp": -4.0,
+            "samples_at_or_past_full_scale": 0
+          },
+          "status": "experimental; speech may be modified; no promotion"
+        },
+        "fft_strong": {
+          "comparison": {
+            "full_residue_rms_dbfs": -58.632593636502925,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 1.1999999999999886,
+              "f2": 34.0,
+              "f3": 12.0
+            }
+          },
+          "path": "generated/tam-002-fft_strong.wav",
+          "sha256": "8a4d455e17570cc0b6c439f982a57c79b9c0b68a3b8a5ac7f2942bd486ef5082",
+          "residue_path": "generated/tam-002-fft_strong-residue.wav",
+          "residue_sha256": "c547758928652fb8e4637494cf9a0bfa279855fa1286ba64192f1984d3e2c723",
+          "residue_gain": 1.0,
+          "evidence": {
+            "filter": "afftdn=nr=24:nf=-48:nt=w:tn=0",
+            "delay_samples": 1102,
+            "similarity": 0.999823104336888,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 45684,
+            "sample_rate_hz": 44100,
+            "active_rms_dbfs": -20.002647603349672,
+            "active_k_rms_db_re_fs": -19.289973140890556,
+            "true_peak_dbtp": -4.0,
+            "samples_at_or_past_full_scale": 0
+          },
+          "status": "experimental; speech may be modified; no promotion"
+        },
+        "deepfilter": {
+          "comparison": {
+            "full_residue_rms_dbfs": -46.869759353248554,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.09999999999999432,
+              "f1": 4.699999999999989,
+              "f2": 52.90000000000009,
+              "f3": 9.5
+            }
+          },
+          "path": "generated/tam-002-deepfilter.wav",
+          "sha256": "72d5889d07da3ffecc98c9a95d5023b0d2ae4d3826643c5031504361e4893e7f",
+          "residue_path": "generated/tam-002-deepfilter-residue.wav",
+          "residue_sha256": "51b077aae2324237dcb2d13a7fc2f1b217fa8776d0504c76ad668ee11b61d30c",
+          "residue_gain": 1.0,
+          "evidence": {
+            "model": "DeepFilterNet3 embedded",
+            "attenuation_limit_db": 18,
+            "cli_delay_compensated": true,
+            "work_rate_hz": 48000,
+            "resampling": "SciPy polyphase 160/147 and 147/160",
+            "delay_samples": 0,
+            "similarity": 0.9985480996551276,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 45684,
+            "sample_rate_hz": 44100,
+            "active_rms_dbfs": -20.227455723426502,
+            "active_k_rms_db_re_fs": -19.55350667038262,
+            "true_peak_dbtp": -4.4,
+            "samples_at_or_past_full_scale": 0
+          },
+          "status": "experimental; speech may be modified; no promotion"
+        }
+      }
+    }
+  ],
+  "deepfilter": {
+    "version": "deep_filter 0.5.6",
+    "binary_sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
+    "upstream": "https://github.com/Rikorose/DeepFilterNet/releases/tag/v0.5.6"
+  }
+}

@@ -511,6 +511,19 @@ def test_live_edge_qa(chrome, local):
                          else base + row[key]["path"][3:], timeout=5) as reply:
                 assert reply.headers.get_content_type() in {"audio/wav", "audio/x-wav"}
                 assert hashlib.sha256(reply.read()).hexdigest() == row[key]["sha256"]
+    denoise_file = WEB / "qa/generated/denoise_review.json"
+    if not denoise_file.is_file():
+        if os.environ.get("SVARACHANAM_REVIEW_URL"):
+            pytest.fail("Generate live denoise WAVs before testing")
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from generate_denoise_trials import generate
+        generate()
+    denoise = json.loads(denoise_file.read_text(encoding="utf-8"))
+    for row in denoise["records"]:
+        for variant in row["variants"].values():
+            for path, sha in ((variant["path"], variant["sha256"]), (variant["residue_path"], variant["residue_sha256"])):
+                with urlopen(urljoin(url, path), timeout=5) as reply:
+                    assert hashlib.sha256(reply.read()).hexdigest() == sha
     with restrict_test_requests(chrome, base) as denied:
         chrome.get_log("browser")
         observer = chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": """
@@ -520,6 +533,12 @@ def test_live_edge_qa(chrome, local):
               const read = Response.prototype.arrayBuffer;
               const decode = AudioContext.prototype.decodeAudioData;
               const start = AudioBufferSourceNode.prototype.start;
+              const connect = AudioBufferSourceNode.prototype.connect;
+              const levels = new WeakMap();
+              AudioBufferSourceNode.prototype.connect = function (target) {
+                levels.set(this, target.gain.value);
+                return connect.call(this, target);
+              };
               window.qaPlayback = [];
               Response.prototype.arrayBuffer = async function () {
                 const bytes = await read.call(this);
@@ -533,7 +552,7 @@ def test_live_edge_qa(chrome, local):
                 return audio;
               };
               AudioBufferSourceNode.prototype.start = function (when, offset, duration) {
-                const entry = {url: bufferPaths.get(this.buffer), offset, duration, ended: false};
+                const entry = {url: bufferPaths.get(this.buffer), offset, duration, gain: levels.get(this), ended: false};
                 qaPlayback.push(entry);
                 this.addEventListener('ended', () => { entry.ended = true; }, {once: true});
                 start.call(this, when, offset, duration);
@@ -552,6 +571,8 @@ def test_live_edge_qa(chrome, local):
             latest = chrome.execute_script("return qaPlayback.at(-1)")
             assert latest["url"] == urljoin(url, path)
             assert latest["offset"] == pytest.approx(start, abs=.00003)
+            if start == 0 and length is None:
+                assert latest["gain"] == pytest.approx(.8)
             if length is not None:
                 assert latest["duration"] == pytest.approx(length, abs=.00003)
             assert version in find(chrome, "audio").text
@@ -566,7 +587,7 @@ def test_live_edge_qa(chrome, local):
             retroflex = find(chrome, "play-retroflex")
             assert ordinary.accessible_name == "Play ordinary N — பனி"
             assert retroflex.accessible_name == "Play retroflex N — பணி"
-            assert Select(find(chrome, "pair-version")).first_selected_option.get_attribute("value") == "candidate"
+            assert Select(find(chrome, "pair-version")).first_selected_option.get_attribute("value") == "fft_moderate"
             chrome.execute_script("arguments[0].focus()", ordinary)
             ordinary.send_keys(Keys.ARROW_RIGHT)
             assert chrome.switch_to.active_element == retroflex
@@ -590,6 +611,20 @@ def test_live_edge_qa(chrome, local):
                 if captures:
                     assert chrome.save_screenshot(str(Path(captures) / f"Svarachanam-017-QA-{width}.png"))
             chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})
+            labels = {"fft_moderate": "FFT moderate", "fft_strong": "FFT strong", "deepfilter": "DeepFilterNet 3"}
+            for version, label in labels.items():
+                if not all(version in row["variants"] for row in denoise["records"]):
+                    assert version == "deepfilter"
+                    continue
+                Select(find(chrome, "pair-version")).select_by_value(version)
+                for row in denoise["records"]:
+                    button = ordinary if row["id"] == "tam-001" else retroflex
+                    audition(button, row["variants"][version]["path"], label)
+                    Select(find(chrome, "token")).select_by_value(row["id"])
+                    for suffix, path_key in (("", "path"), ("_residue", "residue_path")):
+                        choice = chrome.find_element(By.CSS_SELECTOR, f'[data-version="{version}{suffix}"]')
+                        audition(choice, row["variants"][version][path_key], label)
+            Select(find(chrome, "pair-version")).select_by_value("candidate")
             audition(ordinary, "generated/tam-001-candidate.wav", "பனி · Edge-only cleanup")
             audition(retroflex, "generated/tam-002-candidate.wav", "பணி · Edge-only cleanup")
             Select(find(chrome, "pair-version")).select_by_value("baseline")
@@ -609,7 +644,13 @@ def test_live_edge_qa(chrome, local):
                     button = chrome.find_element(By.CSS_SELECTOR, f'[data-version="{variant}"]')
                     audition(button, path, button.text)
             chrome.execute_script("localStorage.setItem('svarachanam-edge-feedback', 'old record')")
+            chrome.execute_script("""
+              localStorage.setItem('svarachanam-qa-017-feedback', JSON.stringify({
+                versions: {'tam-002': {baseline: {sha256: 'old hash', checks: {background: true}}}}, segments: []
+              }));
+            """)
             Select(find(chrome, "feedback-version")).select_by_value("baseline")
+            assert not chrome.find_element(By.NAME, "background").is_selected()
             chrome.find_element(By.NAME, "background").click()
             chrome.find_element(By.CSS_SELECTOR, "#feedback [type=submit]").click()
             assert "பணி · Current normalized" in find(chrome, "saved").text
@@ -619,6 +660,9 @@ def test_live_edge_qa(chrome, local):
             segment = chrome.find_element(By.CSS_SELECTOR, "#segment [type=submit]")
             audition(segment, "generated/tam-002-candidate.wav", "175–275 ms", .175, .1)
             audition(find(chrome, "replay-segment"), "generated/tam-002-candidate.wav", "175–275 ms", .175, .1)
+            Select(find(chrome, "segment-version")).select_by_value("fft_strong")
+            audition(segment, "generated/tam-002-fft_strong.wav", "FFT strong · 175–275 ms", .175, .1)
+            Select(find(chrome, "segment-version")).select_by_value("candidate")
             for field, value in (("start", "120"), ("end", "182")):
                 element = find(chrome, field)
                 element.send_keys(Keys.CONTROL, "a")
@@ -629,7 +673,9 @@ def test_live_edge_qa(chrome, local):
             assert "120–182 ms" in find(chrome, "segment-summary").text
             saved = chrome.execute_script("return JSON.parse(localStorage.getItem('svarachanam-qa-017-feedback'))")
             rows = {row["id"]: row for row in review["records"]}
-            assert saved["versions"]["tam-002"]["baseline"] == {
+            rating = saved["versions"]["tam-002"]["baseline"]
+            assert rating.pop("revisions")["old hash"] == {"background": True}
+            assert rating == {
                 "sha256": rows["tam-002"]["baseline"]["sha256"],
                 "checks": {"background": True, "natural": False, "clipping": False, "unsure": False},
             }
@@ -657,15 +703,16 @@ def test_live_edge_qa(chrome, local):
                   const fetchReview = window.fetch;
                   window.fetch = async (...args) => {
                     const response = await fetchReview(...args);
-                    if (args[0] !== 'generated/review.json') return response;
+                    if (args[0] !== 'generated/denoise_review.json') return response;
                     const report = await response.json();
-                    delete report.records.find(row => row.id === 'tam-001').candidate;
+                    delete report.records.find(row => row.id === 'tam-001').variants.fft_strong;
                     return {ok: true, json: async () => report};
                   };
                 }
             """})
             try:
                 ready()
+                Select(find(chrome, "pair-version")).select_by_value("fft_strong")
                 assert "unavailable for Ordinary N" in find(chrome, "pair-availability").text
                 assert not find(chrome, "play-ordinary").is_enabled()
                 assert not find(chrome, "play-retroflex").is_enabled()

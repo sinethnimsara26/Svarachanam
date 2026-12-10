@@ -22,3 +22,5 @@ DEV-012 correction: FB-032 favorable review was retracted; FB-033 reports the re
 KI-007 remains open after Goal #017. Suspected early and late regions are described in the [fine-time audit](AUDIO_EDGE_QA.md#goal-017-investigation). The unchanged interior can be auditioned with exact start/end times from the current or edge-only version. The audible cue and its source are still unconfirmed.
 
 DEV-014: FB-035 rejects the edge-only method as ineffective for the audible retroflex background cue. Keep KI-007 open. Stronger review-only full-recording FFT and offline enhancement trials planned; exact event remains unconfirmed. No training promotion.
+
+KI-007 remains open after Goal #018. The edge-only method failed the maintainer's comparison. The [new trials](AUDIO_DENOISE_TRIALS.md) use stronger treatment and may alter speech. Acoustic changes alone do not establish that the recognizable cue is gone.

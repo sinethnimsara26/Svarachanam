@@ -1,5 +1,9 @@
 # Changelog
 
+## Goal #018 · 2026-12-11
+
+- Generated four review-only FFT candidates and two offline DeepFilterNet 3 alternatives with signed residues. Added shared pair and named same-word playback, segment audition and hash-bound feedback.
+
 ## Goal #017 · 2026-12-11
 
 - Split audio QA into labeled different-word and same-word comparisons.

@@ -1,5 +1,11 @@
 # Multi-Agent Handoff
 
+## Goal #018 · DEV-015
+
+Read `prompts/PROMPT-018.md` at `94245795456a56d2af245736d1b84b55be66e4be` via `git show`. Branch `prototype/v0.1-review` starts from DEV-014 `f4561cb6745f332e27b483c71f4ea3f6a14bc92d`. [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)
+
+Use [Audio QA](http://127.0.0.1:8765/qa/) to audition moderate and strong FFT and DeepFilterNet 3, including same-word residues, before deciding whether either recording is suitable. Regenerate ignored files from the [trial instructions](AUDIO_DENOISE_TRIALS.md). No recording promotion or scored eligibility change.
+
 ## Goal #017 · DEV-013
 
 Read `prompts/PROMPT-017.md` at archive commit `bd99224090ca3cbe05d17009ae9ed223ae1cf637` using `git show`. Branch `prototype/v0.1-review`, baseline `270ea65da992536cfacb0876c9c12ffe49cf50e0`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5).

@@ -1,5 +1,12 @@
 # Test Results
 
+## Goal #018 · 2026-12-11
+
+- **PASS:** Reused existing valid edge QA. Ran the locked generator for both FFT strengths and official DeepFilterNet 0.5.6 on Windows. Verified six distinct aligned 44.1 kHz candidates and six signed residues. Each candidate matches the baseline sample count and all true peaks are at or below −4.0 dBTP. Source hashes, existing edge candidates, training pack and WASM remain unchanged. An independent render reproduced all 12 WAV hashes. Full actual measurements and provenance are in [the trial report](AUDIO_DENOISE_TRIALS.md).
+- **PASS:** `npm run validate:schemas` passed all three schema checks. Windows Python/Selenium regression suite passed 39 tests with the existing pydub `audioop` deprecation warning. Final focused rerun passed six tests covering corrupt input, true peak, exact signed residue reconstruction, and regenerated deterministic Float32 residue playback.
+- **PASS:** Live headless Chrome and loopback HTTP verified denoise manifest, every generated WAV hash and browser decoding/routing for FFT and DeepFilterNet, same gain, default FFT moderate, missing variant behavior, stop/replay and rapid switching, time-window routing, feedback hash isolation, SVG and forced-colors checks, and 360/1280/1920 pixel layouts. No external QA request or severe browser console error. Ordinary WASM Library, Compare and Blind checks passed. Existing listener PID 21400 serves the current checkout.
+- **NOT RUN:** Maintainer listening, subjective cue removal, native phonetic verification and physical display review. Rust tests and builds were not rerun because no Rust or WASM inputs changed.
+
 ## Goal #017 · 2026-12-11
 
 - **PASS:** Ran `scripts/generate_edge_qa.py` and `scripts/audit_nasal_noise.py` in the existing locked environment. Served baseline, original, candidate and residue hashes matched the generated inventory. Confirmed tam-002 protected samples 4,410–43,920 equal before and after the existing edge-only cleanup, including matching interior frame and spectral evidence. Corrupted candidate input was rejected. Findings are in [the fine-time audit](AUDIO_EDGE_QA.md#goal-017-investigation).

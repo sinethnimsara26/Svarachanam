@@ -1,5 +1,7 @@
 # Tamil N audio QA lab
 
+Goal #018 adds playable FFT and DeepFilterNet alternatives. Use the updated [denoising review instructions](AUDIO_DENOISE_TRIALS.md) for the current selector and new residue files.
+
 Open the [local listening lab](http://127.0.0.1:8765/qa/) or follow **Audio QA** from the [prototype](http://127.0.0.1:8765/). Both routes use the persistent loopback server. The QA files are generated locally and serve no scored stimuli.
 
 ## Reproduce
