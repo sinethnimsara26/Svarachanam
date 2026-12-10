@@ -8,6 +8,7 @@ __pycache__/
 
 # Rust
 /target/
+/web/wasm/
 
 # Node.js
 node_modules/

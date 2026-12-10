@@ -12,6 +12,7 @@ pub enum Exclusion {
     AmbiguousLabel,
     MissingPhoneticFocus,
     MissingExplicitMatchedPair,
+    ScoredPairPolicyUnavailable,
     InsufficientContributors,
     InsufficientDocumentedSpeakers,
     MissingSpeakerSplit,
@@ -98,6 +99,12 @@ pub(crate) fn summarize(pack: &LanguagePack) -> PackReport {
     // The current manifest has no explicit pair links or train/evaluation split.
     // A category, similar spelling, or contributor name cannot supply that evidence.
     let mut evaluation_requirements = vec![Exclusion::MissingSpeakerSplit];
+    let paired: BTreeSet<_> = pack
+        .contrasts
+        .iter()
+        .flat_map(|contrast| &contrast.pairs)
+        .flatten()
+        .collect();
     if report.contributors.len() < 2 {
         evaluation_requirements.push(Exclusion::InsufficientContributors);
     }
@@ -111,7 +118,11 @@ pub(crate) fn summarize(pack: &LanguagePack) -> PackReport {
         report
             .scored_identification
             .include(identification.as_slice());
-        let mut pair_reasons = vec![Exclusion::MissingExplicitMatchedPair];
+        let mut pair_reasons = vec![if paired.contains(&item.id) {
+            Exclusion::ScoredPairPolicyUnavailable
+        } else {
+            Exclusion::MissingExplicitMatchedPair
+        }];
         pair_reasons.extend(identification);
         report.matched_pair_discrimination.include(&pair_reasons);
         let mut evaluation_reasons = evaluation_requirements.clone();

@@ -1,101 +1,285 @@
-import http.server
+import importlib.util
+import json
 import os
-import pathlib
+from pathlib import Path
 import shutil
-import socketserver
+import sys
 import threading
-import time
+
 import pytest
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import Select, WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
 
-REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-WEB_ROOT = os.path.join(REPO_ROOT, "web")
+ROOT = Path(__file__).resolve().parents[1]
+WEB = ROOT / "web"
+spec = importlib.util.spec_from_file_location("review_server", ROOT / "scripts/serve-prototype.py")
+server = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(server)
 
 
-class QuietHandler(http.server.SimpleHTTPRequestHandler):
+class FixtureHandler(server.PrototypeHandler):
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, directory=WEB_ROOT, **kwargs)
+        super().__init__(*args, directory=str(WEB), **kwargs)
 
-    def log_message(self, format, *args):
+    def log_message(self, *args):
         pass
 
+    def do_GET(self):
+        if self.server.invalid_pack and self.path == "/data/packs/tam-in-pilot.json":
+            pack = json.loads((WEB / "data/packs/tam-in-pilot.json").read_text(encoding="utf8"))
+            pack["categories"][0]["items"][0]["audio"]["normalizedPath"] = "../outside.wav"
+            body = json.dumps(pack).encode("utf8")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        super().do_GET()
 
-class ThreadedServer(socketserver.ThreadingTCPServer):
-    allow_reuse_address = True
-    daemon_threads = True
+
+@pytest.fixture(scope="module")
+def local():
+    if not (WEB / "wasm/svarachanam_wasm_bg.wasm").is_file():
+        pytest.fail("Build the browser WASM with scripts/build-prototype.ps1 before running browser tests.")
+    with server.ThreadingHTTPServer(("127.0.0.1", 0), FixtureHandler) as httpd:
+        httpd.invalid_pack = False
+        thread = threading.Thread(target=httpd.serve_forever, daemon=True)
+        thread.start()
+        url = f"http://127.0.0.1:{httpd.server_port}/"
+        try:
+            yield url, httpd
+        finally:
+            httpd.shutdown()
+            thread.join()
 
 
-def _build_driver():
+@pytest.fixture(scope="module")
+def chrome():
     chromium = shutil.which("chromium") or shutil.which("google-chrome") or shutil.which("chrome")
     if not chromium:
         pytest.skip("Chromium/Chrome binary not available")
     options = Options()
     options.binary_location = chromium
-    options.add_argument("--headless=new")
-    options.add_argument("--no-sandbox")
-    options.add_argument("--disable-dev-shm-usage")
-    options.add_argument("--disable-gpu")
-    options.add_argument("--no-proxy-server")
-    options.add_argument("--allow-file-access-from-files")
-    options.add_argument("--autoplay-policy=no-user-gesture-required")
-    options.add_argument("--mute-audio")
-    options.add_argument("--window-size=1280,900")
+    for argument in (
+        "--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu",
+        "--no-proxy-server", "--mute-audio", "--window-size=1280,900",
+        "--disable-background-networking", "--disable-extensions",
+        "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1",
+    ):
+        options.add_argument(argument)
     options.set_capability("goog:loggingPrefs", {"browser": "ALL"})
-
-    chromedriver = shutil.which("chromedriver")
-    if chromedriver:
-        return webdriver.Chrome(service=Service(executable_path=chromedriver), options=options)
-    return webdriver.Chrome(options=options)
-
-
-def test_svarachanam_browser_e2e():
-    httpd = ThreadedServer(("127.0.0.1", 0), QuietHandler)
-    port = httpd.server_address[1]
-    threading.Thread(target=httpd.serve_forever, daemon=True).start()
-    driver = _build_driver()
-
+    driver_path = shutil.which("chromedriver")
+    driver = webdriver.Chrome(options=options, service=Service(driver_path) if driver_path else Service())
     try:
-        http_url = f"http://127.0.0.1:{port}/index.html"
-        driver.get(http_url)
-        body_text = driver.execute_script("return document.body ? document.body.innerText : '';")
-        if "This page is blocked" in body_text:
-            # Sandbox Chromium enterprise policy blocks http://127.0.0.1; fall back to file://
-            file_url = pathlib.Path(os.path.join(WEB_ROOT, "index.html")).as_uri()
-            driver.get(file_url)
-
-        wait = WebDriverWait(driver, 15)
-        wait.until(lambda d: "Svarachanam" in d.title)
-        wait.until(lambda d: "ok" in d.find_element(By.ID, "manifest-status").get_attribute("class"))
-        assert driver.find_element(By.ID, "item-orthography").text == "அரசு"
-
-        wait.until(lambda d: "ok" in d.find_element(By.ID, "audio-decode-badge").get_attribute("class"))
-        state = driver.execute_script("return window.__SVARACHANAM_STATE__;")
-        assert state["ready"] is True
-        assert state["decodedDurationSec"] > 1.0
-
-        play_btn = wait.until(EC.element_to_be_clickable((By.ID, "play-btn")))
-        play_btn.click()
-        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__?.playCount || 0;") >= 1)
-        time.sleep(0.25)
-        state_after = driver.execute_script("return window.__SVARACHANAM_STATE__;")
-        assert state_after["lastPlaySucceeded"] is True
-
-        Select(driver.find_element(By.ID, "pack-select")).select_by_value("tam-in-pilot")
-        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__?.itemId") == "tam-001")
-        Select(driver.find_element(By.ID, "recording-select")).select_by_value("tam-002")
-        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__?.itemId") == "tam-002")
-        assert driver.find_element(By.ID, "item-orthography").text == "பணி"
-        play_count = driver.execute_script("return window.__SVARACHANAM_STATE__.playCount")
-        wait.until(EC.element_to_be_clickable((By.ID, "play-btn"))).click()
-        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__.playCount") > play_count)
-
-        severe = [e for e in driver.get_log("browser") if e.get("level") == "SEVERE"]
-        assert severe == [], f"Unexpected browser console errors: {severe}"
+        yield driver
     finally:
         driver.quit()
-        httpd.shutdown()
+
+
+def find(driver, name):
+    return driver.find_element(By.ID, name)
+
+
+def wait_for(driver, condition):
+    return WebDriverWait(driver, 12, poll_frequency=0.1).until(condition)
+
+
+def go(driver, local):
+    driver.get(os.environ.get("SVARACHANAM_REVIEW_URL", local[0]))
+    wait_for(driver, lambda d: "Sound library" in find(d, "activity").text)
+
+
+def choose(driver, mode):
+    driver.find_element(By.CSS_SELECTOR, f"[data-mode='{mode}']").click()
+
+
+def wait_finished(driver):
+    wait_for(driver, lambda d: find(d, "audio-status").text == "Recording finished.")
+
+
+def test_library_plays_sample_and_every_pilot_recording(chrome, local):
+    go(chrome, local)
+    for category, words in enumerate((("பனி", "பணி", "மணம்"), ("பல்லி", "பள்ளி", "நீலம்"))):
+        Select(find(chrome, "category")).select_by_index(category)
+        for recording, word in enumerate(words):
+            Select(find(chrome, "recording")).select_by_index(recording)
+            assert find(chrome, "item-orthography").text == word
+            find(chrome, "play-normalized").click()
+            wait_finished(chrome)
+    chrome.find_element(By.TAG_NAME, "summary").click()
+    assert "Native Tamil auditory review pending" in find(chrome, "activity").text
+    assert "CC BY-SA 4.0" in find(chrome, "activity").text
+    Select(find(chrome, "pack")).select_by_index(1)
+    wait_for(chrome, lambda d: find(d, "item-orthography").text == "அரசு")
+    assert not chrome.find_element(By.CSS_SELECTOR, "[data-mode='blind']").is_enabled()
+    for name in ("Play original", "Play normalized", "Replay"):
+        chrome.find_element(By.XPATH, f"//button[contains(., '{name}')]").click()
+        wait_finished(chrome)
+    resources = chrome.execute_script("return performance.getEntriesByType('resource').map(entry => entry.name)")
+    assert any(name.endswith("_bg.wasm") for name in resources)
+    assert all(name.startswith("http://127.0.0.1:") for name in resources)
+    assert not [entry for entry in chrome.get_log("browser") if entry["level"] == "SEVERE"]
+
+
+def test_comparison_pairs_keyboard_and_playback_interruption(chrome, local):
+    go(chrome, local)
+    chrome.execute_script("""
+      const NativeAudio = window.Audio;
+      window.reviewPlayers = [];
+      window.Audio = function (...args) {
+        const player = new NativeAudio(...args);
+        window.reviewPlayers.push(player);
+        return player;
+      };
+    """)
+    library = chrome.find_element(By.CSS_SELECTOR, "[data-mode='library']")
+    library.send_keys(Keys.ARROW_RIGHT)
+    focused = chrome.switch_to.active_element
+    assert focused.get_attribute("data-mode") == "compare"
+    focused.send_keys(Keys.ENTER)
+    assert "பனி" in find(chrome, "activity").text and "பணி" in find(chrome, "activity").text
+    assert "மணம்" not in find(chrome, "activity").text
+    find(chrome, "compare-0").click()
+    wait_for(chrome, lambda d: "Playing" in find(d, "audio-status").text)
+    find(chrome, "compare-1").click()
+    assert chrome.execute_script("return window.reviewPlayers[0].paused")
+    wait_finished(chrome)
+    Select(find(chrome, "contrast")).select_by_index(1)
+    assert "பல்லி" in find(chrome, "activity").text and "பள்ளி" in find(chrome, "activity").text
+    assert "நீலம்" not in find(chrome, "activity").text
+    find(chrome, "compare-0").click()
+    wait_for(chrome, lambda d: "Playing" in find(d, "audio-status").text)
+    find(chrome, "compare-0").send_keys(Keys.ESCAPE)
+    assert find(chrome, "audio-status").text == "Playback stopped."
+    find(chrome, "compare-1").click()
+    choose(chrome, "blind")
+    assert find(chrome, "audio-status").text == ""
+    assert not find(chrome, "choice-0").is_enabled()
+    assert chrome.execute_script("return window.reviewPlayers.every(player => player.paused)")
+
+
+def test_blind_requires_hearing_and_excludes_answer_text_until_submission(chrome, local):
+    go(chrome, local)
+    choose(chrome, "blind")
+    find(chrome, "blind-play").click()
+    assert not find(chrome, "choice-0").is_enabled()
+    find(chrome, "blind-stop").click()
+    assert not find(chrome, "choice-0").is_enabled()
+    find(chrome, "blind-play").click()
+    wait_finished(chrome)
+    tree = chrome.execute_cdp_cmd("Accessibility.getFullAXTree", {})
+    visible = chrome.find_element(By.TAG_NAME, "body").get_attribute("outerHTML")
+    for term in ("பனி", "பணி", "tam-001", "tam-002", "Expected label:"):
+        assert term not in visible
+        assert term not in json.dumps(tree, ensure_ascii=False)
+    assert not chrome.find_elements(By.TAG_NAME, "audio")
+    first_audio = [entry for entry in chrome.execute_script(
+        "return performance.getEntriesByType('resource').map(entry => entry.name)") if entry.endswith(".wav")][-1]
+    find(chrome, "choice-0").click()
+    assert "Expected label:" in find(chrome, "reveal").text
+    assert "பனி" in find(chrome, "reveal").text or "பணி" in find(chrome, "reveal").text
+    find(chrome, "blind-next").click()
+    assert not find(chrome, "choice-0").is_enabled()
+    assert not find(chrome, "reveal").is_displayed()
+    find(chrome, "blind-play").click()
+    wait_finished(chrome)
+    new_audio = [entry for entry in chrome.execute_script(
+        "return performance.getEntriesByType('resource').map(entry => entry.name)") if entry.endswith(".wav")][-1]
+    assert new_audio != first_audio
+
+
+def test_invalid_manifest_is_rejected_by_rust(chrome, local):
+    url, httpd = local
+    httpd.invalid_pack = True
+    try:
+        chrome.get(url)
+        status = wait_for(chrome, lambda d: d.find_element(By.CSS_SELECTOR, "[role='alert']"))
+        assert "did not pass Rust validation" in status.text
+        assert "/audio/normalizedPath" in status.text
+        assert not chrome.find_elements(By.ID, "play-normalized")
+    finally:
+        httpd.invalid_pack = False
+
+
+def test_wasm_and_audio_failures_are_reported(chrome, local):
+    chrome.execute_cdp_cmd("Network.enable", {})
+    chrome.execute_cdp_cmd("Network.setBlockedURLs", {"urls": ["*_bg.wasm"]})
+    try:
+        chrome.get(local[0])
+        status = wait_for(chrome, lambda d: d.find_element(By.CSS_SELECTOR, "[role='alert']"))
+        assert "Rust practice engine could not start" in status.text
+        assert not find(chrome, "workspace").is_displayed()
+    finally:
+        chrome.execute_cdp_cmd("Network.setBlockedURLs", {"urls": []})
+    go(chrome, local)
+    chrome.execute_cdp_cmd("Network.setBlockedURLs", {"urls": ["*.wav"]})
+    try:
+        find(chrome, "play-normalized").click()
+        wait_for(chrome, lambda d: "Audio could not play" in find(d, "audio-status").text)
+    finally:
+        chrome.execute_cdp_cmd("Network.setBlockedURLs", {"urls": []})
+
+
+def test_default_launch_dispatches_actual_loopback_url(monkeypatch):
+    opened = []
+    ports = []
+    monkeypatch.setattr(sys, "argv", ["serve-prototype.py", "--port", "0"])
+    monkeypatch.setattr(server.webbrowser, "open", lambda url: opened.append(url) or True)
+    monkeypatch.setattr(server.PrototypeServer, "serve_forever", lambda host: ports.append(host.server_port))
+    server.main()
+    assert ports[0] > 0
+    assert opened == [f"http://127.0.0.1:{ports[0]}/"]
+
+
+def test_mobile_desktop_tv_layout_and_large_text(chrome, local):
+    go(chrome, local)
+    screenshots = os.environ.get("SVARACHANAM_SCREENSHOTS")
+    def metrics(width, height):
+        chrome.execute_cdp_cmd("Emulation.setDeviceMetricsOverride",
+                               {"width": width, "height": height, "deviceScaleFactor": 1, "mobile": False})
+
+    def check(minimum):
+        sizes = chrome.execute_script("""
+          const visible = [...document.querySelectorAll('button, select')].filter(e => e.getClientRects().length);
+          return [innerWidth, document.documentElement.scrollWidth,
+                  Math.min(...visible.map(e => e.getBoundingClientRect().height))];
+        """)
+        assert sizes[1] <= sizes[0]
+        assert sizes[2] >= minimum
+        text_contrast = chrome.execute_script("""
+          const button = document.querySelector('.primary');
+          const styles = getComputedStyle(button);
+          const lightness = value => value.match(/[0-9]+/g).map(Number).map(c => c / 255)
+            .map(c => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
+            .reduce((out, c, i) => out + c * [0.2126, 0.7152, 0.0722][i], 0);
+          const values = [lightness(styles.color), lightness(styles.backgroundColor)];
+          return (Math.max(...values) + 0.05) / (Math.min(...values) + 0.05);
+        """)
+        assert text_contrast >= 4.5
+
+    def capture(name):
+        if screenshots:
+            assert chrome.save_screenshot(str(Path(screenshots) / name))
+
+    try:
+        metrics(1280, 900)
+        check(56)
+        capture("Svarachanam-desktop.png")
+        metrics(390, 844)
+        choose(chrome, "compare")
+        check(56)
+        find(chrome, "tv-mode").click()
+        check(72)
+        metrics(1920, 1080)
+        check(72)
+        capture("Svarachanam-TV.png")
+        choose(chrome, "blind")
+        capture("Svarachanam-blind-listening.png")
+        find(chrome, "tv-mode").click()
+    finally:
+        chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})

@@ -1,5 +1,7 @@
 use serde_json::{Value, json};
-use svarachanam_core::{Exclusion, LanguagePack, Stage, inspect_index, inspect_pack};
+use svarachanam_core::{
+    Exclusion, LanguagePack, ListeningSession, Stage, inspect_index, inspect_pack,
+};
 
 const SAMPLE: &str = include_str!("../../../web/data/packs/tam-in-sample.json");
 const PILOT: &str = include_str!("../../../web/data/packs/tam-in-pilot.json");
@@ -12,7 +14,7 @@ fn fixture(input: &str) -> Value {
 #[test]
 fn validates_both_packs_and_their_index_references() {
     let index = inspect_index(INDEX).unwrap();
-    for (position, (text, count)) in [(SAMPLE, 1), (PILOT, 6)].into_iter().enumerate() {
+    for (position, (text, count)) in [(PILOT, 6), (SAMPLE, 1)].into_iter().enumerate() {
         let (pack, report) = inspect_pack(text).unwrap();
         index.packs[position]
             .validate_reference(&pack, position)
@@ -106,7 +108,7 @@ fn rejects_duplicate_index_entries_and_broken_pack_references() {
     let index = inspect_index(INDEX).unwrap();
     let (mut pack, _) = inspect_pack(PILOT).unwrap();
     pack.language.bcp47 = "ml-IN".into();
-    let errors = index.packs[0]
+    let errors = index.packs[1]
         .validate_reference(&pack, 0)
         .unwrap_err()
         .errors;
@@ -177,7 +179,12 @@ fn keeps_pending_pilot_unscored_and_documents_one_speaker() {
     assert_eq!(
         report.matched_pair_discrimination.exclusion_reasons
             [&Exclusion::MissingExplicitMatchedPair],
-        6
+        2
+    );
+    assert_eq!(
+        report.matched_pair_discrimination.exclusion_reasons
+            [&Exclusion::ScoredPairPolicyUnavailable],
+        4
     );
     assert_eq!(report.speaker_independent_evaluation.eligible, 0);
     assert_eq!(
@@ -245,4 +252,56 @@ fn preserves_processing_measurements_and_checksum_fields() {
     assert_eq!(report.original_sha256.len(), 64);
     assert_eq!(report.processed_sha256.len(), 64);
     assert_eq!(report.before["sample_rate_hz"], item.audio.sample_rate_hz);
+}
+
+#[test]
+fn exploratory_question_requires_playback_and_reveals_only_once() {
+    let mut session = ListeningSession::new(PILOT, "n-contrast").unwrap();
+    assert!(session.audio_path().is_err());
+    session.advance(0).unwrap();
+    assert!(
+        session
+            .audio_path()
+            .unwrap()
+            .ends_with("tam-001-normalized.wav")
+    );
+    assert!(session.answer(0).is_err());
+    assert!(session.advance(0).is_err());
+    session.mark_heard();
+    assert!(session.answer(2).is_err());
+    let reveal = session.answer(1).unwrap();
+    assert_eq!(reveal.expected, 0);
+    assert_eq!(reveal.orthography, "பனி");
+    assert!(!reveal.matches_expected);
+    assert!(session.answer(0).is_err());
+    session.advance(0).unwrap();
+    assert!(
+        session
+            .audio_path()
+            .unwrap()
+            .ends_with("tam-002-normalized.wav")
+    );
+    session.mark_heard();
+    assert!(session.answer(1).unwrap().matches_expected);
+}
+
+#[test]
+fn contrast_members_must_resolve_and_match_the_sound() {
+    let mut pack = fixture(PILOT);
+    pack["contrasts"][0]["pairs"][0][1] = json!("tam-004");
+    let errors = inspect_pack(&pack.to_string()).unwrap_err().errors;
+    assert!(
+        errors
+            .iter()
+            .any(|error| error.code == "invalid_pair_member")
+    );
+    pack["contrasts"][0]["pairs"][0][1] = json!("missing-recording");
+    assert!(ListeningSession::new(&pack.to_string(), "n-contrast").is_err());
+    assert!(ListeningSession::new(SAMPLE, "n-contrast").is_err());
+}
+
+#[test]
+fn comparison_manifest_matches_curated_acquisition_input() {
+    let curated = fixture(include_str!("../../../datasets/tam-pilot-contrasts.json"));
+    assert_eq!(fixture(PILOT)["contrasts"], curated);
 }

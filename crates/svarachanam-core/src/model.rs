@@ -1,3 +1,4 @@
+use crate::Contrast;
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_json::{Map, Value};
 
@@ -35,6 +36,8 @@ pub struct LanguagePack {
     pub language: Language,
     pub version: String,
     pub categories: Vec<Category>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub contrasts: Vec<Contrast>,
     #[serde(
         default,
         deserialize_with = "optional",

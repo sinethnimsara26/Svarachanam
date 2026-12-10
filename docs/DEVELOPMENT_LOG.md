@@ -25,3 +25,11 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - Passed formatting, Clippy, 13 Rust tests, three schema validations, 21 existing regression tests, both direct CLI pack checks and a browser-targeted WASM smoke test on Node. See [Test Results](TEST_RESULTS.md).
 - Updated all six mandatory closeout records plus architecture, decisions, roadmap, environment, sources and feedback. Checked dataset, attribution, known issues, UI standard, requirements, vision, storage, GitHub integration, AGENTS and engineering contract. No changes needed in those records.
 - Next: review the dependency and Rust foundation, then verify offline playback parity when adopting the WASM validator in the current player.
+
+## DEV-004 — 2026-12-10 — Reviewable prototype v0.1
+
+- Codex. Branch `prototype/v0.1-review`, base `902762b216a50bed089b21893275098b6bb9065d` (PR #4, incorporating PR #3). Scope FB-010 and ADR-013.
+- Browser now runs Rust WASM validation and eligibility. Shipped the accessible library, curated comparison and unscored blind listening plus a Windows ZIP. The acquisition manifest can reproduce the curated entries. The seven native tokens and all 14 WAV files retain their original bytes and provenance.
+- Passed the locked build, format, Clippy, 16 Rust tests, three schema checks and 27 Python/Selenium tests with browser workflows on the extracted package. Fixed and verified exclusive loopback port binding on Windows. See [Test Results](TEST_RESULTS.md) for layout, audio and browser evidence.
+- Updated all six mandatory records plus architecture, decisions, feedback, known issues, sources, attribution, dataset, roadmap, environment and UI evidence. Checked AGENTS, engineering contract, requirements, vision, GitHub workflow and storage policy. No changes needed in those records.
+- Next: user hands-on review. Native Tamil verification, scientific scoring, DSP migration, multilingual expansion and PWA support remain open.

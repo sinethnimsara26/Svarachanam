@@ -1,9 +1,11 @@
 //! Portable language-pack validation and stimulus eligibility.
 mod eligibility;
+mod listening;
 mod model;
 mod validation;
 
 pub use eligibility::{Exclusion, ModeReport, PackReport, RecordingEligibility};
+pub use listening::{Contrast, ListeningSession, Sound};
 pub use model::*;
 pub use validation::{Issue, Stage};
 

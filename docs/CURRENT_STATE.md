@@ -1,13 +1,14 @@
 # Current State
 
 - **Last Updated:** 2026-12-10
-- **Checkpoint for review:** Phase 01R-A on `phase-01r/rust-core-foundation`, based on `43e7273fbd822b19c7d1fd45d1df671f149afa17` from [integration PR #3](https://github.com/sinethnimsara26/Svarachanam/pull/3). Main was at `ea84b74` when work began.
+- **Checkpoint for review:** Prototype v0.1 on `prototype/v0.1-review`, based on `902762b216a50bed089b21893275098b6bb9065d` from [Rust foundation PR #4](https://github.com/sinethnimsara26/Svarachanam/pull/4).
 - **Active Agent:** Codex, prioritized while its allowance is available (FB-005, ADR-008).
 
 ## What Is Built & Verified
-- The Cargo workspace provides typed pack and index validation, structured failures, and evidence-based stimulus eligibility. The CLI validated both packs, index links and referenced audio files. The browser-targeted WASM module passed a Node runtime smoke test. The existing browser player continues to use its Phase 01A loader.
+- The browser runs the Rust validator and eligibility logic through WASM. Sound library, side-by-side N/L comparison and unscored blind listening are available, with large text, keyboard navigation and bundled playback.
+- A clean extraction of `Svarachanam-v0.1-prototype.zip` launched on Windows and passed the browser checks without external host resolution. The review runtime uses installed Python 3.9+ and a browser.
 - Both packs are available for exploratory listening. All six pilot recordings remain excluded from scored identification, matched-pair discrimination and speaker-independent evaluation. Explicit pair links and speaker splits are unavailable in the current format.
-- Phase 01R-A passed 13 Rust and 21 Python/browser regression tests. See [Test Results](TEST_RESULTS.md) for the separate schema and WASM checks.
+- Prototype v0.1 passed 16 Rust tests, 27 Python/browser tests and validation for the index and both packs. See [Test Results](TEST_RESULTS.md).
 - Phase 01A adds SoundFile/FFmpeg validation, configurable speech-active RMS normalization, peak protection, strict processing reports, and a reproducible Wikimedia Commons acquisition script.
 - The registered Tamil listening pilot contains six genuine, checksum-verified Tamil recordings from one Lingua Libre contributor, with two complete minimal pairs and two unmatched recordings. Expected phonetic labels await native Tamil auditory review. Scope is unscored listening only. The original verification pack remains available.
 - Rust-first ownership, low-vision/TV guidelines, and the development-turn contract are recorded in ADR-009–011. The existing Python audio pipeline is transitional. The current browser check covers playback and selection, with full low-vision/TV acceptance still pending.

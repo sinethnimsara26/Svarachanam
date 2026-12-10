@@ -16,3 +16,5 @@ User requirement REQ-012. Follow the established accessibility principles of the
 
 ## Acceptance evidence
 For UI changes record viewport/zoom and input method, contrast checks, keyboard focus/navigation, overflow/clipping, audio/playback errors, and screenshots where useful. Test at representative mobile, desktop and 1080p TV dimensions; physical TV viewing and subjective legibility require user verification, not just a screenshot. Do not declare a visual complaint resolved without evidence. Log deviations in feedback/issues and rationale in decisions.
+
+Prototype v0.1 evidence is in [Test Results](TEST_RESULTS.md). Large text is adjustable in the header. A physical TV, remote hardware, and subjective distance readability still require review (KI-005).

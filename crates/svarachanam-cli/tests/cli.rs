@@ -18,9 +18,9 @@ fn index_validates_referenced_packs_and_audio_assets() {
         .unwrap();
     let output_json: Value = serde_json::from_slice(&output.stdout).unwrap();
     assert!(output.status.success(), "{output_json}");
-    assert_eq!(output_json["packs"][1]["recording_count"], 6);
+    assert_eq!(output_json["packs"][0]["recording_count"], 6);
     assert_eq!(
-        output_json["packs"][1]["scored_identification"]["eligible"],
+        output_json["packs"][0]["scored_identification"]["eligible"],
         0
     );
 }

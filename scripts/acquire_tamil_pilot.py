@@ -113,7 +113,7 @@ def get_original(image, path):
         temporary.replace(path)
 
 
-def build_pack(rows, web, cache):
+def build_pack(rows, web, cache, contrasts=None):
     ids = [row["id"] for row in rows]
     titles = [row["fileTitle"] for row in rows]
     if (not 1 <= len(rows) <= 16 or len(set(ids)) != len(rows) or len(set(titles)) != len(rows)
@@ -176,6 +176,8 @@ def build_pack(rows, web, cache):
                          "bcp47": "ta-IN", "script": "Tamil"},
             "categories": list(categories.values()),
         }
+        if contrasts is not None:
+            pack["contrasts"] = contrasts
         path = web / "data/packs" / f"{PACK_ID}.json"
         path.parent.mkdir(parents=True, exist_ok=True)
         manifest = stage / path.name
@@ -195,7 +197,9 @@ def main():
     args = parser.parse_args()
     try:
         rows = json.loads(args.inventory.read_text(encoding="utf-8"))
-        print(build_pack(rows, args.web_root, args.cache))
+        contrast_path = args.inventory.with_name(args.inventory.stem.removesuffix("-inventory") + "-contrasts.json")
+        contrasts = json.loads(contrast_path.read_text(encoding="utf-8")) if contrast_path.is_file() else None
+        print(build_pack(rows, args.web_root, args.cache, contrasts))
     except (ValueError, OSError, KeyError, TypeError, subprocess.SubprocessError) as error:
         parser.exit(1, f"Acquisition failed: {error}\n")
 

@@ -2,6 +2,11 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Prototype v0.1 — 2026-12-10
+
+- Connected Rust WASM pack validation and eligibility to the browser. Added the accessible library, N/L comparisons and unscored blind listening with Rust-owned selection, playback gating and answer reveal.
+- Added a Windows review ZIP and launcher with bundled recordings and WASM. Existing pilot audio, processing reports and attribution were retained.
+
 ## Phase 01R-A — 2026-12-10
 
 - Added a portable Rust core for pack and index validation, documented contributor/speaker reporting and stimulus eligibility. Added a native CLI and a WASM binding that use the same core.

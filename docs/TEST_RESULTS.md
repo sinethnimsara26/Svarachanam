@@ -1,5 +1,20 @@
 # Test Results
 
+## Prototype v0.1 — 2026-12-10
+
+Windows 11, Rust/Cargo 1.99.0, wasm-bindgen 0.2.130, Python 3.12.16 for the regression suite, Node 24.21.0, and headless Chrome via Selenium.
+
+| Check | Observed result |
+| :--- | :--- |
+| `cargo fmt --all -- --check`, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo test --workspace` | Passed. 16 Rust tests, including contrast reference integrity, listening state, label reveal and repetition prevention. |
+| `npm run validate:schemas` | Passed for the index and both language packs. |
+| `scripts/build-prototype.ps1` with the locked WASM build | Passed. Web bindings and WASM packaged with 14 WAV files and third-party notices. Final ZIP SHA-256 `428dbca3c6e74c3896911d9c25f3f7e731e8d02915cc656098a6ea72bd537583`. |
+| `uv run --frozen python scripts/check-prototype.py <zip>` (pytest via `uv run --frozen pytest --tb=short`) | 27 passed, 0 failed, 0 skipped. Includes the Windows CMD launch from a clean extraction, port collision handling, WASM MIME type, and a test of the resolved URL sent to the default-browser API. The clean-extraction regression run used `--no-browser` and drove Chrome separately. Existing warning KI-002. |
+| Playback and errors | Chrome played the verification sample and all six pilot clips, switched audio versions, exercised both N/L comparisons, and interrupted old playback when changing recordings or modes. Rust rejected invalid manifest paths. Missing WASM and audio surfaced visible status messages. |
+| Blind listening and local operation | Answers were disabled until playback completed. The DOM and accessibility tree contained neither the current word nor its recording ID before submission. The expected label appeared afterward. Chrome used loopback with external name resolution blocked, and the page's resource entries were local. |
+| Layout and inputs | Chrome at 100% browser zoom, 390×844, 1280×900 and 1920×1080. Standard controls met 56 CSS pixels and tested large-text controls met 72 CSS pixels. Primary text contrast exceeded 4.5:1. No horizontal overflow in the tested views. Keyboard arrows, Enter and Escape exercised. Captured desktop library, 1080p comparison and blind-listening screenshots. |
+| Preservation and scope | All 14 WAVs and existing recording metadata matched `902762b`. Native Tamil auditory review, physical TV/remote readability, subjective audio quality, minimum Python 3.9 and PWA installation were not run. |
+
 ## Phase 01R-A — 2026-12-10
 
 Windows 11 x86-64 MSVC, Rust and Cargo 1.99.0, Node.js 24.21.0, wasm-bindgen 0.2.130, and the existing locked Python 3.12.16 and npm environments.

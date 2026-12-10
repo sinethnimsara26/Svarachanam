@@ -1,112 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Svarachanam</title>
   <link rel="icon" href="data:,">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Svarachanam — Capability Probe</title>
   <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/app.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main controls</a>
-
-  <header class="site-header" role="banner">
-    <div class="container header-inner">
-      <div>
-        <h1>Svarachanam <span class="badge">Capability Probe</span></h1>
-        <p class="subtitle">Offline-capable, data-driven multilingual phonetic audio player</p>
+  <a class="skip" href="#practice">Skip to practice</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">▂▅▇▅▂</span>
+        <div><h1>Svarachanam</h1><p>Tamil sound practice</p></div>
       </div>
-      <div class="status-pill" id="manifest-status" role="status" aria-live="polite">
-        Loading language packs…
-      </div>
+      <button type="button" id="tv-mode" class="quiet" aria-pressed="false">Large text</button>
     </div>
   </header>
-
-  <main id="main-content" class="container" role="main">
-    <section class="panel selector-panel" aria-labelledby="pack-heading">
-      <h2 id="pack-heading">Language Pack &amp; Sound Category</h2>
-      <div class="control-grid">
-        <div class="field">
-          <label for="pack-select">Language Pack</label>
-          <select id="pack-select" class="select-input" aria-describedby="pack-help">
-            <option value="">Loading…</option>
-          </select>
-          <p id="pack-help" class="help-text">Packs are loaded dynamically from external JSON manifests.</p>
-        </div>
-
-        <div class="field">
-          <label for="category-select">Sound Category</label>
-          <select id="category-select" class="select-input">
-            <option value="">Loading…</option>
-          </select>
-        </div>
-          <div class="field" id="recording-field" hidden>
-            <label for="recording-select">Recording</label>
-            <select id="recording-select" class="select-input"></select>
-          </div>
-      </div>
-    </section>
-
-    <section class="panel card-panel" aria-labelledby="item-heading">
-      <div class="card-header">
-        <h2 id="item-heading">Active Pronunciation Item</h2>
-        <span id="audio-decode-badge" class="decode-badge" role="status" aria-live="polite">
-          Audio: Checking…
-        </span>
-      </div>
-
-      <div class="word-display" id="word-display">
-        <p class="orthography" id="item-orthography" lang="ta">—</p>
-        <p class="transliteration" id="item-transliteration">—</p>
-        <p class="ipa" id="item-ipa">—</p>
-        <p class="gloss" id="item-gloss">—</p>
-        <div class="phoneme-chips" id="item-phonemes" aria-label="Phonetic focus segments"></div>
-      </div>
-
-      <div class="player-controls">
-        <button
-          type="button"
-          id="play-btn"
-          class="btn-primary"
-          disabled
-          aria-label="Play native pronunciation recording"
-        >
-          <span class="btn-icon" aria-hidden="true">▶</span>
-          <span id="play-btn-label">Play Pronunciation</span>
-        </button>
-
-        <button
-          type="button"
-          id="version-toggle-btn"
-          class="btn-secondary"
-          disabled
-          aria-pressed="false"
-        >
-          Source: Normalized (-1.0 dBFS)
-        </button>
-      </div>
-
-      <p id="playback-status" class="playback-status" role="status" aria-live="polite">
-        Ready.
-      </p>
-
-      <audio id="audio-element" preload="auto"></audio>
-
-      <details class="tech-details">
-        <summary>Audio Metrics &amp; Source Attribution</summary>
-        <dl class="meta-list" id="item-metadata"></dl>
-      </details>
-    </section>
-  </main>
-
-  <footer class="site-footer" role="contentinfo">
-    <div class="container">
-      <p id="footer-attribution">
-        Pronunciation audio loaded from external language pack manifest.
-      </p>
+  <main class="shell">
+    <nav class="modes" aria-label="Practice mode">
+      <button type="button" data-mode="library" aria-pressed="true" disabled>Sound library</button>
+      <button type="button" data-mode="compare" aria-pressed="false" disabled>Sound comparison</button>
+      <button type="button" data-mode="blind" aria-pressed="false" disabled>Blind listening</button>
+    </nav>
+    <p id="load-status" role="status">Loading the practice engine and language packs…</p>
+    <div class="workspace" id="workspace" hidden>
+      <aside aria-label="Practice selection">
+        <label for="pack">Language pack</label>
+        <select id="pack"></select>
+        <div id="selectors"></div>
+      </aside>
+      <section class="practice" id="practice" tabindex="-1" aria-labelledby="mode-heading">
+        <div id="activity"></div>
+        <p id="audio-status" role="status" aria-live="polite"></p>
+      </section>
     </div>
-  </footer>
-
-  <script type="module" src="./js/app.js"></script>
+  </main>
 </body>
 </html>

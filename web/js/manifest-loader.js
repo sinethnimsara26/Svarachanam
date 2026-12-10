@@ -1,50 +1,40 @@
-/**
- * Minimal, data-driven language pack loader for Svarachanam.
- * New languages and sound categories are added via JSON manifests under data/
- * without modifying core application logic.
- */
+let engine;
 
-export async function loadPackIndex(indexUrl = "./data/pack-index.json") {
-  const response = await fetch(indexUrl, { cache: "no-cache" });
-  if (!response.ok) {
-    throw new Error(`Failed to load pack index (${response.status}): ${indexUrl}`);
-  }
-  const indexData = await response.json();
-  if (!indexData || !Array.isArray(indexData.packs) || indexData.packs.length === 0) {
-    throw new Error("Pack index is empty or malformed.");
-  }
-  return indexData;
+async function textAt(path) {
+  const response = await fetch(new URL(path, document.baseURI));
+  if (!response.ok) throw new Error(`Could not load ${path} (HTTP ${response.status}).`);
+  return response.text();
 }
 
-export async function loadLanguagePack(manifestPath) {
-  const response = await fetch(manifestPath, { cache: "no-cache" });
-  if (!response.ok) {
-    throw new Error(`Failed to load language pack (${response.status}): ${manifestPath}`);
+function checked(payload, label) {
+  const value = JSON.parse(payload);
+  if (value.errors) {
+    const problem = value.errors[0];
+    const field = problem.path ? ` (${problem.path})` : "";
+    throw new Error(`${label} did not pass Rust validation${field}. ${problem.message}`);
   }
-  const manifest = await response.json();
-  validateManifest(manifest);
-  return manifest;
+  return value;
 }
 
-export function validateManifest(manifest) {
-  if (!manifest || typeof manifest !== "object") {
-    throw new Error("Language pack manifest must be a JSON object.");
+export async function loadPackIndex() {
+  try {
+    engine = await import("../wasm/svarachanam_wasm.js");
+    await engine.default();
+  } catch {
+    throw new Error("The Rust practice engine could not start. Use the Windows launcher and re-extract the ZIP if the problem continues.");
   }
-  if (!manifest.id || !manifest.language || !manifest.language.name) {
-    throw new Error("Manifest missing required 'id' or 'language.name'.");
-  }
-  if (!Array.isArray(manifest.categories) || manifest.categories.length === 0) {
-    throw new Error("Manifest must define at least one sound category.");
-  }
-  for (const cat of manifest.categories) {
-    if (!cat.id || !cat.label || !Array.isArray(cat.items) || cat.items.length === 0) {
-      throw new Error(`Category '${cat?.id || "unknown"}' must contain at least one item.`);
-    }
-    for (const item of cat.items) {
-      if (!item.id || !item.orthography || !item.audio || !item.audio.normalizedPath) {
-        throw new Error(`Item '${item?.id || "unknown"}' missing required audio or orthography fields.`);
-      }
-    }
-  }
-  return true;
+  const raw = await textAt("./data/pack-index.json");
+  return { raw, ...checked(engine.read_pack_index(raw), "The language index").index };
+}
+
+export async function loadLanguagePack(index, position) {
+  const raw = await textAt(index.packs[position].manifestPath);
+  return {
+    raw,
+    ...checked(engine.read_indexed_pack(raw, index.raw, position), "The language pack"),
+  };
+}
+
+export function startListening(raw, contrast) {
+  return new engine.Listening(raw, contrast);
 }

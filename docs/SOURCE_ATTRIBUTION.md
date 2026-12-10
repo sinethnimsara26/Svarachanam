@@ -6,6 +6,8 @@ Sriveenkat (`User:Sriveenkat`, Lingua Libre speaker `Q909934`) spoke and recorde
 
 The bundled originals are byte-identical to the source WAVs. Derivatives use constant-gain speech-active RMS normalization and PCM16 encoding, with source and change information embedded in the RIFF tags. Each derivative is also distributed under CC BY-SA 4.0.
 
+The v0.1 review ZIP includes these same originals and derivatives, this attribution document and the full manifests. The library also exposes credit, source, license and recording status.
+
 ## Bundled Verification Recording (`tam-in-sample`)
 
 - **Language:** Tamil (`tam` / `ta-IN`)

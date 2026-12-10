@@ -1,5 +1,18 @@
 # Development Environment Specification & Verification
 
+## Prototype build and verification
+
+Review requires an existing Python 3.9+ installation and a WASM-capable desktop browser. Build tools stay on the development machine. From the repository root in PowerShell, with the locked workspace and matching wasm-bindgen 0.2.130 CLI available:
+
+```powershell
+.\scripts\build-prototype.ps1 -OutputZip dist/Svarachanam-v0.1-prototype.zip
+uv run --frozen python scripts/check-prototype.py dist/Svarachanam-v0.1-prototype.zip
+```
+
+Pass `-WasmBindgen PATH` if the executable is outside PATH. The first command uses `cargo build --locked --release -p svarachanam-wasm --target wasm32-unknown-unknown` and generates web bindings under the ignored `web/wasm/` directory. Omit `-OutputZip` to build only the browser assets. The second command starts the Windows launcher from a clean extraction and runs pytest with browser navigation directed to that server. Chrome/Chromium and a compatible ChromeDriver are needed for the browser suite. Set `SVARACHANAM_SCREENSHOTS` to an existing folder to capture screenshots.
+
+To generate the browser files without PowerShell, run the locked WASM Cargo build with `--target-dir target`, then run `wasm-bindgen --target web --no-typescript --out-dir web/wasm target/wasm32-unknown-unknown/release/svarachanam_wasm.wasm`. Start the local server with `python3 scripts/serve-prototype.py`. The default browser opens at `http://127.0.0.1:8765/`.
+
 ## Rust workspace (Phase 01R-A)
 
 Cargo.toml declares Rust 1.85 as the workspace minimum. The native and WASM checks ran on Rust 1.99.0 on Windows x86-64 MSVC. Use an installed stable Rust toolchain with its native linker, rustfmt and Clippy. The existing Python/Node bootstrap and browser player have no Rust dependency.

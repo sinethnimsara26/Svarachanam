@@ -11,6 +11,8 @@ Phase 01A bundles six Lingua Libre recordings from Sriveenkat (`Q909934`) in [th
 
 All phonetic labels are expected from transcription. A native Tamil auditory review is pending for every recording. The pack is for unscored listening. The targeted Lingua Libre search yielded no complete fallback pair and no second contributor for the included words.
 
+Prototype v0.1 uses the two curated pairs in comparison and blind listening. All six recordings remain in the library. The [contrast inventory](../datasets/tam-pilot-contrasts.json) defines recording links and approximate Sinhala guides. There are no new recordings or changes to attribution, checksums or verification status.
+
 ## Reproduce the pilot
 
 From the repository root after bootstrap:
@@ -21,7 +23,7 @@ npm run validate:schemas
 uv run --frozen pytest
 ```
 
-The script verifies Commons transcriptions and metadata, checks the pinned SHA-1 against the live file and local bytes, and reuses verified originals under `datasets/raw/commons/`. It stops on unavailable or changed sources. Use `--web-root PATH` to regenerate into a separate directory. The generated manifest contains source attribution, original and normalized SHA-256 checksums, and processing reports.
+The script verifies Commons transcriptions and metadata, checks the pinned SHA-1 against the live file and local bytes, and reuses verified originals under `datasets/raw/commons/`. It stops on unavailable or changed sources. Use `--web-root PATH` to regenerate into a separate directory. The generated manifest contains source attribution, original and normalized SHA-256 checksums, processing reports and, when supplied alongside the inventory, curated contrasts. See [environment setup](DEVELOPMENT_ENVIRONMENT.md#prototype-build-and-verification) for the WASM build required by browser tests.
 
 The default estimator computes RMS in nonoverlapping 20 ms frames, including the final partial frame. Frames enter the active estimate if they meet both the `-70 dBFS` absolute floor and the `-25 dB` relative gate below the loudest frame RMS. It measures pooled RMS across the qualifying samples and channels. The gate is an energy estimate for short isolated recordings. A single gain aims for `-20 dBFS` active RMS and respects the `-1 dBFS` sample-peak ceiling. Output metering shifts the absolute gate by the applied gain. All original samples stay in sequence, with the source sample rate and channels retained. Output uses deterministic PCM16 quantization and the report flags any gain limited by the ceiling.
 

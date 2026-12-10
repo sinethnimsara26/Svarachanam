@@ -12,8 +12,8 @@ No production Rust core has been established at the last checked main checkpoint
 | --- | --- | --- | --- |
 | Audio processing | Python prototype + FFmpeg | Rust DSP/core, external tools allowed for verification | Transitional (RP-001) |
 | Phonetic model | Portable Rust pack types and validators; independent JSON Schema checks | Rust validated domain model, JSON interchange | Implemented for core, CLI and WASM boundary |
-| Learning engine | Rust stimulus eligibility | Rust core | Quiz, scheduling and scoring pending |
-| Browser UI | HTML/CSS/JS and Phase 01A loader | HTML/CSS + thin browser glue | Loader migration pending (RP-002) |
+| Listening engine | Rust stimulus eligibility, contrast validation and unscored question state | Rust core | Scoring and scheduling pending |
+| Browser UI | HTML/CSS/JS rendering, input, audio and WASM transport | HTML/CSS + thin browser glue | Loader cutover verified (RP-002) |
 | Research/test tooling | Python/Node/Selenium/Praat | Keep justified developer tools | Allowed |
 
 ## Per-turn audit
@@ -22,3 +22,4 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - 2026-12-10 — Policy checkpoint: documentation only; no runtime change. Baseline main ea84b74; Phase 01A implementation unreviewed. No purity score claimed.
 - 2026-12-10 — DEV-002 integrates Phase 01A as the transitional reference under ADR-009. RP-001 covers Python decoding, metering and normalization in `scripts/process_audio.py`. Chrome playback and the 21-test suite passed with the existing ownership boundaries. Acquisition and tests remain developer tooling. Review RP-001 when a Rust pipeline is proposed with parity tests for both normalization modes, input validation, attribution and reports.
 - 2026-12-10 — DEV-003 puts typed pack validation and eligibility in the portable Rust core (ADR-012). CLI owns the filesystem. WASM owns JSON transport for web hosts. Native and WASM checks passed. RP-002 covers the existing JavaScript loader during the browser cutover. Review it after WASM validation is wired into the player and offline/playback parity is verified. RP-001 remains open.
+- 2026-12-10 — DEV-004 closes RP-002 with browser WASM validation and tested loopback playback. Rust owns contrast integrity, eligibility, random choice, repetition prevention, playback gating and expected-label evaluation. JS dispatches playback completion, provides entropy and renders state. The Python loopback server serves files only. RP-001 remains open for audio processing.

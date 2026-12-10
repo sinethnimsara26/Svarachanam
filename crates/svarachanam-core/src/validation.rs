@@ -26,10 +26,10 @@ pub struct Issue {
 }
 
 #[derive(Default)]
-struct Checks(Vec<Issue>);
+pub(crate) struct Checks(Vec<Issue>);
 
 impl Checks {
-    fn require(&mut self, valid: bool, code: &'static str, path: String, message: &str) {
+    pub(crate) fn require(&mut self, valid: bool, code: &'static str, path: String, message: &str) {
         if !valid {
             self.0.push(Issue {
                 stage: Stage::Domain,
@@ -42,7 +42,7 @@ impl Checks {
         }
     }
 
-    fn text(&mut self, value: &str, path: String) {
+    pub(crate) fn text(&mut self, value: &str, path: String) {
         self.require(
             !value.trim().is_empty(),
             "required_text",
@@ -230,6 +230,7 @@ pub(crate) fn pack(pack: &LanguagePack) -> Result<(), InvalidInput> {
             validate_recording(&mut checks, recording, &path);
         }
     }
+    crate::listening::validate(pack, &mut checks);
     checks.finish()
 }
 
