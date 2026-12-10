@@ -1,6 +1,31 @@
 # Dataset Status
 
-**Status:** Phase 00B verification sample only. Full Phase 01 dataset acquisition has **not** begun yet.
+Phase 01A bundles six Lingua Libre recordings from Sriveenkat (`Q909934`) in [the Tamil listening pilot](../web/data/packs/tam-in-pilot.json). Wikimedia Commons metadata confirms the Tamil transcriptions, contributor, and CC BY-SA 4.0 license. The original downloads total 554,360 bytes. Originals and normalized copies together total 1,110,964 bytes.
+
+| Contrast | Recordings | Coverage |
+| :--- | :--- | :--- |
+| Intervocalic nasal | பனி / பணி | Complete pair |
+| Medial geminate lateral | பல்லி / பள்ளி | Complete pair |
+| Intervocalic nasal | மணம் | மனம் unavailable in the targeted search |
+| Intervocalic lateral | நீலம் | நீளம் unavailable in the targeted search |
+
+All phonetic labels are expected from transcription. A native Tamil auditory review is pending for every recording. The pack is for unscored listening. The targeted Lingua Libre search yielded no complete fallback pair and no second contributor for the included words.
+
+## Reproduce the pilot
+
+From the repository root after bootstrap:
+
+```powershell
+uv run --frozen python scripts/acquire_tamil_pilot.py datasets/tam-pilot-inventory.json
+npm run validate:schemas
+uv run --frozen pytest
+```
+
+The script verifies Commons transcriptions and metadata, checks the pinned SHA-1 against the live file and local bytes, and reuses verified originals under `datasets/raw/commons/`. It stops on unavailable or changed sources. Use `--web-root PATH` to regenerate into a separate directory. The generated manifest contains source attribution, original and normalized SHA-256 checksums, and processing reports.
+
+The default estimator computes RMS in nonoverlapping 20 ms frames, including the final partial frame. Frames enter the active estimate if they meet both the `-70 dBFS` absolute floor and the `-25 dB` relative gate below the loudest frame RMS. It measures pooled RMS across the qualifying samples and channels. The gate is an energy estimate for short isolated recordings. A single gain aims for `-20 dBFS` active RMS and respects the `-1 dBFS` sample-peak ceiling. Output metering shifts the absolute gate by the applied gain. All original samples stay in sequence, with the source sample rate and channels retained. Output uses deterministic PCM16 quantization and the report flags any gain limited by the ceiling.
+
+Run `uv run --frozen python scripts/process_audio.py --help` for normalization settings. The older `--target-dbfs` option selects peak-only compatibility mode.
 
 ## Currently Bundled Verification Sample
 
@@ -8,6 +33,6 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `tam-in-sample` | Tamil (`tam`) | `அரசு` (*arasu*) | Wikimedia Commons / Lingua Libre (`File:LL-Q5885 (tam)-Sriveenkat-அரசு.wav`) | CC BY-SA 4.0 | Verified (SHA-1 match, normalized `-1.00 dBFS`, Praat F0 `220.2 Hz`, decodable in FFmpeg & Chromium) |
 
-## Planned Phase 01 Sources (Metadata Connectivity Verified, Not Yet Downloaded)
+## Sources for future acquisition
 - **Lingua Libre / Wikimedia Commons:** Openly licensed single-word Tamil (`LL-Q5885`) and Malayalam (`LL-Q36236`) recordings (CC BY-SA 4.0 / CC0) for clean isolated minimal pairs.
 - **OpenSLR SLR65 (Tamil) & SLR63 (Malayalam):** Crowdsourced multi-speaker speech corpora (connectivity to `https://www.openslr.org/65/` verified HTTP `200`). Will be acquired via reproducible scripts outside Git history per `docs/AUDIO_STORAGE_STRATEGY.md`.

@@ -2,6 +2,12 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Phase 01A — 2026-12-10
+
+- Added constant-gain speech-active RMS normalization, input validation, sample-peak protection, checksums, and deterministic PCM16 output. Preserved the legacy peak-only entry point.
+- Acquired six license- and checksum-verified Tamil clips through the bounded Commons script and registered a listening pilot with a recording selector and explicit label review status.
+- Added audio edge-case and provenance checks, extended browser coverage to the pilot, and corrected the Windows AJV test invocation.
+
 ## Repository publication and rename — 2026-12-09
 - Published original three Phase 00B commits to public GitHub repository `sinethnimsara26/Svarachanam`.
 - Renamed current application, package identifiers, bootstrap labels, and test hooks from PhonoLab to Svarachanam; original history and archived artifact names remain intact.
