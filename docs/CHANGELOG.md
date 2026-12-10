@@ -73,3 +73,6 @@ All notable checkpoints and verified changes are recorded here.
 
 ## DEV-011 — 2026-12-11
 - Recorded initial positive listening feedback on experimental edge cleanup; no code or asset changes and no training promotion.
+
+## DEV-012 — 2026-12-11
+- Corrected retracted listening feedback and recorded QA usability defect; no runtime or audio changes.

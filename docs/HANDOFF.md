@@ -21,3 +21,6 @@ Fetch latest descendant of 13a7183fe569ea090d3d3f66277605b6a0a0ee5c on `prototyp
 
 ## DEV-011 — next review action (supersedes older pending actions)
 Initial informal listening feedback is favorable for edge cleanup, with minor background residue. Do not launch #016 again. Use the existing QA lab to reveal which version was preferred and audition Removed start/end for both N tokens, then compare the cleaned ordinary and retroflex tokens directly at fixed volume. Do not treat inability to distinguish the N contrast as a defect or claim label verification. Keep originals, shipped assets and unscored gating intact until an explicit decision. Proposed next bounded work after review is conservative cleanup of suitable remaining pilot clips and a reference-led training set; prompt #017 has not been issued. Broad UI/icon hierarchy/animation work remains deferred.
+
+## DEV-012 — current action (supersedes DEV-011)
+Feedback FB-033/034: prior favorable audition withdrawn; retroflex background cue still present. Do not expand dataset or promote any cleaned candidate. Goal #017 will repair the QA workflow and isolate the cue, generate defensible review-only alternatives and provide clearly labeled direct comparison. No implication of hearing difficulty from prior same-word audition. All pending UI complaints remain tracked.

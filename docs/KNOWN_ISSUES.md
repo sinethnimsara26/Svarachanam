@@ -16,3 +16,5 @@ Maintain stable `KI-XXX` identifiers. Never delete closed issues; mark them `Res
 KI-006/007 remain open after DEV-010. The [review-only trials](AUDIO_EDGE_QA.md) allow audition of both baselines, candidates and residues. No inference of perceptual loudness matching, native-phonetic preservation or scored eligibility has been made.
 
 DEV-011: initial maintainer audition reports substantial improvement in background sound, with minor residue. No final loudness verdict, per-token revealed preference, or confirmation that removed residues contain no speech. Keep KI-006/007 open; next gate is residue audition and review-only cross-token comparison, followed by bounded cleanup expansion if accepted.
+
+DEV-012 correction: FB-032 favorable review was retracted; FB-033 reports the retroflex cue persists. KI-007 remains open at high priority. The exact version played is not established. QA usability defect: same-token A/B was mistaken for cross-token comparison (FB-034); fix before gathering further acceptance evidence.

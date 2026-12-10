@@ -34,3 +34,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - **DEV-010 / Goal #016:** Python validates and produces experimental developer-only WAVs and acoustic traces. Browser JS does QA presentation, randomization, playback and local review feedback. No new production domain logic or expansion of existing migration debt. Rust sources, browser WASM and scored eligibility are unchanged. No Rust rebuild required for this checkpoint.
 
 - DEV-011: documentation-only listening review; no new production or QA logic, no changed language ownership or migration debt. RP-001 remains open.
+
+- DEV-012: documentation-only correction, no new production logic or debt. RP-001 remains open.

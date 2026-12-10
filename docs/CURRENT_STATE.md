@@ -33,3 +33,6 @@ Independent six-clip edge audit found measurable nuisance-cue candidates. Traini
 
 ## DEV-011 — initial listening review
 The Goal #016 QA lab received positive informal feedback: most background cues were removed, a little remains, and N contrast discrimination is not yet reliable. Preserve shipped audio and unscored eligibility. Next small gate: verify the revealed candidate and removed start/end for both N tokens, then compare the two cleaned tokens directly. Proposed follow-up #017 after review: apply reproducible conservative edge preparation to remaining suitable pilot clips and start a small reference-led learning set; not yet authorized or issued. No runtime change.
+
+## DEV-012 — corrected listening review (supersedes DEV-011)
+The maintainer retracted the prior positive conclusion after realizing A/B were two versions of one word. Retroflex recording still has the flagged background cue. No cleaned audio accepted, no valid N-discrimination result, no expansion or promotion. Next Goal #017: fix QA clarity, isolate the residual noise and deliver actual review-only candidates or explicit replacement recommendation. Preserve originals and shipped assets.

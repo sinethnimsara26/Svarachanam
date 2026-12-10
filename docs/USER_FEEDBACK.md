@@ -39,6 +39,9 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 
 | **FB-031** | 2026-12-11 | Implemented | Goal #015 ended after launching the normal preview. Goal #016 requires executable cleanup trials, a testable listening lab and CLI/headless-only delivery. | REQ-019, ADR-021, DEV-010. |
 
-| **FB-032** | 2026-12-11 | Positive initial review; acceptance pending | Goal #016 experimental cleanup removes most audible background cues; a small amount remains. The listener cannot reliably distinguish the compared sounds yet. | DEV-011; informal review, not a native phonetic judgment or per-token recorded A/B result. KI-006/007 remain open. |
+| **FB-032** | 2026-12-11 | Retracted; see FB-033 | Goal #016 experimental cleanup removes most audible background cues; a small amount remains. The listener cannot reliably distinguish the compared sounds yet. | DEV-011; informal review, not a native phonetic judgment or per-token recorded A/B result. KI-006/007 remain open. |
+
+| **FB-033** | 2026-12-11 | Open; corrects FB-032 | Maintainer retracts favorable cleanup conclusion: mistook randomized A/B versions of one word for two different N phonemes. On listening to the retroflex token, the original recognizable background cue clearly remains. No reliable conclusion about N discrimination or comparative cleanup acceptance can be drawn from FB-032. | DEV-012; KI-007 open; exact variant and time of noise not yet established. |
+| **FB-034** | 2026-12-11 | Open | QA interface is confusing: make the difference between cross-word phoneme comparison and same-word processing comparison unmistakable, with directly labeled controls and simple review flow. | Goal #017; no training promotion. |
 
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.

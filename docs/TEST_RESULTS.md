@@ -141,3 +141,6 @@ The first Windows Chrome run reached pilot recording selection and failed only o
 ## DEV-011 — informal listening feedback
 - Repository PR head and QA report verified by ChatGPT. Goal #016 reported 34 tests and three schema checks; not independently rerun this turn.
 - Maintainer reports most background noise cleared with small residue remaining and difficulty distinguishing the N sounds. No structured per-token A/B reveal results or native phonetic validation supplied. Human quality gate remains open. Documentation-only; no new automated tests run.
+
+## DEV-012 — correction
+Prior informal positive audition (DEV-011) is withdrawn because the listener confused same-word A/B with cross-word contrast. Retroflex background cue reportedly persists; exact version/time not confirmed. Source inspection establishes existing A/B workflow and protected window only. No new tests run, no acoustic or subjective acceptance claimed.
