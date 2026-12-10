@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en" class="large" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
+  <meta name="color-scheme" content="dark">
   <title>Svarachanam</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/png" href="./assets/icons/svarachanam.png">
   <link rel="stylesheet" href="./css/styles.css">
   <script type="module" src="./js/app.js"></script>
 </head>
@@ -14,27 +14,19 @@
   <header class="top">
     <div class="shell top-inner">
       <div class="brand">
-        <span class="mark" aria-hidden="true">▂▅▇▅▂</span>
-        <div><h1>Svarachanam</h1><p>Tamil sound practice</p></div>
-      </div>
-      <div class="preferences">
-        <div class="theme-field">
-          <label for="theme">Theme</label>
-          <select id="theme">
-            <option value="dark" selected>Dark</option>
-            <option value="light">Light</option>
-            <option value="night">Night</option>
-          </select>
+        <img class="mark" alt="" width="44" height="44" src="./assets/icons/svarachanam.png">
+        <div>
+          <h1>Svarachanam <span lang="sa-Deva">स्वरचनम्</span></h1>
+          <p>Phonetic listening lab</p>
         </div>
-        <button type="button" id="tv-mode" class="quiet" aria-pressed="true">Large text on</button>
       </div>
     </div>
   </header>
   <main class="shell">
     <nav class="modes" aria-label="Practice mode">
-      <button type="button" data-mode="library" aria-pressed="true" disabled><span class="nav-full">Sound library</span><span class="nav-short">Library</span></button>
-      <button type="button" data-mode="compare" aria-pressed="false" disabled><span class="nav-full">Sound comparison</span><span class="nav-short">Compare</span></button>
-      <button type="button" data-mode="blind" aria-pressed="false" disabled>Blind listening</button>
+      <button type="button" data-mode="library" aria-pressed="true" disabled><svg class="icon" aria-hidden="true" focusable="false"><use href="./assets/icons/ui.svg#library"></use></svg><span>Library</span></button>
+      <button type="button" data-mode="compare" aria-pressed="false" disabled><svg class="icon" aria-hidden="true" focusable="false"><use href="./assets/icons/ui.svg#compare"></use></svg><span>Compare</span></button>
+      <button type="button" data-mode="blind" aria-pressed="false" disabled><svg class="icon" aria-hidden="true" focusable="false"><use href="./assets/icons/ui.svg#listen"></use></svg><span>Blind listening</span></button>
     </nav>
     <p id="load-status" role="status">Loading the practice engine and language packs…</p>
     <div class="workspace" id="workspace" hidden>

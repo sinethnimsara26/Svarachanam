@@ -1,12 +1,12 @@
 # Current State
 
 - **Last Updated:** 2026-12-10
-- **Checkpoint for review:** Prototype v0.1 accessibility revision on `prototype/v0.1-review` ([PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)), based on prototype checkpoint `561acf3378e9d3eeda565604652e9dde2633c568`.
+- **Checkpoint for review:** Goal #013 visual redesign on `prototype/v0.1-review` ([PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)), based on `2a131efcf17982adaab38e08e6d346e3714bb646`.
 - **Active Agent:** Codex, prioritized while its allowance is available (FB-005, ADR-008).
 
 ## What Is Built & Verified
 - The browser runs the Rust validator and eligibility logic through WASM. Sound library, side-by-side N/L comparison and unscored blind listening are available, with large text, keyboard navigation and bundled playback.
-- The accessibility review ZIP is `Svarachanam-v0.1-accessibility.zip`. Dark and large text are the fresh-launch defaults. Night, Light and text size are adjustable in the header. FB-011 remains open for hands-on verification.
+- The live prototype uses one balanced dark theme, icon-first controls and Svarachanam · स्वरचनम् branding. Browser zoom remains available. The earlier accessibility ZIP predates this redesign. Visual comfort remains open for hands-on verification.
 - The reusable Windows review address is [http://127.0.0.1:8765/](http://127.0.0.1:8765/), served directly from the prototype checkout. See [the preview workflow](DEVELOPMENT_ENVIRONMENT.md#persistent-windows-review-preview).
 - Both packs are available for exploratory listening. All six pilot recordings remain excluded from scored identification, matched-pair discrimination and speaker-independent evaluation. Explicit pair links and speaker splits are unavailable in the current format.
 - Prototype v0.1 passed 16 Rust tests, 27 Python/browser tests and validation for the index and both packs. See [Test Results](TEST_RESULTS.md).

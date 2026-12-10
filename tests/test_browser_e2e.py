@@ -236,9 +236,12 @@ def test_default_launch_dispatches_actual_loopback_url(monkeypatch):
     assert opened == [f"http://127.0.0.1:{ports[0]}/"]
 
 
-def test_mobile_desktop_tv_layout_default_dark_and_preferences(chrome, local):
+def test_mobile_desktop_tv_layout_branding_and_single_dark_theme(chrome, local):
     go(chrome, local)
-    chrome.execute_script("localStorage.clear()")
+    chrome.execute_script("""
+      localStorage.setItem('svarachanam-theme', 'light');
+      localStorage.setItem('svarachanam-large', 'true');
+    """)
     go(chrome, local)
     screenshots = os.environ.get("SVARACHANAM_SCREENSHOTS")
 
@@ -246,7 +249,7 @@ def test_mobile_desktop_tv_layout_default_dark_and_preferences(chrome, local):
         chrome.execute_cdp_cmd("Emulation.setDeviceMetricsOverride",
                                {"width": width, "height": height, "deviceScaleFactor": 1, "mobile": False})
 
-    def check(minimum, dark=True):
+    def check(minimum=56):
         result = chrome.execute_script("""
           const style = getComputedStyle;
           const root = document.documentElement;
@@ -282,9 +285,7 @@ def test_mobile_desktop_tv_layout_default_dark_and_preferences(chrome, local):
         assert result["minHeight"] >= minimum, result
         assert result["minContrast"] >= 4.5, result
         assert not result["clippedSelects"], result
-        if dark:
-            assert result["scheme"] == "dark" and result["maxSurface"] <= 0.08, result
-        return result["maxSurface"]
+        assert result["scheme"] == "dark" and result["maxSurface"] <= 0.08, result
 
     def capture(name, show_practice=False):
         if screenshots:
@@ -294,39 +295,49 @@ def test_mobile_desktop_tv_layout_default_dark_and_preferences(chrome, local):
             chrome.execute_script("window.scrollTo(0, 0)")
 
     try:
-        assert find(chrome, "theme").get_property("value") == "dark"
-        assert find(chrome, "tv-mode").get_attribute("aria-pressed") == "true"
+        assert not chrome.find_elements(By.CSS_SELECTOR, "#theme, #tv-mode, .preferences")
+        assert chrome.find_element(By.CSS_SELECTOR, "h1 span[lang='sa-Deva']").text == "स्वरचनम्"
+        assert "Tamil sound practice" not in chrome.find_element(By.TAG_NAME, "header").text
+        assert chrome.execute_script("""
+            const mark = document.querySelector('.mark');
+            return mark.complete && mark.naturalWidth > 0 &&
+                   document.querySelector('link[rel=icon]').href === mark.src;
+        """)
+        assert chrome.execute_script("""
+            return [...document.querySelectorAll('.modes button, .controls button, summary')]
+                .every(node => node.firstElementChild?.tagName === 'svg' &&
+                    node.firstElementChild.querySelector('use')?.getBBox().width > 0);
+        """)
         metrics(1280, 900)
-        dark_max = check(80)
-        assert chrome.execute_script("return parseFloat(getComputedStyle(document.documentElement).fontSize)") == 30
-        capture("Svarachanam-Dark-desktop.png")
+        check()
+        assert chrome.execute_script("""
+            return parseFloat(getComputedStyle(document.documentElement).fontSize) === 20 &&
+              document.querySelector('.recording .controls').getBoundingClientRect().bottom < innerHeight;
+        """)
+        capture("Svarachanam-013-desktop.png")
         metrics(390, 844)
         choose(chrome, "compare")
-        check(80)
-        capture("Svarachanam-Dark-mobile.png", show_practice=True)
+        check()
+        capture("Svarachanam-013-mobile.png")
+        metrics(640, 450)
+        check()
         metrics(1920, 1080)
-        check(80)
+        check()
         chrome.execute_script("document.querySelector('#compare-0').focus()")
         find(chrome, "compare-0").send_keys(Keys.ARROW_RIGHT)
         assert chrome.switch_to.active_element.get_attribute("id") == "compare-1"
         assert chrome.execute_script("""
             const focus = getComputedStyle(document.activeElement);
-            return document.activeElement.matches(':focus-visible') && focus.outlineWidth === '4px';
+            return document.activeElement.matches(':focus-visible') && focus.outlineWidth === '3px';
         """)
-        capture("Svarachanam-Dark-TV.png")
-        Select(find(chrome, "theme")).select_by_value("night")
-        assert check(80) < dark_max
+        capture("Svarachanam-013-TV.png")
+        choose(chrome, "blind")
+        assert "Exploratory and unscored" in find(chrome, "activity").text
+        chrome.execute_script("localStorage.setItem('svarachanam-theme', 'night')")
         chrome.refresh()
         wait_for(chrome, lambda d: find(d, "item-orthography").is_displayed())
-        assert find(chrome, "theme").get_property("value") == "night"
-        Select(find(chrome, "theme")).select_by_value("light")
-        check(80, dark=False)
-        find(chrome, "tv-mode").click()
-        chrome.refresh()
-        wait_for(chrome, lambda d: find(d, "item-orthography").is_displayed())
-        assert find(chrome, "theme").get_property("value") == "light"
-        assert find(chrome, "tv-mode").get_attribute("aria-pressed") == "false"
-        check(64, dark=False)
+        assert not chrome.find_elements(By.CSS_SELECTOR, "#theme, #tv-mode, html[data-theme], html.large")
+        check()
     finally:
         chrome.execute_script("localStorage.clear()")
         chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})

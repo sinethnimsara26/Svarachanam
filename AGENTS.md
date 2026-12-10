@@ -41,3 +41,5 @@ Svarachanam is developed collaboratively across multiple AI agents (**Gemini Tas
 
 ## Mandatory engineering contract
 Read [docs/ENGINEERING_CONTRACT.md](docs/ENGINEERING_CONTRACT.md) before every development turn. It defines the required closeout records and evidence gate. Follow [Rust-first rules](docs/RUST_PURITY.md) and [accessible UI rules](docs/UI_DESIGN_STANDARD.md). New production domain logic must be Rust-first; existing non-Rust prototype code is transitional, not permission for uncontrolled growth. Phase 01A already in flight may finish its scoped Python pilot before the Rust migration is planned. Keep reports concise and do not duplicate records.
+
+Inspect existing implementation and history before building new components. Prefer authorized reuse when it saves effort and maintenance. For costly gaps, bound the search and verify license, compatibility, maintenance, accessibility and integration cost. Record sources, versions, rationale and attribution. Use private projects for design principles only unless redistribution is authorized. Preserve Rust ownership.

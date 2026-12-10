@@ -27,12 +27,24 @@ function element(tag, text, attrs = {}) {
   return node;
 }
 
+function controlIcon(name) {
+  const namespace = "http://www.w3.org/2000/svg";
+  const icon = document.createElementNS(namespace, "svg");
+  icon.setAttribute("class", "icon");
+  icon.setAttribute("aria-hidden", "true");
+  icon.setAttribute("focusable", "false");
+  const glyph = document.createElementNS(namespace, "use");
+  glyph.setAttribute("href", "./assets/icons/ui.svg#" + name);
+  icon.append(glyph);
+  return icon;
+}
+
 function button(label, action, { primary = false, icon, id } = {}) {
   const node = element("button", "", { type: "button" });
   if (primary) node.className = "primary";
   if (id) node.id = id;
-  if (icon) node.append(element("span", icon, { "aria-hidden": "true", class: "icon" }));
-  node.append(label);
+  if (icon) node.append(controlIcon(icon));
+  if (label) node.append(element("span", label));
   node.addEventListener("click", action);
   return node;
 }
@@ -96,8 +108,8 @@ function selection(id, label, names, current, change) {
 }
 
 function heading(title, description) {
-  activity.append(element("h2", title, { id: "mode-heading" }),
-    element("p", description, { class: "subtitle" }));
+  activity.append(element("h2", title, { id: "mode-heading" }));
+  if (description) activity.append(element("p", description, { class: "subtitle" }));
 }
 
 function mediaLink(url, name) {
@@ -139,7 +151,9 @@ function showDetails(item) {
     list.append(element("dt", key), valueNode);
   }
   const panel = element("details");
-  panel.append(element("summary", "Source and recording details"), list);
+  const summary = element("summary");
+  summary.append(controlIcon("source"), element("span", "Source and recording details"));
+  panel.append(summary, list);
   return panel;
 }
 
@@ -152,7 +166,7 @@ function renderLibrary(manifest) {
   }
   selection("recording", "Recording", category.items.map((entry) => entry.orthography), recordingIndex,
     (i) => { recordingIndex = i; });
-  heading("Sound library", "Browse native recordings and review their source audio.");
+  heading("Sound library");
   const card = element("div", "", { class: "recording" });
   const paired = manifest.contrasts?.flatMap((contrast) =>
     contrast.pairs.flatMap((pair) => pair.map((id, side) => ({ id, sound: contrast.sounds[side] }))));
@@ -165,14 +179,14 @@ function renderLibrary(manifest) {
   let previousPath = item.audio.normalizedPath;
   const row = controls(
     button("Play normalized", () => { previousPath = item.audio.normalizedPath; play(previousPath); },
-      { primary: true, icon: "▶", id: "play-normalized" }),
-    button("Replay", () => play(previousPath), { icon: "↻" }),
-    button("Stop", () => stop("Playback stopped."), { icon: "■", id: "library-stop" }),
+      { primary: true, icon: "play", id: "play-normalized" }),
+    button("Replay", () => play(previousPath), { icon: "replay" }),
+    button("Stop", () => stop("Playback stopped."), { icon: "stop", id: "library-stop" }),
   );
   if (item.audio.originalPath) row.append(button("Play original", () => {
     previousPath = item.audio.originalPath;
     play(previousPath);
-  }));
+  }, { icon: "original" }));
   card.append(row, showDetails(item));
   activity.append(card);
 }
@@ -203,11 +217,11 @@ function renderComparison(manifest, contrasts) {
       element("p", item.transliteration + "  ·  /" + sound.ipa + "/", { class: "ipa" }),
       sinhalaGuide(sound.sinhala),
       button("Play " + sound.guide, () => play(item.audio.normalizedPath),
-        { primary: true, icon: "▶", id: "compare-" + side }));
+        { primary: true, icon: "play", id: "compare-" + side }));
     grid.append(card);
   });
   activity.append(grid,
-    controls(button("Stop", () => stop("Playback stopped."), { icon: "■", id: "compare-stop" })),
+    controls(button("Stop", () => stop("Playback stopped."), { icon: "stop", id: "compare-stop" })),
     element("p", "Sound labels are expected from transcription. Sinhala letters are approximate guides.", { class: "guide" }));
 }
 
@@ -225,11 +239,11 @@ function renderBlind(contrasts) {
       session.mark_heard();
       if (next.hidden) for (const button of answerButtons) button.disabled = false;
     });
-  }, { primary: true, icon: "▶", id: "blind-play" });
+  }, { primary: true, icon: "play", id: "blind-play" });
   const next = button("Next recording", () => {
     nextQuestion();
     playButton.focus();
-  }, { primary: true, id: "blind-next" });
+  }, { primary: true, icon: "next", id: "blind-next" });
   contrast.sounds.forEach((sound, choice) => {
     const option = button("", () => {
       try {
@@ -246,12 +260,14 @@ function renderBlind(contrasts) {
       } catch {
         audioStatus.textContent = "Listen to the full recording before choosing.";
       }
-    }, { id: "choice-" + choice });
+    }, { icon: "answer", id: "choice-" + choice });
     const title = element("strong");
     title.append(element("span", sound.label, { lang: view.manifest.language.bcp47 }), " /" + sound.ipa + "/");
     const label = element("span", sound.guide + " · ");
     label.append(element("span", sound.sinhala, { class: "sinhala", lang: "si" }));
-    option.append(title, label);
+    const copy = element("span", "", { class: "answer-copy" });
+    copy.append(title, label);
+    option.append(copy);
     answerButtons.push(option);
     answers.append(option);
   });
@@ -263,7 +279,7 @@ function renderBlind(contrasts) {
     for (const button of answerButtons) button.disabled = true;
   }
   nextQuestion();
-  card.append(controls(playButton, button("Stop", () => stop("Playback stopped."), { icon: "■", id: "blind-stop" })),
+  card.append(controls(playButton, button("Stop", () => stop("Playback stopped."), { icon: "stop", id: "blind-stop" })),
     answers, reveal, controls(next));
   activity.append(card,
     element("p", "Results show the expected label. These recordings await native Tamil auditory review.", { class: "guide" }));
@@ -330,31 +346,6 @@ for (const control of modes) {
     render();
   });
 }
-
-const textToggle = byId("tv-mode");
-function largeText(enabled) {
-  document.documentElement.classList.toggle("large", enabled);
-  textToggle.setAttribute("aria-pressed", String(enabled));
-  textToggle.textContent = enabled ? "Large text on" : "Large text";
-}
-try { largeText(localStorage.getItem("svarachanam-large") !== "false"); } catch { /* Keep the HTML default. */ }
-textToggle.addEventListener("click", () => {
-  const enabled = textToggle.getAttribute("aria-pressed") !== "true";
-  largeText(enabled);
-  try { localStorage.setItem("svarachanam-large", String(enabled)); } catch { /* Keep the current setting. */ }
-});
-
-const themeSelect = byId("theme");
-function theme(value) {
-  const selected = ["dark", "light", "night"].includes(value) ? value : "dark";
-  document.documentElement.dataset.theme = selected;
-  themeSelect.value = selected;
-}
-try { theme(localStorage.getItem("svarachanam-theme")); } catch { /* Keep the HTML default. */ }
-themeSelect.addEventListener("change", () => {
-  theme(themeSelect.value);
-  try { localStorage.setItem("svarachanam-theme", themeSelect.value); } catch { /* Keep the current theme. */ }
-});
 
 const directions = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowDown: [0, 1], ArrowUp: [0, -1] };
 function center(node) {

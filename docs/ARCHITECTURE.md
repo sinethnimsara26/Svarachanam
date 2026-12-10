@@ -4,6 +4,8 @@ ADR-009 assigns production domain logic to Rust. The Phase 01R-A workspace (ADR-
 
 ## Rust workspace
 
+The browser presents a single dark UI using CSS tokens, local SVG control symbols and a local PNG app mark. It ignores the retired theme and text-scale keys and leaves zoom to the browser.
+
 - `svarachanam-core` decodes typed JSON separately from semantic validation. It retains language-pack extension fields and keeps the index shape closed per its schema. Category and recording IDs are unique per pack. Index pack IDs and manifest paths are unique per index.
 - The core distinguishes valid exploratory material from scored modes. Scored identification requires explicit auditory verification and phonetic focus. Matched-pair discrimination and speaker-independent evaluation require explicit pair links and speaker splits, respectively. These are absent from the current interchange format. Contributor names alone supply no speaker identity. Reports include per-recording exclusions and mode totals; a single item can have multiple exclusion reasons.
 - `svarachanam-cli` reads local files and optionally checks assets against a canonical web root. Its index command checks that the referenced manifest exists and matches the entry's pack ID and language. Asset paths are literal web-root-relative paths with an optional leading `./`, with traversal, URL escapes and platform-specific separators rejected.

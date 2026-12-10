@@ -1,5 +1,7 @@
 # Source Attribution & Audio Provenance
 
+The [Svarachanam mark](../web/assets/icons/svarachanam.png) was generated with Codex's built-in image tool and optimized as a local PNG. The [interface symbols](../web/assets/icons/ui.svg) were authored for this project. See SRC-009 in the [source register](SOURCE_REGISTER.md) for the prompt and method.
+
 ## Tamil listening pilot (`tam-in-pilot`)
 
 Sriveenkat (`User:Sriveenkat`, Lingua Libre speaker `Q909934`) spoke and recorded பனி, பணி, மணம், பல்லி, பள்ளி, and நீலம். Wikimedia Commons distributes each file under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [pilot manifest](../web/data/packs/tam-in-pilot.json) gives each source title and link, attribution, source checksum, and processing history.

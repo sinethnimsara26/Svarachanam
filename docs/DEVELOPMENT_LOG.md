@@ -46,3 +46,11 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - Branch `prototype/v0.1-review`, base `16791f2f08421fb6e72b32027a4538206ae8175a`. FB-012. Hosted the existing prototype checkout as a detached Windows loopback process at port 8765 and opened it in Brave.
 - Two targeted browser checks and three schema checks passed. Recorded the reusable workflow in [Development Environment](DEVELOPMENT_ENVIRONMENT.md). Left the listener running for refresh-based review.
 - Updated the six mandatory records, environment and feedback. Checked the remaining policy, architecture, decision, issue, attribution, dataset and workflow registers. No runtime code, manifests, recordings or policies changed.
+
+## DEV-007 — 2026-12-10 — Goal #013 visual redesign
+
+- Branch `prototype/v0.1-review`, base `2a131efcf17982adaab38e08e6d346e3714bb646`. Read `prompts/PROMPT-013.md` at archive commit `000e757c460cb0be6833facb1f7bdfcf6c7c3444` via `git show` without switching branches.
+- FB-013 through FB-019. Reused existing Svarachanam UI and playback structure, consulted the authorized Hindi reader as a design reference, and implemented original style and control icons. Generated one original app mark with Codex. See SRC-008 and SRC-009.
+- One dark theme replaced FB-011's appearance presets under ADR-016. REQ-014 and ADR-015 record the permanent reuse-first rule. Existing Rust/WASM, phonetic data and recordings were preserved. The same localhost listener served the redesigned browser preview. No new ZIP was built.
+- Updated the six mandatory records, policies, requirements, feedback, handoff, design standard, decisions, sources, issues, architecture, attribution and review guide. Checked dataset, roadmap, vision, environment, GitHub workflow and storage records. No changes needed there.
+- Passed 27 regression tests, focused final layout check and all three schema checks. Reviewed desktop, mobile and TV screenshots. Next: pause development for the maintainer's hands-on review.

@@ -6,6 +6,7 @@ Effective 2026-12-10. Read this together with AGENTS.md. GitHub is canonical; ch
 1. Fetch remote, inspect branch/head/status, preserve unrelated edits and read current state, handoff, requirements, feedback, open issues, decisions and relevant standards. Work on a feature branch; never force push or silently merge.
 2. Identify the current request, stable IDs, scope, prerequisites and acceptance criteria. Reuse completed work, dependencies and cached sources. Do not expand scope or run expensive downloads/builds without a reason.
 3. Apply Rust-first and accessibility standards. Treat the Phase 01A Python prototype already in progress as transitional; do not interrupt or rewrite that batch merely to meet the new standard.
+4. Start with existing implementation, Git history and compatible reusable components. Use authorized first-party references for design principles. Search for external components only when a gap is costly, and keep the search bounded. Check actual license, maintenance, compatibility, accessibility and integration cost before importing anything. Record source/version, rationale and attribution. Keep private or unlicensed material out of public commits and retain Rust ownership for production domain logic.
 
 ## Required Markdown records
 All records below must be checked every development turn. Update the six ALWAYS records with compact factual entries; update other records only when relevant, explicitly record their checked/no-change status in the development log. Never invent changes just to touch a file.

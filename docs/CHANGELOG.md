@@ -2,6 +2,11 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Goal #013 visual redesign — 2026-12-10
+
+- Replaced appearance presets with a balanced dark layout, multilingual header, original listening mark and icon-first controls. Retained browser zoom and the three practice activities.
+- Documented the permanent reuse-first engineering rule and refreshed the existing Brave preview.
+
 ## Persistent local preview — 2026-12-10
 
 - Documented and launched reusable loopback review on port 8765 directly from the checkout. Subsequent edits can be reviewed by refreshing Brave.

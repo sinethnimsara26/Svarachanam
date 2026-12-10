@@ -1,5 +1,12 @@
 # Test Results
 
+## Goal #013 visual redesign — 2026-12-10
+
+- `npm run validate:schemas` passed all three documents. The existing Python/Selenium suite passed **27 tests** against `http://127.0.0.1:8765/`. After a final CSS refinement, the focused branding/layout case passed again. The existing `audioop` warning remains. The Rust suite and WASM build were not repeated because their inputs were unchanged.
+- Chrome verified original and normalized playback, replay, stop, unscored blind listening, pack validation, bundled WASM and same-origin assets. Brave loaded the redesigned live page at the existing address. The detached listener was reused.
+- Inspected screenshots from Chrome at 1280×900, 390×844 and 1920×1080. The tested views met 4.5:1 text contrast and 56 CSS px control height, with visible arrow-key focus, no horizontal overflow or clipped select labels, and playback controls visible in the desktop viewport. A 640×450 viewport exercised narrow reflow. Seeded legacy Light/Night and scale values did not restore presets. Header image, favicon, SVG controls and coined Devanagari text loaded.
+- User acceptance, actual TV viewing comfort, pronunciation review and physical display readability were not tested.
+
 ## Persistent Windows preview — 2026-12-10
 
 - Started the existing server as a detached process bound to `127.0.0.1:8765`. The page returned HTTP 200 and the WASM asset returned `application/wasm`. Existing build assets were reused.
