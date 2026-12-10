@@ -40,4 +40,6 @@ This is a public repository: no secrets, private transcripts, machine-specific p
 | [#11](PROMPT-011.md) | Dark/large-text accessibility correction | Codex | Original body | PR #5 updated; user acceptance pending |
 | [#12](PROMPT-012.md) | Launch local preview | Codex | Original body | User reports running; result pending |
 
-Next unused prompt number: **#13**. No assignment #13 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
+| [#13](PROMPT-013.md) | Balanced low-vision redesign, multilingual branding, new icon and reuse-first rule | Codex | Full issued Goal | Ready for assignment |
+
+Next unused prompt number: **#14**. Prompt #13 is ready for assignment. No assignment #14 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
