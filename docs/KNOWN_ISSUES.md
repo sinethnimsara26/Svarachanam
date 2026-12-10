@@ -14,3 +14,5 @@ Maintain stable `KI-XXX` identifiers. Never delete closed issues; mark them `Res
 | **KI-007** | Open (Stimulus quality) | High | Recording-specific background/edge timing may reveal answers independently of phoneme. FB-026; [edge audit](AUDIO_EDGE_NOISE_AUDIT.md). Confirm speech bounds and audition candidates before promotion; keep unscored. |
 
 KI-006/007 remain open after DEV-010. The [review-only trials](AUDIO_EDGE_QA.md) allow audition of both baselines, candidates and residues. No inference of perceptual loudness matching, native-phonetic preservation or scored eligibility has been made.
+
+DEV-011: initial maintainer audition reports substantial improvement in background sound, with minor residue. No final loudness verdict, per-token revealed preference, or confirmation that removed residues contain no speech. Keep KI-006/007 open; next gate is residue audition and review-only cross-token comparison, followed by bounded cleanup expansion if accepted.

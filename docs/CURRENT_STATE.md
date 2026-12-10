@@ -30,3 +30,6 @@ Goal #016 builds on DEV-009 at `a87c303d4a9bc7eab7cdd1707cff05de177b1ba0` on [PR
 
 ## DEV-009 checkpoint
 Independent six-clip edge audit found measurable nuisance-cue candidates. Training audio unchanged; protected speech boundaries and candidate audition pending. True SVG brand/favicon and authored chevrons implemented, local browser acceptance pending. Broader hierarchy/clunkiness and animation complaints recorded and deferred. Next: Goal #015, local tool validation, boundary annotation and controlled cleanup candidates.
+
+## DEV-011 — initial listening review
+The Goal #016 QA lab received positive informal feedback: most background cues were removed, a little remains, and N contrast discrimination is not yet reliable. Preserve shipped audio and unscored eligibility. Next small gate: verify the revealed candidate and removed start/end for both N tokens, then compare the two cleaned tokens directly. Proposed follow-up #017 after review: apply reproducible conservative edge preparation to remaining suitable pilot clips and start a small reference-led learning set; not yet authorized or issued. No runtime change.

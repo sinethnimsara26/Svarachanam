@@ -70,3 +70,6 @@ All notable checkpoints and verified changes are recorded here.
 - Independent edge-noise measurements, QA script and staged cleanup plan; original and training audio unchanged.
 - True SVG brand/favicon and authored selector/disclosure indicators; local verification pending.
 - Credit-aware workload split and remaining UI feedback recorded.
+
+## DEV-011 — 2026-12-11
+- Recorded initial positive listening feedback on experimental edge cleanup; no code or asset changes and no training promotion.

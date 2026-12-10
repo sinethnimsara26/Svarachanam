@@ -39,4 +39,6 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 
 | **FB-031** | 2026-12-11 | Implemented | Goal #015 ended after launching the normal preview. Goal #016 requires executable cleanup trials, a testable listening lab and CLI/headless-only delivery. | REQ-019, ADR-021, DEV-010. |
 
+| **FB-032** | 2026-12-11 | Positive initial review; acceptance pending | Goal #016 experimental cleanup removes most audible background cues; a small amount remains. The listener cannot reliably distinguish the compared sounds yet. | DEV-011; informal review, not a native phonetic judgment or per-token recorded A/B result. KI-006/007 remain open. |
+
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.

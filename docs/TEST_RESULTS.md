@@ -137,3 +137,7 @@ The first Windows Chrome run reached pilot recording selection and failed only o
 - PASS: six normalized WAV blobs fetched and decoded in JS; first/last window RMS and 20 ms energy gate measurements recorded in AUDIO_EDGE_NOISE_AUDIT.md. First-gate N values 240/320 ms.
 - PASS: static source assertions for SVG brand/favicon references and SVG selector/disclosure replacements. Existing control sprite retained.
 - NOT RUN: new Python CLI reproduction, full regression suite, local browser/forced-color/visual validation, human audition and protected speech boundaries. Container direct Git network unavailable (DNS); GitHub connector worked. No audio or WASM changed.
+
+## DEV-011 — informal listening feedback
+- Repository PR head and QA report verified by ChatGPT. Goal #016 reported 34 tests and three schema checks; not independently rerun this turn.
+- Maintainer reports most background noise cleared with small residue remaining and difficulty distinguishing the N sounds. No structured per-token A/B reveal results or native phonetic validation supplied. Human quality gate remains open. Documentation-only; no new automated tests run.

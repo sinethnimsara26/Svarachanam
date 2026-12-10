@@ -32,3 +32,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - 2026-12-10 — DEV-009: Python script is read-only developer QA, not production normalization. SVG/CSS presentation only. No production ownership changes; RP-001 remains open. Future reusable cleanup DSP is Rust-first, external analysis tools permitted.
 
 - **DEV-010 / Goal #016:** Python validates and produces experimental developer-only WAVs and acoustic traces. Browser JS does QA presentation, randomization, playback and local review feedback. No new production domain logic or expansion of existing migration debt. Rust sources, browser WASM and scored eligibility are unchanged. No Rust rebuild required for this checkpoint.
+
+- DEV-011: documentation-only listening review; no new production or QA logic, no changed language ownership or migration debt. RP-001 remains open.
