@@ -10,7 +10,7 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support.ui import Select, WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -31,7 +31,7 @@ class ThreadedServer(socketserver.ThreadingTCPServer):
 
 
 def _build_driver():
-    chromium = shutil.which("chromium") or shutil.which("google-chrome")
+    chromium = shutil.which("chromium") or shutil.which("google-chrome") or shutil.which("chrome")
     if not chromium:
         pytest.skip("Chromium/Chrome binary not available")
     options = Options()
@@ -84,6 +84,15 @@ def test_svarachanam_browser_e2e():
         time.sleep(0.25)
         state_after = driver.execute_script("return window.__SVARACHANAM_STATE__;")
         assert state_after["lastPlaySucceeded"] is True
+
+        Select(driver.find_element(By.ID, "pack-select")).select_by_value("tam-in-pilot")
+        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__?.itemId") == "tam-001")
+        Select(driver.find_element(By.ID, "recording-select")).select_by_value("tam-002")
+        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__?.itemId") == "tam-002")
+        assert driver.find_element(By.ID, "item-orthography").text == "பணி"
+        play_count = driver.execute_script("return window.__SVARACHANAM_STATE__.playCount")
+        wait.until(EC.element_to_be_clickable((By.ID, "play-btn"))).click()
+        wait.until(lambda d: d.execute_script("return window.__SVARACHANAM_STATE__.playCount") > play_count)
 
         severe = [e for e in driver.get_log("browser") if e.get("level") == "SEVERE"]
         assert severe == [], f"Unexpected browser console errors: {severe}"

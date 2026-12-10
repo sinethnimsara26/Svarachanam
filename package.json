@@ -8,7 +8,7 @@
     "npm": ">=10.0.0"
   },
   "scripts": {
-    "validate:schemas": "ajv validate -s schemas/pack-index.schema.json -d web/data/pack-index.json && ajv validate -s schemas/language-pack.schema.json -d web/data/packs/tam-in-sample.json",
+    "validate:schemas": "ajv validate -s schemas/pack-index.schema.json -d web/data/pack-index.json && ajv validate -s schemas/language-pack.schema.json -d \"web/data/packs/*.json\"",
     "serve": "python3 -m http.server 8000 --directory web"
   },
   "devDependencies": {

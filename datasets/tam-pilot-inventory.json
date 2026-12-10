@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tam-001",
+    "orthography": "பனி",
+    "transliteration": "paṉi",
+    "categoryId": "nasal",
+    "categoryLabel": "Nasal contrasts",
+    "phoneticFocus": [
+      "n"
+    ],
+    "phoneticContext": "Intervocalic between a and i",
+    "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பனி.wav",
+    "contributor": "Sriveenkat",
+    "speakerId": "Lingua Libre:Q909934",
+    "sha1Original": "c220d25bf97e93e8f8873dda6171139f46c38eef"
+  },
+  {
+    "id": "tam-002",
+    "orthography": "பணி",
+    "transliteration": "paṇi",
+    "categoryId": "nasal",
+    "categoryLabel": "Nasal contrasts",
+    "phoneticFocus": [
+      "ɳ"
+    ],
+    "phoneticContext": "Intervocalic between a and i",
+    "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பணி.wav",
+    "contributor": "Sriveenkat",
+    "speakerId": "Lingua Libre:Q909934",
+    "sha1Original": "bbc635061670c4e7be565df328b4705fb00cb247"
+  },
+  {
+    "id": "tam-003",
+    "orthography": "மணம்",
+    "transliteration": "maṇam",
+    "categoryId": "nasal",
+    "categoryLabel": "Nasal contrasts",
+    "phoneticFocus": [
+      "ɳ"
+    ],
+    "phoneticContext": "Intervocalic between a and a",
+    "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-மணம்.wav",
+    "contributor": "Sriveenkat",
+    "speakerId": "Lingua Libre:Q909934",
+    "sha1Original": "164591b53d7f2ea091c1f173c1475188073a4684"
+  },
+  {
+    "id": "tam-004",
+    "orthography": "பல்லி",
+    "transliteration": "palli",
+    "categoryId": "lateral",
+    "categoryLabel": "Lateral contrasts",
+    "phoneticFocus": [
+      "lː"
+    ],
+    "phoneticContext": "Medial geminate between a and i",
+    "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பல்லி.wav",
+    "contributor": "Sriveenkat",
+    "speakerId": "Lingua Libre:Q909934",
+    "sha1Original": "df5e27636200c1522266ea5c5054e4ff70edb098"
+  },
+  {
+    "id": "tam-005",
+    "orthography": "பள்ளி",
+    "transliteration": "paḷḷi",
+    "categoryId": "lateral",
+    "categoryLabel": "Lateral contrasts",
+    "phoneticFocus": [
+      "ɭː"
+    ],
+    "phoneticContext": "Medial geminate between a and i",
+    "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பள்ளி.wav",
+    "contributor": "Sriveenkat",
+    "speakerId": "Lingua Libre:Q909934",
+    "sha1Original": "9c694d87d70775f7ecea17e1273fb3827014bfce"
+  },
+  {
+    "id": "tam-006",
+    "orthography": "நீலம்",
+    "transliteration": "nīlam",
+    "categoryId": "lateral",
+    "categoryLabel": "Lateral contrasts",
+    "phoneticFocus": [
+      "l"
+    ],
+    "phoneticContext": "Intervocalic after long ī and before a",
+    "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-நீலம்.wav",
+    "contributor": "Sriveenkat",
+    "speakerId": "Lingua Libre:Q909934",
+    "sha1Original": "aa98eab60b6d3ec1dae9a25d51d43d0ce955aa58"
+  }
+]

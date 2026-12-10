@@ -1,5 +1,7 @@
 # Architecture Overview
 
+This is the Phase 01A transitional implementation. ADR-009 assigns future production domain logic to Rust and keeps browser integration thin. The [Rust purity audit](RUST_PURITY.md) records the current Python audio pipeline and the parity requirement for its replacement.
+
 ## Layered Design
 
 1. **Static Frontend (`web/`):**

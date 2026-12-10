@@ -1,4 +1,32 @@
-# Test Results — Phase 00B Infrastructure Verification
+# Test Results
+
+## Phase 01A integration closeout — 2026-12-10
+
+Reused Windows 11 dependencies (Python 3.12.16, uv 0.13.13, Node.js 24.21.0, npm 11.19.0, FFmpeg and headless Chrome/Selenium).
+
+| Check | Result |
+| :--- | :--- |
+| `npm run validate:schemas` | Passed for the index and both packs. |
+| `uv run --frozen pytest --tb=short` | 21 passed, 0 failed, 0 skipped. Confirmed Chrome sample and pilot playback and all 12 pilot WAVs' existence, decoding, checksums and attribution. One existing `audioop` deprecation warning (KI-002). |
+| Integration audit | Both exact parent checkpoints preserved. Phase 01A non-documentation content unchanged, required records present, canonical IDs unique, references checked, and no unresolved conflict markers, caches or credential strings found in the reviewed diff. |
+| Unexecuted | Native Tamil auditory review and low-vision/TV acceptance testing. Live downloads were not repeated for this integration. |
+
+## Phase 01A — 2026-12-10
+
+Windows 11, Python 3.12.16, uv 0.13.13, Node.js 24.21.0, npm 11.19.0, FFmpeg N-127142-g12b7b9891b, and headless Chrome via Selenium 4.54.0.
+
+| Check | Result |
+| :--- | :--- |
+| Baseline `ea84b74`, `scripts/bootstrap.ps1` | Passed. Frozen dependency installation and both baseline AJV validations succeeded. |
+| Baseline `uv run --frozen pytest --tb=short` | 5 passed, 1 failed, 1 skipped. The AJV test invoked bare `npm` through Windows CreateProcess and raised WinError 2. The browser lookup skipped because it did not find Chrome on PATH. |
+| Final `npm run validate:schemas` | Passed for the index and both language packs. |
+| Final `uv run --frozen pytest --tb=short` | 21 passed. Includes legacy அரசு peak normalization, Chrome sample and pilot playback, pilot SHA-1/SHA-256 and embedded attribution checks, and successful decoding of every referenced pilot WAV. The existing pydub audioop deprecation warning remains (KI-002). |
+| Live acquisition and cache replay | Six sources downloaded and verified. A replay into a separate directory reused the six original cache entries and reproduced all twelve WAVs byte for byte. The manifest replay matched before the subsequent addition of explicit Commons MediaInfo IDs. |
+| Human Tamil auditory verification | Pending for all six recordings. |
+
+The first Windows Chrome run reached pilot recording selection and failed only on a pre-existing missing favicon request. The final run used Chrome on PATH and completed with zero severe console errors.
+
+## Phase 00B Infrastructure Verification
 
 **Execution Date:** 2026-12-09  
 **Environment:** Debian GNU/Linux 12 (`x86_64`), Python `3.11.2`, `uv 0.13.13`, Node.js `v22.24.0`, `npm 10.9.9`, FFmpeg `5.1.9`, Chromium `156.0.8078.114`
