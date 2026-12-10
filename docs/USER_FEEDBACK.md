@@ -24,3 +24,8 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-017** | 2026-12-10 | Implemented awaiting user verification | Goal #013: remove Tamil-specific product branding and show the name स्वरचनम् alongside Svarachanam. | DEV-007, ADR-016. Language-specific names are retained inside packs. |
 | **FB-018** | 2026-12-10 | Implemented awaiting user verification | Goal #013: make activity, playback and review controls icon-first with visible labels. | DEV-007, SRC-009. |
 | **FB-019** | 2026-12-10 | Implemented | Goal #013: make reuse-first, license-aware engineering a permanent rule. | DEV-007, REQ-014 and ADR-015. |
+| **FB-020** | 2026-12-10 | Open, awaiting listening review | In the N comparison, பணி was perceived louder than பனி. Aim for comparable presentation without altering speech cues. | KI-006, ADR-017. [Measured audit](AUDIO_LOUDNESS_AUDIT.md) found no digital routing fault. |
+| **FB-021** | 2026-12-10 | Implemented awaiting review | Use स्वरचनम् as the sole visible brand name. | ADR-018. Browser title retains Svarachanam. |
+| **FB-022** | 2026-12-10 | Implemented awaiting review | Goal #014 follow-up to FB-018. Make leading icons more prominent across primary, playback and answer controls. | DEV-008. |
+| **FB-023** | 2026-12-10 | Implemented awaiting review | Goal #014 follow-up to FB-015. Refine layered glass-like surfaces and interaction feedback. | DEV-008. |
+| **FB-024** | 2026-12-10 | Noted | Keep the direction, scale and structure of the balanced dark design. | Goal #014. Display comfort remains open. |

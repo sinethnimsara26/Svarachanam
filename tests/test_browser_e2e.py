@@ -72,7 +72,7 @@ def chrome():
         "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1",
     ):
         options.add_argument(argument)
-    options.set_capability("goog:loggingPrefs", {"browser": "ALL"})
+    options.set_capability("goog:loggingPrefs", {"browser": "ALL", "performance": "ALL"})
     driver_path = shutil.which("chromedriver")
     driver = webdriver.Chrome(options=options, service=Service(driver_path) if driver_path else Service())
     try:
@@ -161,6 +161,82 @@ def test_comparison_pairs_keyboard_and_playback_interruption(chrome, local):
     assert find(chrome, "audio-status").text == ""
     assert not find(chrome, "choice-0").is_enabled()
     assert chrome.execute_script("return window.reviewPlayers.every(player => player.paused)")
+
+
+def test_loudness_paths_cache_and_gain(chrome, local):
+    """Observe media routing and gain for the reported N pair on the live preview."""
+    chrome.execute_cdp_cmd("Network.enable", {})
+    network = {}
+    try:
+        for cache_disabled in (True, False):
+            chrome.execute_cdp_cmd("Network.setCacheDisabled", {"cacheDisabled": cache_disabled})
+            go(chrome, local)
+            chrome.get_log("performance")
+            chrome.execute_script("""
+                window.audioAudit = [];
+                window.auditGraphs = 0;
+                for (const key of ['AudioContext', 'webkitAudioContext']) {
+                  if (window[key]) window[key] = new Proxy(window[key], {
+                    construct(target, args) { ++window.auditGraphs; return new target(...args); }
+                  });
+                }
+                const NativeAudio = window.Audio;
+                window.Audio = function (...args) {
+                  const player = new NativeAudio(...args);
+                  player.addEventListener('playing', () => window.audioAudit.push({
+                    url: player.currentSrc, volume: player.volume, rate: player.playbackRate,
+                    muted: player.muted, duration: player.duration,
+                  }));
+                  return player;
+                };
+            """)
+            if cache_disabled:
+                find(chrome, "play-normalized").click()
+                wait_finished(chrome)
+                chrome.find_element(By.XPATH, "//button[contains(., 'Play original')]").click()
+                wait_finished(chrome)
+            choose(chrome, "compare")
+            for side in (0, 1):
+                find(chrome, f"compare-{side}").click()
+                wait_finished(chrome)
+            if cache_disabled:
+                choose(chrome, "blind")
+                find(chrome, "blind-play").click()
+                wait_finished(chrome)
+            assert chrome.execute_script("return window.auditGraphs") == 0
+            observed = chrome.execute_script("return window.audioAudit")
+            names = [entry["url"].rsplit("/", 1)[1] for entry in observed]
+            warm_expected = ["tam-001-normalized.wav", "tam-002-normalized.wav"]
+            if cache_disabled:
+                assert names[:-1] == ["tam-001-normalized.wav", "tam-001-original.wav", *warm_expected]
+                assert names[-1] in warm_expected
+            else:
+                assert names == warm_expected
+            assert all(entry["volume"] == 0.8 and entry["rate"] == 1 and not entry["muted"]
+                       for entry in observed)
+            responses = []
+            for entry in chrome.get_log("performance"):
+                message = json.loads(entry["message"])["message"]
+                if message["method"] != "Network.responseReceived":
+                    continue
+                response = message["params"]["response"]
+                if response["url"].endswith(".wav"):
+                    responses.append({
+                        "url": response["url"], "status": response["status"],
+                        "disk_cache": response.get("fromDiskCache", False),
+                        "service_worker": response.get("fromServiceWorker", False),
+                    })
+            assert not any(response["service_worker"] for response in responses)
+            if cache_disabled:
+                assert set(names) <= {response["url"].rsplit("/", 1)[1] for response in responses
+                                      if response["status"] in (200, 206)}
+                assert not any(response["disk_cache"] for response in responses)
+            network["cold" if cache_disabled else "cache_enabled"] = {
+                "playing": observed, "responses": responses,
+            }
+        print(json.dumps(network))
+    finally:
+        chrome.execute_cdp_cmd("Network.setCacheDisabled", {"cacheDisabled": False})
 
 
 def test_blind_requires_hearing_and_excludes_answer_text_until_submission(chrome, local):
@@ -296,7 +372,8 @@ def test_mobile_desktop_tv_layout_branding_and_single_dark_theme(chrome, local):
 
     try:
         assert not chrome.find_elements(By.CSS_SELECTOR, "#theme, #tv-mode, .preferences")
-        assert chrome.find_element(By.CSS_SELECTOR, "h1 span[lang='sa-Deva']").text == "स्वरचनम्"
+        assert chrome.find_element(By.CSS_SELECTOR, "h1[lang='sa-Deva']").text == "स्वरचनम्"
+        assert chrome.title == "Svarachanam"
         assert "Tamil sound practice" not in chrome.find_element(By.TAG_NAME, "header").text
         assert chrome.execute_script("""
             const mark = document.querySelector('.mark');
@@ -311,14 +388,23 @@ def test_mobile_desktop_tv_layout_branding_and_single_dark_theme(chrome, local):
         metrics(1280, 900)
         check()
         assert chrome.execute_script("""
+            return [...document.querySelectorAll('.modes .icon, .controls .icon')]
+              .every(icon => icon.getBoundingClientRect().width >= 28);
+        """)
+        assert chrome.execute_script("""
             return parseFloat(getComputedStyle(document.documentElement).fontSize) === 20 &&
               document.querySelector('.recording .controls').getBoundingClientRect().bottom < innerHeight;
         """)
-        capture("Svarachanam-013-desktop.png")
-        metrics(390, 844)
+        capture("Svarachanam-014-desktop.png")
         choose(chrome, "compare")
+        capture("Svarachanam-014-desktop-comparison.png")
+        metrics(390, 844)
         check()
-        capture("Svarachanam-013-mobile.png")
+        assert chrome.execute_script("""
+          const label = document.querySelector('[data-mode=compare] span');
+          return label.getBoundingClientRect().height <= parseFloat(getComputedStyle(label).lineHeight) + 1;
+        """)
+        capture("Svarachanam-014-mobile.png")
         metrics(640, 450)
         check()
         metrics(1920, 1080)
@@ -330,7 +416,7 @@ def test_mobile_desktop_tv_layout_branding_and_single_dark_theme(chrome, local):
             const focus = getComputedStyle(document.activeElement);
             return document.activeElement.matches(':focus-visible') && focus.outlineWidth === '3px';
         """)
-        capture("Svarachanam-013-TV.png")
+        capture("Svarachanam-014-TV.png")
         choose(chrome, "blind")
         assert "Exploratory and unscored" in find(chrome, "activity").text
         chrome.execute_script("localStorage.setItem('svarachanam-theme', 'night')")

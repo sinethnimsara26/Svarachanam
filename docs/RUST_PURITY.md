@@ -26,3 +26,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - 2026-12-10 — DEV-005 changes only web presentation and stored display preferences. Rust/WASM practice logic, recording assets and launcher behavior retain their existing ownership. RP-001 remains open.
 - 2026-12-10 — DEV-006 reuses the existing Python loopback file server and built Rust browser assets. RP-001 remains open.
 - 2026-12-10 — DEV-007 changes presentation, removes stored appearance-mode reads and adds local brand assets. Existing Rust/WASM domain logic, playback lifecycle and recording data are retained. RP-001 remains open.
+
+- 2026-12-10 — DEV-008 uses Python/SciPy and FFmpeg only to measure existing WAVs and simulate candidate gains. No production audio math or new dependencies. Rust/WASM, assets, eligibility and playback code remain intact. RP-001 remains open.

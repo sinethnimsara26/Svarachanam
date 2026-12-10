@@ -1,5 +1,12 @@
 # Test Results
 
+## Goal #014 — 2026-12-10
+
+- **Pass:** `npm run validate:schemas` validated all three documents. Python/Selenium suite against the live loopback preview passed 30 tests, with one existing `audioop` warning. Three focused checks passed again after the final mobile label and audit handling refinements.
+- **Pass:** The [loudness audit](AUDIO_LOUDNESS_AUDIT.md) verified all 14 served hashes. Chrome traced both N comparison buttons with and without cache, and verified library and blind routing at volume 0.8, rate 1. Playback, rapid switching, expected-label gating and local operation passed.
+- **Pass:** Captured and inspected desktop library and comparison, mobile and 1080p screenshots. Layout, contrast, icon sizing, full mobile Compare label, Devanagari wordmark and keyboard focus passed. Opened the final localhost revision in Brave.
+- **Not run:** Physical playback audition, user loudness matching, native Tamil label review and physical TV review. Rust/WASM inputs were unchanged and the existing browser build was reused.
+
 ## Goal #013 visual redesign — 2026-12-10
 
 - `npm run validate:schemas` passed all three documents. The existing Python/Selenium suite passed **27 tests** against `http://127.0.0.1:8765/`. After a final CSS refinement, the focused branding/layout case passed again. The existing `audioop` warning remains. The Rust suite and WASM build were not repeated because their inputs were unchanged.

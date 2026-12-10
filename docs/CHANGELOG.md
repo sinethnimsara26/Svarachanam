@@ -2,6 +2,11 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Goal #014 — 2026-12-10
+
+- Audited short-token loudness and live media routing. Retained the current gain-only derivatives and documented a listening review.
+- Refined the dark surfaces, leading icons and Devanagari wordmark without changing the practice workflow.
+
 ## Goal #013 visual redesign — 2026-12-10
 
 - Replaced appearance presets with a balanced dark layout, multilingual header, original listening mark and icon-first controls. Retained browser zoom and the three practice activities.

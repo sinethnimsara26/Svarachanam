@@ -13,6 +13,9 @@
   --divider: #3a494a;
   --link: #a9dfcb;
   --focus: #edcf91;
+  --edge-light: #d4f0df14;
+  --panel-light: #a4c8bd10;
+  --elevation: 0 12px 30px #080c1070;
   --error-bg: #302320;
   --error-ink: #f7d2bd;
   font: 125%/1.48 system-ui, "Nirmala UI", "Iskoola Pota", sans-serif;
@@ -21,15 +24,26 @@
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body { margin: 0; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 18% 2%, #21433954 0, transparent 50%),
+    radial-gradient(ellipse at 88% 10%, #293b4b5c 0, transparent 48%),
+    var(--paper);
+}
 .shell { width: min(100% - 2.4rem, 58rem); margin-inline: auto; }
-.top { background: #181d21; border-bottom: 1px solid var(--divider); }
+.top {
+  background: #181d21;
+  background-image: linear-gradient(106deg, #3e594740, #1e263761);
+  border-bottom: 1px solid var(--divider);
+  box-shadow: inset 0 1px var(--edge-light), 0 4px 17px #080c1038;
+}
 .top-inner { padding-block: .78rem; }
 .brand { display: flex; align-items: center; gap: .78rem; }
 .mark { display: block; width: 2.2rem; height: 2.2rem; object-fit: contain; flex: none; }
 h1, h2, h3, p { margin: 0; overflow-wrap: anywhere; }
-h1 { display: flex; align-items: baseline; flex-wrap: wrap; gap: .12rem .56rem; font-size: 1.25rem; font-weight: 780; line-height: 1.3; }
-h1 span { color: var(--link); font-size: .94em; font-weight: 650; }
+h1 { color: var(--link); font: 770 1.46rem/1.38 "Nirmala UI", "Noto Sans Devanagari", Mangal, system-ui, sans-serif; }
 .brand p { font-size: .84rem; font-weight: 570; color: var(--muted); }
 h2 { font-size: 1.52rem; font-weight: 760; line-height: 1.23; letter-spacing: -.02em; }
 h3 { font-size: 1rem; font-weight: 730; }
@@ -37,6 +51,7 @@ button, select, summary { min-height: max(56px, 2.8rem); font: inherit; font-wei
 button, select {
   border: 1px solid var(--line); border-radius: .52rem; padding: .36rem .68rem;
   color: var(--ink); background: var(--control);
+  box-shadow: inset 0 1px var(--edge-light);
 }
 button, summary { display: inline-flex; align-items: center; justify-content: center; gap: .42rem; overflow-wrap: anywhere; }
 select { width: 100%; min-width: 0; }
@@ -46,30 +61,43 @@ button:disabled { color: var(--muted); border-style: dashed; background: var(--s
 button:not(:disabled):hover, summary:hover { background: var(--hover); color: var(--ink); }
 button.primary, .modes button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--line); }
 button.primary:not(:disabled):hover, .modes button[aria-pressed="true"]:not(:disabled):hover { background: #305d52; }
+button:not(:disabled):active { background: #253c36; box-shadow: inset 0 2px 5px #090f127a; }
 button.primary:disabled { color: var(--muted); background: var(--surface); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+button:focus-visible, summary:focus-visible { box-shadow: inset 0 1px var(--edge-light), 0 0 0 5px #edcf9120; }
 .skip { position: fixed; z-index: 1; top: .6rem; left: .6rem; padding: .45rem; background: var(--control); transform: translateY(-180%); }
 .skip:focus { transform: none; }
 .modes {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; margin-block: .9rem .8rem;
-  background: var(--surface); border: 1px solid var(--divider); border-radius: .73rem; padding: .28rem;
+  background: var(--surface);
+  background-image: linear-gradient(105deg, var(--panel-light), #607f9d11);
+  border: 1px solid var(--divider); border-radius: .73rem; padding: .28rem;
+  box-shadow: inset 0 1px var(--edge-light), var(--elevation);
 }
-.modes button[aria-pressed="true"] { box-shadow: inset 0 -.12rem var(--line); }
+.modes button { gap: .56rem; }
+.modes button[aria-pressed="true"] { box-shadow: inset 0 1px var(--edge-light), inset 0 -.12rem var(--line); }
 #load-status { color: var(--muted); margin-bottom: .65rem; }
 #load-status:empty { display: none; }
 #load-status[data-error] { border-inline-start: .2rem solid var(--error-ink); padding: .65rem; background: var(--error-bg); color: var(--error-ink); }
 .workspace { display: grid; grid-template-columns: minmax(12.6rem, 1fr) minmax(0, 3fr); gap: .8rem; align-items: start; margin-bottom: 1.4rem; }
 aside, .practice {
   background: var(--surface);
-  background-image: linear-gradient(135deg, #a4c8bd08, transparent 75%);
+  background-image: linear-gradient(135deg, var(--panel-light), #687d9610 72%, transparent);
   padding: .85rem; border: 1px solid var(--divider); border-radius: .8rem; min-width: 0;
+  box-shadow: inset 0 1px var(--edge-light), var(--elevation);
 }
 aside label { display: block; font-weight: 700; font-size: .91rem; margin: .58rem 0 .25rem; }
 aside > label:first-child { margin-top: 0; }
 aside select { font-size: .9rem; padding-inline: .4rem; }
 .field { min-width: 0; }
 .subtitle { color: var(--muted); font-size: .94rem; font-weight: 530; margin: .23rem 0; }
-.recording, .pair-card { background: var(--panel); border: 1px solid var(--divider); border-radius: .68rem; padding: .8rem; min-width: 0; }
+.recording, .pair-card {
+  background: var(--panel);
+  background-image: linear-gradient(145deg, #55766a21, #576b8a0e 85%);
+  border: 1px solid var(--divider);
+  border-radius: .68rem; padding: .8rem; min-width: 0;
+  box-shadow: inset 0 1px var(--edge-light), 0 5px 14px #080c103f;
+}
 .recording, .pair-grid { margin-block-start: .65rem; }
 .word { font: 760 clamp(2.65rem, 6vw, 3.85rem)/1.36 "Nirmala UI", system-ui, sans-serif; margin: .12rem 0; overflow-wrap: anywhere; }
 .pair-card .word { font-size: clamp(2.55rem, 5vw, 3.25rem); }
@@ -78,6 +106,8 @@ aside select { font-size: .9rem; padding-inline: .4rem; }
 .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .42rem; margin-top: .65rem; }
 .controls > button { max-width: 100%; }
 .icon { display: block; flex: 0 0 auto; width: 1.06em; height: 1.06em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.modes .icon, .controls .icon, .pair-card button .icon, .answers .icon { width: 1.55em; height: 1.55em; }
+.controls button, .pair-card button, .answers button { gap: .52rem; }
 .pair-grid, .answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .58rem; }
 .pair-card button { width: 100%; margin-top: .48rem; }
 .sound { font-size: 1.15rem; font-weight: 760; }
@@ -102,7 +132,7 @@ a { color: var(--link); }
 dialog { color: var(--ink); background: var(--surface); border: 2px solid var(--line); }
 dialog::backdrop { background: #070909c7; }
 @media (prefers-reduced-motion: no-preference) {
-  button:not([data-mode]), summary { transition: background-color 140ms ease, border-color 140ms ease; }
+  button:not([data-mode]), summary { transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease; }
 }
 @media (min-width: 1600px) {
   .shell { width: min(100% - 4rem, 65rem); }
@@ -123,6 +153,10 @@ dialog::backdrop { background: #070909c7; }
   h1 { font-size: 1.13rem; }
   aside, .practice, .pair-card, .recording { padding: .62rem; }
   .modes { gap: .24rem; margin-block: .62rem; }
-  .modes button { padding-inline: .27rem; font-size: .8rem; gap: .22rem; }
+  .modes button { padding-inline: .2rem; font-size: .8rem; gap: .16rem; }
+  .modes .icon { width: 1.1rem; height: 1.1rem; }
   .pair-grid, .answers { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 365px) {
+  .modes button { flex-direction: column; gap: .12rem; }
 }

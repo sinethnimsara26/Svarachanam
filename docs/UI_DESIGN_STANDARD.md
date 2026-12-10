@@ -3,6 +3,7 @@
 User requirement REQ-012. Follow the established accessibility principles of the prior language reader, without copying private assets or content. The design should feel polished, calm, legible and usable at distance, not like a tiny desktop dashboard enlarged after the fact.
 
 ## Visual requirements
+- Use स्वरचनम् as the sole visible brand name with a neutral subtitle. Preserve diacritics and the final virama. Use larger leading icons for primary actions and smaller icons for secondary actions.
 - **Appearance:** Use one eye-comfortable dark theme, including native controls and dialogs. Layer charcoal surfaces with readable borders, solid fallbacks and restrained gradients or translucency. Goal #013 supersedes the previous Dark/Light/Night and large-text presets. Ignore those stored preferences. Preserve ordinary browser zoom and reflow.
 - Strong foreground/background contrast; target at least 4.5:1 for ordinary text, 3:1 for large text and essential control boundaries, and prefer substantially higher contrast where practical. Never rely on color alone for correct/wrong, selection or focus.
 - Use a balanced hierarchy and relative units. The prototype uses 20 CSS px body text at standard browser zoom. Keep navigation, the recording and its actions together on typical desktops. Preserve legible native scripts, IPA, Sinhala and secondary labels at mobile and TV sizes.

@@ -54,3 +54,9 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - One dark theme replaced FB-011's appearance presets under ADR-016. REQ-014 and ADR-015 record the permanent reuse-first rule. Existing Rust/WASM, phonetic data and recordings were preserved. The same localhost listener served the redesigned browser preview. No new ZIP was built.
 - Updated the six mandatory records, policies, requirements, feedback, handoff, design standard, decisions, sources, issues, architecture, attribution and review guide. Checked dataset, roadmap, vision, environment, GitHub workflow and storage records. No changes needed there.
 - Passed 27 regression tests, focused final layout check and all three schema checks. Reviewed desktop, mobile and TV screenshots. Next: pause development for the maintainer's hands-on review.
+
+## DEV-008 — 2026-12-10 — Goal #014
+
+- Used `git show` to read `prompts/PROMPT-014.md` at archive commit `bd4dbcd99aff8aa1160f6877320f7434f9a7c11b`. Worked on `prototype/v0.1-review` from `fe2ba77d9ad901dfb11c585998fc8694c7e03325`.
+- Measured all 14 WAVs, checked live hashes and cache/player behavior, evaluated two gain-only simulations, and retained the audio. See the [audit](AUDIO_LOUDNESS_AUDIT.md), FB-020 and ADR-017.
+- Kept the ear icon and refined the header, control icons and static glass-like surfaces. Updated the six closeout records and relevant feedback, requirements, UI standard, decisions, sources, issues and handoff. Checked attribution, dataset, roadmap, environment, storage, workflow and architecture. No changes needed in those records. Next: maintainer listens to the N pair in Compare.
