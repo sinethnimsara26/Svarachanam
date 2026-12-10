@@ -16,6 +16,8 @@
   </div></header>
   <main class="shell qa">
     <h1>Audio QA</h1>
+    <p>Check left/right balance first. Then compare the three DeepFilterNet strengths on பணி for background sound and naturalness before comparing both words at the same setting.</p>
+    <p><a href="#balance-check" id="jump-balance">Go to left/right audio check</a></p>
     <p id="load" role="status">Loading review audio…</p>
     <div id="lab" hidden>
       <section aria-labelledby="compare-words">
@@ -121,7 +123,37 @@
           <output id="segment-summary" hidden></output>
         </form>
       </section>
-      <details class="qa-diagnostics">
+      <details class="qa-diagnostics" id="balance-check">
+        <summary>Left/right audio check</summary>
+        <p>At a comfortable volume, compare the same soft tone through both routes. Both are intended to sound centered.</p>
+        <div class="qa-actions" data-navigation>
+          <button type="button" data-balance="tone" data-route="mono"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Centered tone · normal</button>
+          <button type="button" data-balance="tone" data-route="dual"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Centered tone · dual mono</button>
+        </div>
+        <label for="balance-word">Recording for route check</label>
+        <select id="balance-word"></select>
+        <label for="balance-version">Version for both routes</label>
+        <select id="balance-version"></select>
+        <div class="qa-actions" data-navigation>
+          <button type="button" data-balance="speech" data-route="mono"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play normal route</button>
+          <button type="button" data-balance="speech" data-route="dual"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play dual mono</button>
+          <button type="button" id="replay-balance" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Replay</button>
+          <button type="button" id="stop-balance" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg>Stop</button>
+        </div>
+        <p id="balance-status" role="status"></p>
+        <form id="balance-feedback">
+          <label for="balance-result">How did the last route sound?</label>
+          <select id="balance-result">
+            <option value="centered">Centered</option>
+            <option value="left">Louder left</option>
+            <option value="right">Louder right</option>
+            <option value="unsure">Unsure</option>
+          </select>
+          <button type="submit" id="save-balance" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg>Save balance feedback</button>
+          <p id="balance-saved" role="status"></p>
+        </form>
+      </details>
+      <details class="qa-diagnostics" id="acoustic-diagnostics">
         <summary>Acoustic diagnostics</summary>
         <label for="plot-token">Recording</label>
         <select id="plot-token"></select>

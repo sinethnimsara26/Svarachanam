@@ -1,5 +1,7 @@
 # Goal #018 — stronger denoising trials
 
+Goal #019 adds the final [18/30/45 dB comparison and digital channel checks](AUDIO_CHANNELS_AND_STRENGTHS.md). The original #018 results below remain a historical checkpoint.
+
 ## Listen on localhost
 
 [Open Audio QA](http://127.0.0.1:8765/qa/). The two-word selector starts on **FFT moderate**, with **FFT strong** and **DeepFilterNet 3** as alternatives. Both words use the selected treatment. The same-word section provides each recording and its signed residue at playback gain 0.8. The segment tool uses the aligned full-length candidates. Feedback is associated with word, treatment and exact WAV hash. Older revisions remain available in their original browser records.

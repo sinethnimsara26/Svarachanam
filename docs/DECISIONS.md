@@ -30,3 +30,5 @@
 | **ADR-022** | 2026-12-11 | Accepted | **Label word comparison separately and localize the cue before further cleanup** | FB-033/034, KI-007. Default to both words at the same experimental version. Preserve the existing trial and provide editable timed audition and local version-linked marks. Defer suppression until the suspected range can be reviewed. |
 
 | **ADR-023** | 2026-12-11 | Accepted | **Stronger review-only trials after rejection of edge cleanup** | FB-035/KI-007. Compare two fixed-floor FFT strengths and a pinned offline model. Keep aligned timing, equal browser gain, hash-bound feedback and playable residue. Treat changed speech as a possibility and require maintainer audition before any promotion. |
+
+| **ADR-024** | 2026-12-11 | Accepted | **Preserve normal mono routing and add explicit dual-mono diagnosis** | REQ-020, FB-037/KI-008. The instrumented normal route and independent stereo mirror passed. Keep the speaker upmix, reject malformed stereo for known-mono QA input and offer a separate equal-copy route and center reference. Digital evidence cannot close a subjective balance report. |

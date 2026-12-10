@@ -1,5 +1,10 @@
 # Changelog
 
+## Goal #019 · 2026-12-11
+
+- Add centered-tone and identical dual-mono route checks, mono decode guard and route-specific feedback.
+- Add matched 30 and 45 dB DeepFilterNet strength trials and signed residues, preserving the prior 18 dB version and FFT assets.
+
 ## Goal #018 · 2026-12-11
 
 - Generated four review-only FFT candidates and two offline DeepFilterNet 3 alternatives with signed residues. Added shared pair and named same-word playback, segment audition and hash-bound feedback.

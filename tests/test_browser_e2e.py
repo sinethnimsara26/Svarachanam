@@ -519,7 +519,11 @@ def test_live_edge_qa(chrome, local):
         from generate_denoise_trials import generate
         generate()
     denoise = json.loads(denoise_file.read_text(encoding="utf-8"))
+    strengths_file = WEB / "qa/generated/deepfilter_strengths.json"
+    strengths = json.loads(strengths_file.read_text(encoding="utf-8")) if strengths_file.is_file() else {"records": []}
+    added = {row["id"]: row["variants"] for row in strengths["records"]}
     for row in denoise["records"]:
+        row["variants"].update(added.get(row["id"], {}))
         for variant in row["variants"].values():
             for path, sha in ((variant["path"], variant["sha256"]), (variant["residue_path"], variant["residue_sha256"])):
                 with urlopen(urljoin(url, path), timeout=5) as reply:
@@ -587,7 +591,8 @@ def test_live_edge_qa(chrome, local):
             retroflex = find(chrome, "play-retroflex")
             assert ordinary.accessible_name == "Play ordinary N — பனி"
             assert retroflex.accessible_name == "Play retroflex N — பணி"
-            assert Select(find(chrome, "pair-version")).first_selected_option.get_attribute("value") == "fft_moderate"
+            assert Select(find(chrome, "pair-version")).first_selected_option.get_attribute("value") == ("deepfilter" if all(
+                "deepfilter" in row["variants"] for row in denoise["records"]) else "fft_moderate")
             chrome.execute_script("arguments[0].focus()", ordinary)
             ordinary.send_keys(Keys.ARROW_RIGHT)
             assert chrome.switch_to.active_element == retroflex
@@ -611,10 +616,11 @@ def test_live_edge_qa(chrome, local):
                 if captures:
                     assert chrome.save_screenshot(str(Path(captures) / f"Svarachanam-017-QA-{width}.png"))
             chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})
-            labels = {"fft_moderate": "FFT moderate", "fft_strong": "FFT strong", "deepfilter": "DeepFilterNet 3"}
+            labels = {"fft_moderate": "FFT moderate", "fft_strong": "FFT strong",
+                      "deepfilter": "18 dB limit", "deepfilter_30": "30 dB limit", "deepfilter_45": "45 dB limit"}
             for version, label in labels.items():
                 if not all(version in row["variants"] for row in denoise["records"]):
-                    assert version == "deepfilter"
+                    assert version.startswith("deepfilter")
                     continue
                 Select(find(chrome, "pair-version")).select_by_value(version)
                 for row in denoise["records"]:
@@ -695,7 +701,7 @@ def test_live_edge_qa(chrome, local):
             assert find(chrome, "audio").text == "Playback stopped."
             audition(find(chrome, "replay"), "../assets/audio/tam-in-pilot/tam-002-normalized.wav",
                      "பணி · Current normalized")
-            chrome.find_element(By.CSS_SELECTOR, ".qa-diagnostics summary").click()
+            chrome.find_element(By.CSS_SELECTOR, "#acoustic-diagnostics summary").click()
             wait_for(chrome, lambda d: "Protected" in find(d, "timing").text)
 
             missing = chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": """

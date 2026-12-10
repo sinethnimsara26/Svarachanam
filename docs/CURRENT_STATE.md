@@ -1,5 +1,9 @@
 # Current State
 
+## Goal #019 review checkpoint · 2026-12-11
+
+The [live QA lab](http://127.0.0.1:8765/qa/) now includes a centered-reference and route comparison plus DeepFilterNet 3 at 18, 30 and 45 dB limits. The QA graph renders identical, non-silent stereo channels in headless tests. Real earbud output and the listener's report remain unverified (FB-037/KI-008). The newly rendered strengths are review-only. FB-036/KI-007 stay open. [Digital and acoustic evidence](AUDIO_CHANNELS_AND_STRENGTHS.md)
+
 ## Goal #018 review checkpoint · 2026-12-11
 
 [Audio QA](http://127.0.0.1:8765/qa/) presents actual FFT moderate, FFT strong and DeepFilterNet 3 candidates for both N words. Each has a signed residue. FFT moderate is the default shared version. The edge-only treatment failed the maintainer's test; FB-035 and KI-007 remain open pending audition of the new treatments. Production WAVs, pack, WASM and eligibility are preserved. [Trial measurements](AUDIO_DENOISE_TRIALS.md)

@@ -52,3 +52,5 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.
 
 FB-035 remains open. Goal #018 supplies moderate FFT, strong FFT and DeepFilterNet 3 for both N recordings and signed residues. Await listening review of the newer candidates; the rejected edge-only comparison is retained as a reference.
+
+FB-036 and FB-037 remain open. Goal #019 delivers actual 30 and 45 dB alternatives and a centered reference plus route comparison. The tested app graph showed no digital imbalance. Listener balance and the outcome of the acoustic comparison remain for review.

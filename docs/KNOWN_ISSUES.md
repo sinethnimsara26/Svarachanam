@@ -28,3 +28,5 @@ KI-007 remains open after Goal #018. The edge-only method failed the maintainer'
 | **KI-008** | Open (Playback quality) | High | Reported left/right presentation imbalance in newer QA trials (FB-037). Goal #018 reports mono PCM16 candidates; QA source uses a common gain and direct destination connection, no explicit pan. Actual device output and rendered L/R equality not independently tested. Verify source, HTTP bytes, decoded channels, isolated stereo rendering and device-path comparison. No arbitrary balance correction. |
 
 DEV-016: DeepFilterNet 3 is the user's closest audible improvement so far, but the cue persists. KI-007 remains open. Separate the playback-channel investigation from noise suppression before further trials.
+
+KI-008 remains open after a digital pass. All tested QA stereo renders had identical non-silent L/R samples and the unmodified learning player was confirmed at volume 0.8. The physical output path has not been measured. KI-007 remains open pending review of the final 18/30/45 dB comparison.

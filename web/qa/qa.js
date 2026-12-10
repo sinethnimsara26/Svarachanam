@@ -14,7 +14,9 @@ const versions = {
 const denoiseVersions = {
   fft_moderate: "FFT moderate",
   fft_strong: "FFT strong",
-  deepfilter: "DeepFilterNet 3",
+  deepfilter: "DeepFilterNet 3 — 18 dB limit (previous)",
+  deepfilter_30: "DeepFilterNet 3 — 30 dB limit",
+  deepfilter_45: "DeepFilterNet 3 — 45 dB limit",
 };
 const hashes = /^[a-f0-9]{64}$/;
 const feedbackKey = "svarachanam-qa-017-feedback";
@@ -31,6 +33,7 @@ let records;
 let context;
 let node;
 let last;
+let lastBalance;
 let playbackRequest = 0;
 let plotRequest = 0;
 
@@ -51,9 +54,10 @@ function audioPath(token, version) {
   return path === expected[version] && hashes.test(records.get(token)?.[version]?.sha256) ? path : null;
 }
 
-function status(message, inSegment = false) {
+function status(message, inSegment = false, inBalance = false) {
   id("audio").textContent = message;
   id("segment-status").textContent = inSegment ? message : "";
+  id("balance-status").textContent = inBalance ? message : "";
 }
 
 function stop() {
@@ -64,6 +68,7 @@ function stop() {
   }
   id("stop").disabled = true;
   id("stop-segment").disabled = true;
+  id("stop-balance").disabled = true;
 }
 
 function decode(path, sha256) {
@@ -76,7 +81,9 @@ function decode(path, sha256) {
       const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
       const actual = Array.from(digest, byte => byte.toString(16).padStart(2, "0")).join("");
       if (actual !== sha256) throw new Error("Audio checksum mismatch");
-      return context.decodeAudioData(bytes);
+      const buffer = await context.decodeAudioData(bytes);
+      if (buffer.numberOfChannels !== 1) throw new Error("Expected mono WAV");
+      return buffer;
     }).catch(error => {
       decoded.delete(key);
       throw error;
@@ -85,29 +92,50 @@ function decode(path, sha256) {
   return decoded.get(key);
 }
 
+function centeredTone() {
+  const rate = context.sampleRate;
+  const buffer = context.createBuffer(1, Math.round(.65*rate), rate);
+  const samples = buffer.getChannelData(0);
+  for (let i = 0; i < samples.length; i++) {
+    const envelope = Math.min(1, i/(.03*rate), (samples.length-i-1)/(.03*rate));
+    samples[i] = .07*Math.sin(2*Math.PI*440*i/rate)*(.5-.5*Math.cos(Math.PI*envelope));
+  }
+  return buffer;
+}
+
+function dualMono(buffer) {
+  const dual = context.createBuffer(2, buffer.length, buffer.sampleRate);
+  for (const channel of [0, 1]) dual.copyToChannel(buffer.getChannelData(0), channel);
+  return dual;
+}
+
 async function play(selection) {
   stop();
-  const { token, version, times } = selection;
-  const path = audioPath(token, version);
-  if (!path) {
-    status("This recording version is unavailable.", Boolean(times));
+  const { token, version, times, tone, route } = selection;
+  const path = tone ? null : audioPath(token, version);
+  if (!tone && !path) {
+    status("This recording version is unavailable.", Boolean(times), Boolean(route));
     return;
   }
   const request = playbackRequest;
   const record = records.get(token);
-  const name = sounds[token].category + " — " + record.word + " · " + versions[version]
-    + (times ? " · " + times.join("–") + " ms" : "");
+  const label = tone ? "Centered tone" : sounds[token].category + " — " + record.word + " · " + versions[version];
+  const name = label + (times ? " · " + times.join("–") + " ms" : "")
+    + (route ? " · " + (route === "dual" ? "dual mono" : "normal route") : "");
   last = selection;
   id("replay").disabled = false;
   id("stop").disabled = false;
   id("replay-segment").disabled = !times;
   id("stop-segment").disabled = !times;
-  status("Loading " + name + "…", Boolean(times));
+  id("replay-balance").disabled = !route;
+  id("stop-balance").disabled = !route;
+  status("Loading " + name + "…", Boolean(times), Boolean(route));
   try {
     context ??= new AudioContext();
     await context.resume();
-    const buffer = await decode(path, record[version].sha256);
+    const mono = tone ? centeredTone() : await decode(path, record[version].sha256);
     if (request !== playbackRequest) return;
+    const buffer = route === "dual" ? dualMono(mono) : mono;
     const source = context.createBufferSource();
     const level = context.createGain();
     const when = context.currentTime;
@@ -129,7 +157,7 @@ async function play(selection) {
     source.onended = () => {
       if (request === playbackRequest) {
         node = null;
-        status("Finished " + name + ".", Boolean(times));
+        status("Finished " + name + ".", Boolean(times), Boolean(route));
         stop();
       }
       source.disconnect();
@@ -137,17 +165,23 @@ async function play(selection) {
     };
     source.start(when, offset, end - offset);
     node = source;
-    status("Playing " + name + ".", Boolean(times));
-  } catch {
+    if (route) {
+      lastBalance = tone ? {reference:"440hz-019", route} : {token, version, route, sha256:record[version].sha256};
+      id("save-balance").disabled = false;
+      id("balance-saved").textContent = "";
+    }
+    status("Playing " + name + ".", Boolean(times), Boolean(route));
+  } catch (error) {
     if (request !== playbackRequest) return;
-    status("Could not play " + name + ".", Boolean(times));
+    const hint = error.message === "Expected mono WAV" ? " Expected a mono recording." : "";
+    status("Could not play " + name + "." + hint, Boolean(times), Boolean(route));
     stop();
   }
 }
 
 function stopFromButton() {
   stop();
-  status("Playback stopped.", Boolean(last?.times));
+  status("Playback stopped.", Boolean(last?.times), Boolean(last?.route));
 }
 
 for (const button of pairButtons) button.addEventListener("click", () => {
@@ -157,9 +191,30 @@ id("cleanup-versions").closest("section").addEventListener("click", event => {
   const button = event.target.closest("button[data-version]");
   if (button) play({ token: word.value, version: button.dataset.version });
 });
-for (const control of ["replay", "replay-segment"]) id(control).addEventListener("click", () => play(last));
-for (const control of ["stop", "stop-segment"]) id(control).addEventListener("click", stopFromButton);
+for (const control of ["replay", "replay-segment", "replay-balance"]) id(control).addEventListener("click", () => play(last));
+for (const control of ["stop", "stop-segment", "stop-balance"]) id(control).addEventListener("click", stopFromButton);
 window.addEventListener("pagehide", stop);
+for (const button of document.querySelectorAll("[data-balance]")) {
+  button.addEventListener("click", () => play({
+    tone:button.dataset.balance === "tone", route:button.dataset.route,
+    token:id("balance-word").value, version:id("balance-version").value,
+  }));
+}
+id("jump-balance").addEventListener("click", () => { id("balance-check").open = true; });
+id("balance-word").addEventListener("change", () => populateVersions(id("balance-version"), id("balance-word").value));
+id("balance-feedback").addEventListener("submit", event => {
+  event.preventDefault();
+  if (!lastBalance) return;
+  try {
+    const data = savedFeedback();
+    data.balance ??= [];
+    data.balance.push({...lastBalance, result:id("balance-result").value});
+    saveFeedback(data);
+    id("balance-saved").textContent = "Saved feedback for the last played check.";
+  } catch {
+    id("balance-saved").textContent = "This browser could not store feedback.";
+  }
+});
 
 for (const group of document.querySelectorAll("[data-navigation]")) {
   group.addEventListener("keydown", event => {
@@ -175,7 +230,8 @@ for (const group of document.querySelectorAll("[data-navigation]")) {
 }
 
 function populateVersions(select, token) {
-  const selected = select.value || (audioPath(token, "fft_moderate") ? "fft_moderate" : "candidate");
+  const preferred = ["deepfilter", "fft_moderate", "candidate"].find(key => audioPath(token, key));
+  const selected = select.value || preferred;
   select.replaceChildren();
   for (const version of ["candidate", "baseline", "original", ...Object.keys(denoiseVersions).filter(key => versions[key])]) {
     const option = new Option(versions[version], version);
@@ -195,7 +251,8 @@ function updatePair() {
   id("pair-availability").textContent = missing.length
     ? versions[version] + " is unavailable for " + missing.map(token => sounds[token].category).join(" and ")
       + ". Choose a version available for both."
-    : version !== "baseline" ? "Experimental version for both words." : "";
+    : version.startsWith("deepfilter") ? versions[version] + " · experimental for both words."
+      : version !== "baseline" ? "Experimental version for both words." : "";
 }
 
 function savedFeedback() {
@@ -345,6 +402,27 @@ async function showPlot() {
   }
 }
 
+function mergeDenoiseRows(rows, allowed, strengths = false) {
+  for (const row of rows) {
+    if (!pairIds.includes(row?.id)) continue;
+    const record = records.get(row.id);
+    if (row.baseline_sha256 !== record.baseline.sha256 || row.original_sha256 !== record.original.sha256) continue;
+    if (strengths && (!record.deepfilter || row.dfn18_sha256 !== record.deepfilter.sha256)) continue;
+    for (const version of allowed) {
+      const trial = row.variants?.[version];
+      if (strengths && trial?.evidence?.attenuation_limit_db !== Number(version.split("_")[1])) continue;
+      if (trial?.measurements?.samples !== record.edge.samples
+          || trial?.measurements?.sample_rate_hz !== record.sample_rate
+          || trial?.path !== "generated/" + row.id + "-" + version + ".wav"
+          || trial?.residue_path !== "generated/" + row.id + "-" + version + "-residue.wav"
+          || !hashes.test(trial.sha256) || !hashes.test(trial.residue_sha256)
+          || !(trial.residue_gain > 0 && trial.residue_gain <= 1)) continue;
+      record[version] = trial;
+      record[version + "_residue"] = { path: trial.residue_path, sha256: trial.residue_sha256 };
+    }
+  }
+}
+
 async function addDenoiseVersions() {
   let report;
   try {
@@ -358,25 +436,20 @@ async function addDenoiseVersions() {
     id("denoise-availability").textContent = "The denoise manifest is invalid.";
     return;
   }
-  for (const row of report.records) {
-    if (!pairIds.includes(row?.id)) continue;
-    const record = records.get(row.id);
-    if (row.baseline_sha256 !== record.baseline.sha256 || row.original_sha256 !== record.original.sha256) continue;
-    for (const version of Object.keys(denoiseVersions)) {
-      const trial = row.variants?.[version];
-      if (trial?.measurements?.samples !== record.edge.samples
-          || trial?.measurements?.sample_rate_hz !== record.sample_rate
-          || trial?.path !== "generated/" + row.id + "-" + version + ".wav"
-          || trial?.residue_path !== "generated/" + row.id + "-" + version + "-residue.wav"
-          || !hashes.test(trial.sha256) || !hashes.test(trial.residue_sha256)
-          || !(trial.residue_gain > 0 && trial.residue_gain <= 1)) continue;
-      record[version] = trial;
-      record[version + "_residue"] = { path: trial.residue_path, sha256: trial.residue_sha256 };
+  mergeDenoiseRows(report.records, ["fft_moderate", "fft_strong", "deepfilter"]);
+  let stronger;
+  try {
+    if (pairIds.some(token => audioPath(token, "deepfilter"))) {
+      stronger = await response("generated/deepfilter_strengths.json");
     }
+  } catch { /* The previous versions remain available. */ }
+  if (Array.isArray(stronger?.records) && stronger.records.length === pairIds.length
+      && new Set(stronger.records.map(row => row?.id)).size === pairIds.length) {
+    mergeDenoiseRows(stronger.records, ["deepfilter_30", "deepfilter_45"], true);
   }
   for (const [version, label] of Object.entries(denoiseVersions)) {
     const available = pairIds.some(token => audioPath(token, version));
-    if (!available && version === "deepfilter") continue;
+    if (!available && version.startsWith("deepfilter") && !pairIds.some(token => audioPath(token, "deepfilter"))) continue;
     versions[version] = label;
     versions[version + "_residue"] = label + " residue";
     pairVersion.add(new Option(label, version));
@@ -389,7 +462,8 @@ async function addDenoiseVersions() {
       id(key === version ? "denoise-versions" : "denoise-residues").append(button);
     }
   }
-  if (pairIds.every(token => audioPath(token, "fft_moderate"))) pairVersion.value = "fft_moderate";
+  const preferred = ["deepfilter", "fft_moderate"].find(key => pairIds.every(token => audioPath(token, key)));
+  if (preferred) pairVersion.value = preferred;
 }
 
 function showWord() {
@@ -430,6 +504,9 @@ try {
   for (const record of records.values()) plotWord.add(new Option(record.word, record.id));
   for (const token of [...pairIds].reverse()) word.add(new Option(records.get(token).word, token));
   await addDenoiseVersions();
+  for (const token of [...pairIds].reverse()) id("balance-word").add(new Option(records.get(token).word, token));
+  populateVersions(id("balance-version"), id("balance-word").value);
+  id("balance-version").value = pairVersion.value;
   populateVersions(segmentVersion, "tam-002");
   const retroflex = records.get("tam-002");
   const duration = Math.floor(retroflex.edge.samples / retroflex.sample_rate * 1000);

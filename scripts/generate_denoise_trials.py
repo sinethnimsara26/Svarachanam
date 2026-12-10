@@ -17,6 +17,7 @@ RATE = 44100
 # Fixed generic white-noise prior; NOT an independently identified noise profile.
 TRIALS = {"fft_moderate": (12, -55), "fft_strong": (24, -48)}
 IDS = ("tam-001", "tam-002")
+DFN_SHA256 = "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915"
 
 
 def sha(path):
@@ -63,15 +64,17 @@ def align(x, y, pad):
     return aligned, dict(delay_samples=start-pad, similarity=similarity, gain=float(gain), padding_samples=pad)
 
 
-def deepfilter_trial(x, binary):
+def deepfilter_trial(x, binary, attenuation_db=18):
     """Run the pinned offline CLI on a padded 48 kHz copy."""
+    if attenuation_db not in (18, 30, 45):
+        raise ValueError("Unsupported review attenuation limit")
     pad = RATE // 4
     with tempfile.TemporaryDirectory() as folder:
         work = Path(folder)
         inp = work / "input.wav"
         output = work / "enhanced"
         sf.write(inp, resample_poly(np.pad(x, pad), 160, 147), 48000, subtype="PCM_16")
-        flags = ["--compensate-delay", "--atten-lim-db", "18", "--output-dir", str(output)]
+        flags = ["--compensate-delay", "--atten-lim-db", str(attenuation_db), "--output-dir", str(output)]
         subprocess.run([str(binary), *flags, str(inp)], check=True, capture_output=True, timeout=45)
         files = list(output.glob("*.wav"))
         if len(files) != 1:
@@ -80,7 +83,7 @@ def deepfilter_trial(x, binary):
     if rate != 48000 or y.ndim != 1 or np.any((y <= -1) | (y >= 32767/32768)):
         raise ValueError("Unexpected DeepFilterNet output rate, channels or clipping")
     aligned, evidence = align(x, resample_poly(y, 147, 160), pad)
-    return aligned, dict(model="DeepFilterNet3 embedded", attenuation_limit_db=18,
+    return aligned, dict(model="DeepFilterNet3 embedded", attenuation_limit_db=attenuation_db,
                          cli_delay_compensated=True, work_rate_hz=48000,
                          resampling="SciPy polyphase 160/147 and 147/160",
                          **evidence)
@@ -121,6 +124,37 @@ def comparison(x, y, original_tracks, candidate_tracks, voiced_start_ms):
                 shared_voiced_frames=len(pairs), median_absolute_track_delta_hz=metrics)
 
 
+def write_trial(out, token, key, x, baseline_pcm, baseline_tracks, y, evidence):
+    from generate_edge_qa import metrics, pcm, tracks
+
+    p = out/f"{token}-{key}.wav"
+    sf.write(p, y, RATE, subtype="PCM_16")
+    actual = pcm(p)
+    if len(actual) != len(x) or not np.any(actual) or np.array_equal(actual, baseline_pcm):
+        raise ValueError("Candidate unchanged or wrong length")
+    measurement = metrics(p, actual, RATE)
+    true_peak = measurement["true_peak_dbtp"]
+    if true_peak is None:
+        raise ValueError("No usable true-peak measurement")
+    if true_peak > -1.5:
+        correction = 10**((-1.6-true_peak)/20)
+        evidence["gain"] *= correction
+        sf.write(p, y*correction, RATE, subtype="PCM_16")
+        actual = pcm(p)
+        measurement = metrics(p, actual, RATE)
+    if measurement["true_peak_dbtp"] is None or measurement["true_peak_dbtp"] > -1.5:
+        raise ValueError("True peak above review ceiling")
+    residue = x - actual.astype(np.float64)/32768
+    # FLOAT avoids clipping the signed difference; scale only if needed and record it.
+    residue_gain = min(1., .99/max(float(np.max(np.abs(residue))), 1e-15))
+    rp = out/f"{token}-{key}-residue.wav"
+    write_wav(rp, RATE, (residue*residue_gain).astype(np.float32))
+    aligned_pcm = actual.astype(np.float64)/32768
+    candidate_tracks = tracks(aligned_pcm, RATE)
+    comparison_data = comparison(x, aligned_pcm, baseline_tracks, candidate_tracks, baseline_tracks[0]["ms"])
+    return dict(comparison=comparison_data, path=f"generated/{p.name}", sha256=sha(p), residue_path=f"generated/{rp.name}", residue_sha256=sha(rp), residue_gain=residue_gain, evidence=evidence, measurements=measurement, pitch_formants=candidate_tracks, status="experimental; speech may be modified; no promotion")
+
+
 def generate(out=None, deepfilter=None):
     from generate_edge_qa import source, pcm, metrics, tracks
     from audit_loudness import WEB
@@ -128,7 +162,7 @@ def generate(out=None, deepfilter=None):
     model_version = None
     if deepfilter is not None:
         deepfilter = deepfilter.resolve(strict=True)
-        if sha(deepfilter) != "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915":
+        if sha(deepfilter) != DFN_SHA256:
             raise ValueError("DeepFilterNet binary differs from the verified Windows release asset")
         model_version = subprocess.run([str(deepfilter), "--version"], capture_output=True, text=True,
                                        check=True, timeout=10).stdout.strip()
@@ -151,32 +185,7 @@ def generate(out=None, deepfilter=None):
         if len({np.floor(y*32768).tobytes() for y, _ in candidates.values()}) != len(candidates):
             raise ValueError("Treatment versions are not distinct")
         for key, (y, evidence) in candidates.items():
-            p = out/f"{token}-{key}.wav"
-            sf.write(p, y, RATE, subtype="PCM_16")
-            actual = pcm(p)
-            if len(actual) != len(x) or sha(p) == sha(baseline) or np.array_equal(actual, pcm(baseline)):
-                raise ValueError("Candidate unchanged or wrong length")
-            measurement = metrics(p, actual, RATE)
-            true_peak = measurement["true_peak_dbtp"]
-            if true_peak is None:
-                raise ValueError("No usable true-peak measurement")
-            if true_peak > -1.5:
-                correction = 10**((-1.6-true_peak)/20)
-                evidence["gain"] *= correction
-                sf.write(p, y*correction, RATE, subtype="PCM_16")
-                actual = pcm(p)
-                measurement = metrics(p, actual, RATE)
-            if measurement["true_peak_dbtp"] is None or measurement["true_peak_dbtp"] > -1.5:
-                raise ValueError("True peak above review ceiling")
-            residue = x - actual.astype(np.float64)/32768
-            # FLOAT avoids clipping the signed difference; scale only if needed and record it.
-            residue_gain = min(1., .99/max(float(np.max(np.abs(residue))), 1e-15))
-            rp = out/f"{token}-{key}-residue.wav"
-            write_wav(rp, RATE, (residue*residue_gain).astype(np.float32))
-            aligned_pcm = actual.astype(np.float64)/32768
-            candidate_tracks = tracks(aligned_pcm, RATE)
-            comparison_data = comparison(x, aligned_pcm, baseline_tracks, candidate_tracks, baseline_tracks[0]["ms"])
-            row["variants"][key] = dict(comparison=comparison_data, path=f"generated/{p.name}", sha256=sha(p), residue_path=f"generated/{rp.name}", residue_sha256=sha(rp), residue_gain=residue_gain, evidence=evidence, measurements=measurement, pitch_formants=candidate_tracks, status="experimental; speech may be modified; no promotion")
+            row["variants"][key] = write_trial(out, token, key, x, baseline_pcm, baseline_tracks, y, evidence)
         # Recheck sources after all processing.
         if sha(original)!=row["original_sha256"] or sha(baseline)!=row["baseline_sha256"]:
             raise ValueError("Source changed during generation")

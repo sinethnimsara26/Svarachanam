@@ -1,5 +1,11 @@
 # Multi-Agent Handoff
 
+## Goal #019 · DEV-017
+
+Read `prompts/PROMPT-019.md` from archive SHA `26e3dbfba8c3de9e53fb91a9df3dd812470f6eaf` via `git show`. Review branch `prototype/v0.1-review`, baseline `118556347ec7ddbc9e338ce8c71a5f1990ebc67d`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5).
+
+Start at [Audio QA](http://127.0.0.1:8765/qa/). Check both centered routes, then review the retroflex 18/30/45 dB versions for background and naturalness. Compare both Tamil words at a shared setting. A maintainer decision to retain an acceptable candidate for native verification or replace the noisy source is pending. No further denoising or promotion authorized.
+
 ## Goal #018 · DEV-015
 
 Read `prompts/PROMPT-018.md` at `94245795456a56d2af245736d1b84b55be66e4be` via `git show`. Branch `prototype/v0.1-review` starts from DEV-014 `f4561cb6745f332e27b483c71f4ea3f6a14bc92d`. [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5)
