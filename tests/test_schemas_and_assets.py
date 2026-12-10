@@ -33,7 +33,7 @@ def test_ajv_cli_schema_validation():
     if os.path.isdir(local_bin):
         env["PATH"] = local_bin + os.pathsep + env.get("PATH", "")
     p = subprocess.run(
-        ["npm", "run", "validate:schemas"],
+        ["npm.cmd" if os.name == "nt" else "npm", "run", "validate:schemas"],
         cwd=REPO_ROOT,
         env=env,
         capture_output=True,

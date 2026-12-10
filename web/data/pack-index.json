@@ -7,6 +7,13 @@
       "nativeName": "தமிழ்",
       "bcp47": "ta-IN",
       "manifestPath": "./data/packs/tam-in-sample.json"
+    },
+    {
+      "id": "tam-in-pilot",
+      "name": "Tamil (Listening Pilot)",
+      "nativeName": "தமிழ்",
+      "bcp47": "ta-IN",
+      "manifestPath": "./data/packs/tam-in-pilot.json"
     }
   ]
 }

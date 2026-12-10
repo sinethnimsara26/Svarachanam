@@ -2,6 +2,22 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Phase 01R-A — 2026-12-10
+
+- Added a portable Rust core for pack and index validation, documented contributor/speaker reporting and stimulus eligibility. Added a native CLI and a WASM binding that use the same core.
+- Verified both existing packs. The pilot can be used for exploratory listening while scored modes remain unavailable. The current player and audio pipeline retain their Phase 01A behavior.
+
+## Phase 01A integration closeout — 2026-12-10
+
+- Integrated the Rust-first, low-vision/TV, and development-turn standards with the tested Tamil pilot on one review branch.
+- Reconciled ADR-008 through ADR-011 and FB-005 through FB-008 across the registers. Preserved all Phase 01A runtime code, audio assets, and tests.
+
+## Phase 01A — 2026-12-10
+
+- Added constant-gain speech-active RMS normalization, input validation, sample-peak protection, checksums, and deterministic PCM16 output. Preserved the legacy peak-only entry point.
+- Acquired six license- and checksum-verified Tamil clips through the bounded Commons script and registered a listening pilot with a recording selector and explicit label review status.
+- Added audio edge-case and provenance checks, extended browser coverage to the pilot, and corrected the Windows AJV test invocation.
+
 ## Repository publication and rename — 2026-12-09
 - Published original three Phase 00B commits to public GitHub repository `sinethnimsara26/Svarachanam`.
 - Renamed current application, package identifiers, bootstrap labels, and test hooks from PhonoLab to Svarachanam; original history and archived artifact names remain intact.
