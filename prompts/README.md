@@ -45,6 +45,7 @@ This is a public repository: no secrets, private transcripts, machine-specific p
 | [#16](PROMPT-016.md) | Recover unfinished audio QA; CLI/headless testing and scoped MCP | Codex | Full issued Goal | Implemented at 7d38eb9; review corrected; follow-up #17 |
 | [#17](PROMPT-017.md) | Correct confusing QA comparison and investigate residual retroflex noise | Codex | Full issued Goal | Implemented at e7ce316; edge-only rejected by user; follow-up #18 |
 | [#18](PROMPT-018.md) | Actual stronger FFT and offline speech enhancement trials | Codex | Full issued Goal | Implemented at d9efa4e; partial DFN3 improvement, channel issue; follow-up #19 |
-| [#19](PROMPT-019.md) | Verify digital channel balance, final bounded DFN3 comparison | Codex | Full issued Goal | Ready for assignment |
+| [#19](PROMPT-019.md) | Verify digital channel balance, final bounded DFN3 comparison | Codex | Full issued Goal | Scope amended by #20; channel complaint withdrawn |
+| [#20](PROMPT-020.md) | Withdraw stereo complaint; retain lightweight channel guard and final DFN3 trial | Codex | Scope amendment | Apply to #19, not a separate batch |
 
-Next unused prompt number: **#20**. Prompt #19 is ready for assignment. No assignment #20 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
+Next unused prompt number: **#21**. Prompt #20 amends #19; no assignment #21 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
