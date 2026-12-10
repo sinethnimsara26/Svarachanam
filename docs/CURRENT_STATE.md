@@ -1,10 +1,13 @@
 # Current State
 
 - **Last Updated:** 2026-12-10
-- **Checkpoint for review:** Phase 01A and engineering standards integrated on `integration/phase-01a-closeout`, based on main `ea84b74`. See the two input commits and resume steps in [Handoff](HANDOFF.md).
+- **Checkpoint for review:** Phase 01R-A on `phase-01r/rust-core-foundation`, based on `43e7273fbd822b19c7d1fd45d1df671f149afa17` from [integration PR #3](https://github.com/sinethnimsara26/Svarachanam/pull/3). Main was at `ea84b74` when work began.
 - **Active Agent:** Codex, prioritized while its allowance is available (FB-005, ADR-008).
 
 ## What Is Built & Verified
+- The Cargo workspace provides typed pack and index validation, structured failures, and evidence-based stimulus eligibility. The CLI validated both packs, index links and referenced audio files. The browser-targeted WASM module passed a Node runtime smoke test. The existing browser player continues to use its Phase 01A loader.
+- Both packs are available for exploratory listening. All six pilot recordings remain excluded from scored identification, matched-pair discrimination and speaker-independent evaluation. Explicit pair links and speaker splits are unavailable in the current format.
+- Phase 01R-A passed 13 Rust and 21 Python/browser regression tests. See [Test Results](TEST_RESULTS.md) for the separate schema and WASM checks.
 - Phase 01A adds SoundFile/FFmpeg validation, configurable speech-active RMS normalization, peak protection, strict processing reports, and a reproducible Wikimedia Commons acquisition script.
 - The registered Tamil listening pilot contains six genuine, checksum-verified Tamil recordings from one Lingua Libre contributor, with two complete minimal pairs and two unmatched recordings. Expected phonetic labels await native Tamil auditory review. Scope is unscored listening only. The original verification pack remains available.
 - Rust-first ownership, low-vision/TV guidelines, and the development-turn contract are recorded in ADR-009–011. The existing Python audio pipeline is transitional. The current browser check covers playback and selection, with full low-vision/TV acceptance still pending.

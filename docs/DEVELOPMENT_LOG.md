@@ -17,3 +17,11 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 - All six mandatory closeout records updated. Adopted PR #1's AGENTS entrypoint, engineering contract, UI standard and user requirements as authored. Updated the decision, feedback and source registers, architecture status and roadmap. Checked the dataset, attribution, known issues, vision, environment, GitHub workflow and storage records with no further changes needed. Runtime, tests and audio match PR #2.
 - Evidence is recorded in [Test Results](TEST_RESULTS.md). Six clips from one contributor, two complete pairs and two unmatched words. Native Tamil auditory review and full low-vision/TV acceptance remain pending. No dataset expansion, Rust implementation or UI changes in this batch.
 - Next: record native Tamil auditory judgments for the six pilot clips before scored use.
+
+## DEV-003 — 2026-12-10 — Phase 01R-A Rust core foundation
+
+- Codex. Branch `phase-01r/rust-core-foundation`, base `43e7273fbd822b19c7d1fd45d1df671f149afa17` from open [PR #3](https://github.com/sinethnimsara26/Svarachanam/pull/3). Scope FB-009, REQ-011 and ADR-012.
+- Added the Cargo workspace, lockfile, portable validator and eligibility policy, native CLI, WASM adapter and focused tests. Current schemas, player, audio pipeline, assets and attribution are unchanged. All six pilot clips remain eligible only for exploratory listening.
+- Passed formatting, Clippy, 13 Rust tests, three schema validations, 21 existing regression tests, both direct CLI pack checks and a browser-targeted WASM smoke test on Node. See [Test Results](TEST_RESULTS.md).
+- Updated all six mandatory closeout records plus architecture, decisions, roadmap, environment, sources and feedback. Checked dataset, attribution, known issues, UI standard, requirements, vision, storage, GitHub integration, AGENTS and engineering contract. No changes needed in those records.
+- Next: review the dependency and Rust foundation, then verify offline playback parity when adopting the WASM validator in the current player.

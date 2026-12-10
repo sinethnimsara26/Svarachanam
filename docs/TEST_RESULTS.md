@@ -1,5 +1,21 @@
 # Test Results
 
+## Phase 01R-A — 2026-12-10
+
+Windows 11 x86-64 MSVC, Rust and Cargo 1.99.0, Node.js 24.21.0, wasm-bindgen 0.2.130, and the existing locked Python 3.12.16 and npm environments.
+
+| Check | Result |
+| :--- | :--- |
+| `cargo fmt --all -- --check` and `cargo clippy --workspace --all-targets -- -D warnings` | Pass. |
+| `cargo test --workspace` | 13 passed, 0 failed, 0 ignored. Eleven Rust domain cases and two native CLI cases. |
+| `npm run validate:schemas` | Pass for the index and both packs. |
+| `uv run --frozen pytest --tb=short` | 21 passed, 0 failed, 0 skipped. Existing pydub deprecation warning (KI-002). Includes browser playback and pilot asset checksums and attribution. |
+| `cargo run --locked -p svarachanam-cli -- pack <manifest> web` | Both packs passed local asset resolution. Sample: 1 recording, 1 contributor, 0 documented speaker IDs. Pilot: 6 recordings, 1 contributor, 1 documented speaker ID. Exploratory counts were 1 and 6. All scored mode counts were 0. The native index test checked both pack links. |
+| `cargo build --locked -p svarachanam-wasm --target wasm32-unknown-unknown --release` | Pass. Cargo reused the installed WASM target. |
+| `wasm-bindgen --target web` and `node crates/svarachanam-wasm/tests/smoke.mjs` | Pass for both manifests, malformed JSON and an unsafe path. Node loaded the generated web binding and reported its package module-type advisory. |
+| Preservation | Git diff against the integrated base was empty for `web/`, `datasets/`, `scripts/`, `tests/` and `schemas/`. |
+| Not run | Minimum Rust 1.85 build, live audio acquisition, browser player WASM adoption, human auditory review and TV acceptance. |
+
 ## Phase 01A integration closeout — 2026-12-10
 
 Reused Windows 11 dependencies (Python 3.12.16, uv 0.13.13, Node.js 24.21.0, npm 11.19.0, FFmpeg and headless Chrome/Selenium).

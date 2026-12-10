@@ -1,6 +1,13 @@
 # Architecture Overview
 
-This is the Phase 01A transitional implementation. ADR-009 assigns future production domain logic to Rust and keeps browser integration thin. The [Rust purity audit](RUST_PURITY.md) records the current Python audio pipeline and the parity requirement for its replacement.
+ADR-009 assigns production domain logic to Rust. The Phase 01R-A workspace (ADR-012) establishes the pack model and eligibility layer alongside the Phase 01A player. See the [Rust purity audit](RUST_PURITY.md) for browser and audio migration debt.
+
+## Rust workspace
+
+- `svarachanam-core` decodes typed JSON separately from semantic validation. It retains language-pack extension fields and keeps the index shape closed per its schema. Category and recording IDs are unique per pack. Index pack IDs and manifest paths are unique per index.
+- The core distinguishes valid exploratory material from scored modes. Scored identification requires explicit auditory verification and phonetic focus. Matched-pair discrimination and speaker-independent evaluation require explicit pair links and speaker splits, respectively. These are absent from the current interchange format. Contributor names alone supply no speaker identity. Reports include per-recording exclusions and mode totals; a single item can have multiple exclusion reasons.
+- `svarachanam-cli` reads local files and optionally checks assets against a canonical web root. Its index command checks that the referenced manifest exists and matches the entry's pack ID and language. Asset paths are literal web-root-relative paths with an optional leading `./`, with traversal, URL escapes and platform-specific separators rejected.
+- `svarachanam-wasm` exposes the same pack inspection as a JSON-in/JSON-out binding. The current web UI continues to use the Phase 01A loader. AJV and Python remain independent schema references.
 
 ## Layered Design
 

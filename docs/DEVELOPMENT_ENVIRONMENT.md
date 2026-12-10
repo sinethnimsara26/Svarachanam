@@ -1,5 +1,28 @@
 # Development Environment Specification & Verification
 
+## Rust workspace (Phase 01R-A)
+
+Cargo.toml declares Rust 1.85 as the workspace minimum. The native and WASM checks ran on Rust 1.99.0 on Windows x86-64 MSVC. Use an installed stable Rust toolchain with its native linker, rustfmt and Clippy. The existing Python/Node bootstrap and browser player have no Rust dependency.
+
+```text
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace
+cargo run --locked -p svarachanam-cli -- pack web/data/packs/tam-in-sample.json web
+cargo run --locked -p svarachanam-cli -- pack web/data/packs/tam-in-pilot.json web
+cargo run --locked -p svarachanam-cli -- index web/data/pack-index.json web
+```
+
+The final `web` argument on `pack` enables local audio-file checks. `index` requires that root for manifest and audio reference checks. The CLI returns JSON on stdout and a nonzero status for invalid input.
+
+For the optional WASM check, install the `wasm32-unknown-unknown` target if missing and use the official wasm-bindgen CLI release matching Cargo.lock (0.2.130 at this checkpoint). The smoke test uses Node 24. The commands below select the repository's ignored `target/` directory even when a custom Cargo target directory is configured.
+
+```text
+cargo build --locked -p svarachanam-wasm --target wasm32-unknown-unknown --release --target-dir target
+wasm-bindgen --target web --out-dir target/svarachanam-web target/wasm32-unknown-unknown/release/svarachanam_wasm.wasm
+node crates/svarachanam-wasm/tests/smoke.mjs
+```
+
 ## 1. Required vs. Optional Tools
 
 ### Required Tools (Checked by `scripts/check-environment.py`)

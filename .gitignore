@@ -6,6 +6,9 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
+# Rust
+/target/
+
 # Node.js
 node_modules/
 npm-debug.log*

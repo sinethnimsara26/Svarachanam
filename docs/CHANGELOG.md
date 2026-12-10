@@ -2,6 +2,11 @@
 
 All notable checkpoints and verified changes are recorded here.
 
+## Phase 01R-A — 2026-12-10
+
+- Added a portable Rust core for pack and index validation, documented contributor/speaker reporting and stimulus eligibility. Added a native CLI and a WASM binding that use the same core.
+- Verified both existing packs. The pilot can be used for exploratory listening while scored modes remain unavailable. The current player and audio pipeline retain their Phase 01A behavior.
+
 ## Phase 01A integration closeout — 2026-12-10
 
 - Integrated the Rust-first, low-vision/TV, and development-turn standards with the tested Tamil pilot on one review branch.
