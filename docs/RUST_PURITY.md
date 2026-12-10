@@ -36,3 +36,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - DEV-011: documentation-only listening review; no new production or QA logic, no changed language ownership or migration debt. RP-001 remains open.
 
 - DEV-012: documentation-only correction, no new production logic or debt. RP-001 remains open.
+
+- **DEV-013 / Goal #017:** Python reads existing QA assets for a narrower acoustic audit. Web Audio schedules exact windows in the developer-only QA page. No Rust source, WASM, training selection or production audio processing changed.

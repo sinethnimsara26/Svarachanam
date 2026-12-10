@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from generate_edge_qa import cleanup, generate, pcm, sha, source  # noqa: E402
 from audit_edge_noise import measure  # noqa: E402
+from audit_nasal_noise import inspect  # noqa: E402
 
 
 def test_generation(tmp_path):
@@ -44,6 +45,18 @@ def test_generation(tmp_path):
             assert sha(path) == row[name]["sha256"]
             assert np.array_equal(pcm(path), expected)
             assert row[name]["measurements"]["samples_at_or_past_full_scale"] == 0
+
+    audited = inspect(tmp_path)["records"]
+    retroflex = next(row for row in audited if row["id"] == "tam-002")
+    assert retroflex["protected_samples"] == [4410, 43920]
+    assert all(frame["baseline"] == frame["candidate"] for frame in retroflex["early_frames"]
+               if frame["start_ms"] >= 100)
+    assert retroflex["early_spectra"]["baseline"][0]["bins_db"][25:] == (
+        retroflex["early_spectra"]["candidate"][0]["bins_db"][25:])
+    candidate = tmp_path / "tam-002-candidate.wav"
+    candidate.write_bytes(candidate.read_bytes() + b"extra")
+    with pytest.raises(ValueError, match="checksum mismatch"):
+        inspect(tmp_path)
 
 
 def test_invalid_input(tmp_path):

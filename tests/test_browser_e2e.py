@@ -486,6 +486,7 @@ def restrict_test_requests(chrome, base):
 
 
 def test_live_edge_qa(chrome, local):
+    from urllib.parse import urljoin
     from urllib.request import urlopen
     import hashlib
 
@@ -512,54 +513,169 @@ def test_live_edge_qa(chrome, local):
                 assert hashlib.sha256(reply.read()).hexdigest() == row[key]["sha256"]
     with restrict_test_requests(chrome, base) as denied:
         chrome.get_log("browser")
-        chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": """
-            { const NativeAudio = window.Audio;
-            window.qaPlayers = [];
-            window.Audio = function (...args) {
-              const audio = new NativeAudio(...args);
-              qaPlayers.push(audio);
-              return audio;
-            }; }
+        observer = chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": """
+            {
+              const bytesPaths = new WeakMap();
+              const bufferPaths = new WeakMap();
+              const read = Response.prototype.arrayBuffer;
+              const decode = AudioContext.prototype.decodeAudioData;
+              const start = AudioBufferSourceNode.prototype.start;
+              window.qaPlayback = [];
+              Response.prototype.arrayBuffer = async function () {
+                const bytes = await read.call(this);
+                bytesPaths.set(bytes, this.url);
+                return bytes;
+              };
+              AudioContext.prototype.decodeAudioData = async function (bytes) {
+                const url = bytesPaths.get(bytes);
+                const audio = await decode.call(this, bytes);
+                bufferPaths.set(audio, url);
+                return audio;
+              };
+              AudioBufferSourceNode.prototype.start = function (when, offset, duration) {
+                const entry = {url: bufferPaths.get(this.buffer), offset, duration, ended: false};
+                qaPlayback.push(entry);
+                this.addEventListener('ended', () => { entry.ended = true; }, {once: true});
+                start.call(this, when, offset, duration);
+              };
+            }
         """})
-        chrome.get(url)
-        wait_for(chrome, lambda d: find(d, "lab").is_displayed())
-        assert chrome.execute_script("return getComputedStyle(document.documentElement).colorScheme") == "dark"
-        assert find(chrome, "mapping").get_attribute("textContent") == ""
-        for side in ("A", "B"):
-            assert chrome.find_element(By.CSS_SELECTOR, f'[data-play="{side}"]').accessible_name == f"Play {side}"
-        assert "chevron-down.svg" in find(chrome, "token").value_of_css_property("background-image")
-        chrome.execute_cdp_cmd("Emulation.setEmulatedMedia", {"features": [{"name": "forced-colors", "value": "active"}]})
+
+        def ready():
+            chrome.get(url)
+            wait_for(chrome, lambda d: find(d, "lab").is_displayed())
+
+        def audition(button, path, version, start=0, length=None):
+            n = chrome.execute_script("return qaPlayback.length")
+            button.click()
+            wait_for(chrome, lambda d: chrome.execute_script("return qaPlayback.length") == n + 1)
+            latest = chrome.execute_script("return qaPlayback.at(-1)")
+            assert latest["url"] == urljoin(url, path)
+            assert latest["offset"] == pytest.approx(start, abs=.00003)
+            if length is not None:
+                assert latest["duration"] == pytest.approx(length, abs=.00003)
+            assert version in find(chrome, "audio").text
+            wait_for(chrome, lambda d: find(d, "audio").text.startswith("Finished "))
+
         try:
-            assert find(chrome, "token").value_of_css_property("background-image") == "none"
-            assert find(chrome, "token").value_of_css_property("appearance") == "auto"
-        finally:
-            chrome.execute_cdp_cmd("Emulation.setEmulatedMedia", {"features": []})
-        assert not find(chrome, "reveal").is_enabled()
-        chrome.find_element(By.TAG_NAME, "body").send_keys(Keys.TAB)
-        assert chrome.execute_script("return document.activeElement.matches(':focus-visible')")
-        for width, height in ((360, 800), (1280, 900), (1920, 1080)):
-            chrome.set_window_size(width, height)
-            assert chrome.execute_script("return document.documentElement.scrollWidth <= innerWidth")
-        for index in range(2):
-            Select(find(chrome, "token")).select_by_index(index)
+            ready()
+            assert chrome.execute_script("return getComputedStyle(document.documentElement).colorScheme") == "dark"
+            assert find(chrome, "compare-words").text == "Compare TWO different words"
+            assert find(chrome, "cleanup-versions").text == "Compare cleanup versions of ONE word"
+            ordinary = find(chrome, "play-ordinary")
+            retroflex = find(chrome, "play-retroflex")
+            assert ordinary.accessible_name == "Play ordinary N — பனி"
+            assert retroflex.accessible_name == "Play retroflex N — பணி"
+            assert Select(find(chrome, "pair-version")).first_selected_option.get_attribute("value") == "candidate"
+            chrome.execute_script("arguments[0].focus()", ordinary)
+            ordinary.send_keys(Keys.ARROW_RIGHT)
+            assert chrome.switch_to.active_element == retroflex
+            assert chrome.execute_script("return document.activeElement.matches(':focus-visible')")
+            assert "chevron-down.svg" in find(chrome, "token").value_of_css_property("background-image")
+            chrome.execute_cdp_cmd("Emulation.setEmulatedMedia", {"features": [{"name": "forced-colors", "value": "active"}]})
+            try:
+                assert find(chrome, "token").value_of_css_property("background-image") == "none"
+            finally:
+                chrome.execute_cdp_cmd("Emulation.setEmulatedMedia", {"features": []})
+            for width, height in ((360, 800), (1280, 900), (1920, 1080)):
+                chrome.execute_cdp_cmd("Emulation.setDeviceMetricsOverride", {
+                    "width": width, "height": height, "deviceScaleFactor": 1, "mobile": False})
+                assert chrome.execute_script("return innerWidth") == width
+                assert chrome.execute_script("return document.documentElement.scrollWidth <= innerWidth")
+                stacked = chrome.execute_script(
+                    "return arguments[0].closest('article').offsetTop !== arguments[1].closest('article').offsetTop",
+                    ordinary, retroflex)
+                assert stacked == (width == 360)
+                captures = os.environ.get("SVARACHANAM_QA_SCREENSHOTS")
+                if captures:
+                    assert chrome.save_screenshot(str(Path(captures) / f"Svarachanam-017-QA-{width}.png"))
+            chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})
+            audition(ordinary, "generated/tam-001-candidate.wav", "பனி · Edge-only cleanup")
+            audition(retroflex, "generated/tam-002-candidate.wav", "பணி · Edge-only cleanup")
+            Select(find(chrome, "pair-version")).select_by_value("baseline")
+            for token, button in (("tam-001", ordinary), ("tam-002", retroflex)):
+                audition(button, f"../assets/audio/tam-in-pilot/{token}-normalized.wav", "Current normalized")
+            assert ordinary.is_enabled() and retroflex.is_enabled()
+            for token in ("tam-001", "tam-002"):
+                Select(find(chrome, "token")).select_by_value(token)
+                assert token in find(chrome, "word-detail").text
+                for variant, path in (
+                    ("baseline", f"../assets/audio/tam-in-pilot/{token}-normalized.wav"),
+                    ("candidate", f"generated/{token}-candidate.wav"),
+                    ("original", f"../assets/audio/tam-in-pilot/{token}-original.wav"),
+                    ("leading", f"generated/{token}-leading.wav"),
+                    ("trailing", f"generated/{token}-trailing.wav"),
+                ):
+                    button = chrome.find_element(By.CSS_SELECTOR, f'[data-version="{variant}"]')
+                    audition(button, path, button.text)
+            chrome.execute_script("localStorage.setItem('svarachanam-edge-feedback', 'old record')")
+            Select(find(chrome, "feedback-version")).select_by_value("baseline")
+            chrome.find_element(By.NAME, "background").click()
+            chrome.find_element(By.CSS_SELECTOR, "#feedback [type=submit]").click()
+            assert "பணி · Current normalized" in find(chrome, "saved").text
+            assert chrome.execute_script("return localStorage.getItem('svarachanam-edge-feedback')") == "old record"
+            Select(find(chrome, "segment-version")).select_by_value("candidate")
+            Select(find(chrome, "region")).select_by_value("175,275")
+            segment = chrome.find_element(By.CSS_SELECTOR, "#segment [type=submit]")
+            audition(segment, "generated/tam-002-candidate.wav", "175–275 ms", .175, .1)
+            audition(find(chrome, "replay-segment"), "generated/tam-002-candidate.wav", "175–275 ms", .175, .1)
+            for field, value in (("start", "120"), ("end", "182")):
+                element = find(chrome, field)
+                element.send_keys(Keys.CONTROL, "a")
+                element.send_keys(value)
+            assert Select(find(chrome, "region")).first_selected_option.text == "Custom times"
+            audition(segment, "generated/tam-002-candidate.wav", "120–182 ms", .120, .062)
+            find(chrome, "mark").click()
+            assert "120–182 ms" in find(chrome, "segment-summary").text
+            saved = chrome.execute_script("return JSON.parse(localStorage.getItem('svarachanam-qa-017-feedback'))")
+            rows = {row["id"]: row for row in review["records"]}
+            assert saved["versions"]["tam-002"]["baseline"] == {
+                "sha256": rows["tam-002"]["baseline"]["sha256"],
+                "checks": {"background": True, "natural": False, "clipping": False, "unsure": False},
+            }
+            assert saved["segments"] == [{"token": "tam-002", "version": "candidate", "startMs": 120,
+                                          "endMs": 182, "sha256": rows["tam-002"]["candidate"]["sha256"]}]
+            start_field = find(chrome, "start")
+            start_field.send_keys(Keys.CONTROL, "a")
+            start_field.send_keys("200")
+            segment.click()
+            assert "Choose a start before the end" in find(chrome, "segment-status").text
+            ordinary.click()
+            wait_for(chrome, lambda d: find(d, "audio").text.startswith("Playing Ordinary N"))
+            retroflex.click()
+            wait_for(chrome, lambda d: find(d, "audio").text.startswith("Playing Retroflex N"))
+            wait_for(chrome, lambda d: chrome.execute_script("return qaPlayback.slice(0, -1).every(e => e.ended)"))
+            chrome.execute_script("document.getElementById('stop').click()")
+            assert find(chrome, "audio").text == "Playback stopped."
+            audition(find(chrome, "replay"), "../assets/audio/tam-in-pilot/tam-002-normalized.wav",
+                     "பணி · Current normalized")
+            chrome.find_element(By.CSS_SELECTOR, ".qa-diagnostics summary").click()
             wait_for(chrome, lambda d: "Protected" in find(d, "timing").text)
-            for label in ("A", "B", "original", "leading", "trailing"):
-                chrome.find_element(By.CSS_SELECTOR, f'[data-play="{label}"]').click()
-                wait_for(chrome, lambda d: find(d, "audio").text == "Playback finished.")
-            assert chrome.execute_script("return qaPlayers.every(a => a.volume === .8 && a.paused)")
-            assert find(chrome, "mapping").get_attribute("textContent") == ""
-            chrome.find_element(By.CSS_SELECTOR, "#feedback button[type=submit]").click()
-            assert not find(chrome, "save").is_enabled()
-            find(chrome, "reveal").click()
-            assert "normalized baseline" in find(chrome, "mapping").text
-            assert "experimental edge candidate" in find(chrome, "mapping").text
-        chrome.find_element(By.CSS_SELECTOR, '[data-play="A"]').click()
-        chrome.find_element(By.CSS_SELECTOR, '[data-play="B"]').click()
-        assert chrome.execute_script("return qaPlayers.slice(0,-1).every(a => a.paused)")
-        find(chrome, "stop").click()
-        assert find(chrome, "audio").text == "Playback stopped."
-        find(chrome, "replay").click()
-        wait_for(chrome, lambda d: find(d, "audio").text == "Playback finished.")
-        assert chrome.execute_script("return Object.keys(JSON.parse(localStorage.getItem('svarachanam-edge-feedback'))).length") == 2
-        assert not denied
-        assert not [entry for entry in chrome.get_log("browser") if entry["level"] == "SEVERE"]
+
+            missing = chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": """
+                {
+                  const fetchReview = window.fetch;
+                  window.fetch = async (...args) => {
+                    const response = await fetchReview(...args);
+                    if (args[0] !== 'generated/review.json') return response;
+                    const report = await response.json();
+                    delete report.records.find(row => row.id === 'tam-001').candidate;
+                    return {ok: true, json: async () => report};
+                  };
+                }
+            """})
+            try:
+                ready()
+                assert "unavailable for Ordinary N" in find(chrome, "pair-availability").text
+                assert not find(chrome, "play-ordinary").is_enabled()
+                assert not find(chrome, "play-retroflex").is_enabled()
+                Select(find(chrome, "pair-version")).select_by_value("baseline")
+                assert find(chrome, "play-ordinary").is_enabled()
+                assert find(chrome, "play-retroflex").is_enabled()
+            finally:
+                chrome.execute_cdp_cmd("Page.removeScriptToEvaluateOnNewDocument", missing)
+            assert not denied
+            assert not [entry for entry in chrome.get_log("browser") if entry["level"] == "SEVERE"]
+        finally:
+            chrome.execute_cdp_cmd("Emulation.clearDeviceMetricsOverride", {})
+            chrome.execute_cdp_cmd("Page.removeScriptToEvaluateOnNewDocument", observer)

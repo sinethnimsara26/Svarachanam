@@ -1,5 +1,10 @@
 # Changelog
 
+## Goal #017 · 2026-12-11
+
+- Split audio QA into labeled different-word and same-word comparisons.
+- Added editable retroflex segment audition, replay/stop, word- and version-specific feedback, and a fine-time acoustic audit. Kept the existing experimental audio files.
+
 ## Goal #016 · 2026-12-11
 
 - Add a loopback audio QA lab with per-token randomized listening trials, separately playable original and removed edges, and local feedback.

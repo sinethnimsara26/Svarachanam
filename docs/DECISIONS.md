@@ -26,3 +26,5 @@
 | **ADR-020** | 2026-12-10 | Accepted | **ChatGPT-first repository workload and genuine SVG** | FB-027/028, REQ-016/017. Save Codex allowance; reserve it for local work and unresolved implementation. Broad UI/motion polish deferred. |
 
 | **ADR-021** | 2026-12-11 | Accepted | **CLI and isolated browser verification** | REQ-019, FB-031. Headless locators exercise the real app without interrupting the user's personal session. Scope MCP to loopback as an accidental-navigation guard; use an intercepting Selenium test for actual request enforcement. Static generated QA audio avoids adding an execution endpoint. |
+
+| **ADR-022** | 2026-12-11 | Accepted | **Label word comparison separately and localize the cue before further cleanup** | FB-033/034, KI-007. Default to both words at the same experimental version. Preserve the existing trial and provide editable timed audition and local version-linked marks. Defer suppression until the suspected range can be reviewed. |

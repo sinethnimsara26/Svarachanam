@@ -1,5 +1,11 @@
 # Multi-Agent Handoff
 
+## Goal #017 · DEV-013
+
+Read `prompts/PROMPT-017.md` at archive commit `bd99224090ca3cbe05d17009ae9ed223ae1cf637` using `git show`. Branch `prototype/v0.1-review`, baseline `270ea65da992536cfacb0876c9c12ffe49cf50e0`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5).
+
+Use [the live lab](http://127.0.0.1:8765/qa/) to compare different words at one processing version, inspect the same-word cleanup, and mark the retroflex time range. Start with 100–175 and 175–275 ms. Wait for maintainer review of the exact version and time before attempting another cleanup. Goal #016 audio can be regenerated with the [existing workflow](AUDIO_EDGE_QA.md). No desktop automation.
+
 ## Goal #016 · DEV-010
 
 Read `prompts/PROMPT-016.md` with `git show 720a6b0b0bbd5bd8928e408d68b96fa4cce8baf4:prompts/PROMPT-016.md` without switching branches. Branch `prototype/v0.1-review`, baseline `a87c303d4a9bc7eab7cdd1707cff05de177b1ba0`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Goal #015 stopped after launch and its audio work was recovered here.
@@ -19,8 +25,8 @@ The existing Python pipeline is the transitional reference for a later Rust pari
 ## DEV-009 next action
 Fetch latest descendant of 13a7183fe569ea090d3d3f66277605b6a0a0ee5c on `prototype/v0.1-review`. Use docs/AUDIO_EDGE_NOISE_AUDIT.md and scripts/audit_edge_noise.py; do not repeat the full #014 audit. Goal #015: local toolkit checks, speech-boundary annotation, controlled candidate generation/audition and SVG checks. No training audio promotion without protected speech evidence and listening review. Broader clunkiness, icon hierarchy and motion polish deferred. Preserve stable localhost preview.
 
-## DEV-011 — next review action (supersedes older pending actions)
+## DEV-011 — historical review (retracted)
 Initial informal listening feedback is favorable for edge cleanup, with minor background residue. Do not launch #016 again. Use the existing QA lab to reveal which version was preferred and audition Removed start/end for both N tokens, then compare the cleaned ordinary and retroflex tokens directly at fixed volume. Do not treat inability to distinguish the N contrast as a defect or claim label verification. Keep originals, shipped assets and unscored gating intact until an explicit decision. Proposed next bounded work after review is conservative cleanup of suitable remaining pilot clips and a reference-led training set; prompt #017 has not been issued. Broad UI/icon hierarchy/animation work remains deferred.
 
-## DEV-012 — current action (supersedes DEV-011)
+## DEV-012 — retraction and Goal #017 assignment
 Feedback FB-033/034: prior favorable audition withdrawn; retroflex background cue still present. Do not expand dataset or promote any cleaned candidate. Goal #017 will repair the QA workflow and isolate the cue, generate defensible review-only alternatives and provide clearly labeled direct comparison. No implication of hearing difficulty from prior same-word audition. All pending UI complaints remain tracked.

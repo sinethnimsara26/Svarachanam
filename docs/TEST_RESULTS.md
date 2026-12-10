@@ -1,5 +1,13 @@
 # Test Results
 
+## Goal #017 · 2026-12-11
+
+- **PASS:** Ran `scripts/generate_edge_qa.py` and `scripts/audit_nasal_noise.py` in the existing locked environment. Served baseline, original, candidate and residue hashes matched the generated inventory. Confirmed tam-002 protected samples 4,410–43,920 equal before and after the existing edge-only cleanup, including matching interior frame and spectral evidence. Corrupted candidate input was rejected. Findings are in [the fine-time audit](AUDIO_EDGE_QA.md#goal-017-investigation).
+- **PASS:** `npm run validate:schemas` validated all three documents. The live Windows Python/Selenium suite passed 34 tests with the existing pydub `audioop` warning. The final targeted QA check verified the exact local route on isolated headless Chrome with request interception.
+- **PASS:** Confirmed default pair identity, honest missing-variant behavior, exact browser playback paths for both words and all same-word/residue controls, timed offsets and replay, interruption/stop, feedback version and hash, historical feedback isolation, invalid time rejection, expandable diagnostics, SVG references and native forced-colors affordances. Checked exact 360, 1280 and 1920 pixel viewports and captured the headless layouts.
+- **PASS:** Existing WASM initialization and Library, Compare and Blind regressions passed. Shipped audio and eligibility inputs unchanged. Existing loopback listener PID 21400 serves the updated review checkout.
+- **NOT RUN:** No second cleanup was scientifically justified. Physical audition, exact audible cue localization, native Tamil judgment and physical TV review remain open. No Rust source changed, so no Rust rebuild or Rust test run. Reused Selenium; no MCP setup changes were needed.
+
 ## Goal #016 · 2026-12-11
 
 | Gate | Observed result |

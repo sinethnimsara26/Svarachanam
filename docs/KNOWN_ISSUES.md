@@ -18,3 +18,5 @@ KI-006/007 remain open after DEV-010. The [review-only trials](AUDIO_EDGE_QA.md)
 DEV-011: initial maintainer audition reports substantial improvement in background sound, with minor residue. No final loudness verdict, per-token revealed preference, or confirmation that removed residues contain no speech. Keep KI-006/007 open; next gate is residue audition and review-only cross-token comparison, followed by bounded cleanup expansion if accepted.
 
 DEV-012 correction: FB-032 favorable review was retracted; FB-033 reports the retroflex cue persists. KI-007 remains open at high priority. The exact version played is not established. QA usability defect: same-token A/B was mistaken for cross-token comparison (FB-034); fix before gathering further acceptance evidence.
+
+KI-007 remains open after Goal #017. Suspected early and late regions are described in the [fine-time audit](AUDIO_EDGE_QA.md#goal-017-investigation). The unchanged interior can be auditioned with exact start/end times from the current or edge-only version. The audible cue and its source are still unconfirmed.

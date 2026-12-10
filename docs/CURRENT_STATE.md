@@ -1,5 +1,11 @@
 # Current State
 
+## Goal #017 review checkpoint · 2026-12-11
+
+The [live QA lab](http://127.0.0.1:8765/qa/) opens with labeled ordinary and retroflex word cards at the same experimental edge-only version. A separate section compares processing versions of one word. Timed audition and local marks help locate the persistent retroflex background cue. No second cleanup was justified by the current evidence. [Acoustic findings and review procedure](AUDIO_EDGE_QA.md)
+
+FB-032 stays retracted. FB-033 and KI-007 stay open, and FB-034 awaits maintainer verification of the new workflow. No candidate promotion or change to scored eligibility.
+
 ## Current review checkpoint · 2026-12-11
 
 Goal #016 builds on DEV-009 at `a87c303d4a9bc7eab7cdd1707cff05de177b1ba0` on [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Goal #015 ended after launch verification; #016 supersedes its unfinished assignment. The [audio QA lab](http://127.0.0.1:8765/qa/) presents real review-only candidates and edge residue for two Tamil words, with acoustic plots for all six. Training assets and eligibility remain as shipped. KI-006/007 and subjective visual review remain open.
