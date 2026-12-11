@@ -27,3 +27,6 @@ Goal #013 evidence is in [Test Results](TEST_RESULTS.md). Brightness comfort and
 
 ## True SVG rule
 REQ-016: every authored icon must be genuine SVG vector geometry (inline, local sprite, local SVG image or SVG mask); no raster wrappers, emoji, icon fonts or CSS border glyphs. Native browser/OS accessibility affordances exempt. Keep readable labels and visible focus. SVG compliance is not icon-first visual acceptance. FB-029/030 remain open for later hierarchy and motion refinements.
+
+## Goal #026 — multilingual display and deferred polish
+Extended Devanagari first; native spelling and IPA secondary or compact details. Distinct dental न, alveolar ऩ, retroflex ण. Preserve font shaping and nukta visibility, test canonical equivalents. Resolve FB-029/030 with consistent recognizable leading SVG icons, balanced compact spacing and restrained transitions (about 120–180 ms, reduced-motion disables nonessential animation). Batch review queue with one preferred candidate, simple accept/flag and next/previous, no autoplay, no giant diagnostics. Preserve existing first-viewport controls and separate Advanced. Apply shared visual tokens to main practice and QA; never hide answer in a blind exercise. Physical display acceptance pending.

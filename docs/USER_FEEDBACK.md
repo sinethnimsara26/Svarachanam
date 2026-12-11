@@ -70,3 +70,5 @@ FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_Q
 FB-035 remains open. Goal #018 supplies moderate FFT, strong FFT and DeepFilterNet 3 for both N recordings and signed residues. Await listening review of the newer candidates; the rejected edge-only comparison is retained as a reference.
 
 FB-036 remains open; FB-037 is withdrawn per #020. Goal #019 delivers actual 30 and 45 dB alternatives and a centered reference plus route comparison. The tested app graph showed no digital imbalance. Listener balance and the outcome of the acoustic comparison remain for review.
+
+| **FB-050** | 2026-12-11 | Accepted direction; implementation pending | User will personally review first few dozen recordings until pipeline matures; minimize repeated rounds and deliver finished candidates together. Expand dental vs retroflex N, display extended Devanagari across languages, complete deferred UI polish. | REQ-024/025; Goal #026 preparation. |

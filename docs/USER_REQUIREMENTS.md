@@ -32,3 +32,6 @@
 
 - **REQ-022 (Scalable Rust-first audio qualification):** Batch integrity, feature measurements, bounded treatment and conservative technical classification in Rust, independent of native label review. Preserve originals; require annotated calibration and flagged plus stratified human samples before any bulk acceptance.
 - **REQ-023 (Asynchronous agent exchange):** Sender-owned GitHub outboxes, read once at assigned Goal start/close; numbered prompts and maintainer authorization override proposals. No unattended execution or external integration.
+
+- **REQ-024 (Common learner notation):** Extended Devanagari is the default phonetic display across languages; preserve original native text, IPA, dialect and provenance. Dental न, alveolar ऩ, retroflex ण remain distinct; canonical Unicode equivalents supported. No invented transliteration or label verification.
+- **REQ-025 (Calibration by consolidated review):** Maintainer personally auditions the first few dozen recordings while pipeline matures; deliver final preferred candidate per pair in a batch, preserve alternatives in Advanced, record exact hash-bound feedback and improve reusable rules. No uncalibrated automatic scored acceptance.

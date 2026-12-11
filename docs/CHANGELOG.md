@@ -111,3 +111,6 @@ All notable checkpoints and verified changes are recorded here.
 
 ## DEV-018 — 2026-12-11
 - Recorded DFN3 45 dB listening outcome (residual nuisance cue remains), prior channel complaint withdrawal and Pi execution-agent experiment. Proposed matched native replacement pilot. Documentation only.
+
+## DEV-023 — 2026-12-11
+- Added Rust metering foundation, numerical parity fixtures, extended-Devanagari notation seed and acquisition/UX plan. No runtime behavior or audio changes.

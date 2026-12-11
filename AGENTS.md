@@ -53,3 +53,6 @@ At the start and close of an assigned Goal, read relevant counterpart messages o
 ## Programmatic local verification
 
 REQ-019 and ADR-021 require CLI and isolated headless browser automation for local project work. Keep project MCP tools scoped and loopback-only. Leave the maintainer's desktop, browser profile and unrelated applications alone.
+
+## Current execution policy — Goal #026 onward
+Pi is the experimental local executor (Sol Low); ChatGPT handles repository-side preparation. User-facing phonetic display defaults to extended Devanagari with separate native spelling and IPA retained. Read docs/NASAL_026_PREPARATION.md and docs/nasal-026-notation.json for this batch. Keep dental [n̪], alveolar [n], retroflex [ɳ] separate. Initial few dozen recordings receive consolidated maintainer audition; technical pass alone does not grant scored eligibility. Finish self-checks before asking for review, not repeated one-clip loops.

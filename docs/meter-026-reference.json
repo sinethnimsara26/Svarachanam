@@ -1,0 +1,35 @@
+{
+  "schema": "svarachanam.meter-reference/v1",
+  "origin": "Independently computed by ChatGPT with SciPy 1.17.0 resample_poly/lfilter, using repository audit_loudness.py reference formula; synthetic DSP only, not acoustic/phonetic validation.",
+  "recipe": "frame=round(rate*.02); length=9*frame+floor(frame/2); for i=0..length-1, tri=16-abs((i%64)-32); amp=[0,128,128,128,0,128,128,128,0,0][floor(i/frame)]; reference=tri*amp/32768; candidate=tri*(floor(i/frame)==4 ? 32 : amp/2)/32768. Resample candidate to 48000 with SciPy default resample_poly, filter full signal with two repository K biquads, round mapped frame edges ties-to-even, average selected sample squares, 10log10. Mask from reference only.",
+  "active_frame_indices": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "cases": [
+    {
+      "rate": 32000,
+      "samples": 6080,
+      "active_k_db": -34.76401464013153
+    },
+    {
+      "rate": 44100,
+      "samples": 8379,
+      "active_k_db": -34.59465034381629
+    },
+    {
+      "rate": 48000,
+      "samples": 9120,
+      "active_k_db": -34.52374494244866
+    },
+    {
+      "rate": 96000,
+      "samples": 18240,
+      "active_k_db": -32.7844495864874
+    }
+  ]
+}

@@ -75,3 +75,6 @@ Goal #018 delivered real FFT and DeepFilterNet 3 candidates. Maintainer reports 
 
 ## DEV-018 — strongest denoising review and Pi transition
 DFN3 45 dB is the maintainer's best audible noise-reduction result but the retroflex token remains identifiable by its residual background sound. No candidate approved for scored use; preserve originals, previous trials and unscored status. FB-037 withdrawn per #020; #019 digital checks found no imbalance. Pi is the experimental local execution agent, with Git/GitHub CLI and Sol low reasoning; #021 QA launch observed. Proposed next bounded milestone: find a small matched native replacement pair with clear rights and comparable conditions, preferably several takes, audition before integration. No further denoising sweep or new goal authorized here.
+
+## DEV-023 — ChatGPT #026 preparation
+User authorizes early batch human audition, new dental-vs-retroflex recordings, common extended Devanagari and deferred UI polish. Existing Tamil alveolar vs retroflex labels must remain distinct. Added notation seed, source search plan, Rust fixed-mask core and independent synthetic fixtures; not integrated or compiled here. No audio changes, source acquisitions, or scored promotion. See NASAL_026_PREPARATION.md. #026 local implementation pending.

@@ -199,3 +199,6 @@ Prior informal positive audition (DEV-011) is withdrawn because the listener con
 
 ## DEV-018 — user audition
 - Screenshot shows DFN3 45 dB selected for both N words. Maintainer reports strongest noise improvement but identifiable remaining retroflex background cue. Not a blinded or native phonetic test; exact cause/time unconfirmed. No new automated tests run. #019 digital equality evidence retained, FB-037 withdrawn; no hardware claim. Pi launch observed, actual Pi push not yet verified.
+
+## DEV-023 — ChatGPT preparation
+- Computed four synthetic fixed-mask K reference values at 32/44.1/48/96 kHz with SciPy 1.17.0 using repository algorithm (meter-026-reference.json). No actual new recordings or phonetic validation. Rust compiler/cargo unavailable in this environment; Rust tests, integration, true-peak/resampler parity, browser tests NOT RUN. Pi must verify before using. No existing tests rerun.
