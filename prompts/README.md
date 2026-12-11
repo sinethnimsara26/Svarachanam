@@ -52,6 +52,7 @@ This is a public repository: no secrets, private transcripts, machine-specific p
 | [#23](PROMPT-023.md) | Fix replacement playback and minimalist icon-first Audio QA | Pi | Full issued Goal | Implemented at d527fee; replacement playback observed; follow-up #24 |
 | [#24](PROMPT-024.md) | Replacement DFN3 cleanup and perceptual loudness matching | Pi | Full issued Goal | Implemented at daf79ac; breath improved, ending pop reported |
 | [#25](PROMPT-025.md) | Tail repair, Rust-first automated audio QA and agent mailboxes | Pi | Full issued Goal | Implemented at 53e1f36; PI-0001 received |
-| [#26](PROMPT-026.md) | Dental/retroflex batch, native Rust metering, Devanagari, UI polish | Pi | Full issued Goal | Ready for assignment; ChatGPT prep 385197f |
+| [#26](PROMPT-026.md) | Dental/retroflex batch, native Rust metering, Devanagari, UI polish | Pi | Full issued Goal | Implemented at 7c36f1a; two pairs, Marathi pop and pronunciation feedback; #27 |
+| [#27](PROMPT-027.md) | Batch expansion, impulsive-noise restoration and spoken Devanagari | Pi | Full issued Goal | Ready for assignment |
 
-Next unused prompt number: **#27**. Prompt #26 is ready for assignment. No assignment #27 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
+Next unused prompt number: **#28**. Prompt #27 is ready for assignment. No assignment #28 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
