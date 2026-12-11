@@ -3,7 +3,7 @@
 ## DEV-029 / Goal #029
 
 - **Passed:** Windows locked Rust build, 16 tests, Clippy `-D warnings`, 89-entry notation registry and npm schema validation (3). Resolved exact Commons titles and cached headwords; 35 originals checksum-verified. DFN3/declick/edge preparation on 34 staged recordings; independent final K/true peak on 22 selected; checksum and exact mono timing preserved.
-- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2 in combined run). `tests/test_nasal_029.py` played all 22 preferred files via HTTP/hash/decode; initial desktop fold assertion failed, then passed after compacting navigation (1). Notes isolated, warm reload and 1366×650 / 390×844 checked. **Not run:** full bootstrap/suite, native/physical listening; #028 flag export unavailable.
+- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2 in combined run). `tests/test_nasal_029.py` played all 22 preferred files via HTTP/hash/decode; initial desktop fold assertion failed, then passed after compacting navigation (1). Notes isolated, warm reload and 1366×650 / 390×844 checked. **Passed live at 8765:** all 44 source/preferred HTTP hashes, all 22 preferred playbacks, blocked inventory/retry, warm reload, exact equal nonzero digital L/R, and separate earlier contrasts. Local screenshots: `work/qa-029-screenshots/qa-029-{1366x650,390x844}.png`. **Not run:** full bootstrap/suite, native/physical listening; #028 flag export unavailable.
 
 ## DEV-027 / Goal #028
 
