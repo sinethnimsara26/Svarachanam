@@ -52,7 +52,7 @@ pub fn fixed_mask_k_db_48k(signal: &[f64], mask: &ActivityMask) -> Result<Option
         prev=b;
     }
     if count != mask.active_samples { return Err("mask count mismatch"); }
-    if 1000u128 * count as u128 < 100u128 * mask.source_rate as u128 { return Ok(None); }
+    if 1000u128 * (count as u128) < 100u128 * (mask.source_rate as u128) { return Ok(None); }
     let mut weighted = signal.to_vec();
     // Direct form II transposed with zero initial state, as in scipy lfilter.
     for (b,a) in K {
