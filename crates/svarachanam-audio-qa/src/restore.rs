@@ -141,9 +141,6 @@ fn db_delta(raw: &Audio, processed: &Audio) -> Result<(f64, f64), Any> {
         .map(|&(a, b)| db(rms(&processed.samples[a..b])) - db(rms(&raw.samples[a..b])))
         .min_by(f64::total_cmp)
         .ok_or("RAW_INSUFFICIENT_ACTIVITY")?;
-    if !(-9. ..=3.).contains(&k) || smallest < -12. {
-        return Err("DFN_ACTIVE_ENERGY_LOSS_HOLD".into());
-    }
     Ok((k, smallest))
 }
 fn reference_peak(ff: &Path, dir: &Path, path: &Path) -> Result<f64, Any> {
@@ -226,6 +223,7 @@ fn run_pair(
     let mut normal = Vec::new();
     let mut assets = Vec::new();
     let mut preserve = false;
+    let mut energy_guard = false;
     if guards.len() > 12
         || guards
             .iter()
@@ -320,6 +318,12 @@ fn run_pair(
         let trial = bound(&trial_bound).map_err(|e| format!("DECLICK_OUTPUT: {e}"))?;
         measure(&trial, &raw)?;
         let (k_delta, worst_active) = db_delta(&raw, &filtered)?;
+        if !(-9. ..=3.).contains(&k_delta) || worst_active < -12. {
+            if pair.kind != "familiarization" {
+                return Err("DFN_ACTIVE_ENERGY_LOSS_HOLD".into());
+            }
+            energy_guard = true;
+        }
         let mut protected = Vec::new();
         for guard in guards.iter().filter(|g| g.role == *role) {
             let loss = voiced_loss(&raw.samples, &filtered.samples, rate, guard, &hash)?;
@@ -354,12 +358,20 @@ fn run_pair(
             "edge_stage":"checked-no-supported-nonspeech-cut","token_index":i}));
     }
     let mut normal: [NormInput; 2] = normal.try_into().map_err(|_| "PAIR_INPUT_COUNT")?;
-    let selection = if preserve {
+    let selection = if preserve || energy_guard {
         for (n, e) in normal.iter_mut().zip(&mut evidence) {
             n.input = block(&n.baseline.path)?;
-            e["dfn_stage"] = json!("trial-held-protected-voicing");
+            e["dfn_stage"] = json!(if energy_guard {
+                "trial-held-active-energy-loss"
+            } else {
+                "trial-held-protected-voicing"
+            });
         }
-        "gain-only-speech-guard"
+        if energy_guard {
+            "gain-only-dfn-energy-guard"
+        } else {
+            "gain-only-speech-guard"
+        }
     } else {
         "dfn3-45"
     };
@@ -394,7 +406,11 @@ fn run_pair(
                 language: pair.language.clone(),
                 contrast: "nasal-dental-retroflex".into(),
                 context: pair.id.clone(),
-                speaker: pair.speaker.clone(),
+                speaker: if pair.kind == "familiarization" {
+                    word.author.clone()
+                } else {
+                    pair.speaker.clone()
+                },
                 session: String::new(),
                 disallowed: false,
             },
@@ -421,6 +437,25 @@ fn run_pair(
             }],
         },
     )?;
+    if energy_guard
+        && (quality.iter().any(|r| {
+            r.axes
+                .as_ref()
+                .is_none_or(|a| a["digital"] != "TECHNICAL_PASS")
+        }) || evidence.iter().any(|e| {
+            e["raw_vs_dfn"]["candidate_outliers"]
+                .as_array()
+                .is_some_and(|xs| {
+                    xs.iter().any(|x| {
+                        x["support_samples_in_10ms"]
+                            .as_u64()
+                            .is_some_and(|n| n <= 5)
+                    })
+                })
+        }))
+    {
+        return Err("DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED".into());
+    }
     if quality
         .iter()
         .any(|r| r.status == Status::Reject || r.reasons.contains("PAIR_K_GAP"))

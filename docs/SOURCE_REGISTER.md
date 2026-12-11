@@ -1,5 +1,7 @@
 # Source register
 
+DEV-029: [verified Marathi Commons/Wiktionary leads and source checksums](word-029-sources.json), [actual acquisition, holds and outputs](word-029-checkpoints.json). Targeted resolution only; no new broad scan.
+
 DEV-027 reused prior source identities; zero new originals. [Gujarati/Punjabi and reused-source funnel](word-028-funnel.json), [lexical/phonological references](word-028-admission.json). Audio license and source hashes remain attached to each retained derivative.
 
 DEV-025 [Commons acquisition funnel and independent route blockers](NASAL_027_DELIVERY.md); page IDs, file rights, attribution and source hashes in [nasal-027-sources.json](nasal-027-sources.json). OpenSLR indexes and FLEURS/IndicVoices/Common Voice availability inspected, no non-Commons audio acquired.

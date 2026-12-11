@@ -1,5 +1,9 @@
 # Changelog
 
+## DEV-029 — Goal #029
+
+- Published 22 genuinely new Marathi word recordings in a separate unscored familiarization route. Prepared from exact hashed sources; earlier contrast inventories untouched. [Delivery](NASAL_029_DELIVERY.md).
+
 ## DEV-027 — Goal #028
 
 - Rust lexical admission, pinned default DFN3/impulse/edge/gain restoration and protected-voice fallback; dedicated three-pair word queue, earlier drills archivally accessible. No new source met lexical/phonetic matching requirements. [Delivery](NASAL_028_DELIVERY.md).

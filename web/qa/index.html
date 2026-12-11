@@ -5,7 +5,7 @@
   <title>Nasal batch review · Svarachanam</title>
   <link rel="icon" href="../assets/icons/svarachanam.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/styles.css?v=026"><link rel="stylesheet" href="./review.css?v=026">
-  <script type="module" src="./batch.js?v=029-prep"></script>
+  <script type="module" src="./batch.js?v=029"></script>
 </head>
 <body id="replacement">
   <header class="top"><div class="review-shell review-header">
@@ -13,14 +13,15 @@
     <nav aria-label="Other views" data-arrows>
       <a href="./replacements.html#replacement"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#compare"></use></svg> Tamil review</a>
       <a href="./advanced.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#original"></use></svg> Advanced</a>
+      <a id="batch-track" href="./?batch=029"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#next"></use></svg> <span>New examples</span></a>
       <a href="../"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#library"></use></svg> Practice</a>
     </nav>
   </div></header>
   <main class="review-shell review batch">
-    <div class="review-title"><h1>Dental / retroflex N</h1><p id="batch-count" aria-live="polite">Provisional listening</p></div>
+    <div class="review-title"><h1 id="batch-title">Dental / retroflex N</h1><p id="batch-scope" hidden></p><p id="batch-count" aria-live="polite">Provisional listening</p></div>
     <div class="batch-nav" data-arrows>
       <button type="button" id="batch-prev" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#previous"></use></svg> Previous</button>
-      <label><span class="field-label"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#compare"></use></svg> Pair</span><select id="batch-pair" disabled></select></label>
+      <label><span class="field-label"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#compare"></use></svg> <span id="batch-selector-label">Pair</span></span><select id="batch-pair" disabled></select></label>
       <button type="button" id="batch-next" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#next"></use></svg> Next</button>
     </div>
     <div class="review-pair" data-arrows>

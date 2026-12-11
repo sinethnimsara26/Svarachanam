@@ -1,5 +1,7 @@
 # Multi-Agent Handoff
 
+**DEV-029 / Goal #029:** [delivery and rerun](NASAL_029_DELIVERY.md). Serve ignored `nasal-029` along with existing `nasal-026/027/028`; consolidate review of 22 new familiarization words. Do not infer a flagged token/time without the earlier export; no automatic follow-on work.
+
 **DEV-027 / Goal #028:** [delivery, restoration command and acquisition shortfall](NASAL_028_DELIVERY.md). Serve ignored `nasal-028` word media plus the unchanged `nasal-026/027` archives. Consolidated listener review only; no automatic edit or publication from feedback.
 
 **DEV-025 / Goal #027:** [delivery, funnel and rerun commands](NASAL_027_DELIVERY.md). Serve both ignored `nasal-026` and `nasal-027` folders on port 8765. Await one listening visit; retain the Marathi trial offline and use exact reported cue times/qualified pronunciation review before future edits. No automatic promotion or mailbox execution.

@@ -19,7 +19,7 @@ def binding(path):
         return {'path':str(path),'sha256':hashlib.file_digest(data,'sha256').hexdigest()}
 
 
-def publish(binary, admission_path, priors, keep, dfn, ffmpeg, out, scratch, protected):
+def publish(binary, admission_path, priors, keep, dfn, ffmpeg, out, scratch, protected, familiarization=False):
     admission = json.loads(admission_path.read_bytes())
     allowed = invoke(binary, 'admit-words', admission_path)['pairs']
     catalogs = {}
@@ -53,8 +53,8 @@ def publish(binary, admission_path, priors, keep, dfn, ffmpeg, out, scratch, pro
         bound_revisions={(r['lang'],r['native'],r['source_sha256']):r['revision'] for r in registry['words'] if r.get('revision')}
         for id in [row['id'] for row in allowed if row['id'] in prepared]+keep:
             prior,p=catalogs[id]
-            if p.get('group')=='elicited-syllable':
-                raise ValueError('Archive-only stimulus')
+            if p.get('group')=='elicited-syllable' or (familiarization and p.get('purpose')!='familiarization'):
+                raise ValueError('Unexpected stimulus for this review track')
             report=json.loads((scratch/id/'report.json').read_bytes()) if id in prepared else None
             p=dict(p,group='word-candidate',processing=report.get('selection','dfn3-45') if report else 'retained-gain-only',tokens=[])
             for i,t in enumerate(catalogs[id][1]['tokens']):
@@ -87,7 +87,7 @@ def publish(binary, admission_path, priors, keep, dfn, ffmpeg, out, scratch, pro
             if revision: p['notation_revision']=revision
             pairs.append(p)
         pending=out/'inventory.pending'
-        save(pending,{'schema':'svarachanam.nasal-batch/v1','policy':'pilot-2','collection':'documented-word-review',
+        save(pending,{'schema':'svarachanam.nasal-batch/v1','policy':'pilot-2','collection':'documented-word-familiarization' if familiarization else 'documented-word-review',
                       'restoration_policy':run['policy'],'pairs':pairs,'restoration_status':run['pairs']})
         pending.replace(out/'inventory.json')
     print(run)
@@ -98,5 +98,5 @@ if __name__=='__main__':
     for arg in ('binary','admission','dfn','ffmpeg','out','scratch'):
         p.add_argument('--'+arg,type=Path,required=True)
     p.add_argument('--prior',action='append',type=Path,required=True);p.add_argument('--keep',action='append',default=[])
-    p.add_argument('--protected',type=Path)
-    a=p.parse_args();publish(a.binary,a.admission,a.prior,a.keep,a.dfn,a.ffmpeg,a.out,a.scratch,a.protected)
+    p.add_argument('--protected',type=Path);p.add_argument('--familiarization',action='store_true')
+    a=p.parse_args();publish(a.binary,a.admission,a.prior,a.keep,a.dfn,a.ffmpeg,a.out,a.scratch,a.protected,a.familiarization)

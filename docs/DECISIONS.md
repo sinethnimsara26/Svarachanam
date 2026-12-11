@@ -43,5 +43,7 @@
 
 | **ADR-030** | 2026-12-11 | Accepted (review policy) | **Lexical evidence before retrieval; restore by default** | REQ-026/027. Prefer pinned DFN3 candidate, inspect impulse and edges, independent peak guard and Rust fixed-mask gain. Measured protected voiced loss can hold DFN for the pair. Trials never imply repaired or scored eligibility. Preserve archive separately. |
 
+| **ADR-031** | 2026-12-11 | Accepted (review only) | **Separate lexical familiarization from controlled contrasts** | REQ-028. Independent real words may share display/level matching but are never treated as controlled minimal pairs. Keep token-level speaker, source and expected-place identity; no scored use. |
+
 ## DEV-023 — learner notation and early calibration
 User chooses extended Devanagari default and personally reviews first few dozen new recordings in consolidated batches. Native text and IPA remain canonical evidence; do not equate alveolar with dental. First new contrast dental vs retroflex, language-specific labels; keep older Tamil alveolar vs retroflex. Prefer proven reusable Rust pieces and independently verify all metering. No scored promotion by user audio-quality feedback alone.

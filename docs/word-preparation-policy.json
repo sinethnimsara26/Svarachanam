@@ -81,6 +81,7 @@
   "notes": [
     "DFN3 45 dB was user-favored for earlier Tamil breath/air, not universally validated.",
     "Pops may be actual speech; no global automatic plosive removal.",
-    "All new originals remain provisional pending linguistic and listening evidence."
+    "All new originals remain provisional pending linguistic and listening evidence.",
+    "Familiarization only: measured DFN active-energy failure may use one pairwise gain-only alternate if both selected words pass digital qualification and neither source shows a narrow raw curvature outlier. Controlled-pair selection is unchanged."
   ]
 }

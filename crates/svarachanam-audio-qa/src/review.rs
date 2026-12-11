@@ -52,7 +52,12 @@ pub fn notation(registry: &Value) -> Result<Value, &'static str> {
         }
         let deva = match row[field].as_str() {
             Some(s) if !s.is_empty() => s,
-            None if v2 && status == "partial-observation" && row[field].is_null() => "",
+            None if v2
+                && matches!(status, "expected" | "partial-observation")
+                && row[field].is_null() =>
+            {
+                ""
+            }
             _ => return Err("NOTATION_TRANSLITERATION"),
         };
         if !matches!(lang, "ta" | "kn" | "ml" | "mr")

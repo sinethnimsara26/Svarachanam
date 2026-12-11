@@ -1,11 +1,18 @@
 import {decoder, hashes, localResponse, startAudio} from './audio.js?v=023';
-import {loadNotation, notationRecord} from '../js/notation.js?v=027';
+import {loadNotation, notationRecord} from '../js/notation.js?v=029';
 
 const id = name => document.getElementById('batch-' + name);
 const roles = ['dental','retroflex'];
-const folders = {words:'generated/nasal-028/', new:'generated/nasal-027/', retained:'generated/nasal-026/'};
+const folders = {examples:'generated/nasal-029/', words:'generated/nasal-028/', new:'generated/nasal-027/', retained:'generated/nasal-026/'};
 const batchMode = new URLSearchParams(location.search).get('batch');
 const historical = batchMode==='026';
+const examples = batchMode==='029';
+if (examples) {
+  id('title').textContent='Real-word familiarization';
+  id('selector-label').textContent='Examples';
+  id('track').href='./';
+  id('track').querySelector('span').textContent='Earlier contrasts';
+}
 // Explicit opt-in archive only. Elicitation stimuli never enter the default word queue.
 const archiveAll = batchMode==='027-all';
 const cards = roles.map(id), plays = cards.map(card => card.querySelector('button'));
@@ -20,8 +27,8 @@ let pairs = [], policy, context, source, loading, request, last;
 
 function validate(report, registry, edition) {
   if (report?.schema !== 'svarachanam.nasal-batch/v1' || !/^pilot-\d+$/.test(report.policy) ||
-      !Array.isArray(report.pairs) || !report.pairs.length || report.pairs.length > (edition==='new'?20:edition==='words'?24:2)) throw Error('Invalid batch inventory');
-  if (edition==='words' && (report.collection!=='documented-word-review' || report.restoration_policy!=='word-restoration-1')) throw Error('Word restoration identity');
+      !Array.isArray(report.pairs) || !report.pairs.length || report.pairs.length > (edition==='new'?20:['words','examples'].includes(edition)?24:2)) throw Error('Invalid batch inventory');
+  if (['words','examples'].includes(edition) && (report.collection!==(edition==='examples'?'documented-word-familiarization':'documented-word-review') || report.restoration_policy!=='word-restoration-1')) throw Error('Word restoration identity');
   const ids = new Set();
   const allowed = registry.contrasts.find(c => c.id === 'nasal-dental-retroflex');
   for (const p of report.pairs) {
@@ -30,7 +37,8 @@ function validate(report, registry, edition) {
         !Array.isArray(p.tokens) || p.tokens.length !== 2) throw Error('Invalid pair');
     if (edition==='new' && !['elicited-syllable','word-candidate'].includes(p.group)) throw Error('Batch group');
     if (edition==='words' && p.purpose!==undefined && !['familiarization','minimal-candidate','retained-word'].includes(p.purpose)) throw Error('Invalid word purpose');
-    if (edition==='words' && (p.group!=='word-candidate' || !['dfn3-45','gain-only-speech-guard','retained-gain-only'].includes(p.processing))) throw Error('Non-word or unprepared entry');
+    if (['words','examples'].includes(edition) && (p.group!=='word-candidate' || !['dfn3-45','gain-only-speech-guard','gain-only-dfn-energy-guard','retained-gain-only'].includes(p.processing))) throw Error('Non-word or unprepared entry');
+    if (edition==='examples' && (p.purpose!=='familiarization' || p.processing==='retained-gain-only')) throw Error('Expected new unscored examples');
     ids.add(p.id);
     p.edition=edition;
     p.tokens.forEach((t, i) => {
@@ -40,6 +48,7 @@ function validate(report, registry, edition) {
           (guide.learner_deva!==null && guide.learner_deva.normalize('NFC') !== t.deva.normalize('NFC')) ||
           !hashes.test(t.sha256) || !/^https:\/\/commons\.wikimedia\.org\/\?curid=\d+$/.test(t.source) ||
           typeof t.ipa !== 'string' || typeof t.meaning !== 'string' || t.qualification?.status === 'REJECT') throw Error('Invalid word');
+      if (edition==='examples' && (typeof t.speaker!=='string' || !t.speaker || !/^Q\d+$/.test(t.speaker_id) || t.license!==p.license)) throw Error('Example attribution');
       t.guide = historical ? {learner_deva:t.deva,expected_ipa:t.ipa} : guide;
       for (const v of ['preferred','source']) {
         const a = t.assets?.[v];
@@ -64,7 +73,7 @@ function progress() {
   const records = pairs.map(saved);
   const flagged = records.filter(r => r?.state === 'flag').length;
   const reviewed = records.filter(r => r?.state === 'accept' || r?.state === 'flag').length;
-  id('count').textContent = `${reviewed}/${pairs.length} reviewed · ${flagged} flagged`;
+  id('count').textContent = `${reviewed}/${pairs.length} ${examples?'rows reviewed':'reviewed'} · ${flagged} flagged`;
   const state = saved(current())?.state;
   id('feedback-status').textContent = state === 'accept' ? 'Accepted for your listening only.' :
     state === 'flag' ? 'Issue flagged for review.' : state === 'skip' ? 'Skipped / unsure.' : '';
@@ -111,12 +120,15 @@ function display() {
   const rights = document.createElement('a'); rights.href=licenseLinks[pair.license]; rights.textContent=pair.license;
   id('provenance').replaceChildren(language.of(pair.lang) + ' · ' + pair.speaker + ' · ', rights,
     '. Session, dialect and spoken labels unverified. ',pair.processing==='dfn3-45' ? 'Preferred: DFN3 45 dB, click trial held, no trim, matched gain.' :
-      pair.processing==='gain-only-speech-guard' ? 'Preferred: matched gain only. DFN trial reduced a voiced region and was held.' : 'Preferred: retained gain-only.');
+      pair.processing==='gain-only-speech-guard' ? 'Preferred: matched gain only. DFN trial reduced a voiced region and was held.' :
+      pair.processing==='gain-only-dfn-energy-guard' ? 'Preferred: matched gain only. DFN suppressed active audio; the minimally altered candidate passed digital checks.' : 'Preferred: retained gain-only.');
   version.options[0].textContent=pair.processing==='dfn3-45'?'Preferred · restored and matched':'Preferred · matched gain';
   id('notation').textContent=pair.tokens[0].guide.evidence ?? '';
   id('links').replaceChildren(...pair.tokens.map(t => {
     const li = document.createElement('li'), a = document.createElement('a');
-    a.href=t.source; a.textContent=t.native+' — '+t.meaning; a.lang=pair.lang; li.append(a); return li;
+    a.href=t.source; a.textContent=t.native+' — '+t.meaning; li.append(a);
+    if (examples) li.append(' · '+t.speaker+' · '+t.license);
+    return li;
   }));
   const flagged=pair.tokens.some(t=>t.qualification.axes?.digital==='REVIEW' || t.qualification.reasons?.includes('KNOWN_CUE_REPORTED'));
   status.textContent = groupLabel(pair) + (pair.purpose==='familiarization'?' · Unscored; other sounds differ.':'') + (flagged ? ' · cue flagged for listening.' : ' · provisional. Choose a recording to play.');
@@ -130,7 +142,7 @@ async function load() {
   status.textContent = archiveAll ? 'Loading archived elicitation batch…' : 'Loading word review…';
   try {
     const registry=await loadNotation();
-    const editions=historical?['retained']:archiveAll?['new','retained']:['words'];
+    const editions=historical?['retained']:archiveAll?['new','retained']:examples?['examples']:['words'];
     const results=await Promise.all(editions.map(async edition=>{
       const bytes=await localResponse(folders[edition]+'inventory.json',{signal:task.signal});
       return validate(JSON.parse(new TextDecoder().decode(bytes)),registry,edition);
@@ -141,6 +153,12 @@ async function load() {
     pairs=archiveAll ? joined : joined.filter(p=>p.edition==='retained' || p.group==='word-candidate');
     if (!pairs.length) throw Error('No lexical word candidates available');
     policy=results[0].policy;
+    if (examples) {
+      const distinct=new Set(pairs.flatMap(p=>p.tokens.map(t=>t.sha256)));
+      if (distinct.size!==pairs.length*2) throw Error('Duplicate original recording');
+      id('scope').textContent=`${distinct.size} new recordings · ${pairs.length} dental, ${pairs.length} retroflex · unscored`;
+      id('scope').hidden=false;
+    }
     pairs.sort((a,b)=>['word-candidate','elicited-syllable',undefined].indexOf(a.group)-['word-candidate','elicited-syllable',undefined].indexOf(b.group));
     pickup.replaceChildren(...pairs.map((p,i)=>new Option(`${i+1}/${pairs.length} · ${language.of(p.lang)} · ${p.tokens.map(learner).join(' / ')} · ${groupLabel(p)}`,i)));
     for (const control of [pickup,...plays]) control.disabled = false;
@@ -206,7 +224,7 @@ id('undo').addEventListener('click',()=>{
 id('export').addEventListener('click',()=>{
   const payload={schema:'svarachanam.listening-review/v1',policy,reviews:pairs.map(saved).filter(Boolean)};
   const a=document.createElement('a'), url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)+'\n'],{type:'application/json'}));
-  a.href=url; a.download='svarachanam-listening-026.json'; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+  a.href=url; a.download=examples?'svarachanam-listening-029.json':'svarachanam-listening-026.json'; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 for (const group of document.querySelectorAll('[data-arrows]')) group.addEventListener('keydown',event=>{
   const delta=({ArrowLeft:-1,ArrowUp:-1,ArrowRight:1,ArrowDown:1})[event.key];

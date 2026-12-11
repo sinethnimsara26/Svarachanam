@@ -1,6 +1,8 @@
 # Current State
 
-**Latest checkpoint — DEV-027 / Goal #028:** [lexical-only review and executed restoration](NASAL_028_DELIVERY.md) at `/qa/`. Three retained real-word pairs, no new admitted originals; two Marathi pairs audited/restored with one speech-preserving exception. Marathi pop remains unresolved; #027 drills have an opt-in archive only. Await consolidated listening.
+**Latest checkpoint — DEV-029 / Goal #029:** [22 new Marathi real-word recordings](NASAL_029_DELIVERY.md) at `/qa/?batch=029`, explicitly unscored familiarization. Earlier word contrasts are unchanged at `/qa/`. The saved pop complaint is unresolved without the export.
+
+**Earlier checkpoint — DEV-027 / Goal #028:** [lexical-only review and executed restoration](NASAL_028_DELIVERY.md) at `/qa/`. Three retained real-word pairs, no new admitted originals; two Marathi pairs audited/restored with one speech-preserving exception. Marathi pop remains unresolved; #027 drills have an opt-in archive only. Await consolidated listening.
 
 **Earlier checkpoint — DEV-025 / Goal #027:** [19 new provisional nasal pairs and two retained pairs](NASAL_027_DELIVERY.md) at `/qa/`. Eighteen are elicited syllable pairs and one is a word candidate. The Marathi declick trial was held; final vowel presence is supported, quality unresolved. No changes to earlier audio or scored eligibility.
 

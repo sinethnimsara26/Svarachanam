@@ -146,6 +146,9 @@ Reviewed #025, PI-0001, UI and engineering requirements. Researched Unicode and 
 ## DEV-026/027 — Goal #028
 - ChatGPT prep `58686662` moved the drills out of the word queue and recorded the durable policy. Pi added Rust lexical admission and executed the bounded restoration on two retained Marathi pairs; one candidate held to preserve voicing, both earlier archives preserved. New lexical source target unmet; see [delivery](NASAL_028_DELIVERY.md). Independent mailbox PI-0004.
 
+## DEV-028/029 — Goal #029
+- Recovered direct resolver and familiarization preparation at `e1b58af9`, ran exact resolution/acquisition, restored and published 22 new Marathi words. See [delivery](NASAL_029_DELIVERY.md) and PI-0005. No exact-pair promotion or old-audio rerun.
+
 ## ChatGPT #028 preparation — 2026-12-11
 Audited #027 report, manifest, funnel and queue. Patched default word-view filter and historical archive route, adjusted regression test, pinned cleanup policy and lexical requirements. No generated audio or DSP changes. Browser/pytest not run here. Notion project search returned no match; GitHub used.
 

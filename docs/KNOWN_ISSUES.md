@@ -1,5 +1,7 @@
 # Known Issues
 
+DEV-029 / FB-053: the user's saved #028 pop flag remains open and unidentified without an explicit export. No old clip was repaired or reprovisioned based on the screenshot.
+
 DEV-027 tests DFN3 and adeclick on retained Marathi: no evidence the reported KI-012 pop was removed; the compound remains flagged. Reported drill pops (FB-052) are archive calibration evidence only, not automatic repair targets. KI-007/010/011 and RP-001 remain open.
 
 **KI-012 (Open; FB-051):** Marathi compound pair intermittent popping and uncertain final vowel quality. Whole-clip Rust/FFmpeg analysis did not isolate a repairable click; reprised source and preferred are aligned, final vowel periodic. Await listening evidence; see [DEV-025](NASAL_027_DELIVERY.md). KI-007/010/011 unchanged.

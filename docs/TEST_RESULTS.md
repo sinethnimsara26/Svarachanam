@@ -1,5 +1,10 @@
 # Test Results
 
+## DEV-029 / Goal #029
+
+- **Passed:** Windows locked Rust build, 16 tests, Clippy `-D warnings`, 89-entry notation registry and npm schema validation (3). Resolved exact Commons titles and cached headwords; 35 originals checksum-verified. DFN3/declick/edge preparation on 34 staged recordings; independent final K/true peak on 22 selected; checksum and exact mono timing preserved.
+- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2 in combined run). `tests/test_nasal_029.py` played all 22 preferred files via HTTP/hash/decode; initial desktop fold assertion failed, then passed after compacting navigation (1). Notes isolated, warm reload and 1366×650 / 390×844 checked. **Not run:** full bootstrap/suite, native/physical listening; #028 flag export unavailable.
+
 ## DEV-027 / Goal #028
 
 - **Passed:** Windows native `cargo fmt -p svarachanam-audio-qa`, locked build, 15 tests and Clippy `-D warnings`, v2 notation check (55), npm schema check (3). The archived lexical regression excludes all drills plus the unverified lexical candidate unless supplied positive evidence. Corrupt cached report held one pair and did not block the other; default review summary accepted current and refused stale compound hashes.

@@ -1,5 +1,7 @@
 # Source Attribution & Audio Provenance
 
+DEV-029 Marathi: four contributors on selected files, all CC BY-SA 4.0. Per-file author, speaker ID, exact source and license: [source registry](word-029-sources.json). Preserve ShareAlike on selected copies, which add DFN3 and gain or gain only (see [measurements](word-029-checkpoints.json)).
+
 DEV-027: no new source. Manjusha Gore CC BY-SA 4.0 compound derivatives now add DFN3-45 and shared-target gain (same rights); Nandini Ranade CC BY-SA 4.0 word pair uses gain only after DFN trial held; AnshulBhagwat Kannada CC0 preferred audio unchanged. [Native checkpoints](word-028-checkpoints.json).
 
 DEV-025: Nandini Ranade (Marathi, CC BY-SA 4.0), Srf123 (Kannada, CC0), and Surabhi18 (Kannada, CC BY-SA 4.0, held). [Per-file attribution and hashes](nasal-027-sources.json). Changes: PCM canonicalization/quantization and constant gain only for the published batch; retain individual licenses including ShareAlike.

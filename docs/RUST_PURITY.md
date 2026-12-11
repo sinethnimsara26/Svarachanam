@@ -1,5 +1,7 @@
 # Rust-first ownership and purity audit
 
+DEV-029: native familiarization admission and a digitally guarded alternate reuse the existing Rust restoration/qualification. Python resolves, downloads, stages and independently checks files; DFN3/FFmpeg remain pinned external stages. RP-001 remains open.
+
 DEV-027 / RP-001 open: Rust owns evidence admission, source integrity, padded alignment/resampling, conditional audio selection, atomic candidate staging, native gain/qualification and the independent-tool guard. Existing DFN3 and FFmpeg are narrow pinned external tools. Python bridges acquisition/catalogs and performs independent reference checks. [Delivery](NASAL_028_DELIVERY.md).
 
 DEV-025: new Rust `impulse-report`, joined review binding and notation validation; FFmpeg `adeclick` only as explicit diagnostic adapter (not preferred). Python handles bounded fetch/decode and independent acoustic evidence; native gain/qualification policy unchanged. RP-001 remains open, including native true-peak parity.
