@@ -1,5 +1,7 @@
 # Dataset Status
 
+DEV-025: 40 distinct new originals acquired, 38 review-only (18 elicited syllable pairs and one lexical candidate), two held. Neither new group is native-verified or scored. Both prior nasal pairs and Tamil stimuli retained. [Funnel and evidence](NASAL_027_DELIVERY.md).
+
 DEV-024: four distinct new review-only originals, two provisional pairs (Kannada and exploratory Marathi), zero added training/scored stimuli. No independent native or same-session verification. [Dataset evidence](NASAL_026_DELIVERY.md).
 
 Phase 01A bundles six Lingua Libre recordings from Sriveenkat (`Q909934`) in [the Tamil listening pilot](../web/data/packs/tam-in-pilot.json). Wikimedia Commons metadata confirms the Tamil transcriptions, contributor, and CC BY-SA 4.0 license. The original downloads total 554,360 bytes. Originals and normalized copies together total 1,110,964 bytes.

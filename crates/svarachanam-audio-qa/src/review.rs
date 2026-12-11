@@ -4,7 +4,8 @@ use std::collections::{BTreeMap, BTreeSet};
 use unicode_normalization::UnicodeNormalization;
 
 pub fn notation(registry: &Value) -> Result<Value, &'static str> {
-    if registry["schema"] != "svarachanam.learner-notation/v1" {
+    let v2 = registry["schema"] == "svarachanam.learner-notation/v2";
+    if !v2 && registry["schema"] != "svarachanam.learner-notation/v1" {
         return Err("NOTATION_SCHEMA");
     }
     let sounds = registry["sounds"].as_array().ok_or("NOTATION_SOUNDS")?;
@@ -31,10 +32,29 @@ pub fn notation(registry: &Value) -> Result<Value, &'static str> {
             .as_str()
             .filter(|x| !x.is_empty())
             .ok_or("NOTATION_NATIVE")?;
-        let deva = row["deva"]
-            .as_str()
-            .filter(|x| !x.is_empty())
-            .ok_or("NOTATION_TRANSLITERATION")?;
+        let field = if v2 { "learner_deva" } else { "deva" };
+        let status = row["notation_status"].as_str().unwrap_or("");
+        let hash = row["source_sha256"].as_str();
+        if v2
+            && (!matches!(status, "expected" | "partial-observation" | "verified")
+                || !row["evidence"].as_str().is_some_and(|s| !s.is_empty())
+                || hash.is_some_and(|v| {
+                    v.len() != 64
+                        || !v
+                            .bytes()
+                            .all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))
+                })
+                || (matches!(status, "partial-observation" | "verified") && hash.is_none())
+                || (status == "verified"
+                    && !row["observed_ipa"].as_str().is_some_and(|s| !s.is_empty())))
+        {
+            return Err("NOTATION_EVIDENCE");
+        }
+        let deva = match row[field].as_str() {
+            Some(s) if !s.is_empty() => s,
+            None if v2 && status == "partial-observation" && row[field].is_null() => "",
+            _ => return Err("NOTATION_TRANSLITERATION"),
+        };
         if !matches!(lang, "ta" | "kn" | "ml" | "mr")
             || !keys.insert((lang, native.nfc().collect::<String>()))
             || !deva
@@ -44,9 +64,46 @@ pub fn notation(registry: &Value) -> Result<Value, &'static str> {
             return Err("NOTATION_WORD_IDENTITY");
         }
     }
-    Ok(
-        json!({"schema":"svarachanam.learner-notation/v1","words":words.len(),"nasal_symbols_distinct":true}),
-    )
+    Ok(json!({"schema":registry["schema"],"words":words.len(),"nasal_symbols_distinct":true}))
+}
+
+pub fn joined_batch(
+    mut batch: Value,
+    retained: &Value,
+    registry: &Value,
+) -> Result<Value, &'static str> {
+    notation(registry)?;
+    if batch["schema"] != retained["schema"] || batch["policy"] != retained["policy"] {
+        return Err("REVIEW_SCHEMA");
+    }
+    let pairs = batch["pairs"].as_array_mut().ok_or("REVIEW_BATCH")?;
+    pairs.extend(
+        retained["pairs"]
+            .as_array()
+            .ok_or("REVIEW_BATCH")?
+            .iter()
+            .cloned(),
+    );
+    let mut ids = BTreeSet::new();
+    let words = registry["words"].as_array().ok_or("NOTATION_WORDS")?;
+    for pair in pairs {
+        if !ids.insert(pair["id"].as_str().ok_or("REVIEW_ID")?.to_owned()) {
+            return Err("REVIEW_DUPLICATE");
+        }
+        let tokens = pair["tokens"].as_array().ok_or("REVIEW_TOKENS")?;
+        let revision = tokens.iter().find_map(|t| {
+            words
+                .iter()
+                .find(|w| {
+                    w["lang"] == pair["lang"]
+                        && w["native"] == t["native"]
+                        && w["source_sha256"] == t["sha256"]
+                })
+                .and_then(|w| w["revision"].as_str())
+        });
+        pair["notation_revision"] = json!(revision);
+    }
+    Ok(batch)
 }
 
 pub fn feedback(export: &Value, batch: &Value) -> Result<Value, &'static str> {
@@ -75,7 +132,10 @@ pub fn feedback(export: &Value, batch: &Value) -> Result<Value, &'static str> {
             .iter()
             .map(|t| t["assets"]["preferred"]["sha256"].clone())
             .collect();
-        if row["hashes"] != json!(hashes) || row["version"] != "preferred" {
+        if row["hashes"] != json!(hashes)
+            || row["version"] != "preferred"
+            || row["notation_revision"] != pair["notation_revision"]
+        {
             return Err("REVIEW_STALE_IDENTITY");
         }
         let state = row["state"].as_str().ok_or("REVIEW_STATE")?;

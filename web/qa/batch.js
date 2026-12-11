@@ -1,9 +1,10 @@
 import {decoder, hashes, localResponse, startAudio} from './audio.js?v=023';
-import {loadNotation, notation} from '../js/notation.js?v=026';
+import {loadNotation, notationRecord} from '../js/notation.js?v=027';
 
 const id = name => document.getElementById('batch-' + name);
 const roles = ['dental','retroflex'];
-const folder = 'generated/nasal-026/';
+const folders = {new:'generated/nasal-027/', retained:'generated/nasal-026/'};
+const historical = new URLSearchParams(location.search).get('batch')==='026';
 const cards = roles.map(id), plays = cards.map(card => card.querySelector('button'));
 const pickup = id('pair'), version = id('version'), status = id('status');
 const retry = id('retry'), decode = decoder();
@@ -14,22 +15,26 @@ const licenseLinks = {'CC0-1.0':'https://creativecommons.org/publicdomain/zero/1
   'CC-BY-4.0':'https://creativecommons.org/licenses/by/4.0/'};
 let pairs = [], policy, context, source, loading, request, last;
 
-function validate(report, registry) {
+function validate(report, registry, edition) {
   if (report?.schema !== 'svarachanam.nasal-batch/v1' || !/^pilot-\d+$/.test(report.policy) ||
-      !Array.isArray(report.pairs) || !report.pairs.length || report.pairs.length > 12) throw Error('Invalid batch inventory');
+      !Array.isArray(report.pairs) || !report.pairs.length || report.pairs.length > (edition==='new'?20:2)) throw Error('Invalid batch inventory');
   const ids = new Set();
   const allowed = registry.contrasts.find(c => c.id === 'nasal-dental-retroflex');
   for (const p of report.pairs) {
     if (!p || p.contrast !== allowed?.id || !/^[a-z][a-z0-9-]{1,50}$/.test(p.id) || ids.has(p.id) ||
         !/^[a-z]{2}$/.test(p.lang) || !Object.hasOwn(licenseLinks,p.license) || typeof p.speaker !== 'string' || !p.speaker ||
         !Array.isArray(p.tokens) || p.tokens.length !== 2) throw Error('Invalid pair');
+    if (edition==='new' && !['elicited-syllable','word-candidate'].includes(p.group)) throw Error('Batch group');
     ids.add(p.id);
+    p.edition=edition;
     p.tokens.forEach((t, i) => {
-      if (!t || t.role !== allowed.roles[i] || t.role !== roles[i] || typeof t.native !== 'string' ||
-          typeof t.deva !== 'string' || !notation(registry,p.lang,t.native) ||
-          notation(registry,p.lang,t.native).normalize('NFC') !== t.deva.normalize('NFC') ||
+      const guide=typeof t?.native==='string' && notationRecord(registry,p.lang,t.native);
+      if (!t || t.role !== allowed.roles[i] || t.role !== roles[i] || !guide ||
+          typeof t.deva !== 'string' || guide.source_sha256!==t.sha256 ||
+          (guide.learner_deva!==null && guide.learner_deva.normalize('NFC') !== t.deva.normalize('NFC')) ||
           !hashes.test(t.sha256) || !/^https:\/\/commons\.wikimedia\.org\/\?curid=\d+$/.test(t.source) ||
           typeof t.ipa !== 'string' || typeof t.meaning !== 'string' || t.qualification?.status === 'REJECT') throw Error('Invalid word');
+      t.guide = historical ? {learner_deva:t.deva,expected_ipa:t.ipa} : guide;
       for (const v of ['preferred','source']) {
         const a = t.assets?.[v];
         if (a?.file !== `${p.id}-${roles[i]}-${v}.wav` || !hashes.test(a.sha256)) throw Error('Invalid audio identity');
@@ -40,7 +45,10 @@ function validate(report, registry) {
 }
 
 const current = () => pairs[Number(pickup.value)];
-const identity = (pair) => ['svarachanam-batch-026',policy,pair.id,'preferred',...pair.tokens.map(t=>t.assets.preferred.sha256)].join(':');
+const revision = pair => pair.tokens.find(t=>t.guide.revision)?.guide.revision;
+const identity = pair => ['svarachanam-batch-026',policy,pair.id,'preferred',...pair.tokens.map(t=>t.assets.preferred.sha256), ...(revision(pair)?[revision(pair)]:[])].join(':');
+const learner = t => t.guide.learner_deva ?? t.native;
+const groupLabel = p => p.edition==='retained' ? 'Earlier pair' : p.group==='word-candidate' ? 'Word candidate' : 'Elicited syllables';
 function saved(pair) {
   try { return JSON.parse(localStorage.getItem(identity(pair))); } catch { return null; }
 }
@@ -60,7 +68,7 @@ function record(state, extra = {}) {
   try {
     const pair = current();
     localStorage.setItem(identity(pair), JSON.stringify({id:pair.id,version:'preferred',
-      hashes:pair.tokens.map(t => t.assets.preferred.sha256),state,...extra}));
+      hashes:pair.tokens.map(t => t.assets.preferred.sha256),notation_revision:revision(pair),state,...extra}));
     id('flag-form').hidden = true;
     progress();
   } catch { id('feedback-status').textContent = 'Notes could not be saved in this browser.'; }
@@ -82,19 +90,26 @@ function display() {
   id('flag-form').hidden = true; id('feedback').hidden = false;
   pair.tokens.forEach((t, j) => {
     const word = cards[j].querySelector('.word'), native = cards[j].querySelector('.native-word');
-    word.textContent = t.deva; word.lang = pair.lang+'-Deva';
+    word.textContent = learner(t); word.lang = t.guide.learner_deva===null ? pair.lang : pair.lang+'-Deva';
     native.replaceChildren();
-    const spelling = document.createElement('span'); spelling.lang = pair.lang; spelling.textContent = t.native;
-    native.append(spelling, ' · ' + t.ipa);
+    const parts=[];
+    if (learner(t).normalize('NFC')!==t.native.normalize('NFC')) {
+      const spelling=document.createElement('span'); spelling.lang=pair.lang; spelling.textContent=t.native; parts.push(spelling);
+    }
+    if (t.guide.notation_status==='partial-observation') parts.push('Final vowel present; quality uncertain');
+    else if (t.guide.expected_ipa) parts.push('Expected '+t.guide.expected_ipa);
+    parts.forEach((part,index)=>native.append(...(index?[' · ',part]:[part])));
   });
   const rights = document.createElement('a'); rights.href=licenseLinks[pair.license]; rights.textContent=pair.license;
   id('provenance').replaceChildren(language.of(pair.lang) + ' · ' + pair.speaker + ' · ', rights,
     '. Session, dialect and spoken labels unverified. Preferred is gain-only.');
+  id('notation').textContent=pair.tokens[0].guide.evidence ?? '';
   id('links').replaceChildren(...pair.tokens.map(t => {
     const li = document.createElement('li'), a = document.createElement('a');
     a.href=t.source; a.textContent=t.native+' — '+t.meaning; a.lang=pair.lang; li.append(a); return li;
   }));
-  status.textContent = 'Preferred: matched gain. Choose a word to play.';
+  const digitalReview=pair.tokens.some(t=>t.qualification.axes?.digital==='REVIEW');
+  status.textContent = groupLabel(pair) + (digitalReview ? ' · edge flagged for listening.' : ' · provisional. Choose a recording to play.');
   progress();
 }
 async function load() {
@@ -104,29 +119,37 @@ async function load() {
   id('sources').hidden = id('feedback').hidden = id('flag-form').hidden = true;
   status.textContent = 'Loading new batch…';
   try {
-    const [bytes, registry] = await Promise.all([localResponse(folder+'inventory.json',{signal:task.signal}),loadNotation()]);
-    const data = validate(JSON.parse(new TextDecoder().decode(bytes)),registry);
+    const registry=await loadNotation();
+    const editions=historical?['retained']:['new','retained'];
+    const results=await Promise.all(editions.map(async edition=>{
+      const bytes=await localResponse(folders[edition]+'inventory.json',{signal:task.signal});
+      return validate(JSON.parse(new TextDecoder().decode(bytes)),registry,edition);
+    }));
     if (task.signal.aborted) return;
-    pairs = data.pairs; policy = data.policy;
-    pickup.replaceChildren(...pairs.map((p,i)=>new Option(`${i+1}/${pairs.length} · ${language.of(p.lang)} · ${p.tokens.map(t=>t.deva).join(' / ')}`,i)));
+    const joined=results.flatMap(r=>r.pairs);
+    if (new Set(joined.map(p=>p.id)).size!==joined.length || results.some(r=>r.policy!==results[0].policy)) throw Error('Batch identity');
+    pairs=joined; policy=results[0].policy;
+    pairs.sort((a,b)=>['word-candidate','elicited-syllable',undefined].indexOf(a.group)-['word-candidate','elicited-syllable',undefined].indexOf(b.group));
+    pickup.replaceChildren(...pairs.map((p,i)=>new Option(`${i+1}/${pairs.length} · ${language.of(p.lang)} · ${p.tokens.map(learner).join(' / ')} · ${groupLabel(p)}`,i)));
     for (const control of [pickup,...plays]) control.disabled = false;
     id('sources').hidden = false;
     display();
   } catch (error) {
     if (task.signal.aborted) return;
-    status.textContent = 'New batch unavailable (' + error.message + '). Retry, or choose Tamil review above.';
+    const earlier=document.createElement('a'); earlier.href='./?batch=026'; earlier.textContent='Open the earlier batch';
+    status.replaceChildren('Batch unavailable ('+error.message+'). Retry',...(historical?['.']:[' or ',earlier,'.']));
     retry.hidden = false;
   }
 }
 async function play(i) {
   stop(); const task = request = new AbortController();
   const t = current().tokens[i], v = version.value, entry = t.assets[v];
-  const name = t.deva + (v === 'preferred' ? ' · Preferred' : ' · Original level');
+  const name = learner(t) + (v === 'preferred' ? ' · Preferred' : ' · Original level');
   last = i; retry.hidden = true; id('replay').disabled = id('stop').disabled = false;
   status.textContent = 'Preparing ' + name;
   try {
     context ??= new AudioContext(); await context.resume(); task.signal.throwIfAborted();
-    const buffer = await decode(context,folder+'media/'+entry.file,entry.sha256,{signal:task.signal});
+    const buffer = await decode(context,folders[current().edition]+'media/'+entry.file,entry.sha256,{signal:task.signal});
     task.signal.throwIfAborted();
     source = startAudio(context,buffer,0,buffer.duration,0,()=>{
       if (task!==request) return;

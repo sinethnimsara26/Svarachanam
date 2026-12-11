@@ -1,5 +1,7 @@
 # Source Attribution & Audio Provenance
 
+DEV-025: Nandini Ranade (Marathi, CC BY-SA 4.0), Srf123 (Kannada, CC0), and Surabhi18 (Kannada, CC BY-SA 4.0, held). [Per-file attribution and hashes](nasal-027-sources.json). Changes: PCM canonicalization/quantization and constant gain only for the published batch; retain individual licenses including ShareAlike.
+
 DEV-024 nasal recordings: AnshulBhagwat (Kannada, CC0 1.0) and Manjusha Gore (Marathi, CC BY-SA 4.0), via Commons/Lingua Libre. [Per-file attribution, license and hashes](nasal-026-sources.json); changes: sample-exact PCM repack and constant gain only. Marathi derivatives retain CC BY-SA 4.0.
 
 The [current listening mark](../web/assets/icons/svarachanam.svg) is a hand-authored vector approximation of the earlier generated PNG (SRC-009, SRC-015). The PNG remains historical, not referenced by the runtime. The selector/disclosure chevron is original SVG geometry. The [interface symbols](../web/assets/icons/ui.svg) were authored for this project. See SRC-009 in the [source register](SOURCE_REGISTER.md) for the prompt and method.

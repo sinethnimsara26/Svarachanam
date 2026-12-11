@@ -1,5 +1,7 @@
 # Known Issues
 
+**KI-012 (Open; FB-051):** Marathi compound pair intermittent popping and uncertain final vowel quality. Whole-clip Rust/FFmpeg analysis did not isolate a repairable click; reprised source and preferred are aligned, final vowel periodic. Await listening evidence; see [DEV-025](NASAL_027_DELIVERY.md). KI-007/010/011 unchanged.
+
 DEV-024 does not close KI-011 or establish true-peak parity; see [delivery](NASAL_026_DELIVERY.md). Prior Tamil tail version remains unaccepted.
 
 Maintain stable `KI-XXX` identifiers. Never delete closed issues; mark them `Resolved` with verification evidence.

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "mr-a",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618066,
+      99617259
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "न",
+        "role": "dental",
+        "deva": "न",
+        "ipa": "/n̪ə/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ण",
+        "role": "retroflex",
+        "deva": "ण",
+        "ipa": "/ɳə/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-aa",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618068,
+      99617261
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ना",
+        "role": "dental",
+        "deva": "ना",
+        "ipa": "/n̪aː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णा",
+        "role": "retroflex",
+        "deva": "णा",
+        "ipa": "/ɳaː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-i",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618069,
+      99617263
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "नि",
+        "role": "dental",
+        "deva": "नि",
+        "ipa": "/n̪i/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णि",
+        "role": "retroflex",
+        "deva": "णि",
+        "ipa": "/ɳi/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-ii",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618070,
+      99617266
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "नी",
+        "role": "dental",
+        "deva": "नी",
+        "ipa": "/n̪iː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णी",
+        "role": "retroflex",
+        "deva": "णी",
+        "ipa": "/ɳiː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-u",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618074,
+      99617268
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "नु",
+        "role": "dental",
+        "deva": "नु",
+        "ipa": "/n̪u/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णु",
+        "role": "retroflex",
+        "deva": "णु",
+        "ipa": "/ɳu/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-uu",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618071,
+      99617267
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "नू",
+        "role": "dental",
+        "deva": "नू",
+        "ipa": "/n̪uː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णू",
+        "role": "retroflex",
+        "deva": "णू",
+        "ipa": "/ɳuː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-e",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618076,
+      99617270
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ने",
+        "role": "dental",
+        "deva": "ने",
+        "ipa": "/n̪e/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णे",
+        "role": "retroflex",
+        "deva": "णे",
+        "ipa": "/ɳe/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-o",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618078,
+      99617272
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "नो",
+        "role": "dental",
+        "deva": "नो",
+        "ipa": "/n̪o/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णो",
+        "role": "retroflex",
+        "deva": "णो",
+        "ipa": "/ɳo/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-nasal-vowel",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      99618080,
+      99617275
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "नं",
+        "role": "dental",
+        "deva": "नं",
+        "ipa": "/n̪ə̃/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "णं",
+        "role": "retroflex",
+        "deva": "णं",
+        "ipa": "/ɳə̃/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "mr-mind-unit",
+    "lang": "mr",
+    "speaker": "नंदिनी रानडे (Nandini Ranade)",
+    "speaker_id": "Q445733",
+    "pages": [
+      101150126,
+      100374250
+    ],
+    "group": "word-candidate",
+    "tokens": [
+      {
+        "native": "मन",
+        "role": "dental",
+        "deva": "मन्",
+        "ipa": "/mən̪/",
+        "meaning": "mind"
+      },
+      {
+        "native": "मण",
+        "role": "retroflex",
+        "deva": "मण्",
+        "ipa": "/məɳ/",
+        "meaning": "traditional unit of weight"
+      }
+    ]
+  },
+  {
+    "id": "kn-ii",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490180,
+      204441525
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನೀ",
+        "role": "dental",
+        "deva": "नी",
+        "ipa": "/n̪iː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣೀ",
+        "role": "retroflex",
+        "deva": "णी",
+        "ipa": "/ɳiː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-u",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490189,
+      204441544
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನು",
+        "role": "dental",
+        "deva": "नु",
+        "ipa": "/n̪u/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣು",
+        "role": "retroflex",
+        "deva": "णु",
+        "ipa": "/ɳu/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-uu",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490199,
+      204441560
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನೂ",
+        "role": "dental",
+        "deva": "नू",
+        "ipa": "/n̪uː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣೂ",
+        "role": "retroflex",
+        "deva": "णू",
+        "ipa": "/ɳuː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-e",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490223,
+      204441594
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನೆ",
+        "role": "dental",
+        "deva": "नॆ",
+        "ipa": "/n̪e/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣೆ",
+        "role": "retroflex",
+        "deva": "णॆ",
+        "ipa": "/ɳe/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-ee",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490233,
+      204441608
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನೇ",
+        "role": "dental",
+        "deva": "ने",
+        "ipa": "/n̪eː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣೇ",
+        "role": "retroflex",
+        "deva": "णे",
+        "ipa": "/ɳeː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-o",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490242,
+      204441625
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನೊ",
+        "role": "dental",
+        "deva": "नॊ",
+        "ipa": "/n̪o/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣೊ",
+        "role": "retroflex",
+        "deva": "णॊ",
+        "ipa": "/ɳo/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-oo",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490256,
+      204441637
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನೋ",
+        "role": "dental",
+        "deva": "नो",
+        "ipa": "/n̪oː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣೋ",
+        "role": "retroflex",
+        "deva": "णो",
+        "ipa": "/ɳoː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-a",
+    "lang": "kn",
+    "speaker": "Surabhi18",
+    "speaker_id": "Surabhi18",
+    "pages": [
+      51018728,
+      51018729
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನ",
+        "role": "dental",
+        "deva": "न",
+        "ipa": "/n̪a/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣ",
+        "role": "retroflex",
+        "deva": "ण",
+        "ipa": "/ɳa/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-aa",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490159,
+      204441494
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನಾ",
+        "role": "dental",
+        "deva": "ना",
+        "ipa": "/n̪aː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣಾ",
+        "role": "retroflex",
+        "deva": "णा",
+        "ipa": "/ɳaː/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  },
+  {
+    "id": "kn-i",
+    "lang": "kn",
+    "speaker": "Srf123",
+    "speaker_id": "Srf123",
+    "pages": [
+      204490171,
+      204441501
+    ],
+    "group": "elicited-syllable",
+    "tokens": [
+      {
+        "native": "ನಿ",
+        "role": "dental",
+        "deva": "नि",
+        "ipa": "/n̪i/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      },
+      {
+        "native": "ಣಿ",
+        "role": "retroflex",
+        "deva": "णि",
+        "ipa": "/ɳi/",
+        "meaning": "elicited syllable; target, not a lexical reading"
+      }
+    ]
+  }
+]

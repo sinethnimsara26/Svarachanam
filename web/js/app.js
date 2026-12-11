@@ -1,5 +1,5 @@
 import { loadPackIndex, loadLanguagePack, startListening } from "./manifest-loader.js";
-import { loadNotation, notation } from "./notation.js?v=026";
+import { loadNotation, notation } from "./notation.js?v=027";
 
 const byId = (id) => document.getElementById(id);
 const modes = [...document.querySelectorAll("[data-mode]")];

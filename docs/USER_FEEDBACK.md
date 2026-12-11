@@ -1,5 +1,7 @@
 # User Feedback Log
 
+**FB-051 (Goal #027; open):** User found both #026 pairs fairly good, but heard intermittent K-like popping in the second pair (not only at the end) and an O-like vowel after the final K in both Marathi words. No specific timing or local accept entry inferred. [Investigation](NASAL_027_DELIVERY.md) supports final vowel presence, not quality; the conservative trial did not establish a repair. Requested recording-led Devanagari and a larger review batch (REQ-024/025).
+
 Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved without recording verification evidence in `docs/TEST_RESULTS.md`.
 
 | ID | Date | Status | Feedback / Directive | Action Taken & Evidence |

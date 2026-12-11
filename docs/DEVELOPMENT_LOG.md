@@ -139,3 +139,6 @@ Reviewed #025, PI-0001, UI and engineering requirements. Researched Unicode and 
 
 ## DEV-024 — Goal #026
 - Pinned prompt and prep, decisions, tools, checks and limitations: [delivery](NASAL_026_DELIVERY.md). Four new originals, conservative gain, shared notation and local batch review; no scoring changes. CG-0002 read; separate nonblocking Pi reply. Stop for consolidated audition.
+
+## DEV-025 — Goal #027
+- Pinned prompt, acquisition funnel, acoustic observation, unchanged Marathi preferred audio, 19 new review pairs, and reproduction commands: [delivery](NASAL_027_DELIVERY.md). Four-axis gate retained, no scored promotion. CG-0002 and PI-0002 read; independent follow-up PI-0003.

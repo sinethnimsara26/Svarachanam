@@ -1,5 +1,7 @@
 # Rust-first ownership and purity audit
 
+DEV-025: new Rust `impulse-report`, joined review binding and notation validation; FFmpeg `adeclick` only as explicit diagnostic adapter (not preferred). Python handles bounded fetch/decode and independent acoustic evidence; native gain/qualification policy unchanged. RP-001 remains open, including native true-peak parity.
+
 DEV-024 / RP-001 remains open: native fixed-mask K and constant gain are in service for review; native true peak failed synthetic parity and FFmpeg independently guards headroom. The Python adapter handles acquisition, sample-exact RIFF canonicalization, reference checks and assembly only. See [delivery](NASAL_026_DELIVERY.md).
 
 ## Target

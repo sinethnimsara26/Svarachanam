@@ -1,6 +1,8 @@
 # Current State
 
-**Latest checkpoint — DEV-024 / Goal #026:** [two provisional nasal pairs, native gain and consolidated review](/docs/NASAL_026_DELIVERY.md) at `/qa/`. Existing Tamil variants are now explicitly at `/qa/replacements.html#replacement`; existing practice assets and scored eligibility are unchanged. Await maintainer audition; native true-peak parity remains open.
+**Latest checkpoint — DEV-025 / Goal #027:** [19 new provisional nasal pairs and two retained pairs](NASAL_027_DELIVERY.md) at `/qa/`. Eighteen are elicited syllable pairs and one is a word candidate. The Marathi declick trial was held; final vowel presence is supported, quality unresolved. No changes to earlier audio or scored eligibility.
+
+**Prior checkpoint — DEV-024 / Goal #026:** [two provisional nasal pairs, native gain and consolidated review](/docs/NASAL_026_DELIVERY.md) at `/qa/`. Existing Tamil variants are now explicitly at `/qa/replacements.html#replacement`; existing practice assets and scored eligibility are unchanged. Await maintainer audition; native true-peak parity remains open.
 
 ## Goal #025 · DEV-022 · 2026-12-11
 

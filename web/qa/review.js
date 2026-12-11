@@ -1,5 +1,5 @@
 import {decoder, hashes, localResponse, startAudio} from './audio.js?v=023';
-import {loadNotation, notation} from '../js/notation.js?v=026';
+import {loadNotation, notation} from '../js/notation.js?v=027';
 
 const id = name => document.getElementById(name);
 const roles = ['ordinary', 'retroflex'];

@@ -1,0 +1,586 @@
+{
+  "kan": {
+    "files": 4074,
+    "categories": {
+      "Kannada_pronunciation": 358,
+      "Kannada consonants": 0,
+      "Kannada vowels": 0,
+      "Pronunciation of Kannada alphabet": 49,
+      "Files uploaded by spell4wiki in kn": 2676,
+      "Lingua Libre pronunciation-kan": 1131,
+      "Pronunciation of names of populated places in Karnataka": 5,
+      "ಕ": 11,
+      "ಖ": 7,
+      "ಗ": 7,
+      "ಘ": 9,
+      "ಙ": 5,
+      "ಚ": 7,
+      "ಛ": 7,
+      "ಜ": 8,
+      "ಝ": 8,
+      "ಞ": 5,
+      "ಟ": 8,
+      "ಠ": 7,
+      "ಡ": 8,
+      "ಢ": 7,
+      "ಣ": 8,
+      "ತ": 12,
+      "ಥ": 7,
+      "ದ": 7,
+      "ಧ": 7,
+      "ನ": 7,
+      "ಪ": 9,
+      "ಫ": 14,
+      "ಬ": 6,
+      "ಭ": 9,
+      "ಮ": 9
+    },
+    "unvisited": [
+      "Kannada independent vowels",
+      "Kannada vowel length marks",
+      "Kannada vowel signs",
+      "Pronunciation of Bengaluru",
+      "ಯ",
+      "ರ",
+      "ಱ",
+      "ಲ",
+      "ಳ",
+      "ವ",
+      "ಶ",
+      "ಷ",
+      "ಸ",
+      "ಹ",
+      "ೝ",
+      "ೞ"
+    ],
+    "errors": [],
+    "parsed": 915,
+    "unparsed_titles": 2943,
+    "pairs": [
+      {
+        "speaker_title": "AnshulBhagwat",
+        "words": [
+          "ಅನ್ನ",
+          "ಅಣ್ಣ"
+        ],
+        "pages": [
+          [
+            150256286
+          ],
+          [
+            150256282
+          ]
+        ],
+        "geminate": true
+      }
+    ],
+    "pair_count": 1,
+    "non_ll_pairs": [
+      [
+        "ನೀ",
+        "ಣೀ",
+        204490180,
+        204441525
+      ],
+      [
+        "ನು",
+        "ಣು",
+        204490189,
+        204441544
+      ],
+      [
+        "ನೂ",
+        "ಣೂ",
+        204490199,
+        204441560
+      ],
+      [
+        "ನೃ",
+        "ಣೃ",
+        204490207,
+        204441570
+      ],
+      [
+        "ನೆ",
+        "ಣೆ",
+        204490223,
+        204441594
+      ],
+      [
+        "ನೇ",
+        "ಣೇ",
+        204490233,
+        204441608
+      ],
+      [
+        "ನೈ",
+        "ಣೈ",
+        204490239,
+        204441617
+      ],
+      [
+        "ನೊ",
+        "ಣೊ",
+        204490242,
+        204441625
+      ],
+      [
+        "ನೋ",
+        "ಣೋ",
+        204490256,
+        204441637
+      ],
+      [
+        "ನೌ",
+        "ಣೌ",
+        204490267,
+        204441651
+      ],
+      [
+        "ನ",
+        "ಣ",
+        51018728,
+        51018729
+      ],
+      [
+        "ನಂ",
+        "ಣಂ",
+        204490276,
+        204441665
+      ],
+      [
+        "ನಃ",
+        "ಣಃ",
+        204490285,
+        204441675
+      ],
+      [
+        "ನಾ",
+        "ಣಾ",
+        204490159,
+        204441494
+      ],
+      [
+        "ನಿ",
+        "ಣಿ",
+        204490171,
+        204441501
+      ]
+    ]
+  },
+  "mar": {
+    "files": 16861,
+    "categories": {
+      "Lingua_Libre_pronunciation-mar": 16861
+    },
+    "unvisited": [],
+    "errors": [],
+    "parsed": 10220,
+    "unparsed_titles": 37,
+    "pairs": [
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "न",
+          "ण"
+        ],
+        "pages": [
+          [
+            99618066
+          ],
+          [
+            99617259
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "नं",
+          "णं"
+        ],
+        "pages": [
+          [
+            99618080
+          ],
+          [
+            99617275
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "ना",
+          "णा"
+        ],
+        "pages": [
+          [
+            99618068
+          ],
+          [
+            99617261
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "नि",
+          "णि"
+        ],
+        "pages": [
+          [
+            99618069
+          ],
+          [
+            99617263
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "नी",
+          "णी"
+        ],
+        "pages": [
+          [
+            99618070
+          ],
+          [
+            99617266
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "नु",
+          "णु"
+        ],
+        "pages": [
+          [
+            99618074
+          ],
+          [
+            99617268
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "नू",
+          "णू"
+        ],
+        "pages": [
+          [
+            99618071
+          ],
+          [
+            99617267
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "ने",
+          "णे"
+        ],
+        "pages": [
+          [
+            99618076
+          ],
+          [
+            99617270
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "नो",
+          "णो"
+        ],
+        "pages": [
+          [
+            99618078
+          ],
+          [
+            99617272
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "नंदिनी रानडे",
+        "words": [
+          "मन",
+          "मण"
+        ],
+        "pages": [
+          [
+            101150126
+          ],
+          [
+            100374250
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "Manjusha Gore",
+        "words": [
+          "हसने",
+          "हसणे"
+        ],
+        "pages": [
+          [
+            106456867
+          ],
+          [
+            104657035
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "Manjusha Gore",
+        "words": [
+          "अनुक्रमांक",
+          "अणुक्रमांक"
+        ],
+        "pages": [
+          [
+            104852572
+          ],
+          [
+            104852158
+          ]
+        ],
+        "geminate": false
+      }
+    ],
+    "pair_count": 12
+  },
+  "mal": {
+    "files": 24000,
+    "categories": {
+      "Lingua_Libre_pronunciation-mal": 24000
+    },
+    "unvisited": [],
+    "errors": [
+      [
+        "Lingua_Libre_pronunciation-mal",
+        "page cap"
+      ]
+    ],
+    "parsed": 19681,
+    "unparsed_titles": 27,
+    "pairs": [
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "എന്ന",
+          "എണ്ണ"
+        ],
+        "pages": [
+          [
+            175956667
+          ],
+          [
+            181897731
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "Vis M",
+        "words": [
+          "എന്ന",
+          "എണ്ണ"
+        ],
+        "pages": [
+          [
+            130248563
+          ],
+          [
+            129009787
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "എന്ന്",
+          "എണ്ണ്"
+        ],
+        "pages": [
+          [
+            175936324
+          ],
+          [
+            181897890
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "Vis M",
+        "words": [
+          "എന്ന്",
+          "എണ്ണ്"
+        ],
+        "pages": [
+          [
+            132826838
+          ],
+          [
+            132830461
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "Vis M",
+        "words": [
+          "കന്നി",
+          "കണ്ണി"
+        ],
+        "pages": [
+          [
+            129746931
+          ],
+          [
+            130147003
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "എന്നുക",
+          "എണ്ണുക"
+        ],
+        "pages": [
+          [
+            182186977
+          ],
+          [
+            181898270
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "കന്നിമല",
+          "കണ്ണിമല"
+        ],
+        "pages": [
+          [
+            183971597
+          ],
+          [
+            183971586
+          ]
+        ],
+        "geminate": true
+      },
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "ആന",
+          "ആണ"
+        ],
+        "pages": [
+          [
+            185186712
+          ],
+          [
+            182423038
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "Akhilan",
+        "words": [
+          "അനു",
+          "അണു"
+        ],
+        "pages": [
+          [
+            184552856
+          ],
+          [
+            184635669
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "Vis M",
+        "words": [
+          "അനു",
+          "അണു"
+        ],
+        "pages": [
+          [
+            129009057
+          ],
+          [
+            129015211
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "ആനവ",
+          "ആണവ"
+        ],
+        "pages": [
+          [
+            183756041
+          ],
+          [
+            182423073
+          ]
+        ],
+        "geminate": false
+      },
+      {
+        "speaker_title": "BhagyaMohan",
+        "words": [
+          "ആനി",
+          "ആണി"
+        ],
+        "pages": [
+          [
+            183756233
+          ],
+          [
+            182423124
+          ]
+        ],
+        "geminate": false
+      }
+    ],
+    "pair_count": 31
+  }
+}

@@ -34,9 +34,9 @@ def download(token, destination):
         raise ValueError('Original checksum differs')
 
 
-def prepare(binary, out):
+def prepare(binary, out, manifest=ROOT/'docs/nasal-026-sources.json'):
     binary = binary.resolve(strict=True)
-    sources = json.loads((ROOT/'docs/nasal-026-sources.json').read_text(encoding='utf8'))
+    sources = json.loads(manifest.read_text(encoding='utf8'))
     raw, media = out/'raw', out/'media'
     for folder in (raw,media): folder.mkdir(parents=True,exist_ok=True)
     files, pair_rows, report_pairs = [], [], []
@@ -51,13 +51,19 @@ def prepare(binary, out):
                 samples, rate = read_audio(origin)  # validates the full input with FFmpeg
                 if samples.shape[1] != 1 or not np.isfinite(samples).all():
                     raise ValueError('Pilot requires mono finite recordings')
-                pcm, _ = sf.read(origin,dtype='int16')
+                if origin.suffix == '.wav':
+                    pcm, _ = sf.read(origin,dtype='int16')
+                else:
+                    if np.max(np.abs(samples)) >= 32767/32768:
+                        raise ValueError('Decoded source lacks PCM16 headroom')
+                    pcm = np.rint(samples[:,0]*32768).astype(np.int16)
                 stem = origin.stem
                 baseline = stage/(stem+'-source.wav')
                 sf.write(baseline,pcm,rate,subtype='PCM_16')
                 direct, actual_rate = sf.read(baseline,dtype='float64')
-                if actual_rate != rate or not np.array_equal(direct,samples[:,0]):
-                    raise ValueError('Canonical mono PCM differs from original')
+                tolerance = 0. if origin.suffix == '.wav' else .5/32768
+                if actual_rate != rate or direct.shape != samples[:,0].shape or np.max(np.abs(direct-samples[:,0])) > tolerance:
+                    raise ValueError('Canonical mono PCM exceeds source tolerance')
                 bound = {'path':str(baseline.resolve()),'sha256':digest(baseline)}
                 preferred = stage/(stem+'-preferred.wav')
                 plan.append({'input':bound,'baseline':bound,'output':str(preferred.resolve())})
@@ -79,7 +85,7 @@ def prepare(binary, out):
                 rows.append({**t,'assets':assets,'sample_rate_hz':rate,'samples':len(y),'duration_s':len(y)/rate,
                              'gain_db':normalized['gain_db'],'native_meter':normalized['after'],
                              'reference':{'before':before,'after':after,'true_peak_dbtp':tp},
-                             'riff_extra_bytes':(raw/t['file']).stat().st_size-8-int.from_bytes((raw/t['file']).read_bytes()[4:8],'little')})
+                             'riff_extra_bytes':(raw/t['file']).stat().st_size-8-int.from_bytes((raw/t['file']).read_bytes()[4:8],'little') if t['file'].endswith('.wav') else None})
             report_pairs.append({**pair,'tokens':rows,'contrast':'nasal-dental-retroflex',
                                  'selection':'Gain-only; no evidence justifying spectral treatment; no session/native validation.'})
         for path in files:
@@ -116,5 +122,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--binary',type=Path,required=True)
     p.add_argument('--out',type=Path,default=WEB/'qa/generated/nasal-026')
+    p.add_argument('--manifest',type=Path,default=ROOT/'docs/nasal-026-sources.json')
     a=p.parse_args()
-    prepare(a.binary,a.out)
+    prepare(a.binary,a.out,a.manifest)

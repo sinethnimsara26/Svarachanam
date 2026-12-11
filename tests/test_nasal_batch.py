@@ -14,7 +14,7 @@ def test_nasal_review(chrome, local):
         import pytest
         pytest.skip('Run prepare_nasal_batch.py to stage source audio')
     data = json.loads(inventory.read_text(encoding='utf8'))
-    chrome.get(local[0]+'qa/')
+    chrome.get(local[0]+'qa/?batch=026')
     chrome.execute_script('localStorage.clear()')
     chrome.refresh()
     wait_for(chrome, lambda d: find(d,'batch-pair').is_enabled() or 'unavailable' in find(d,'batch-status').text)

@@ -39,5 +39,7 @@
 
 | **ADR-028** | 2026-12-11 | Accepted (pilot) | **Versioned notation and listening evidence** | REQ-024/025: shared registry, NFC identity, native evidence retained, stable legacy IDs, hash-bound local feedback. Pilot-2 uses verified native K while retaining the independent FFmpeg peak guard. No promotion from preference alone. |
 
+| **ADR-029** | 2026-12-11 | Accepted (pilot) | **Separate expected from observed pronunciation and repair evidence** | REQ-024/025. Bind acoustic observations to source hashes; only call recorded pronunciation verified with evidence. Preserve ambiguously speech-like outliers; a held trial does not alter preferred audio. Keep syllable and lexical groups explicit. |
+
 ## DEV-023 — learner notation and early calibration
 User chooses extended Devanagari default and personally reviews first few dozen new recordings in consolidated batches. Native text and IPA remain canonical evidence; do not equate alveolar with dental. First new contrast dental vs retroflex, language-specific labels; keep older Tamil alveolar vs retroflex. Prefer proven reusable Rust pieces and independently verify all metering. No scored promotion by user audio-quality feedback alone.

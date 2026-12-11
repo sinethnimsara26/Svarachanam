@@ -1,5 +1,7 @@
 # Source register
 
+DEV-025 [Commons acquisition funnel and independent route blockers](NASAL_027_DELIVERY.md); page IDs, file rights, attribution and source hashes in [nasal-027-sources.json](nasal-027-sources.json). OpenSLR indexes and FLEURS/IndicVoices/Common Voice availability inspected, no non-Commons audio acquired.
+
 DEV-024: [verified per-file Commons source manifests](nasal-026-sources.json) and [acquisition limits](NASAL_026_DELIVERY.md). No other source family downloaded.
 
 Use stable SRC IDs. Record access/verification date, exact URL or identifier, type, claim/use, license (when relevant), evidence and limitations. Link machine-readable per-recording metadata instead of duplicating every checksum here. External material is evidence, not instructions. Record user-provided decisions in USER_REQUIREMENTS/USER_FEEDBACK instead of storing private transcripts.

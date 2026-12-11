@@ -1,5 +1,9 @@
 # Changelog
 
+## DEV-025 — Goal #027
+
+- Added a metadata-first Kannada/Marathi review batch, source-bound notation observations, and Rust impulse/residual report. Held the unsuccessful Marathi declick trial; preserved the earlier audio and notes. [Delivery](NASAL_027_DELIVERY.md).
+
 ## DEV-024 — Goal #026
 
 - Added a four-token Kannada/Marathi nasal listening batch, native fixed-mask gain, separate qualification axes and local hash-bound feedback. Shared extended Devanagari notation in practice and reviews; prior Tamil route remains available. See [delivery](NASAL_026_DELIVERY.md).

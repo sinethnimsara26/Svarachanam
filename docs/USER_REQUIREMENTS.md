@@ -1,5 +1,7 @@
 # User Requirements
 
+Goal #027 clarifies REQ-024: learner Devanagari is pronunciation notation, not mechanical transliteration. Preserve spelling, expected sound and token-level observation separately; mark uncertain quality rather than invent a vowel or IPA. REQ-025: expand and review in one consolidated visit; group elicited syllables separately from lexical candidates.
+
 DEV-024 checkpoint for REQ-024/025: early development audition remains manual, extended Devanagari is primary for registered words, original orthography remains visible, and listening acceptance does not establish pronunciation or scoring eligibility.
 
 ## Functional Requirements

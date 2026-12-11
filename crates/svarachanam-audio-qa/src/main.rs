@@ -1,4 +1,5 @@
 //! Native, local-only WAV qualification and an explicitly bounded tail operation.
+mod impulse;
 mod review;
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
 use serde_json::json;
@@ -828,6 +829,18 @@ fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::E
         [cmd, registry] if cmd=="verify-notation" && local_path(Path::new(registry)) => Ok((review::notation(&read_json(Path::new(registry))?)?,0)),
         [cmd, export, batch] if cmd=="review-summary" && local_path(Path::new(export)) && local_path(Path::new(batch)) =>
             Ok((review::feedback(&read_json(Path::new(export))?,&read_json(Path::new(batch))?)?,0)),
+        [cmd, export, batch, retained, registry] if cmd=="review-summary" && [export,batch,retained,registry].iter().all(|p| local_path(Path::new(p))) => {
+            let joined=review::joined_batch(read_json(Path::new(batch))?,&read_json(Path::new(retained))?,&read_json(Path::new(registry))?)?;
+            Ok((review::feedback(&read_json(Path::new(export))?,&joined)?,0))
+        },
+        [cmd, source, trial, sha, trial_sha] if cmd == "impulse-report" => {
+            let a = bound(&BoundInput {path:source.into(),sha256:sha.clone()})?;
+            let b = bound(&BoundInput {path:trial.into(),sha256:trial_sha.clone()})?;
+            let baseline = measure(&a,&a)?;
+            let candidate = measure(&b,&a)?;
+            Ok((json!({"source_sha256":sha,"trial_sha256":trial_sha,"baseline":baseline,"trial":candidate,
+                "evidence":impulse::compare(&a.samples,&b.samples,a.spec.sample_rate)}),0))
+        }
         [cmd, input, baseline, sha, base_sha] if cmd == "meter" => {
             let a = bound(&BoundInput {path:input.into(),sha256:sha.clone()})?;
             let b = bound(&BoundInput {path:baseline.into(),sha256:base_sha.clone()})?;
@@ -867,7 +880,7 @@ fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::E
                 "fade_start_sample":start,"mute_from_sample":end,"unchanged_through_sample_exclusive":start,
                 "frames":candidate.len(),"gain_curve":"half-cosine then zero"}),0))
         }
-        _ => Err("usage: svarachanam-audio-qa qualify MANIFEST ROOT | meter INPUT BASELINE SHA256 BASE_SHA256 | normalize-pair PLAN | verify-notation REGISTRY | review-summary EXPORT BATCH | tail SOURCE SHA256 START END OUT RESIDUE".into()),
+        _ => Err("usage: svarachanam-audio-qa qualify MANIFEST ROOT | meter INPUT BASELINE SHA256 BASE_SHA256 | normalize-pair PLAN | impulse-report SOURCE TRIAL SHA TRIAL_SHA | verify-notation REGISTRY | review-summary EXPORT BATCH [RETAINED REGISTRY] | tail SOURCE SHA256 START END OUT RESIDUE".into()),
     }
 }
 fn main() -> ExitCode {
