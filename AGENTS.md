@@ -56,3 +56,6 @@ REQ-019 and ADR-021 require CLI and isolated headless browser automation for loc
 
 ## Current execution policy — Goal #026 onward
 Pi is the experimental local executor (Sol Low); ChatGPT handles repository-side preparation. User-facing phonetic display defaults to extended Devanagari with separate native spelling and IPA retained. Read docs/NASAL_026_PREPARATION.md and docs/nasal-026-notation.json for this batch. Keep dental [n̪], alveolar [n], retroflex [ɳ] separate. Initial few dozen recordings receive consolidated maintainer audition; technical pass alone does not grant scored eligibility. Finish self-checks before asking for review, not repeated one-clip loops.
+
+## Goal #028 onward — word-only review and default preparation
+Default review and acquisition target actual lexical word pairs only. Elicited alphabet/CV/nonword recordings are excluded from the word queue/count, preserved as archived diagnostics. Require positive lexical evidence for BOTH words; no quota padding. Follow `docs/word-preparation-policy.json`: default DFN3-45 candidate, impulse/declick and safe-edge checks, Rust pair normalization, independent verification and one preferred output. Do not treat unproven click removal as success or damage genuine speech. Exceptions need evidence. No user audition of every processing variant.

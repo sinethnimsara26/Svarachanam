@@ -122,3 +122,5 @@ All notable checkpoints and verified changes are recorded here.
 
 ## DEV-023 — 2026-12-11
 - Added Rust metering foundation, numerical parity fixtures, extended-Devanagari notation seed and acquisition/UX plan. No runtime behavior or audio changes.
+
+- #028 preparation: default QA excludes elicited syllables; explicit #027 archive remains available. Added word-only/default-cleanup policy and revised regression assertions; local verification pending.

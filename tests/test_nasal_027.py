@@ -20,7 +20,7 @@ def test_expanded_nasal_review(chrome, local):
     chrome.execute_script('localStorage.clear()')
     chrome.refresh()
     wait_for(chrome,lambda d:find(d,'batch-pair').is_enabled())
-    pairs=sorted(new,key=lambda p:p['group']!='word-candidate')+old
+    pairs=[p for p in new if p['group']=='word-candidate']+old
     assert len(Select(find(chrome,'batch-pair')).options)==len(pairs)
     for i,pair in enumerate(pairs):
         if i: find(chrome,'batch-next').click()
@@ -33,12 +33,18 @@ def test_expanded_nasal_review(chrome, local):
             card.find_element(By.TAG_NAME,'button').click()
             wait_for(chrome,lambda d:find(d,'batch-status').text.startswith('Finished '))
     find(chrome,'batch-accept').click()
-    assert '1/21 reviewed' in find(chrome,'batch-count').text
+    assert f'1/{len(pairs)} reviewed' in find(chrome,'batch-count').text
     chrome.get(url+'?batch=026')
     wait_for(chrome,lambda d:find(d,'batch-pair').is_enabled())
     assert '0/2 reviewed' in find(chrome,'batch-count').text
     chrome.get(url)
-    wait_for(chrome,lambda d:'1/21 reviewed' in find(d,'batch-count').text)
+    wait_for(chrome,lambda d:f'1/{len(pairs)} reviewed' in find(d,'batch-count').text)
+    assert all('Elicited syllables' not in option.text for option in Select(find(chrome,'batch-pair')).options)
+    chrome.get(url+'?batch=027-all')
+    wait_for(chrome,lambda d:find(d,'batch-pair').is_enabled())
+    assert len(Select(find(chrome,'batch-pair')).options)==len(new)+len(old)
+    chrome.get(url)
+    wait_for(chrome,lambda d:find(d,'batch-pair').is_enabled())
     for w,h in [(1366,650),(390,844)]:
         chrome.execute_cdp_cmd('Emulation.setDeviceMetricsOverride',{'width':w,'height':h,'deviceScaleFactor':1,'mobile':False})
         assert chrome.execute_script('return document.documentElement.scrollWidth <= innerWidth')

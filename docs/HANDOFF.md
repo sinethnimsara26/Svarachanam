@@ -74,3 +74,6 @@ FB-038: DFN3 45 dB is best so far but nuisance cue remains identifiable on retro
 
 ## DEV-023 — ChatGPT prepared #026
 Read docs/NASAL_026_PREPARATION.md, docs/nasal-026-notation.json, docs/meter-026-reference.json and new crates/svarachanam-audio-qa/src/meter.rs. Reuse the code and measured fixtures; compile and integrate only after parity. User authorizes acquisition of actual dental vs retroflex N, early consolidated human review, extended Devanagari and FB-029/030 polish. Preserve previous audio and provisional eligibility. See CG-0002. #026 assignment will pin this checkpoint.
+
+## #028 preparation — ChatGPT
+Direct patch in batch.js excludes elicited pairs from default review and preserves `?batch=027-all`; changed test expectations and cache version. Read `docs/word-preparation-policy.json` and `docs/NASAL_028_PREPARATION.md`. Existing #027 inventory and feedback remain intact. Validate local browser and implement lexical gate and actual default cleanup in Rust-driven runner. No claim of browser execution here.

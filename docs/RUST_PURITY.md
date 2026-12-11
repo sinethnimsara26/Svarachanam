@@ -58,3 +58,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - **DEV-022 / Goal #025:** Native Rust owns WAV qualification, edge features, pair rules and explicit sample-bounded fade/residue. Python is a temporary Ogg/import and independent K/true-peak metering adapter. No dependency enters WASM; RP-001 remains open until calibrated K/true-peak and preparation parity.
 
 - DEV-023: new native-only library module meter.rs owns baseline mask and full-signal 48 kHz K-filter accumulation; no new dependency or WASM change. Not integrated, compilation and independent parity pending; arbitrary-rate resampling, true peak, normalization and DFN orchestration remain RP-001. No Python production additions.
+
+- #028 preparation: presentation-only queue filter and policy JSON; no new Python DSP or production logic. Rust acquisition admission/cleanup orchestration pending; RP-001 stays open.

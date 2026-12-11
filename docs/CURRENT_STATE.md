@@ -82,3 +82,6 @@ DFN3 45 dB is the maintainer's best audible noise-reduction result but the retro
 
 ## DEV-023 — ChatGPT #026 preparation
 User authorizes early batch human audition, new dental-vs-retroflex recordings, common extended Devanagari and deferred UI polish. Existing Tamil alveolar vs retroflex labels must remain distinct. Added notation seed, source search plan, Rust fixed-mask core and independent synthetic fixtures; not integrated or compiled here. No audio changes, source acquisitions, or scored promotion. See NASAL_026_PREPARATION.md. #026 local implementation pending.
+
+## ChatGPT Goal #028 preparation
+#027: 18 elicited pairs and one provisional lexical pair; two retained pairs. Default QA now filters archived elicited entries; explicit `?batch=027-all` preserves old view and notes. Word-only acquisition and default cleanup policy recorded. No media or DSP changes here; local browser tests pending. Next goal must deliver actual lexical pairs and apply default restoration candidate pipeline.

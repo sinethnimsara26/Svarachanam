@@ -4,7 +4,10 @@ import {loadNotation, notationRecord} from '../js/notation.js?v=027';
 const id = name => document.getElementById('batch-' + name);
 const roles = ['dental','retroflex'];
 const folders = {new:'generated/nasal-027/', retained:'generated/nasal-026/'};
-const historical = new URLSearchParams(location.search).get('batch')==='026';
+const batchMode = new URLSearchParams(location.search).get('batch');
+const historical = batchMode==='026';
+// Explicit opt-in archive only. Elicitation stimuli never enter the default word queue.
+const archiveAll = batchMode==='027-all';
 const cards = roles.map(id), plays = cards.map(card => card.querySelector('button'));
 const pickup = id('pair'), version = id('version'), status = id('status');
 const retry = id('retry'), decode = decoder();
@@ -117,7 +120,7 @@ async function load() {
   pairs = []; pickup.disabled = true; pickup.replaceChildren();
   for (const button of [...plays,id('prev'),id('next')]) button.disabled = true;
   id('sources').hidden = id('feedback').hidden = id('flag-form').hidden = true;
-  status.textContent = 'Loading new batch…';
+  status.textContent = archiveAll ? 'Loading archived elicitation batch…' : 'Loading word review…';
   try {
     const registry=await loadNotation();
     const editions=historical?['retained']:['new','retained'];
@@ -128,7 +131,9 @@ async function load() {
     if (task.signal.aborted) return;
     const joined=results.flatMap(r=>r.pairs);
     if (new Set(joined.map(p=>p.id)).size!==joined.length || results.some(r=>r.policy!==results[0].policy)) throw Error('Batch identity');
-    pairs=joined; policy=results[0].policy;
+    pairs=archiveAll ? joined : joined.filter(p=>p.edition==='retained' || p.group==='word-candidate');
+    if (!pairs.length) throw Error('No lexical word candidates available');
+    policy=results[0].policy;
     pairs.sort((a,b)=>['word-candidate','elicited-syllable',undefined].indexOf(a.group)-['word-candidate','elicited-syllable',undefined].indexOf(b.group));
     pickup.replaceChildren(...pairs.map((p,i)=>new Option(`${i+1}/${pairs.length} · ${language.of(p.lang)} · ${p.tokens.map(learner).join(' / ')} · ${groupLabel(p)}`,i)));
     for (const control of [pickup,...plays]) control.disabled = false;

@@ -74,3 +74,6 @@ FB-035 remains open. Goal #018 supplies moderate FFT, strong FFT and DeepFilterN
 FB-036 remains open; FB-037 is withdrawn per #020. Goal #019 delivers actual 30 and 45 dB alternatives and a centered reference plus route comparison. The tested app graph showed no digital imbalance. Listener balance and the outcome of the acoustic comparison remain for review.
 
 | **FB-050** | 2026-12-11 | Accepted direction; implementation pending | User will personally review first few dozen recordings until pipeline matures; minimize repeated rounds and deliver finished candidates together. Expand dental vs retroflex N, display extended Devanagari across languages, complete deferred UI polish. | REQ-024/025; Goal #026 preparation. |
+
+### Goal #028 correction (2026-12-11)
+- User rejects #027 default queue dominated by elicited syllables instead of real words (18/19 new pairs). Exclude them from word counts and review; preserve archived material. User reports K-like pops in many dental syllable recordings (exact hashes/times not supplied). Requests proven background/air cleanup and pop checks by default, not gain-only. REQ-026/027. Direct default-view filter added; local verification pending. No claim audio repair.

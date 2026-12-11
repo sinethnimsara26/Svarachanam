@@ -142,3 +142,6 @@ Reviewed #025, PI-0001, UI and engineering requirements. Researched Unicode and 
 
 ## DEV-025 — Goal #027
 - Pinned prompt, acquisition funnel, acoustic observation, unchanged Marathi preferred audio, 19 new review pairs, and reproduction commands: [delivery](NASAL_027_DELIVERY.md). Four-axis gate retained, no scored promotion. CG-0002 and PI-0002 read; independent follow-up PI-0003.
+
+## ChatGPT #028 preparation — 2026-12-11
+Audited #027 report, manifest, funnel and queue. Patched default word-view filter and historical archive route, adjusted regression test, pinned cleanup policy and lexical requirements. No generated audio or DSP changes. Browser/pytest not run here. Notion project search returned no match; GitHub used.

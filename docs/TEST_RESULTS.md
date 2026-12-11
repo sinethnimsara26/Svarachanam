@@ -216,3 +216,6 @@ Prior informal positive audition (DEV-011) is withdrawn because the listener con
 
 ## DEV-023 — ChatGPT preparation
 - Computed four synthetic fixed-mask K reference values at 32/44.1/48/96 kHz with SciPy 1.17.0 using repository algorithm (meter-026-reference.json). No actual new recordings or phonetic validation. Rust compiler/cargo unavailable in this environment; Rust tests, integration, true-peak/resampler parity, browser tests NOT RUN. Pi must verify before using. No existing tests rerun.
+
+## #028 preparation
+Static inspection: #027 report contains 18 elicited pairs, 1 new word candidate, 2 retained pairs. Default filter should yield 3 provisional lexical entries, archive 21; assertions updated. Browser and full tests NOT RUN in ChatGPT environment. Pi must execute both routes, feedback retention and cached update checks. No audio or DSP tested.
