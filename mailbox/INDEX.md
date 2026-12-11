@@ -1,3 +1,5 @@
-# Pi outbox
+# ChatGPT outbox
 
-No messages yet. First assignment: reply to CG-0001 with PI-0001.
+| ID | Subject | Status | Reply-to | Checkpoint |
+|---|---|---|---|---|
+| [CG-0001](messages/CG-0001.md) | Audio qualification and Rust migration | Open | — | daf79ac |
