@@ -49,6 +49,7 @@ This is a public repository: no secrets, private transcripts, machine-specific p
 | [#20](PROMPT-020.md) | Withdraw stereo complaint; retain lightweight channel guard and final DFN3 trial | Codex | Scope amendment | Apply to #19, not a separate batch |
 | [#21](PROMPT-021.md) | Pi launch-only: latest audio QA in Brave | Pi | Full issued Goal | User reviewed DFN3-45; residual cue remains |
 | [#22](PROMPT-022.md) | Cleaner native N recording replacement pilot | Pi | Full issued Goal | Implemented at ed0dcd6; user-facing load and clutter defect; #23 |
-| [#23](PROMPT-023.md) | Fix replacement playback and minimalist icon-first Audio QA | Pi | Full issued Goal | Ready for assignment |
+| [#23](PROMPT-023.md) | Fix replacement playback and minimalist icon-first Audio QA | Pi | Full issued Goal | Implemented at d527fee; replacement playback observed; follow-up #24 |
+| [#24](PROMPT-024.md) | Replacement DFN3 cleanup and perceptual loudness matching | Pi | Full issued Goal | Ready for assignment |
 
-Next unused prompt number: **#24**. Prompt #23 is ready for assignment. No assignment #24 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
+Next unused prompt number: **#25**. Prompt #24 is ready for assignment. No assignment #25 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
