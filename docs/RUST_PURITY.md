@@ -1,5 +1,7 @@
 # Rust-first ownership and purity audit
 
+DEV-024 / RP-001 remains open: native fixed-mask K and constant gain are in service for review; native true peak failed synthetic parity and FFmpeg independently guards headroom. The Python adapter handles acquisition, sample-exact RIFF canonicalization, reference checks and assembly only. See [delivery](NASAL_026_DELIVERY.md).
+
 ## Target
 Rust owns production domain logic: phonetic category/contrast model, schema/domain validation, audio DSP and normalization, stimulus eligibility, scheduling, randomization, quiz scoring, progress-domain calculations and reusable data tooling. Prefer a portable Rust library with native CLI and a WebAssembly interface for offline browser use, subject to an architecture decision and feasibility testing. Do not add a server solely to make the backend Rust. Do not duplicate algorithms across Rust and JavaScript.
 

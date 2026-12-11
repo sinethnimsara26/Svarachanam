@@ -8,5 +8,9 @@
   <symbol id="original" viewBox="0 0 24 24"><path d="M3 12h3l2-5 4 10 4-10 2 5h3"/></symbol>
   <symbol id="source" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5m0-8v.5"/></symbol>
   <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="previous" viewBox="0 0 24 24"><path d="M20 12H5m6 6-6-6 6-6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4m0 1c5-4 9 4 14 0v10c-5 4-9-4-14 0"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
   <symbol id="answer" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/></symbol>
 </svg>

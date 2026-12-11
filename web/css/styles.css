@@ -100,7 +100,10 @@ aside select { font-size: .9rem; padding-inline-start: .4rem; }
 }
 .recording, .pair-grid { margin-block-start: .65rem; }
 .word { font: 760 clamp(2.65rem, 6vw, 3.85rem)/1.36 "Nirmala UI", system-ui, sans-serif; margin: .12rem 0; overflow-wrap: anywhere; }
-.pair-card .word { font-size: clamp(2.55rem, 5vw, 3.25rem); }
+.pair-card .word { font-size: clamp(2.4rem, 5vw, 3.15rem); }
+.word[lang$="-Deva"] { font-family: "Nirmala UI", "Noto Sans Devanagari", Mangal, system-ui, sans-serif; }
+.native-word { color: var(--muted); font-weight: 620; font-size: 1rem; }
+.field label { display: flex; align-items: center; gap: .38rem; }
 .ipa { font-size: 1.12rem; font-weight: 700; }
 .secondary { color: var(--muted); }
 .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .42rem; margin-top: .65rem; }
@@ -132,7 +135,8 @@ a { color: var(--link); }
 dialog { color: var(--ink); background: var(--surface); border: 2px solid var(--line); }
 dialog::backdrop { background: #070909c7; }
 @media (prefers-reduced-motion: no-preference) {
-  button:not([data-mode]), summary { transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease; }
+  button, summary, .review-header a { transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; }
+  .icon { transition: opacity 150ms ease; }
 }
 @media (min-width: 1600px) {
   .shell { width: min(100% - 4rem, 65rem); }

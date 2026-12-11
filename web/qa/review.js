@@ -1,4 +1,5 @@
 import {decoder, hashes, localResponse, startAudio} from './audio.js?v=023';
+import {loadNotation, notation} from '../js/notation.js?v=026';
 
 const id = name => document.getElementById(name);
 const roles = ['ordinary', 'retroflex'];
@@ -9,8 +10,8 @@ const replay = id('replacement-replay'), stopButton = id('replacement-stop');
 const retry = id('replacement-retry'), status = id('replacement-status');
 const notes = id('replacement-notes'), preference = id('replacement-preference');
 const folder = 'generated/replacement/';
-const expected = {'millet-class': ['தினை', 'திணை'], 'fruit-calculate': ['கனி', 'கணி']};
-const license = 'https://creativecommons.org/licenses/by-sa/3.0/';
+let registry;
+const legacy = () => registry.legacy;
 const problemKey = 'svarachanam-qa-problem';
 const decode = decoder();
 const cleaned = ['dfn30', 'dfn45'];
@@ -30,14 +31,16 @@ function detail(error, fallback) {
 }
 
 function validate(report) {
-  if (report?.lang !== 'ta' || report.speaker !== 'Booradleyp' || report.license !== license ||
-      !Array.isArray(report.pairs) || report.pairs.length !== Object.keys(expected).length) throw Error('Invalid replacement inventory');
+  const {lang,speaker,license,pairs:allowed} = legacy();
+  const expected = new Map(allowed.map(p => [p.id,p.words]));
+  if (report?.lang !== lang || report.speaker !== speaker || report.license !== license ||
+      !Array.isArray(report.pairs) || report.pairs.length !== expected.size) throw Error('Invalid replacement inventory');
   const result = new Map();
   for (const row of report.pairs) {
-    if (!row || !Object.hasOwn(expected, row.id) || result.has(row.id) || !Array.isArray(row.tokens) || row.tokens.length !== 2) throw Error('Invalid pair');
+    if (!row || !expected.has(row.id) || result.has(row.id) || !Array.isArray(row.tokens) || row.tokens.length !== 2) throw Error('Invalid pair');
     row.tokens.forEach((t, i) => {
       const stem = row.id + '-' + roles[i];
-      if (t?.role !== roles[i] || t.word !== expected[row.id][i] || t.original?.file !== stem + '.ogg' ||
+      if (t?.role !== roles[i] || t.word !== expected.get(row.id)[i] || t.original?.file !== stem + '.ogg' ||
           t.original.metrics?.channels !== 2 || t.gain?.file !== stem + '-gain.wav' || t.gain.metrics?.channels !== 1 ||
           ![t.original.sha256, t.gain.sha256].every(hash => hashes.test(hash)) ||
           !/^https:\/\/commons\.wikimedia\.org\/\?curid=\d+$/.test(t.source)) throw Error('Invalid recording identity');
@@ -48,7 +51,7 @@ function validate(report) {
 }
 
 function validateCleanup(report, base) {
-  if (report?.license !== license || report.speaker !== 'Booradleyp' || !Array.isArray(report.pairs) ||
+  if (report?.license !== legacy().license || report.speaker !== legacy().speaker || !Array.isArray(report.pairs) ||
       report.pairs.length !== base.size) throw Error('Invalid cleanup inventory');
   const verified = new Map();
   for (const row of report.pairs) {
@@ -82,7 +85,7 @@ function bindTail(report, base) {
   const source = base.get(row.id);
   const items = source.map((token, i) => {
     const v = row.tokens[i], prior = token.dfn45;
-    if (v?.role !== token.role || v.source_sha256 !== prior.sha256 || v.license !== license ||
+    if (v?.role !== token.role || v.source_sha256 !== prior.sha256 || v.license !== legacy().license ||
         v.metrics?.channels !== 1 || v.metrics.sample_rate_hz !== prior.metrics.sample_rate_hz ||
         v.metrics.samples !== prior.metrics.samples || !Number.isFinite(v.metrics.true_peak_dbtp) ||
         v.metrics.true_peak_dbtp > -1.5 || !hashes.test(v.sha256)) throw Error('Invalid tail recording');
@@ -124,7 +127,8 @@ function showPair(message = 'Choose a word to play.') {
   const sources = id('replacement-sources');
   sources.replaceChildren();
   tokens().forEach((t, i) => {
-    cards[i].querySelector('.word').textContent = t.word;
+    cards[i].querySelector('.word').textContent = notation(registry,legacy().lang,t.word) ?? t.word;
+    cards[i].querySelector('.native-word').textContent = t.word;
     const li = document.createElement('li'), link = document.createElement('a');
     link.href = t.source;
     link.textContent = t.word + ' · Commons source';
@@ -156,7 +160,8 @@ async function load() {
   status.textContent = 'Loading recordings…';
   let stage = 'Could not read the replacement inventory.';
   try {
-    const bytes = await localResponse(folder + 'inventory.json', {signal:request.signal});
+    const [bytes, reference] = await Promise.all([localResponse(folder+'inventory.json', {signal:request.signal}),loadNotation()]);
+    registry = reference;
     stage = 'Replacement inventory is invalid or does not match the two pinned pairs.';
     let verified = validate(JSON.parse(new TextDecoder().decode(bytes)));
     let optionalError;

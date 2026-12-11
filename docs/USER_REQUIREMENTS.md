@@ -1,5 +1,7 @@
 # User Requirements
 
+DEV-024 checkpoint for REQ-024/025: early development audition remains manual, extended Devanagari is primary for registered words, original orthography remains visible, and listening acceptance does not establish pronunciation or scoring eligibility.
+
 ## Functional Requirements
 - **REQ-001 (Data-Driven Language Packs):** New languages, phoneme contrasts, and stimulus sets must be addable via external JSON manifests and audio assets without modifying core HTML/CSS/JS logic.
 - **REQ-002 (Genuine Human Audio & Attribution):** Every pronunciation clip must be an openly licensed human recording with verified source URL, speaker/contributor attribution, license, and checksum metadata preserved.

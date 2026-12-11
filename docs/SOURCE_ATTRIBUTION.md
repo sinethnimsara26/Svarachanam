@@ -1,5 +1,7 @@
 # Source Attribution & Audio Provenance
 
+DEV-024 nasal recordings: AnshulBhagwat (Kannada, CC0 1.0) and Manjusha Gore (Marathi, CC BY-SA 4.0), via Commons/Lingua Libre. [Per-file attribution, license and hashes](nasal-026-sources.json); changes: sample-exact PCM repack and constant gain only. Marathi derivatives retain CC BY-SA 4.0.
+
 The [current listening mark](../web/assets/icons/svarachanam.svg) is a hand-authored vector approximation of the earlier generated PNG (SRC-009, SRC-015). The PNG remains historical, not referenced by the runtime. The selector/disclosure chevron is original SVG geometry. The [interface symbols](../web/assets/icons/ui.svg) were authored for this project. See SRC-009 in the [source register](SOURCE_REGISTER.md) for the prompt and method.
 
 ## Tamil listening pilot (`tam-in-pilot`)

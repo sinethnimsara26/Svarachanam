@@ -1,4 +1,5 @@
 import { loadPackIndex, loadLanguagePack, startListening } from "./manifest-loader.js";
+import { loadNotation, notation } from "./notation.js?v=026";
 
 const byId = (id) => document.getElementById(id);
 const modes = [...document.querySelectorAll("[data-mode]")];
@@ -9,6 +10,12 @@ const notice = byId("load-status");
 const audioStatus = byId("audio-status");
 
 let index;
+let registry;
+const learnerWord = (manifest, word) => notation(registry, manifest.language.bcp47, word) ?? word;
+function learnerDisplay(manifest, word) {
+  const value = learnerWord(manifest, word);
+  return element('p', value, {class:'word', lang:value === word ? manifest.language.bcp47 : manifest.language.bcp47.split('-')[0]+'-Deva'});
+}
 let view;
 let mode = "library";
 let categoryIndex = 0;
@@ -103,7 +110,9 @@ function selection(id, label, names, current, change) {
     byId(id)?.focus({ preventScroll: true });
   });
   const field = element("div", "", { class: "field" });
-  field.append(element("label", label, { for: id }), input);
+  const caption=element('label','',{for:id});
+  caption.append(controlIcon(id==='recording' ? 'listen' : 'compare'), element('span',label));
+  field.append(caption,input);
   selectors.append(field);
 }
 
@@ -164,7 +173,7 @@ function renderLibrary(manifest) {
     selection("category", "Sound category", manifest.categories.map((cat) => cat.label), categoryIndex,
       (i) => { categoryIndex = i; recordingIndex = 0; });
   }
-  selection("recording", "Recording", category.items.map((entry) => entry.orthography), recordingIndex,
+  selection("recording", "Recording", category.items.map((entry) => learnerWord(manifest, entry.orthography)), recordingIndex,
     (i) => { recordingIndex = i; });
   heading("Sound library");
   const card = element("div", "", { class: "recording" });
@@ -173,7 +182,8 @@ function renderLibrary(manifest) {
   const guide = paired?.find((entry) => entry.id === item.id)?.sound;
   const ipa = item.ipa ?? item.phoneticFocus?.map((focus) => "/" + focus + "/").join(" ");
   card.append(element("h3", category.label, { class: "secondary" }),
-    element("p", item.orthography, { lang: manifest.language.bcp47, class: "word", id: "item-orthography" }),
+    learnerDisplay(manifest, item.orthography),
+    element("p", item.orthography, { lang: manifest.language.bcp47, class: "native-word", id: "item-orthography" }),
     element("p", [item.transliteration, ipa].filter(Boolean).join("  ·  "), { class: "ipa" }));
   if (guide) card.append(sinhalaGuide(guide.sinhala));
   let previousPath = item.audio.normalizedPath;
@@ -204,7 +214,7 @@ function renderComparison(manifest, contrasts) {
     category.items.map((item) => [item.id, item])));
   if (contrast.pairs.length > 1) {
     selection("pair", "Example pair", contrast.pairs.map((pair) =>
-      pair.map((id) => items.get(id).orthography).join(" / ")), pairIndex, (i) => { pairIndex = i; });
+      pair.map((id) => learnerWord(manifest, items.get(id).orthography)).join(" / ")), pairIndex, (i) => { pairIndex = i; });
   }
   heading("Sound comparison", "Play the two recordings and listen for the contrast.");
   const grid = element("div", "", { class: "pair-grid" });
@@ -213,7 +223,8 @@ function renderComparison(manifest, contrasts) {
     const sound = contrast.sounds[side];
     const card = element("article", "", { class: "pair-card" });
     card.append(element("h3", sound.guide, { class: "sound" }),
-      element("p", item.orthography, { class: "word", lang: manifest.language.bcp47 }),
+      learnerDisplay(manifest, item.orthography),
+      element("p", item.orthography, { class: "native-word", lang: manifest.language.bcp47 }),
       element("p", item.transliteration + "  ·  /" + sound.ipa + "/", { class: "ipa" }),
       sinhalaGuide(sound.sinhala),
       button("Play " + sound.guide, () => play(item.audio.normalizedPath),
@@ -253,7 +264,7 @@ function renderBlind(contrasts) {
         const expected = contrast.sounds[result.expected];
         const selected = contrast.sounds[result.selected];
         reveal.textContent = "Expected label: " + expected.guide + " /" + expected.ipa + "/ — " +
-          result.orthography + ". You chose " + selected.guide +
+          learnerWord(view.manifest, result.orthography) + " (" + result.orthography + "). You chose " + selected.guide +
           (result.matches_expected ? ", which matches the expected label." : ".");
         next.hidden = false;
         next.focus();
@@ -380,7 +391,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 try {
-  index = await loadPackIndex();
+  [index, registry] = await Promise.all([loadPackIndex(), loadNotation().catch(() => undefined)]);
   packSelect.replaceChildren(...index.packs.map((pack, i) => new Option(pack.name, String(i))));
   byId("workspace").hidden = false;
   await pickPack(0);

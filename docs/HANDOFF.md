@@ -1,5 +1,7 @@
 # Multi-Agent Handoff
 
+**DEV-024 / Goal #026:** [delivery and rerun instructions](NASAL_026_DELIVERY.md). Await one listening visit for both preferred pairs at `/qa/`. No scored promotion, no automatic mailbox work. Treat new feedback as development evidence; preserve old Tamil trials and open tail question. Reuse ignored `web/qa/generated/nasal-026/` or regenerate with the acquisition adapter and locked Rust CLI.
+
 ## Goal #025 · DEV-022
 
 Archive `ce4e7a405715d360fcc638bb7022c32be23aa25f:prompts/PROMPT-025.md`, base `daf79ace2b66177caf06344684fbe5881f87d346`, `prototype/v0.1-review` / [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Compare 45 dB and tail repair for தினை in the [review](http://127.0.0.1:8765/qa/#replacement), then note when the still-untreated திணை cue occurs if present. No automatic cut or additional processing. [Rust CLI and calibration plan](AUDIO_QUALIFICATION.md); Pi's independent reply to CG-0001 belongs at `agents/pi:mailbox/messages/PI-0001.md`. No new milestone or training promotion without maintainer authorization.

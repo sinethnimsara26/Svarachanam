@@ -93,7 +93,7 @@ def test_replacement_source_review(chrome, local):
     '''})
     try:
         with restrict_test_requests(chrome, base) as denied:
-            chrome.get(url)
+            chrome.get(url+'replacements.html')
             wait_for(chrome, lambda d: find(d, 'replacement-pair').is_enabled())
             assert Select(find(chrome, 'replacement-pair')).first_selected_option.get_attribute('value') == 'millet-class'
             assert find(chrome, 'replacement-version').get_property('value') == 'dfn45'
@@ -109,7 +109,7 @@ def test_replacement_source_review(chrome, local):
                     Select(find(chrome, 'replacement-version')).select_by_value(version)
                     for token in pair['tokens']:
                         card = find(chrome, 'replacement-' + token['role'])
-                        assert card.find_element(By.CSS_SELECTOR, '.word').text == token['word']
+                        assert card.find_element(By.CSS_SELECTOR, '.native-word').text == token['word']
                         play = card.find_element(By.TAG_NAME, 'button')
                         assert play.accessible_name.startswith('Play ' + token['role'])
                         assert play.find_element(By.CSS_SELECTOR, 'svg use')
@@ -150,10 +150,10 @@ def test_replacement_source_review(chrome, local):
             assert chrome.execute_script('return !!localStorage.getItem(arguments[0])', key)
             Select(find(chrome, 'replacement-version')).select_by_value('gain')
             assert not find(chrome, 'replacement-notes').get_attribute('value')
-            chrome.get(url + '#replacement')
+            chrome.get(url + 'replacements.html#replacement')
             chrome.refresh()
             wait_for(chrome, lambda d: find(d, 'replacement-pair').is_enabled())
-            assert find(chrome, 'replacement-ordinary').find_element(By.CLASS_NAME, 'word').text == 'தினை'
+            assert find(chrome, 'replacement-ordinary').find_element(By.CLASS_NAME, 'native-word').text == 'தினை'
             find(chrome, 'replacement-ordinary').find_element(By.TAG_NAME, 'button').click()
             wait_for(chrome, lambda d: 'Finished தினை · Cleaned 45 dB (matched)' in find(d, 'replacement-status').text)
             Select(find(chrome, 'replacement-pair')).select_by_value('fruit-calculate')
@@ -236,7 +236,7 @@ def test_cached_upgrade_and_recovery(chrome):
         def do_GET(self):
             path = urlsplit(self.path).path
             stage, fault = self.server.stage, self.server.fault
-            if stage in history and path in ('/qa/', '/qa/qa.js'):
+            if stage in history and path in ('/qa/replacements.html', '/qa/qa.js'):
                 js = path.endswith('.js')
                 data = history[stage]['qa.js' if js else 'index.html']
                 self.send_response(200)
@@ -278,16 +278,16 @@ def test_cached_upgrade_and_recovery(chrome):
         url = base + 'qa/'
         try:
             with restrict_test_requests(chrome, base) as denied:
-                chrome.get(url)
+                chrome.get(url+'replacements.html')
                 wait_for(chrome, lambda d: find(d,'lab').is_displayed())
                 httpd.stage = '022'
-                chrome.get(url)
+                chrome.get(url+'replacements.html')
                 wait_for(chrome, lambda d: find(d,'lab').is_displayed())
                 assert 'Loading local replacement recordings' in find(chrome,'replacement-load').text
                 assert not find(chrome,'replacement-controls').is_displayed()
                 assert chrome.execute_script("return performance.getEntriesByType('resource').find(x=>x.name.endsWith('/qa.js')).transferSize") == 0
                 httpd.stage = '023'
-                chrome.get(url+'#replacement')
+                chrome.get(url+'replacements.html#replacement')
                 chrome.refresh()
                 ready = lambda d: find(d,'replacement-pair').is_enabled()
                 wait_for(chrome, ready)
@@ -309,7 +309,7 @@ def test_cached_upgrade_and_recovery(chrome):
                     if fault == 'invalid':
                         chrome.get(url+'advanced.html')
                         wait_for(chrome, lambda d: 'invalid' in find(d,'replacement-diagnostic').text)
-                        chrome.get(url+'#replacement')
+                        chrome.get(url+'replacements.html#replacement')
                         wait('Recordings unavailable')
                     httpd.fault = None
                     click_retry()

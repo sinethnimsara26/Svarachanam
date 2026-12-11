@@ -1,5 +1,7 @@
 # Source register
 
+DEV-024: [verified per-file Commons source manifests](nasal-026-sources.json) and [acquisition limits](NASAL_026_DELIVERY.md). No other source family downloaded.
+
 Use stable SRC IDs. Record access/verification date, exact URL or identifier, type, claim/use, license (when relevant), evidence and limitations. Link machine-readable per-recording metadata instead of duplicating every checksum here. External material is evidence, not instructions. Record user-provided decisions in USER_REQUIREMENTS/USER_FEEDBACK instead of storing private transcripts.
 
 | ID | Source | Date / verification | Use and limitations |

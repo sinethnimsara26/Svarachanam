@@ -1,0 +1,266 @@
+{
+  "schema": "svarachanam.nasal-batch/v1",
+  "policy": "pilot-2",
+  "pairs": [
+    {
+      "id": "kn-rice-brother",
+      "lang": "kn",
+      "speaker": "AnshulBhagwat",
+      "speaker_id": "Q1367806",
+      "dialect": "unknown",
+      "session": "unverified; file metadata records same date",
+      "license": "CC0-1.0",
+      "recorded": "2024-07-12",
+      "tokens": [
+        {
+          "role": "dental",
+          "native": "ಅನ್ನ",
+          "deva": "अन्न",
+          "meaning": "cooked rice",
+          "ipa": "/an̪ːa/",
+          "page_id": 150256286,
+          "file_title": "File:LL-Q33673 (kan)-AnshulBhagwat-ಅನ್ನ.wav",
+          "file": "kn-rice-brother-dental.wav",
+          "uploaded": "2024-07-12T06:12:32Z",
+          "source": "https://commons.wikimedia.org/?curid=150256286",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q33673_%28kan%29-AnshulBhagwat-%E0%B2%85%E0%B2%A8%E0%B3%8D%E0%B2%A8.wav",
+          "sha1": "27649ea609c27462a7fe8cfa065d59ad483e74cd",
+          "sha256": "de2f13effea41d3f15d0267cc8f7bf3f17b81e75526076bc5989da53671ca5ff",
+          "bytes": 92716,
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "assets": {
+            "source": {
+              "file": "kn-rice-brother-dental-source.wav",
+              "sha256": "54de1e90af71d5f2dea6a3cca197339154b37b07120bca68f766c1ee9e04d6a6"
+            },
+            "preferred": {
+              "file": "kn-rice-brother-dental-preferred.wav",
+              "sha256": "2294f7c053b1341758c1d9c84cc1c44e195f04cea12d67b9ea0aba814c792f78"
+            }
+          },
+          "sample_rate_hz": 48000,
+          "samples": 46336,
+          "duration_s": 0.9653333333333334,
+          "gain_db": -1.1589557885651374,
+          "native_meter": {
+            "active_k_db": -21.999983415766764,
+            "active_samples": 25920,
+            "sample_peak_dbfs": -8.757280571849497,
+            "sample_rate_hz": 48000,
+            "samples": 46336,
+            "true_peak_dbtp": -8.738515043315589
+          },
+          "reference": {
+            "true_peak_dbtp": -8.7,
+            "before_k_db": -20.84104421143489,
+            "after_k_db": -21.99998341576681
+          },
+          "riff_extra_bytes": 4,
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          }
+        },
+        {
+          "role": "retroflex",
+          "native": "ಅಣ್ಣ",
+          "deva": "अण्ण",
+          "meaning": "elder brother",
+          "ipa": "/aɳːa/",
+          "page_id": 150256282,
+          "file_title": "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಣ್ಣ.wav",
+          "file": "kn-rice-brother-retroflex.wav",
+          "uploaded": "2024-07-12T06:12:29Z",
+          "source": "https://commons.wikimedia.org/?curid=150256282",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q33673_%28kan%29-AnshulBhagwat-%E0%B2%85%E0%B2%A3%E0%B3%8D%E0%B2%A3.wav",
+          "sha1": "e1a0270f57e40326fe9ed11cc8860219f4bf0839",
+          "sha256": "6b74b4c45c1f5a984716f7902f98b72dc3dbd285c2946fe9cf644b5832985cdc",
+          "bytes": 85036,
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "assets": {
+            "source": {
+              "file": "kn-rice-brother-retroflex-source.wav",
+              "sha256": "c7111b93288e3c7134b5e0e46d94431435de11f470b322c0b64928cd7b368eb3"
+            },
+            "preferred": {
+              "file": "kn-rice-brother-retroflex-preferred.wav",
+              "sha256": "f37c032a2ec6cc9b5c929208219d8639be31023542667758a9589819d3163484"
+            }
+          },
+          "sample_rate_hz": 48000,
+          "samples": 42496,
+          "duration_s": 0.8853333333333333,
+          "gain_db": -1.6382010508149705,
+          "native_meter": {
+            "active_k_db": -21.99999048365852,
+            "active_samples": 23040,
+            "sample_peak_dbfs": -9.089756437317709,
+            "sample_rate_hz": 48000,
+            "samples": 42496,
+            "true_peak_dbtp": -8.787626790496127
+          },
+          "reference": {
+            "true_peak_dbtp": -8.8,
+            "before_k_db": -20.36179894918501,
+            "after_k_db": -21.99999048365847
+          },
+          "riff_extra_bytes": 4,
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          }
+        }
+      ],
+      "contrast": "nasal-dental-retroflex",
+      "selection": "Gain-only; no evidence justifying spectral treatment; no session/native validation."
+    },
+    {
+      "id": "mr-index-atomic",
+      "lang": "mr",
+      "speaker": "Manjusha Gore",
+      "speaker_id": "Q466397",
+      "dialect": "unknown",
+      "session": "unverified; file metadata records same date",
+      "license": "CC-BY-SA-4.0",
+      "recorded": "2021-05-03",
+      "tokens": [
+        {
+          "role": "dental",
+          "native": "अनुक्रमांक",
+          "deva": "अनुक्रमांक",
+          "meaning": "serial number",
+          "ipa": "[n̪]",
+          "page_id": 104852572,
+          "file_title": "File:LL-Q1571 (mar)-Manjusha Gore-अनुक्रमांक.wav",
+          "file": "mr-index-atomic-dental.wav",
+          "uploaded": "2021-05-03T08:54:36Z",
+          "source": "https://commons.wikimedia.org/?curid=104852572",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1571_%28mar%29-Manjusha_Gore-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95.wav",
+          "sha1": "aa7e95b1d10fa8c7e36aede23be77740481637b9",
+          "sha256": "831d8fa0ab162b78f8a9cb20f8bc752cf8ad4fbd370ec62d0592e8ecdaecf730",
+          "bytes": 174892,
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "assets": {
+            "source": {
+              "file": "mr-index-atomic-dental-source.wav",
+              "sha256": "278e0f21e9353843ba78034d050ca202b95e8bf85afe40f9480bb1f2276a4eab"
+            },
+            "preferred": {
+              "file": "mr-index-atomic-dental-preferred.wav",
+              "sha256": "70d90afa499c9e6e83561fa6a1c7ab978467941c68db64dcb88d4556405f320d"
+            }
+          },
+          "sample_rate_hz": 48000,
+          "samples": 87424,
+          "duration_s": 1.8213333333333332,
+          "gain_db": -2.138688641574337,
+          "native_meter": {
+            "active_k_db": -22.00000393354977,
+            "active_samples": 47040,
+            "sample_peak_dbfs": -8.058239187008201,
+            "sample_rate_hz": 48000,
+            "samples": 87424,
+            "true_peak_dbtp": -8.043164387732096
+          },
+          "reference": {
+            "true_peak_dbtp": -8.0,
+            "before_k_db": -19.861311358425628,
+            "after_k_db": -22.000003933549785
+          },
+          "riff_extra_bytes": 4,
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          }
+        },
+        {
+          "role": "retroflex",
+          "native": "अणुक्रमांक",
+          "deva": "अणुक्रमांक",
+          "meaning": "atomic number",
+          "ipa": "[ɳ]",
+          "page_id": 104852158,
+          "file_title": "File:LL-Q1571 (mar)-Manjusha Gore-अणुक्रमांक.wav",
+          "file": "mr-index-atomic-retroflex.wav",
+          "uploaded": "2021-05-03T08:42:50Z",
+          "source": "https://commons.wikimedia.org/?curid=104852158",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1571_%28mar%29-Manjusha_Gore-%E0%A4%85%E0%A4%A3%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95.wav",
+          "sha1": "971227269ab78849472c34b589d4e16cf7cc9f82",
+          "sha256": "b2a134d083bb345a67c7555c313734b5636ef6c5645722821384ce913788ad82",
+          "bytes": 166700,
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "assets": {
+            "source": {
+              "file": "mr-index-atomic-retroflex-source.wav",
+              "sha256": "3151745e4efaf529c65d03281fded0b74030481bc124b3b31342d3b8c934f4b9"
+            },
+            "preferred": {
+              "file": "mr-index-atomic-retroflex-preferred.wav",
+              "sha256": "dcf8df7f12d704d100abbf2e43d3894d28226650c90efac0ebf67c50fef58a67"
+            }
+          },
+          "sample_rate_hz": 48000,
+          "samples": 83328,
+          "duration_s": 1.736,
+          "gain_db": -0.6380867678313606,
+          "native_meter": {
+            "active_k_db": -21.999994485001327,
+            "active_samples": 45120,
+            "sample_peak_dbfs": -8.252095414285993,
+            "sample_rate_hz": 48000,
+            "samples": 83328,
+            "true_peak_dbtp": -8.241719614973393
+          },
+          "reference": {
+            "true_peak_dbtp": -8.2,
+            "before_k_db": -21.361913232168597,
+            "after_k_db": -21.999994485001363
+          },
+          "riff_extra_bytes": 4,
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          }
+        }
+      ],
+      "contrast": "nasal-dental-retroflex",
+      "selection": "Gain-only; no evidence justifying spectral treatment; no session/native validation."
+    }
+  ]
+}

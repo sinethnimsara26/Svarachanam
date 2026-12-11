@@ -1,5 +1,11 @@
 # Test Results
 
+## DEV-024 / Goal #026
+
+- **Passed:** Windows 11, reused Python 3.12.16/FFmpeg/Chrome 158, `cargo test --locked -p svarachanam-audio-qa` (10), `cargo clippy --locked -p svarachanam-audio-qa --all-targets -- -D warnings`, `npm run validate:schemas` (3), Rust notation CLI (15 words), and batch preparation (4 REVIEW).
+- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_batch.py` after correcting a metadata collision and viewport assertion. Played all four preferred files via HTTP/hash/mono decoding, warm-reloaded local feedback, checked keyboard, stop/replay, four viewports and zoom. The earlier combined run passed the six targeted Tamil/practice regressions (`tests/test_replacement_qa.py` and library/comparison/blind/layout cases in `tests/test_browser_e2e.py`); initial new-batch failures were fixed and verified separately.
+- **Passed / limitation:** four synthetic K fixtures and nine real candidate/reference comparisons, see [delivery](NASAL_026_DELIVERY.md). **Failed parity target:** synthetic true peak; FFmpeg retained. **Not run:** full bootstrap/full suite, physical listening or native validation, comprehensive new-batch stale/corrupt/export browser tests.
+
 ## Goal #019 · 2026-12-11
 
 - **Stage A PASS before Stage B:** ran `pytest tests/test_qa_channels.py -q` twice against the live preview, first for the existing route and then for the centered and dual-mono controls. Each run passed two tests. Tested 22 files and 28 stereo renders in the completed Stage A run. Live graph, decoded channels/rate, offsets, routing and gain were instrumented. An independent stereo OfflineAudioContext mirror gave maximum sample delta 0 and correlation +1 with nonzero equal RMS. The left-only and unequal-gain negative controls both failed balance as expected. Main learning player remained on its unmodified HTMLAudioElement route.

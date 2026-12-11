@@ -136,3 +136,6 @@ One compact entry per development turn. Do not rewrite prior entries. Suggested 
 
 ## DEV-023 — 2026-12-11 — ChatGPT direct preparation
 Reviewed #025, PI-0001, UI and engineering requirements. Researched Unicode and nasal contrasts, identified candidate source families, generated four independent SciPy numeric fixtures, implemented dependency-free Rust fixed-mask K weighting for pre-resampled 48 kHz mono, and stored notation seed and batch requirements. No cargo available here; new Rust library is not integrated/tested locally, true peak/resampling pending. No new audio or UI runtime changes. Pi to finish #026. Notion search no matching project page; GitHub and conversation used.
+
+## DEV-024 — Goal #026
+- Pinned prompt and prep, decisions, tools, checks and limitations: [delivery](NASAL_026_DELIVERY.md). Four new originals, conservative gain, shared notation and local batch review; no scoring changes. CG-0002 read; separate nonblocking Pi reply. Stop for consolidated audition.

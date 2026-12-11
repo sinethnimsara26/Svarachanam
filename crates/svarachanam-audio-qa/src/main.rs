@@ -1,4 +1,5 @@
 //! Native, local-only WAV qualification and an explicitly bounded tail operation.
+mod review;
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
 use serde_json::json;
 use sha2::{Digest, Sha256};
@@ -10,9 +11,11 @@ use std::{
     path::{Path, PathBuf},
     process::ExitCode,
 };
+use svarachanam_audio_qa::meter::{self, NATIVE_METHOD};
 
 const SCHEMA: &str = "svarachanam.audio-qa/v1";
 const POLICY: &str = "pilot-1";
+const SCHEMA_V2: &str = "svarachanam.audio-qa/v2";
 const MAX_BYTES: usize = 16 * 1024 * 1024;
 const MAX_MANIFEST: usize = 1024 * 1024;
 const MAX_CANDIDATES: usize = 1000;
@@ -66,6 +69,8 @@ struct Asset {
     label: Option<String>,
     #[serde(default)]
     measurement: Option<Measurement>,
+    #[serde(default)]
+    native_baseline: Option<BoundInput>,
     #[serde(default)]
     linguistic: Linguistic,
     #[serde(default)]
@@ -127,6 +132,8 @@ struct Report {
     reasons: BTreeSet<&'static str>,
     metrics: Option<Features>,
     imported_measurement: Option<Imported>,
+    native_measurement: Option<Metered>,
+    axes: Option<serde_json::Value>,
 }
 #[derive(Serialize)]
 struct Imported {
@@ -385,6 +392,8 @@ fn inspect(root: &Path, asset: &Asset, edge: &Edge) -> Report {
         reasons: BTreeSet::new(),
         metrics: None,
         imported_measurement: None,
+        native_measurement: None,
+        axes: None,
     };
     if asset.linguistic != Linguistic::Provisional
         && asset
@@ -455,6 +464,32 @@ fn inspect(root: &Path, asset: &Asset, edge: &Edge) -> Report {
         row.review("FINAL_ACTIVITY_UNCERTAIN");
     }
     row.metrics = Some(f);
+    if let Some(reference) = &asset.native_baseline {
+        let native = reference
+            .path
+            .to_str()
+            .ok_or("UNSAFE_PATH")
+            .and_then(|p| resolve(root, p))
+            .and_then(|path| {
+                bound(&BoundInput {
+                    path,
+                    sha256: reference.sha256.clone(),
+                })
+            })
+            .and_then(|base| measure(&audio, &base));
+        match native {
+            Ok(m) if m.active_k_db.is_some() && m.true_peak_dbtp.is_some() => {
+                if m.true_peak_dbtp.is_some_and(|x| x > HEADROOM) {
+                    row.review("NATIVE_TRUE_PEAK_HEADROOM");
+                }
+                if m.active_k_db.is_some_and(|x| !(-35. ..=-12.).contains(&x)) {
+                    row.review("ACTIVE_K_RANGE");
+                }
+                row.native_measurement = Some(m);
+            }
+            _ => row.review("NATIVE_METER_UNAVAILABLE"),
+        }
+    }
     match &asset.measurement {
         Some(m) if m.method == METER && m.sha256 == hash => {
             row.imported_measurement = Some(Imported {
@@ -465,7 +500,7 @@ fn inspect(root: &Path, asset: &Asset, edge: &Edge) -> Report {
             if m.true_peak_dbtp > HEADROOM {
                 row.review("TRUE_PEAK_HEADROOM");
             }
-            if !(-35. ..=-12.).contains(&m.active_k_db) {
+            if row.native_measurement.is_none() && !(-35. ..=-12.).contains(&m.active_k_db) {
                 row.review("ACTIVE_K_RANGE");
             }
         }
@@ -479,7 +514,7 @@ fn qualify(root: &Path, manifest: &Manifest) -> Result<Vec<Report>, &'static str
     let e = &manifest.edge;
     let mut paths = BTreeSet::new();
     let mut pair_ids = BTreeSet::new();
-    if manifest.schema != SCHEMA
+    if ![SCHEMA, SCHEMA_V2].contains(&manifest.schema.as_str())
         || manifest.assets.is_empty()
         || manifest.assets.len() > MAX_CANDIDATES
         || manifest.pairs.len() > MAX_CANDIDATES
@@ -542,7 +577,13 @@ fn qualify(root: &Path, manifest: &Manifest) -> Result<Vec<Report>, &'static str
         });
         let k: Vec<_> = indices
             .iter()
-            .filter_map(|&i| rows[i].imported_measurement.as_ref().map(|m| m.active_k_db))
+            .filter_map(|&i| {
+                rows[i]
+                    .native_measurement
+                    .as_ref()
+                    .and_then(|m| m.active_k_db)
+                    .or_else(|| rows[i].imported_measurement.as_ref().map(|m| m.active_k_db))
+            })
             .collect();
         let faulty = indices.iter().any(|&i| rows[i].status == Status::Reject);
         let edge_flags: BTreeSet<_> = indices
@@ -572,6 +613,52 @@ fn qualify(root: &Path, manifest: &Manifest) -> Result<Vec<Report>, &'static str
             } else if (k[0] - k[1]).abs() > PAIR_GAP {
                 rows[i].review("PAIR_K_GAP");
             }
+        }
+    }
+    if manifest.schema == SCHEMA_V2 {
+        for row in &mut rows {
+            if row.native_measurement.is_none() {
+                row.review("NATIVE_METER_UNAVAILABLE");
+            }
+            let rights = if row.reasons.contains("SOURCE_DISALLOWED") {
+                "REJECT"
+            } else if row.reasons.contains("PROVENANCE_UNCONFIRMED") {
+                "REVIEW"
+            } else {
+                "DOCUMENTED"
+            };
+            let pair = if row.reasons.iter().any(|r| r.starts_with("PAIR_")) {
+                "REVIEW"
+            } else {
+                "TECHNICAL_PASS"
+            };
+            let invalid = row.reasons.iter().any(|r| {
+                matches!(
+                    *r,
+                    "UNSAFE_PATH"
+                        | "HASH_MISMATCH"
+                        | "INVALID_WAV"
+                        | "CHANNEL_POLICY"
+                        | "SILENT"
+                        | "FULL_SCALE"
+                        | "NONFINITE"
+                        | "FILE_UNAVAILABLE"
+                        | "FILE_TOO_LARGE"
+                        | "FORMAT_POLICY"
+                        | "DURATION_POLICY"
+                        | "SAMPLE_RATE_POLICY"
+                )
+            });
+            let other = row.reasons.iter().any(|r| {
+                !r.starts_with("PAIR_")
+                    && !r.starts_with("SOURCE_")
+                    && !r.starts_with("LINGUISTIC_")
+                    && !r.starts_with("PROVENANCE_")
+            });
+            row.axes = Some(
+                json!({"digital":if invalid {"REJECT"} else if other {"REVIEW"} else {"TECHNICAL_PASS"},
+                "rights":rights,"pair":pair,"linguistic":row.linguistic,"scored_eligible":false}),
+            );
         }
     }
     Ok(rows)
@@ -628,8 +715,128 @@ fn read_json<T: DeserializeOwned>(path: &Path) -> Result<T, Box<dyn std::error::
     let path = path.canonicalize()?;
     Ok(serde_json::from_slice(&bytes(&path, MAX_MANIFEST)?)?)
 }
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct BoundInput {
+    path: PathBuf,
+    sha256: String,
+}
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct NormInput {
+    input: BoundInput,
+    baseline: BoundInput,
+    output: PathBuf,
+}
+#[derive(Serialize)]
+struct Metered {
+    sample_rate_hz: u32,
+    samples: usize,
+    active_samples: usize,
+    mask_ranges: Vec<(usize, usize)>,
+    active_k_db: Option<f64>,
+    sample_peak_dbfs: f64,
+    true_peak_dbtp: Option<f64>,
+}
+fn bound(input: &BoundInput) -> Result<Audio, &'static str> {
+    if !local_path(&input.path) {
+        return Err("UNSAFE_PATH");
+    }
+    let p = input.path.canonicalize().map_err(|_| "FILE_UNAVAILABLE")?;
+    let raw = bytes(&p, MAX_BYTES)?;
+    if digest(&raw) != input.sha256 {
+        return Err("HASH_MISMATCH");
+    }
+    let audio = wav(&raw)?;
+    if audio.clipped {
+        return Err("FULL_SCALE");
+    }
+    Ok(audio)
+}
+fn measure(audio: &Audio, baseline: &Audio) -> Result<Metered, &'static str> {
+    let rate = audio.spec.sample_rate;
+    if rate != baseline.spec.sample_rate || audio.samples.len() != baseline.samples.len() {
+        return Err("BASELINE_ALIGNMENT");
+    }
+    let mask = meter::activity_mask(&baseline.samples, rate)?;
+    Ok(Metered {
+        sample_rate_hz: rate,
+        samples: audio.samples.len(),
+        active_samples: mask.active_samples,
+        active_k_db: meter::fixed_mask_k_db(&audio.samples, &mask)?,
+        sample_peak_dbfs: db(max_abs(&audio.samples)),
+        true_peak_dbtp: meter::true_peak_db(&audio.samples, rate)?,
+        mask_ranges: mask.active_ranges,
+    })
+}
+fn normalize_pair(plan: &[NormInput; 2]) -> Result<serde_json::Value, Box<dyn std::error::Error>> {
+    if plan[0].output == plan[1].output || plan.iter().any(|p| p.output.exists()) {
+        return Err("OUTPUT_ALREADY_EXISTS".into());
+    }
+    let mut loaded = Vec::new();
+    let mut target = -22.0_f64;
+    for p in plan {
+        let a = bound(&p.input)?;
+        let b = bound(&p.baseline)?;
+        let m = measure(&a, &b)?;
+        let k = m.active_k_db.ok_or("INSUFFICIENT_ACTIVITY")?;
+        let tp = m.true_peak_dbtp.ok_or("NO_TRUE_PEAK")?;
+        target = target.min(k).min(k + (-1.8 - tp));
+        loaded.push((a, b, m, k));
+    }
+    let mut rows = Vec::new();
+    let mut staged = Vec::new();
+    for (p, (a, b, before, k)) in plan.iter().zip(loaded) {
+        let gain_db = target - k;
+        let gain = 10_f64.powf(gain_db / 20.);
+        let pcm: Vec<i16> = a
+            .samples
+            .iter()
+            .map(|x| (x * gain * 32768.).round_ties_even() as i16)
+            .collect();
+        let spec = hound::WavSpec {
+            sample_format: hound::SampleFormat::Int,
+            bits_per_sample: 16,
+            ..a.spec
+        };
+        let quantized = Audio {
+            spec,
+            samples: pcm.iter().map(|&s| f64::from(s) / 32768.).collect(),
+            pcm16: None,
+            clipped: false,
+        };
+        let after = measure(&quantized, &b)?;
+        if pcm.iter().any(|&s| s == i16::MAX || s == i16::MIN)
+            || after.true_peak_dbtp.ok_or("EMPTY_OUTPUT")? > HEADROOM
+            || (after.active_k_db.ok_or("EMPTY_OUTPUT")? - target).abs() > 0.1
+        {
+            return Err("OUTPUT_METERING_FAILED".into());
+        }
+        staged.push((&p.output, spec, pcm));
+        rows.push(json!({"input_sha256":p.input.sha256,"baseline_sha256":p.baseline.sha256,"gain_db":gain_db,"before":before,"after":after}));
+    }
+    for ((path, spec, pcm), row) in staged.into_iter().zip(&mut rows) {
+        write_new(path, spec, pcm.into_iter())?;
+        row["output_sha256"] = json!(digest(&bytes(path, MAX_BYTES)?));
+    }
+    Ok(
+        json!({"schema":"svarachanam.audio-meter/v2","method":NATIVE_METHOD,"target_active_k_db":target,"assets":rows}),
+    )
+}
 fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::Error>> {
     match args {
+        [cmd, registry] if cmd=="verify-notation" && local_path(Path::new(registry)) => Ok((review::notation(&read_json(Path::new(registry))?)?,0)),
+        [cmd, export, batch] if cmd=="review-summary" && local_path(Path::new(export)) && local_path(Path::new(batch)) =>
+            Ok((review::feedback(&read_json(Path::new(export))?,&read_json(Path::new(batch))?)?,0)),
+        [cmd, input, baseline, sha, base_sha] if cmd == "meter" => {
+            let a = bound(&BoundInput {path:input.into(),sha256:sha.clone()})?;
+            let b = bound(&BoundInput {path:baseline.into(),sha256:base_sha.clone()})?;
+            Ok((json!({"schema":"svarachanam.audio-meter/v2","method":NATIVE_METHOD,"input_sha256":sha,
+                "baseline_sha256":base_sha,"metrics":measure(&a,&b)?}),0))
+        }
+        [cmd, plan] if cmd == "normalize-pair" && local_path(Path::new(plan)) => {
+            Ok((normalize_pair(&read_json(Path::new(plan))?)?,0))
+        }
         [cmd, manifest, root] if cmd == "qualify" && local_path(Path::new(root)) && local_path(Path::new(manifest)) => {
             let root = Path::new(root).canonicalize()?;
             if !root.is_dir() || !local_path(&root) { return Err("UNSAFE_ROOT".into()); }
@@ -638,7 +845,7 @@ fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::E
             let counts: Vec<_> = [Status::TechnicalPass, Status::Review, Status::Reject].iter()
                 .map(|&s| rows.iter().filter(|r| r.status == s).count()).collect();
             let exit = if counts[1] + counts[2] == 0 { 0 } else { 2 };
-            Ok((json!({"schema": SCHEMA, "policy": POLICY, "edge": manifest.edge,
+            Ok((json!({"schema": manifest.schema, "policy": if manifest.schema==SCHEMA_V2 {"pilot-2"} else {POLICY}, "edge": manifest.edge,
                 "report_only": true, "counts": {"TECHNICAL_PASS":counts[0], "REVIEW":counts[1], "REJECT":counts[2]}, "assets":rows}), exit))
         }
         [cmd, src, expected, start, end, out, residue] if cmd == "tail" && local_path(Path::new(src)) => {
@@ -660,7 +867,7 @@ fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::E
                 "fade_start_sample":start,"mute_from_sample":end,"unchanged_through_sample_exclusive":start,
                 "frames":candidate.len(),"gain_curve":"half-cosine then zero"}),0))
         }
-        _ => Err("usage: svarachanam-audio-qa qualify MANIFEST ROOT | tail SOURCE SHA256 START END OUT RESIDUE".into()),
+        _ => Err("usage: svarachanam-audio-qa qualify MANIFEST ROOT | meter INPUT BASELINE SHA256 BASE_SHA256 | normalize-pair PLAN | verify-notation REGISTRY | review-summary EXPORT BATCH | tail SOURCE SHA256 START END OUT RESIDUE".into()),
     }
 }
 fn main() -> ExitCode {

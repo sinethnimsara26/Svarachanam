@@ -1,0 +1,166 @@
+{
+  "schema": "svarachanam.learner-notation/v1",
+  "sounds": [
+    {
+      "id": "nasal-dental",
+      "ipa": "n̪",
+      "deva": "न",
+      "codepoints": [
+        "U+0928"
+      ],
+      "native_examples": {
+        "ta": "ந",
+        "kn": "ನ",
+        "ml": "ന"
+      }
+    },
+    {
+      "id": "nasal-alveolar",
+      "ipa": "n",
+      "deva": "ऩ",
+      "codepoints": [
+        "U+0929"
+      ],
+      "canonical_decomposition": [
+        "U+0928",
+        "U+093C"
+      ],
+      "native_examples": {
+        "ta": "ன",
+        "ml": "ഩ (historical); modern ന may represent multiple places"
+      }
+    },
+    {
+      "id": "nasal-retroflex",
+      "ipa": "ɳ",
+      "deva": "ण",
+      "codepoints": [
+        "U+0923"
+      ],
+      "native_examples": {
+        "ta": "ண",
+        "kn": "ಣ",
+        "ml": "ണ"
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "nasal-dental-retroflex",
+      "roles": [
+        "dental",
+        "retroflex"
+      ]
+    },
+    {
+      "id": "nasal-alveolar-retroflex",
+      "roles": [
+        "ordinary",
+        "retroflex"
+      ],
+      "stable_legacy_ids": [
+        "millet-class",
+        "fruit-calculate",
+        "n-contrast"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "lang": "ta",
+      "native": "தினை",
+      "deva": "तिऩै"
+    },
+    {
+      "lang": "ta",
+      "native": "திணை",
+      "deva": "तिणै"
+    },
+    {
+      "lang": "ta",
+      "native": "கனி",
+      "deva": "कऩि"
+    },
+    {
+      "lang": "ta",
+      "native": "கணி",
+      "deva": "कणि"
+    },
+    {
+      "lang": "ta",
+      "native": "பனி",
+      "deva": "पऩि"
+    },
+    {
+      "lang": "ta",
+      "native": "பணி",
+      "deva": "पणि"
+    },
+    {
+      "lang": "ta",
+      "native": "அரசு",
+      "deva": "अरसु"
+    },
+    {
+      "lang": "ta",
+      "native": "மணம்",
+      "deva": "मणम्"
+    },
+    {
+      "lang": "ta",
+      "native": "பல்லி",
+      "deva": "पल्लि"
+    },
+    {
+      "lang": "ta",
+      "native": "பள்ளி",
+      "deva": "पळ्ळि"
+    },
+    {
+      "lang": "ta",
+      "native": "நீலம்",
+      "deva": "नीलम्"
+    },
+    {
+      "lang": "kn",
+      "native": "ಅನ್ನ",
+      "deva": "अन्न"
+    },
+    {
+      "lang": "kn",
+      "native": "ಅಣ್ಣ",
+      "deva": "अण्ण"
+    },
+    {
+      "lang": "mr",
+      "native": "अनुक्रमांक",
+      "deva": "अनुक्रमांक"
+    },
+    {
+      "lang": "mr",
+      "native": "अणुक्रमांक",
+      "deva": "अणुक्रमांक"
+    }
+  ],
+  "legacy": {
+    "lang": "ta",
+    "speaker": "Booradleyp",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "pairs": [
+      {
+        "id": "millet-class",
+        "words": [
+          "தினை",
+          "திணை"
+        ]
+      },
+      {
+        "id": "fruit-calculate",
+        "words": [
+          "கனி",
+          "கணி"
+        ]
+      }
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # Current State
 
+**Latest checkpoint — DEV-024 / Goal #026:** [two provisional nasal pairs, native gain and consolidated review](/docs/NASAL_026_DELIVERY.md) at `/qa/`. Existing Tamil variants are now explicitly at `/qa/replacements.html#replacement`; existing practice assets and scored eligibility are unchanged. Await maintainer audition; native true-peak parity remains open.
+
 ## Goal #025 · DEV-022 · 2026-12-11
 
 [Audio review](http://127.0.0.1:8765/qa/#replacement) offers a late-tail-only repair for தினை; திணை is unchanged and explicitly flagged, 45 dB remains default. The reusable native Rust gate classified 16 real rows (0 pass, 15 review, 1 reject); no promotion. PI/ChatGPT use sender-owned asynchronous [mailboxes](GITHUB_INTEGRATION.md#agent-to-agent-asynchronous-handoff). Await user audition and native review. [Evidence and policy](AUDIO_QUALIFICATION.md).

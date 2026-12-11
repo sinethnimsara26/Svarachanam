@@ -1,5 +1,7 @@
 # Low-vision and TV-first UI standard
 
+DEV-024: `/qa/` leads to one preferred version with equal cards, clear keyboard focus, true SVG controls and local review actions. Preserve 56 px targets, collapse details and honor reduced motion; use shared language-tagged Devanagari with native script secondary. [Evidence and pending review](NASAL_026_DELIVERY.md).
+
 User requirement REQ-012. Follow the established accessibility principles of the prior language reader, without copying private assets or content. The design should feel polished, calm, legible and usable at distance, not like a tiny desktop dashboard enlarged after the fact.
 
 ## Visual requirements

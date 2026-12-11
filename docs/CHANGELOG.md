@@ -1,5 +1,9 @@
 # Changelog
 
+## DEV-024 — Goal #026
+
+- Added a four-token Kannada/Marathi nasal listening batch, native fixed-mask gain, separate qualification axes and local hash-bound feedback. Shared extended Devanagari notation in practice and reviews; prior Tamil route remains available. See [delivery](NASAL_026_DELIVERY.md).
+
 ## Goal #019 · 2026-12-11
 
 - Add centered-tone and identical dual-mono route checks, mono decode guard and route-specific feedback.

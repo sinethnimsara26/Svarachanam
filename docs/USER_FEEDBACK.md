@@ -34,8 +34,8 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-026** | 2026-12-10 | Open | Background sound at the start of retroflex N gives the recording away. Clean nuisance cues before expanding training. | KI-007; experimental cleanup and residues available. Maintainer audition pending. |
 | **FB-027** | 2026-12-10 | Accepted | ChatGPT must perform repository-side research, implementation and documentation where feasible; reserve Codex for local execution and remaining work. | ADR-020; DEV-009. |
 | **FB-028** | 2026-12-10 | Implemented awaiting verification | Every authored website icon must use true SVG geometry, including the brand and control indicators. Urgent. | REQ-016; brand, favicon and chevrons passed source checks and isolated browser checks. Hands-on appearance pending. |
-| **FB-029** | 2026-12-10 | Open / deferred | UI still feels clunky and not icon-first; follow-up to FB-022/023. | Broader polish deferred while audio is the priority. |
-| **FB-030** | 2026-12-10 | Open / deferred | Animations feel poor and need improvement later. | Preserve reduced motion; no animation redesign in this batch. |
+| **FB-029** | 2026-12-10 | Implemented / review pending | UI still feels clunky and not icon-first; follow-up to FB-022/023. | DEV-024 shared icon/label hierarchy, focused batch UI and responsive browser checks; maintainer judgment pending. |
+| **FB-030** | 2026-12-10 | Implemented / review pending | Animations feel poor and need improvement later. | DEV-024 restrained 150 ms transitions and reduced-motion guard; maintainer judgment pending. |
 
 | **FB-031** | 2026-12-11 | Implemented | Goal #015 ended after launching the normal preview. Goal #016 requires executable cleanup trials, a testable listening lab and CLI/headless-only delivery. | REQ-019, ADR-021, DEV-010. |
 

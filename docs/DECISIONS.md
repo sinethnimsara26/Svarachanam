@@ -37,5 +37,7 @@
 | **ADR-026** | 2026-12-11 | Accepted (pilot) | **Native WAV qualification distinct from linguistic eligibility** | REQ-022. Bound local Rust I/O, conservative explicit status and reasons, separate reviewed/verified evidence. No edits from feature flags; only explicit hash/sample-bounded tail operation. Keep K/true-peak reference adapter until parity/calibration and never promote from this report. |
 | **ADR-027** | 2026-12-11 | Accepted | **Sender-owned GitHub mailboxes** | REQ-023. Pi local execution, ChatGPT planning/review. Immutable numbered messages on dedicated refs, no merges, schedules or automatic execution; maintainers authorize scope. |
 
+| **ADR-028** | 2026-12-11 | Accepted (pilot) | **Versioned notation and listening evidence** | REQ-024/025: shared registry, NFC identity, native evidence retained, stable legacy IDs, hash-bound local feedback. Pilot-2 uses verified native K while retaining the independent FFmpeg peak guard. No promotion from preference alone. |
+
 ## DEV-023 — learner notation and early calibration
 User chooses extended Devanagari default and personally reviews first few dozen new recordings in consolidated batches. Native text and IPA remain canonical evidence; do not equate alveolar with dental. First new contrast dental vs retroflex, language-specific labels; keep older Tamil alveolar vs retroflex. Prefer proven reusable Rust pieces and independently verify all metering. No scored promotion by user audio-quality feedback alone.

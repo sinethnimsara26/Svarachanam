@@ -1,5 +1,7 @@
 # Known Issues
 
+DEV-024 does not close KI-011 or establish true-peak parity; see [delivery](NASAL_026_DELIVERY.md). Prior Tamil tail version remains unaccepted.
+
 Maintain stable `KI-XXX` identifiers. Never delete closed issues; mark them `Resolved` with verification evidence.
 
 | ID | Status | Severity | Summary & Mitigation |
