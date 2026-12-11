@@ -5,7 +5,8 @@
 - **Passed:** reused Windows/Chrome 158/Python 3.12.16, schema validation (3), locked native Rust tests (11), Clippy, locked build, v2 notation (55), measured FFmpeg/independent K and true peak on real assets, prepared 19 pairs with one explicit hold. First impulse fixture showed an abrupt synthetic signal boundary can flag; subsequent assertion verifies it remains review-only rather than treating it as a click.
 - **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2): all 42 default-view tokens played in real browser via HTTP/digest/mono checks, retained view and previous playback controls, warm reload, note isolation, viewport and keyboard checks.
 - **Passed:** joined `review-summary` accepted a sample Marathi flag only with the current notation revision and rejected the same hashes without the revision (`REVIEW_STALE_IDENTITY`).
-- **Not run:** full bootstrap/full suite, native/physical listening, validated corruption injection or human click repair acceptance. Original preferred Marathi hashes verified; see [delivery](NASAL_027_DELIVERY.md).
+- **Passed on the actual 8765 listener:** 84 asset HTTP checksums; blocked new inventory did not silently fall back; Retry, warm reload, visible 21 pairs and selected live playbacks passed; nonzero browser offline stereo render matched sample-for-sample left/right. Local screenshots: `work/qa-027-screenshots/qa-027-{1366x650,390x844}.png`.
+- **Not run:** full bootstrap/full suite, native/physical listening, corrupt-payload injection or human click repair acceptance. Original preferred Marathi hashes verified; see [delivery](NASAL_027_DELIVERY.md).
 
 ## DEV-024 / Goal #026
 
