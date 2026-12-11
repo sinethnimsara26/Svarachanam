@@ -22,8 +22,8 @@ def save(path, value):
     path.write_bytes((json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False)+'\n').encode('utf8'))
 
 
-def invoke(binary, *args, codes=(0,)):
-    result = subprocess.run([str(binary), *map(str, args)], capture_output=True, encoding='utf8', timeout=45)
+def invoke(binary, *args, codes=(0,), timeout=45):
+    result = subprocess.run([str(binary), *map(str, args)], capture_output=True, encoding='utf8', timeout=timeout)
     if result.returncode not in codes:
         raise ValueError(result.stderr.strip() or f'Unexpected exit {result.returncode}')
     return json.loads(result.stdout)

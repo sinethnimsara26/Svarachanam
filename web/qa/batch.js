@@ -3,7 +3,7 @@ import {loadNotation, notationRecord} from '../js/notation.js?v=027';
 
 const id = name => document.getElementById('batch-' + name);
 const roles = ['dental','retroflex'];
-const folders = {new:'generated/nasal-027/', retained:'generated/nasal-026/'};
+const folders = {words:'generated/nasal-028/', new:'generated/nasal-027/', retained:'generated/nasal-026/'};
 const batchMode = new URLSearchParams(location.search).get('batch');
 const historical = batchMode==='026';
 // Explicit opt-in archive only. Elicitation stimuli never enter the default word queue.
@@ -20,7 +20,8 @@ let pairs = [], policy, context, source, loading, request, last;
 
 function validate(report, registry, edition) {
   if (report?.schema !== 'svarachanam.nasal-batch/v1' || !/^pilot-\d+$/.test(report.policy) ||
-      !Array.isArray(report.pairs) || !report.pairs.length || report.pairs.length > (edition==='new'?20:2)) throw Error('Invalid batch inventory');
+      !Array.isArray(report.pairs) || !report.pairs.length || report.pairs.length > (edition==='new'?20:edition==='words'?24:2)) throw Error('Invalid batch inventory');
+  if (edition==='words' && (report.collection!=='documented-word-review' || report.restoration_policy!=='word-restoration-1')) throw Error('Word restoration identity');
   const ids = new Set();
   const allowed = registry.contrasts.find(c => c.id === 'nasal-dental-retroflex');
   for (const p of report.pairs) {
@@ -28,6 +29,7 @@ function validate(report, registry, edition) {
         !/^[a-z]{2}$/.test(p.lang) || !Object.hasOwn(licenseLinks,p.license) || typeof p.speaker !== 'string' || !p.speaker ||
         !Array.isArray(p.tokens) || p.tokens.length !== 2) throw Error('Invalid pair');
     if (edition==='new' && !['elicited-syllable','word-candidate'].includes(p.group)) throw Error('Batch group');
+    if (edition==='words' && (p.group!=='word-candidate' || !['dfn3-45','gain-only-speech-guard','retained-gain-only'].includes(p.processing))) throw Error('Non-word or unprepared entry');
     ids.add(p.id);
     p.edition=edition;
     p.tokens.forEach((t, i) => {
@@ -43,6 +45,7 @@ function validate(report, registry, edition) {
         if (a?.file !== `${p.id}-${roles[i]}-${v}.wav` || !hashes.test(a.sha256)) throw Error('Invalid audio identity');
       }
     });
+    if (edition==='words' && (p.notation_revision ?? null)!==(p.tokens.find(t=>t.guide.revision)?.guide.revision ?? null)) throw Error('Notation revision mismatch');
   }
   return report;
 }
@@ -51,7 +54,8 @@ const current = () => pairs[Number(pickup.value)];
 const revision = pair => pair.tokens.find(t=>t.guide.revision)?.guide.revision;
 const identity = pair => ['svarachanam-batch-026',policy,pair.id,'preferred',...pair.tokens.map(t=>t.assets.preferred.sha256), ...(revision(pair)?[revision(pair)]:[])].join(':');
 const learner = t => t.guide.learner_deva ?? t.native;
-const groupLabel = p => p.edition==='retained' ? 'Earlier pair' : p.group==='word-candidate' ? 'Word candidate' : 'Elicited syllables';
+const groupLabel = p => p.processing==='dfn3-45' ? 'Restored words' : p.processing==='gain-only-speech-guard' ? 'Speech-preserving match' : p.processing==='retained-gain-only' ? 'Retained words' :
+  p.edition==='retained' ? 'Earlier pair' : p.group==='word-candidate' ? 'Word candidate' : 'Elicited syllables';
 function saved(pair) {
   try { return JSON.parse(localStorage.getItem(identity(pair))); } catch { return null; }
 }
@@ -105,14 +109,16 @@ function display() {
   });
   const rights = document.createElement('a'); rights.href=licenseLinks[pair.license]; rights.textContent=pair.license;
   id('provenance').replaceChildren(language.of(pair.lang) + ' · ' + pair.speaker + ' · ', rights,
-    '. Session, dialect and spoken labels unverified. Preferred is gain-only.');
+    '. Session, dialect and spoken labels unverified. ',pair.processing==='dfn3-45' ? 'Preferred: DFN3 45 dB, click trial held, no trim, matched gain.' :
+      pair.processing==='gain-only-speech-guard' ? 'Preferred: matched gain only. DFN trial reduced a voiced region and was held.' : 'Preferred: retained gain-only.');
+  version.options[0].textContent=pair.processing==='dfn3-45'?'Preferred · restored and matched':'Preferred · matched gain';
   id('notation').textContent=pair.tokens[0].guide.evidence ?? '';
   id('links').replaceChildren(...pair.tokens.map(t => {
     const li = document.createElement('li'), a = document.createElement('a');
     a.href=t.source; a.textContent=t.native+' — '+t.meaning; a.lang=pair.lang; li.append(a); return li;
   }));
-  const digitalReview=pair.tokens.some(t=>t.qualification.axes?.digital==='REVIEW');
-  status.textContent = groupLabel(pair) + (digitalReview ? ' · edge flagged for listening.' : ' · provisional. Choose a recording to play.');
+  const flagged=pair.tokens.some(t=>t.qualification.axes?.digital==='REVIEW' || t.qualification.reasons?.includes('KNOWN_CUE_REPORTED'));
+  status.textContent = groupLabel(pair) + (flagged ? ' · cue flagged for listening.' : ' · provisional. Choose a recording to play.');
   progress();
 }
 async function load() {
@@ -123,7 +129,7 @@ async function load() {
   status.textContent = archiveAll ? 'Loading archived elicitation batch…' : 'Loading word review…';
   try {
     const registry=await loadNotation();
-    const editions=historical?['retained']:['new','retained'];
+    const editions=historical?['retained']:archiveAll?['new','retained']:['words'];
     const results=await Promise.all(editions.map(async edition=>{
       const bytes=await localResponse(folders[edition]+'inventory.json',{signal:task.signal});
       return validate(JSON.parse(new TextDecoder().decode(bytes)),registry,edition);

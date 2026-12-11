@@ -1,5 +1,7 @@
 # User Feedback Log
 
+**FB-052 (Goal #028):** user rejects elicited syllables in default word review and reports K-like pops in many dental drill recordings, without exact times. Lexical-only queue verified; old drill audio preserved, not repaired. Default restoration executed for retained Marathi; click ambiguity remains open. [Evidence](NASAL_028_DELIVERY.md).
+
 **FB-051 (Goal #027; open):** User found both #026 pairs fairly good, but heard intermittent K-like popping in the second pair (not only at the end) and an O-like vowel after the final K in both Marathi words. No specific timing or local accept entry inferred. [Investigation](NASAL_027_DELIVERY.md) supports final vowel presence, not quality; the conservative trial did not establish a repair. Requested recording-led Devanagari and a larger review batch (REQ-024/025).
 
 Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved without recording verification evidence in `docs/TEST_RESULTS.md`.

@@ -41,5 +41,7 @@
 
 | **ADR-029** | 2026-12-11 | Accepted (pilot) | **Separate expected from observed pronunciation and repair evidence** | REQ-024/025. Bind acoustic observations to source hashes; only call recorded pronunciation verified with evidence. Preserve ambiguously speech-like outliers; a held trial does not alter preferred audio. Keep syllable and lexical groups explicit. |
 
+| **ADR-030** | 2026-12-11 | Accepted (review policy) | **Lexical evidence before retrieval; restore by default** | REQ-026/027. Prefer pinned DFN3 candidate, inspect impulse and edges, independent peak guard and Rust fixed-mask gain. Measured protected voiced loss can hold DFN for the pair. Trials never imply repaired or scored eligibility. Preserve archive separately. |
+
 ## DEV-023 — learner notation and early calibration
 User chooses extended Devanagari default and personally reviews first few dozen new recordings in consolidated batches. Native text and IPA remain canonical evidence; do not equate alveolar with dental. First new contrast dental vs retroflex, language-specific labels; keep older Tamil alveolar vs retroflex. Prefer proven reusable Rust pieces and independently verify all metering. No scored promotion by user audio-quality feedback alone.

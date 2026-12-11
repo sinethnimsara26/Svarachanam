@@ -1,5 +1,7 @@
 # Source Attribution & Audio Provenance
 
+DEV-027: no new source. Manjusha Gore CC BY-SA 4.0 compound derivatives now add DFN3-45 and shared-target gain (same rights); Nandini Ranade CC BY-SA 4.0 word pair uses gain only after DFN trial held; AnshulBhagwat Kannada CC0 preferred audio unchanged. [Native checkpoints](word-028-checkpoints.json).
+
 DEV-025: Nandini Ranade (Marathi, CC BY-SA 4.0), Srf123 (Kannada, CC0), and Surabhi18 (Kannada, CC BY-SA 4.0, held). [Per-file attribution and hashes](nasal-027-sources.json). Changes: PCM canonicalization/quantization and constant gain only for the published batch; retain individual licenses including ShareAlike.
 
 DEV-024 nasal recordings: AnshulBhagwat (Kannada, CC0 1.0) and Manjusha Gore (Marathi, CC BY-SA 4.0), via Commons/Lingua Libre. [Per-file attribution, license and hashes](nasal-026-sources.json); changes: sample-exact PCM repack and constant gain only. Marathi derivatives retain CC BY-SA 4.0.

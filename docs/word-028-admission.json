@@ -1,0 +1,85 @@
+{
+  "schema": "svarachanam.lexical-admission/v1",
+  "pairs": [
+    {
+      "id": "mr-mind-unit",
+      "language": "mr",
+      "kind": "retained-word",
+      "speaker": "नंदिनी रानडे (Nandini Ranade)",
+      "session": "unknown",
+      "dialect": "unknown",
+      "phonology_ref": "https://en.wikipedia.org/w/index.php?title=Marathi_phonology&oldid=1386190264#Consonants",
+      "pair_context": "Expected contrast in shared written context; session and exact phonetic matching remain unverified. Phonology table cites Pandharipande (2003).",
+      "tokens": [
+        {
+          "native": "मन",
+          "meaning": "mind",
+          "lexical_status": "documented-real-word",
+          "lexical_ref": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A4%A8&searchhws=yes",
+          "place": "dental",
+          "target_context": "Expected word-final nasal in the cited lexical form; final vowel and actual token place unknown.",
+          "confidence": "expected-context",
+          "source_id": 101150126,
+          "license": "CC-BY-SA-4.0",
+          "author": "नंदिनी रानडे (Nandini Ranade)",
+          "source_sha1": "28c08d623244d8c64a138f5ce15af40483da1433",
+          "source_sha256": "d4fbbbd8a00fd7e50613b546a0984ce11925588550cf73888962e99f03012c3e"
+        },
+        {
+          "native": "मण",
+          "meaning": "traditional unit of weight",
+          "lexical_status": "documented-real-word",
+          "lexical_ref": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A4%A3&searchhws=yes",
+          "place": "retroflex",
+          "target_context": "Expected word-final nasal in the cited lexical form; final vowel and actual token place unknown.",
+          "confidence": "expected-context",
+          "source_id": 100374250,
+          "license": "CC-BY-SA-4.0",
+          "author": "नंदिनी रानडे (Nandini Ranade)",
+          "source_sha1": "9119f333124e71bab9ddedbbee5f093602303d1f",
+          "source_sha256": "a6bde278fcdfcb8d357d355ba192b82e23116e0f411f5ac3bed39f6cc76a8e02"
+        }
+      ]
+    },
+    {
+      "id": "mr-index-atomic",
+      "language": "mr",
+      "kind": "retained-word",
+      "speaker": "Manjusha Gore",
+      "session": "unknown",
+      "dialect": "unknown",
+      "phonology_ref": "https://en.wikipedia.org/w/index.php?title=Marathi_phonology&oldid=1386190264#Consonants",
+      "pair_context": "Expected contrast in shared written context; session and exact phonetic matching remain unverified. Phonology table cites Pandharipande (2003).",
+      "tokens": [
+        {
+          "native": "अनुक्रमांक",
+          "meaning": "serial number",
+          "lexical_status": "documented-real-word",
+          "lexical_ref": "https://mr.wiktionary.org/wiki/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95",
+          "place": "dental",
+          "target_context": "Expected single intervocalic nasal after initial vowel and before u; actual place not independently heard.",
+          "confidence": "expected-context",
+          "source_id": 104852572,
+          "license": "CC-BY-SA-4.0",
+          "author": "Manjusha Gore",
+          "source_sha1": "aa7e95b1d10fa8c7e36aede23be77740481637b9",
+          "source_sha256": "831d8fa0ab162b78f8a9cb20f8bc752cf8ad4fbd370ec62d0592e8ecdaecf730"
+        },
+        {
+          "native": "अणुक्रमांक",
+          "meaning": "atomic number",
+          "lexical_status": "documented-real-word",
+          "lexical_ref": "https://mr.wikipedia.org/wiki/%E0%A4%85%E0%A4%A3%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95",
+          "place": "retroflex",
+          "target_context": "Expected single intervocalic nasal after initial vowel and before u; actual place not independently heard.",
+          "confidence": "expected-context",
+          "source_id": 104852158,
+          "license": "CC-BY-SA-4.0",
+          "author": "Manjusha Gore",
+          "source_sha1": "971227269ab78849472c34b589d4e16cf7cc9f82",
+          "source_sha256": "b2a134d083bb345a67c7555c313734b5636ef6c5645722821384ce913788ad82"
+        }
+      ]
+    }
+  ]
+}

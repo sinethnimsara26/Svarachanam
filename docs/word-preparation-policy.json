@@ -1,6 +1,6 @@
 {
   "schema": "svarachanam.word-preparation-policy/v1",
-  "status": "maintainer requirement; implementation and calibration pending",
+  "status": "implemented for local review; calibration and broader format support pending",
   "lexical_gate": {
     "allowed": [
       "documented-real-word"
@@ -35,7 +35,7 @@
       "default_attenuation_limit_db": 45,
       "alternate_limit_db": 30,
       "postfilter": false,
-      "selection": "Generate default candidate for all newly admitted word recordings. Bypass or choose gentler only with documented speech preservation evidence."
+      "selection": "Generate default candidate for admitted words. Prefer same method per pair. A hash-bound, independently identified voiced span of 10–100 ms attenuated by over 9 dB RMS holds DFN for the pair and permits gain-only; severe generic integrity or active-energy failures hold the candidate. These are conservative review rules, not validated intelligibility thresholds."
     },
     {
       "id": "impulse-audit-and-declick",

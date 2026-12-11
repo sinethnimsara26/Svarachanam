@@ -1,5 +1,7 @@
 # User Requirements
 
+DEV-027 implements REQ-026/027 in the local word-review path. Word/cue evidence stays provisional and independently checkable. Archive playback does not pass lexical admission. Selection can retain gain-only for a pair when a bound voiced span is substantially attenuated by the default restoration.
+
 Goal #027 clarifies REQ-024: learner Devanagari is pronunciation notation, not mechanical transliteration. Preserve spelling, expected sound and token-level observation separately; mark uncertain quality rather than invent a vowel or IPA. REQ-025: expand and review in one consolidated visit; group elicited syllables separately from lexical candidates.
 
 DEV-024 checkpoint for REQ-024/025: early development audition remains manual, extended Devanagari is primary for registered words, original orthography remains visible, and listening acceptance does not establish pronunciation or scoring eligibility.

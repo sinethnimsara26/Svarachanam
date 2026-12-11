@@ -112,15 +112,22 @@ pub fn fixed_mask_k_db_48k(
 
 // Centered Kaiser-windowed sinc with zero boundary extension. Same cutoff,
 // support, DC scaling and phase convention as SciPy resample_poly defaults.
-fn resample_to_48k(x: &[f64], rate: u32) -> Vec<f64> {
-    if rate == WEIGHT_RATE {
-        return x.to_vec();
+pub fn resample(x: &[f64], rate: u32, target: u32) -> Result<Vec<f64>, &'static str> {
+    if !valid(x)
+        || !(8_000..=192_000).contains(&rate)
+        || !(8_000..=192_000).contains(&target)
+        || x.len() > rate as usize * 31
+    {
+        return Err("invalid resampling input");
     }
-    let (mut a, mut b) = (rate, WEIGHT_RATE);
+    if rate == target {
+        return Ok(x.to_vec());
+    }
+    let (mut a, mut b) = (rate, target);
     while b != 0 {
         (a, b) = (b, a % b);
     }
-    let (up, down) = ((WEIGHT_RATE / a) as usize, (rate / a) as usize);
+    let (up, down) = ((target / a) as usize, (rate / a) as usize);
     let ratio = up.max(down);
     let half = 10 * ratio;
     fn i0(x: f64) -> f64 {
@@ -145,7 +152,7 @@ fn resample_to_48k(x: &[f64], rate: u32) -> Vec<f64> {
         .collect();
     let scale = up as f64 / (2. * taps.iter().sum::<f64>() - taps[0]);
     let n = (x.len() * up).div_ceil(down);
-    (0..n)
+    Ok((0..n)
         .map(|i| {
             let at = i * down;
             let lo = at.saturating_sub(half).div_ceil(up);
@@ -160,7 +167,7 @@ fn resample_to_48k(x: &[f64], rate: u32) -> Vec<f64> {
                 .sum::<f64>()
                 * scale
         })
-        .collect()
+        .collect())
 }
 
 pub const NATIVE_METHOD: &str = "svarachanam.fixed-mask-k+ebur128-tp/v2";
@@ -173,7 +180,7 @@ pub fn fixed_mask_k_db(signal: &[f64], mask: &ActivityMask) -> Result<Option<f64
     {
         return Err("invalid aligned signal or rate");
     }
-    fixed_mask_k_db_48k(&resample_to_48k(signal, mask.source_rate), mask)
+    fixed_mask_k_db_48k(&resample(signal, mask.source_rate, WEIGHT_RATE)?, mask)
 }
 
 pub fn true_peak_db(signal: &[f64], rate: u32) -> Result<Option<f64>, &'static str> {

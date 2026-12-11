@@ -1,5 +1,7 @@
 # Multi-Agent Handoff
 
+**DEV-027 / Goal #028:** [delivery, restoration command and acquisition shortfall](NASAL_028_DELIVERY.md). Serve ignored `nasal-028` word media plus the unchanged `nasal-026/027` archives. Consolidated listener review only; no automatic edit or publication from feedback.
+
 **DEV-025 / Goal #027:** [delivery, funnel and rerun commands](NASAL_027_DELIVERY.md). Serve both ignored `nasal-026` and `nasal-027` folders on port 8765. Await one listening visit; retain the Marathi trial offline and use exact reported cue times/qualified pronunciation review before future edits. No automatic promotion or mailbox execution.
 
 **DEV-024 / Goal #026:** [delivery and rerun instructions](NASAL_026_DELIVERY.md). Await one listening visit for both preferred pairs at `/qa/`. No scored promotion, no automatic mailbox work. Treat new feedback as development evidence; preserve old Tamil trials and open tail question. Reuse ignored `web/qa/generated/nasal-026/` or regenerate with the acquisition adapter and locked Rust CLI.

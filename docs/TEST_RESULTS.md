@@ -1,5 +1,11 @@
 # Test Results
 
+## DEV-027 / Goal #028
+
+- **Passed:** Windows native `cargo fmt -p svarachanam-audio-qa`, locked build, 15 tests and Clippy `-D warnings`, v2 notation check (55), npm schema check (3). The archived lexical regression excludes all drills plus the unverified lexical candidate unless supplied positive evidence. Corrupt cached report held one pair and did not block the other; default review summary accepted current and refused stale compound hashes.
+- **Passed:** pinned DFN3/FFmpeg real integration (two pairs), resume, signed-residue and sample-count verification, independent K and peak remeasurement. An initial four-byte RIFF interpretation was corrected without removing any PCM; an initial Windows publish rename failure was fixed by closing the report before atomic rename. No rerun of the accepted compound trial was needed for the guarded alternative.
+- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2): both archival views, six default playbacks, warm reload, lexical-only options, changed candidate feedback isolation, controls, viewport. **Not run:** full bootstrap/suite, human/native listening, independent coverage of extra corpora. [Detailed evidence](NASAL_028_DELIVERY.md).
+
 ## DEV-025 / Goal #027
 
 - **Passed:** reused Windows/Chrome 158/Python 3.12.16, schema validation (3), locked native Rust tests (11), Clippy, locked build, v2 notation (55), measured FFmpeg/independent K and true peak on real assets, prepared 19 pairs with one explicit hold. First impulse fixture showed an abrupt synthetic signal boundary can flag; subsequent assertion verifies it remains review-only rather than treating it as a click.

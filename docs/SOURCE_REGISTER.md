@@ -1,5 +1,7 @@
 # Source register
 
+DEV-027 reused prior source identities; zero new originals. [Gujarati/Punjabi and reused-source funnel](word-028-funnel.json), [lexical/phonological references](word-028-admission.json). Audio license and source hashes remain attached to each retained derivative.
+
 DEV-025 [Commons acquisition funnel and independent route blockers](NASAL_027_DELIVERY.md); page IDs, file rights, attribution and source hashes in [nasal-027-sources.json](nasal-027-sources.json). OpenSLR indexes and FLEURS/IndicVoices/Common Voice availability inspected, no non-Commons audio acquired.
 
 DEV-024: [verified per-file Commons source manifests](nasal-026-sources.json) and [acquisition limits](NASAL_026_DELIVERY.md). No other source family downloaded.

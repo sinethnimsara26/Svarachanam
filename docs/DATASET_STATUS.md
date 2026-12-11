@@ -1,5 +1,7 @@
 # Dataset Status
 
+DEV-027 serves three retained word pairs, no new originals/takes or scored data. The archived elicited material is excluded from the default queue and lexical targets. See [delivery](NASAL_028_DELIVERY.md).
+
 DEV-025: 40 distinct new originals acquired, 38 review-only (18 elicited syllable pairs and one lexical candidate), two held. Neither new group is native-verified or scored. Both prior nasal pairs and Tamil stimuli retained. [Funnel and evidence](NASAL_027_DELIVERY.md).
 
 DEV-024: four distinct new review-only originals, two provisional pairs (Kannada and exploratory Marathi), zero added training/scored stimuli. No independent native or same-session verification. [Dataset evidence](NASAL_026_DELIVERY.md).

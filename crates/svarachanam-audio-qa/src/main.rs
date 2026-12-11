@@ -1,5 +1,7 @@
 //! Native, local-only WAV qualification and an explicitly bounded tail operation.
 mod impulse;
+mod lexical;
+mod restore;
 mod review;
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
 use serde_json::json;
@@ -826,6 +828,14 @@ fn normalize_pair(plan: &[NormInput; 2]) -> Result<serde_json::Value, Box<dyn st
 }
 fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::Error>> {
     match args {
+        [cmd, file] if cmd == "admit-words" && local_path(Path::new(file)) => {
+            let plan:lexical::Plan=read_json(Path::new(file))?;
+            let rows:Vec<_>=lexical::evaluate(&plan)?.into_iter().map(|(p,r)|json!({"id":p.id,"admitted":r.is_ok(),"reason":r.err(),"source_ids":p.tokens.iter().map(|t|t.source_id).collect::<Vec<_>>(),"language":p.language,"tokens":if r.is_ok(){Some(&p.tokens)}else{None} })).collect();
+            Ok((json!({"pairs":rows,"phonetics_verified":false,"scored_eligible":false}),0))
+        }
+        [cmd, file, output] if cmd == "restore-words" && local_path(Path::new(file)) => {
+            Ok((restore::run(&read_json(Path::new(file))?,Path::new(output))?,0))
+        }
         [cmd, registry] if cmd=="verify-notation" && local_path(Path::new(registry)) => Ok((review::notation(&read_json(Path::new(registry))?)?,0)),
         [cmd, export, batch] if cmd=="review-summary" && local_path(Path::new(export)) && local_path(Path::new(batch)) =>
             Ok((review::feedback(&read_json(Path::new(export))?,&read_json(Path::new(batch))?)?,0)),
@@ -880,7 +890,7 @@ fn run(args: &[String]) -> Result<(serde_json::Value, u8), Box<dyn std::error::E
                 "fade_start_sample":start,"mute_from_sample":end,"unchanged_through_sample_exclusive":start,
                 "frames":candidate.len(),"gain_curve":"half-cosine then zero"}),0))
         }
-        _ => Err("usage: svarachanam-audio-qa qualify MANIFEST ROOT | meter INPUT BASELINE SHA256 BASE_SHA256 | normalize-pair PLAN | impulse-report SOURCE TRIAL SHA TRIAL_SHA | verify-notation REGISTRY | review-summary EXPORT BATCH [RETAINED REGISTRY] | tail SOURCE SHA256 START END OUT RESIDUE".into()),
+        _ => Err("usage: svarachanam-audio-qa qualify MANIFEST ROOT | meter INPUT BASELINE SHA256 BASE_SHA256 | normalize-pair PLAN | admit-words PLAN | restore-words PLAN OUTPUT_ROOT | impulse-report SOURCE TRIAL SHA TRIAL_SHA | verify-notation REGISTRY | review-summary EXPORT BATCH [RETAINED REGISTRY] | tail SOURCE SHA256 START END OUT RESIDUE".into()),
     }
 }
 fn main() -> ExitCode {

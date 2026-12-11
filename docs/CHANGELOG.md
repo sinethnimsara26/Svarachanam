@@ -1,5 +1,9 @@
 # Changelog
 
+## DEV-027 — Goal #028
+
+- Rust lexical admission, pinned default DFN3/impulse/edge/gain restoration and protected-voice fallback; dedicated three-pair word queue, earlier drills archivally accessible. No new source met lexical/phonetic matching requirements. [Delivery](NASAL_028_DELIVERY.md).
+
 ## DEV-025 — Goal #027
 
 - Added a metadata-first Kannada/Marathi review batch, source-bound notation observations, and Rust impulse/residual report. Held the unsuccessful Marathi declick trial; preserved the earlier audio and notes. [Delivery](NASAL_027_DELIVERY.md).
