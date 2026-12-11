@@ -87,3 +87,6 @@ User authorizes early batch human audition, new dental-vs-retroflex recordings, 
 
 ## ChatGPT Goal #028 preparation
 #027: 18 elicited pairs and one provisional lexical pair; two retained pairs. Default QA now filters archived elicited entries; explicit `?batch=027-all` preserves old view and notes. Word-only acquisition and default cleanup policy recorded. No media or DSP changes here; local browser tests pending. Next goal must deliver actual lexical pairs and apply default restoration candidate pipeline.
+
+## #029 ChatGPT preparation
+#028 native restoration runner implemented; zero new recordings, four retained Marathi processed, no declick repairs. Three word pairs available. #029 proposes explicit unscored real-word familiarization rather than strict exact-pair acquisition; controlled minimal pairs remain separate. 18 exact linked Marathi file-title leads and 20 indexed headword leads curated, metadata resolver added, explicit familiarization admission kind and display label prepared. No new audio downloaded or native verification. Local tests pending.

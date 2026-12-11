@@ -79,3 +79,6 @@ Read docs/NASAL_026_PREPARATION.md, docs/nasal-026-notation.json, docs/meter-026
 
 ## #028 preparation — ChatGPT
 Direct patch in batch.js excludes elicited pairs from default review and preserves `?batch=027-all`; changed test expectations and cache version. Read `docs/word-preparation-policy.json` and `docs/NASAL_028_PREPARATION.md`. Existing #027 inventory and feedback remain intact. Validate local browser and implement lexical gate and actual default cleanup in Rust-driven runner. No claim of browser execution here.
+
+## #029 ChatGPT preparation
+Read docs/word-029-seeds.json and docs/NASAL_029_PREPARATION.md. Run scripts/resolve_word_seeds.py against existing category cache; exact title batch resolution, not repeated broad search. Reuse #028 Rust restoration and gain, verify author/rights/hash/lexical context; all new material unscored. New lexical.rs kind and batch.js purpose label prepared; preserve legacy #028 route and local feedback. Actual assets, browser and Rust verification pending.

@@ -68,7 +68,7 @@ pub fn check(pair: &WordPair) -> Result<(), &'static str> {
         || !matches!(pair.language.as_str(), "kn" | "mr" | "ml" | "gu" | "pa")
         || !matches!(
             pair.kind.as_str(),
-            "minimal-candidate" | "near-minimal" | "retained-word"
+            "minimal-candidate" | "near-minimal" | "retained-word" | "familiarization"
         )
     {
         return Err("PAIR_CLASS_OR_ID");
@@ -196,6 +196,16 @@ mod tests {
                 .into_iter()
                 .all(|(_, ok)| ok.is_ok())
         );
+    }
+    #[test]
+    fn familiarization_is_explicit_and_still_requires_word_evidence() {
+        let mut p = sample();
+        p.kind = "familiarization".into();
+        p.tokens[1].native = "बाण".into();
+        p.pair_context = "Nonminimal examples; unscored only".into();
+        assert_eq!(check(&p), Ok(()));
+        p.tokens[0].lexical_status = "elicited-syllable".into();
+        assert_eq!(check(&p), Err("LEXICAL_EVIDENCE_MISSING"));
     }
     #[test]
     fn admits_attested_monosyllables_but_not_length_or_spelling_alone() {

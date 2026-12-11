@@ -79,3 +79,6 @@ FB-036 remains open; FB-037 is withdrawn per #020. Goal #019 delivers actual 30 
 
 ### Goal #028 correction (2026-12-11)
 - User rejects #027 default queue dominated by elicited syllables instead of real words (18/19 new pairs). Exclude them from word counts and review; preserve archived material. User reports K-like pops in many dental syllable recordings (exact hashes/times not supplied). Requests proven background/air cleanup and pop checks by default, not gain-only. REQ-026/027. Direct default-view filter added; local verification pending. No claim audio repair.
+
+### Goal #029 (2026-12-11)
+- User dissatisfied that #028 delivered only three retained word pairs and zero newly acquired audio. User flagged a popping issue in the local review interface (screenshot: 1/3 reviewed, 1 flagged; exact row, token, hash and time unknown). Do not guess or read personal browser profile. Use user-exported review JSON if provided; retain open defect. Priority is new genuine word examples in a single review, not another search-only or old-clip-only batch.

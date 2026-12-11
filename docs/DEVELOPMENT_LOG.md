@@ -148,3 +148,6 @@ Reviewed #025, PI-0001, UI and engineering requirements. Researched Unicode and 
 
 ## ChatGPT #028 preparation — 2026-12-11
 Audited #027 report, manifest, funnel and queue. Patched default word-view filter and historical archive route, adjusted regression test, pinned cleanup policy and lexical requirements. No generated audio or DSP changes. Browser/pytest not run here. Notion project search returned no match; GitHub used.
+
+## #029 preparation — 2026-12-11
+ChatGPT audited #028 zero-acquisition result and native restoration evidence. Inspected Marathi Wiktionary audio category and 18 individual linked audio file titles, curated 20 additional indexed headwords, excluded two ambiguous film-title recordings. Added targeted cached resolver, explicit familiarization kind/test and display distinction. No live Commons API from container (DNS failed); no audio downloads/processing. Rust/browser tests not run. Notion project search returned no match.

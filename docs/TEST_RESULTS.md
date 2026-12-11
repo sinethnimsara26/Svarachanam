@@ -227,3 +227,6 @@ Prior informal positive audition (DEV-011) is withdrawn because the listener con
 
 ## #028 preparation
 Static inspection: #027 report contains 18 elicited pairs, 1 new word candidate, 2 retained pairs. Default filter should yield 3 provisional lexical entries, archive 21; assertions updated. Browser and full tests NOT RUN in ChatGPT environment. Pi must execute both routes, feedback retention and cached update checks. No audio or DSP tested.
+
+## #029 ChatGPT preparation
+18 exact linked file titles inspected via public dictionary/file pages, 20 indexed leads; no audio byte verification. Container Commons API DNS failed. Static patch checks only; resolver live API, Rust fmt/build/tests and browser tests NOT RUN. Pi must verify actual metadata and execute relevant regression before serving new assets.

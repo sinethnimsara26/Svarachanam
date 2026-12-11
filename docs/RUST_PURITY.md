@@ -62,3 +62,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - DEV-023: new native-only library module meter.rs owns baseline mask and full-signal 48 kHz K-filter accumulation; no new dependency or WASM change. Not integrated, compilation and independent parity pending; arbitrary-rate resampling, true peak, normalization and DFN orchestration remain RP-001. No Python production additions.
 
 - #028 preparation: presentation-only queue filter and policy JSON; no new Python DSP or production logic. Rust acquisition admission/cleanup orchestration pending; RP-001 stays open.
+
+- #029 preparation: lexical.rs explicit familiarization kind retains evidence gate, no new DSP. Python resolver is metadata-only I/O adapter, no admission/processing policy; actual native stage and scoring separation pending verification. RP-001 remains open.

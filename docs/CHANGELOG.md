@@ -128,3 +128,5 @@ All notable checkpoints and verified changes are recorded here.
 - Added Rust metering foundation, numerical parity fixtures, extended-Devanagari notation seed and acquisition/UX plan. No runtime behavior or audio changes.
 
 - #028 preparation: default QA excludes elicited syllables; explicit #027 archive remains available. Added word-only/default-cleanup policy and revised regression assertions; local verification pending.
+
+- #029 preparation: targeted lexical audio source registry and metadata-only resolver; explicit unscored familiarization admission/display category. No new audio published.

@@ -29,6 +29,7 @@ function validate(report, registry, edition) {
         !/^[a-z]{2}$/.test(p.lang) || !Object.hasOwn(licenseLinks,p.license) || typeof p.speaker !== 'string' || !p.speaker ||
         !Array.isArray(p.tokens) || p.tokens.length !== 2) throw Error('Invalid pair');
     if (edition==='new' && !['elicited-syllable','word-candidate'].includes(p.group)) throw Error('Batch group');
+    if (edition==='words' && p.purpose!==undefined && !['familiarization','minimal-candidate','retained-word'].includes(p.purpose)) throw Error('Invalid word purpose');
     if (edition==='words' && (p.group!=='word-candidate' || !['dfn3-45','gain-only-speech-guard','retained-gain-only'].includes(p.processing))) throw Error('Non-word or unprepared entry');
     ids.add(p.id);
     p.edition=edition;
@@ -54,7 +55,7 @@ const current = () => pairs[Number(pickup.value)];
 const revision = pair => pair.tokens.find(t=>t.guide.revision)?.guide.revision;
 const identity = pair => ['svarachanam-batch-026',policy,pair.id,'preferred',...pair.tokens.map(t=>t.assets.preferred.sha256), ...(revision(pair)?[revision(pair)]:[])].join(':');
 const learner = t => t.guide.learner_deva ?? t.native;
-const groupLabel = p => p.processing==='dfn3-45' ? 'Restored words' : p.processing==='gain-only-speech-guard' ? 'Speech-preserving match' : p.processing==='retained-gain-only' ? 'Retained words' :
+const groupLabel = p => p.purpose==='familiarization' ? 'Real-word examples (not minimal)' : p.processing==='dfn3-45' ? 'Restored words' : p.processing==='gain-only-speech-guard' ? 'Speech-preserving match' : p.processing==='retained-gain-only' ? 'Retained words' :
   p.edition==='retained' ? 'Earlier pair' : p.group==='word-candidate' ? 'Word candidate' : 'Elicited syllables';
 function saved(pair) {
   try { return JSON.parse(localStorage.getItem(identity(pair))); } catch { return null; }
@@ -118,7 +119,7 @@ function display() {
     a.href=t.source; a.textContent=t.native+' — '+t.meaning; a.lang=pair.lang; li.append(a); return li;
   }));
   const flagged=pair.tokens.some(t=>t.qualification.axes?.digital==='REVIEW' || t.qualification.reasons?.includes('KNOWN_CUE_REPORTED'));
-  status.textContent = groupLabel(pair) + (flagged ? ' · cue flagged for listening.' : ' · provisional. Choose a recording to play.');
+  status.textContent = groupLabel(pair) + (pair.purpose==='familiarization'?' · Unscored; other sounds differ.':'') + (flagged ? ' · cue flagged for listening.' : ' · provisional. Choose a recording to play.');
   progress();
 }
 async function load() {
