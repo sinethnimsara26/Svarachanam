@@ -97,5 +97,8 @@ All notable checkpoints and verified changes are recorded here.
 ## DEV-016 — 2026-12-11
 - Recorded partial DFN3 noise improvement and reported channel imbalance; planned routing verification before additional processing. No runtime or asset changes.
 
+## DEV-019 — 2026-12-11
+- Added a review-only Tamil replacement source comparison with two verified-license pairs, local original/gain-only playback, and audio-identity-bound notes. No production pack, shipped recordings or eligibility changed.
+
 ## DEV-018 — 2026-12-11
 - Recorded DFN3 45 dB listening outcome (residual nuisance cue remains), prior channel complaint withdrawal and Pi execution-agent experiment. Proposed matched native replacement pilot. Documentation only.

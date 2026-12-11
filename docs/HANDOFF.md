@@ -1,5 +1,9 @@
 # Multi-Agent Handoff
 
+## Goal #022 · DEV-019
+
+Archive: `74220b47d8f3a7e17c1510956437abc2da5a384d:prompts/PROMPT-022.md`; verified base `e4cf25a3b6dab9338b63379244e599ac0a9c962d`, `prototype/v0.1-review`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Use [Replacement Audio QA](http://127.0.0.1:8765/qa/#replacement), starting with gain-matched தினை/திணை. Regenerate only if ignored assets are absent, using the [pilot procedure](AUDIO_REPLACEMENT_PILOT.md). Await maintainer listening and independent native review; no promotion, new denoising or acquisition without authorization. Existing reference audio and WASM are unchanged.
+
 ## Goal #019 · DEV-017
 
 Read `prompts/PROMPT-019.md` from archive SHA `26e3dbfba8c3de9e53fb91a9df3dd812470f6eaf` via `git show`. Review branch `prototype/v0.1-review`, baseline `118556347ec7ddbc9e338ce8c71a5f1990ebc67d`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5).

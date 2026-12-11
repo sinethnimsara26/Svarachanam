@@ -1,5 +1,9 @@
 # Current State
 
+## Goal #022 · DEV-019 · 2026-12-11
+
+[Replacement Audio QA](http://127.0.0.1:8765/qa/#replacement) offers two review-only Tamil pairs (தினை/திணை and கனி/கணி), four isolated tokens attributed to Booradleyp, CC BY-SA 3.0. Original and gain-matched versions are playable; separate prior DFN3 references remain available. Cleaner source, native labels and recording conditions await review. KI-007/FB-038 remain open; FB-037 was withdrawn under #020. No production, eligibility or shipped audio change. [Evidence and listening instructions](AUDIO_REPLACEMENT_PILOT.md).
+
 ## Goal #019 review checkpoint · 2026-12-11
 
 The [live QA lab](http://127.0.0.1:8765/qa/) now includes a centered-reference and route comparison plus DeepFilterNet 3 at 18, 30 and 45 dB limits. The QA graph renders identical, non-silent stereo channels in headless tests. Real earbud output and the listener's report remain unverified (FB-037/KI-008). The newly rendered strengths are review-only. FB-036/KI-007 stay open. [Digital and acoustic evidence](AUDIO_CHANNELS_AND_STRENGTHS.md)

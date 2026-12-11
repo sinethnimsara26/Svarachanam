@@ -16,8 +16,44 @@
   </div></header>
   <main class="shell qa">
     <h1>Audio QA</h1>
-    <p>Check left/right balance first. Then compare the three DeepFilterNet strengths on பணி for background sound and naturalness before comparing both words at the same setting.</p>
+    <p>Start with the new Tamil source pairs. The previous பனி / பணி pair and DeepFilterNet strengths remain available below as separate references.</p>
     <p><a href="#balance-check" id="jump-balance">Go to left/right audio check</a></p>
+    <section id="replacement" aria-labelledby="replacement-title">
+      <h2 id="replacement-title">Replacement recordings · Tamil</h2>
+      <p id="replacement-load" role="status">Loading local replacement recordings…</p>
+      <div id="replacement-controls" hidden>
+        <p>Booradleyp · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Speaker, recording conditions and phonetic labels still need independent confirmation.</p>
+        <label for="replacement-pair">Tamil pair</label>
+        <select id="replacement-pair"></select>
+        <label for="replacement-version">Version for both words</label>
+        <select id="replacement-version"><option value="gain">Gain-matched mono</option><option value="original">Original level (played as mono)</option></select>
+        <div class="qa-pair" data-navigation>
+          <article class="recording" id="replacement-ordinary">
+            <h3>Ordinary N <span class="ipa">/n/</span></h3><p class="word" lang="ta"></p><p class="detail"></p>
+            <p>Approx. Sinhala <span lang="si">න</span> · <a>Ordinary N source</a></p>
+            <button type="button"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play ordinary N</button>
+          </article>
+          <article class="recording" id="replacement-retroflex">
+            <h3>Retroflex N <span class="ipa">/ɳ/</span></h3><p class="word" lang="ta"></p><p class="detail"></p>
+            <p>Approx. Sinhala <span lang="si">ණ</span> · <a>Retroflex N source</a></p>
+            <button type="button"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play retroflex N</button>
+          </article>
+        </div>
+        <p id="replacement-status" role="status"></p>
+        <div class="qa-actions" data-navigation>
+          <button type="button" id="replacement-replay" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Replay replacement</button>
+          <button type="button" id="replacement-stop" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg>Stop replacement</button>
+        </div>
+        <form id="replacement-feedback">
+          <label for="replacement-notes">Listening notes: background sound, naturalness and relative loudness</label>
+          <textarea id="replacement-notes" rows="3" maxlength="1000"></textarea>
+          <label for="replacement-preference">Preference for this pair</label>
+          <select id="replacement-preference"><option value="unsure">Unsure</option><option value="candidate">Prefer these recordings</option><option value="previous">Prefer previous recordings</option><option value="neither">Neither</option></select>
+          <button type="submit">Save listening notes locally</button>
+          <p id="replacement-saved" role="status"></p>
+        </form>
+      </div>
+    </section>
     <p id="load" role="status">Loading review audio…</p>
     <div id="lab" hidden>
       <section aria-labelledby="compare-words">

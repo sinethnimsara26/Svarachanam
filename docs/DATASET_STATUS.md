@@ -39,5 +39,8 @@ Run `uv run --frozen python scripts/process_audio.py --help` for normalization s
 - **Lingua Libre / Wikimedia Commons:** Openly licensed single-word Tamil (`LL-Q5885`) and Malayalam (`LL-Q36236`) recordings (CC BY-SA 4.0 / CC0) for clean isolated minimal pairs.
 - **OpenSLR SLR65 (Tamil) & SLR63 (Malayalam):** Crowdsourced multi-speaker speech corpora (connectivity to `https://www.openslr.org/65/` verified HTTP `200`). Will be acquired via reproducible scripts outside Git history per `docs/AUDIO_STORAGE_STRATEGY.md`.
 
+## DEV-019 replacement shortlist
+Two Tamil N pairs (4 lexical tokens, 1 credited creator, session/dialect/native status unconfirmed), CC BY-SA 3.0, FFmpeg-decodable, checksum-verified and review-only. No Malayalam clips acquired, production inventory/splits or scored eligibility change. See [candidate evidence](AUDIO_REPLACEMENT_PILOT.md).
+
 ## DEV-018 acquisition direction (proposed)
 Existing N pair remains useful for development/QA but strongest denoising still reportedly leaves identifiable recording-specific noise. No candidate approved for scored training. Investigate fresh same-session matched pairs and multiple takes before further processing. No acquisition or dataset changes yet.

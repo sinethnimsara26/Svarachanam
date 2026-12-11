@@ -48,3 +48,4 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - **DEV-017 / Goal #019:** Python runs two developer-only settings on the existing upstream Rust DFN3 CLI. Browser diagnostics use Web Audio without changing normal mono routing. Rust/WASM sources, shipped audio, learning logic and eligibility are preserved.
 
 - DEV-018: documentation-only feedback and Pi transition; no DSP, runtime or ownership changes. RP-001 remains open.
+- **DEV-019 / Goal #022:** Python reuses existing developer-only normalization. Browser QA validates and plays source comparisons through the existing shared path. No new production domain logic, Rust/WASM changes or migration debt; RP-001 stays open.

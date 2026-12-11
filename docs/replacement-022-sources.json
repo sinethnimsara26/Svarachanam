@@ -1,0 +1,19 @@
+{
+  "language": "Tamil",
+  "lang": "ta",
+  "speaker": "Booradleyp",
+  "dialect": "Unknown",
+  "native_status": "Not independently documented; self-authored Tamil word pronunciations, pending native review",
+  "project": "Wikimedia Commons / Tamil Wikipedia media project",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "pairs": [
+    {"id":"millet-class", "session":"Uploads 48 seconds apart; session and microphone undocumented", "tokens":[
+      {"word":"தினை","ipa":"/t̪inai̯/","meaning":"foxtail millet","pageid":17924592,"recorded":"2012-01-05","upload":"f/f6","bytes":22136,"sha1":"001850bf6748322e541010ef20b958bbd983f274"},
+      {"word":"திணை","ipa":"/t̪iɳai̯/","meaning":"class or poetic landscape category","pageid":17924572,"recorded":"2012-01-05","upload":"a/a2","bytes":26922,"sha1":"60cd390a80112345ebd88e02b2acbecda0c53899"}
+    ]},
+    {"id":"fruit-calculate", "session":"Same date; uploads about 2 h 47 min apart; session and microphone undocumented", "tokens":[
+      {"word":"கனி","ipa":"/kani/","meaning":"fruit","pageid":16750025,"recorded":"2011-09-28","upload":"7/77","bytes":25775,"sha1":"eb81236a9684127a180a107e030f11f7c047c550"},
+      {"word":"கணி","ipa":"/kaɳi/","meaning":"calculate or count","pageid":16746682,"recorded":"2011-09-28","upload":"9/9e","bytes":46223,"sha1":"db072dafcab0b9049808f83cfcfdfd62d652ad86"}
+    ]}
+  ]
+}

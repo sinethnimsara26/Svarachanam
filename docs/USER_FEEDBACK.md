@@ -50,7 +50,8 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-037** | 2026-12-11 | Withdrawn; see #020 | Newer QA trials reportedly sound left/right imbalanced; earlier versions did not produce the same reported effect. Exact variant scope and affected side not established. Investigate file channels and playback routing before any compensation. | DEV-016; KI-008. |
 
 | **FB-038** | 2026-12-11 | Open; strongest trial still has nuisance cue | Maintainer compared the two N words with DFN3 45 dB selected. Reports it is the best noise reduction so far, but faint background noise remains identifiable on the retroflex token relative to the ordinary token. | DEV-018; KI-007 remains open; no production acceptance. |
-| **FB-039** | 2026-12-11 | Accepted for experiment | Pi replaces Codex as the local execution agent; use GPT-6.2 Sol low effort, authenticated Git/GitHub CLI, and the existing numbered prompt archive. Preserve credit-aware workload split. | Goal #021 launch observed by maintainer; actual Pi push not yet tested. |
+| **FB-039** | 2026-12-11 | Accepted for experiment | Pi replaces Codex as the local execution agent; use GPT-6.2 Sol low effort, authenticated Git/GitHub CLI, and the existing numbered prompt archive. Preserve credit-aware workload split. | Goal #021 launch observed by maintainer; see DEV-019 and PR #5 for the Goal #022 checkpoint. |
+| **FB-040** | 2026-12-11 | Implemented awaiting listening review | Goal #022: stop further denoising and deliver cleaner-source matched recordings for audition, Tamil first. | DEV-019: two provisional licensed Tamil pairs available; no claim of cleaner playback or native acceptance. FB-038/KI-007 remain open; see [pilot](AUDIO_REPLACEMENT_PILOT.md). |
 
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.
 

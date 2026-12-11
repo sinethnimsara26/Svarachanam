@@ -69,10 +69,11 @@ function stop() {
   id("stop").disabled = true;
   id("stop-segment").disabled = true;
   id("stop-balance").disabled = true;
+  id("replacement-stop").disabled = true;
 }
 
-function decode(path, sha256) {
-  const key = path + ":" + sha256;
+function decode(path, sha256, stereoOriginal = false) {
+  const key = path + ":" + sha256 + ":" + stereoOriginal;
   if (!decoded.has(key)) {
     decoded.set(key, fetch(path, { cache: "no-cache" }).then(reply => {
       if (!reply.ok) throw new Error("Unavailable recording");
@@ -82,7 +83,14 @@ function decode(path, sha256) {
       const actual = Array.from(digest, byte => byte.toString(16).padStart(2, "0")).join("");
       if (actual !== sha256) throw new Error("Audio checksum mismatch");
       const buffer = await context.decodeAudioData(bytes);
-      if (buffer.numberOfChannels !== 1) throw new Error("Expected mono WAV");
+      if (stereoOriginal && buffer.numberOfChannels === 2) {
+        const mono = context.createBuffer(1, buffer.length, buffer.sampleRate);
+        const output = mono.getChannelData(0);
+        const left = buffer.getChannelData(0), right = buffer.getChannelData(1);
+        for (let i = 0; i < output.length; i++) output[i] = (left[i] + right[i]) * .5;
+        return mono;
+      }
+      if (buffer.numberOfChannels !== 1 || stereoOriginal) throw new Error("Unexpected audio channels");
       return buffer;
     }).catch(error => {
       decoded.delete(key);
@@ -111,15 +119,15 @@ function dualMono(buffer) {
 
 async function play(selection) {
   stop();
-  const { token, version, times, tone, route } = selection;
-  const path = tone ? null : audioPath(token, version);
+  const { token, version, times, tone, route, replacement } = selection;
+  const path = tone ? null : replacement?.path ?? audioPath(token, version);
   if (!tone && !path) {
     status("This recording version is unavailable.", Boolean(times), Boolean(route));
     return;
   }
   const request = playbackRequest;
-  const record = records.get(token);
-  const label = tone ? "Centered tone" : sounds[token].category + " — " + record.word + " · " + versions[version];
+  const record = records?.get(token);
+  const label = replacement?.label ?? (tone ? "Centered tone" : sounds[token].category + " — " + record.word + " · " + versions[version]);
   const name = label + (times ? " · " + times.join("–") + " ms" : "")
     + (route ? " · " + (route === "dual" ? "dual mono" : "normal route") : "");
   last = selection;
@@ -129,11 +137,17 @@ async function play(selection) {
   id("stop-segment").disabled = !times;
   id("replay-balance").disabled = !route;
   id("stop-balance").disabled = !route;
-  status("Loading " + name + "…", Boolean(times), Boolean(route));
+  if (replacement) id("replacement-replay").disabled = id("replacement-stop").disabled = false;
+  else id("replacement-status").textContent = "";
+  const tell = message => {
+    status(message, Boolean(times), Boolean(route));
+    if (replacement) id("replacement-status").textContent = message;
+  };
+  tell("Loading " + name + "…");
   try {
     context ??= new AudioContext();
     await context.resume();
-    const mono = tone ? centeredTone() : await decode(path, record[version].sha256);
+    const mono = tone ? centeredTone() : await decode(path, replacement?.sha256 ?? record[version].sha256, replacement?.stereo);
     if (request !== playbackRequest) return;
     const buffer = route === "dual" ? dualMono(mono) : mono;
     const source = context.createBufferSource();
@@ -157,7 +171,7 @@ async function play(selection) {
     source.onended = () => {
       if (request === playbackRequest) {
         node = null;
-        status("Finished " + name + ".", Boolean(times), Boolean(route));
+        tell("Finished " + name + ".");
         stop();
       }
       source.disconnect();
@@ -170,11 +184,11 @@ async function play(selection) {
       id("save-balance").disabled = false;
       id("balance-saved").textContent = "";
     }
-    status("Playing " + name + ".", Boolean(times), Boolean(route));
+    tell("Playing " + name + ".");
   } catch (error) {
     if (request !== playbackRequest) return;
-    const hint = error.message === "Expected mono WAV" ? " Expected a mono recording." : "";
-    status("Could not play " + name + "." + hint, Boolean(times), Boolean(route));
+    const hint = error.message === "Unexpected audio channels" ? " Unexpected channel count." : "";
+    tell("Could not play " + name + "." + hint);
     stop();
   }
 }
@@ -182,6 +196,7 @@ async function play(selection) {
 function stopFromButton() {
   stop();
   status("Playback stopped.", Boolean(last?.times), Boolean(last?.route));
+  if (last?.replacement) id("replacement-status").textContent = "Playback stopped.";
 }
 
 for (const button of pairButtons) button.addEventListener("click", () => {
@@ -494,6 +509,89 @@ function showWord() {
   plotWord.value = word.value;
   if (plotWord.closest("details").open) showPlot();
 }
+
+async function setupReplacements() {
+  const roles = ["ordinary", "retroflex"];
+  const pairSelect = id("replacement-pair"), versionSelect = id("replacement-version");
+  const folder = "generated/replacement/";
+  const ratingKey = "svarachanam-source-022:";
+  try {
+    const report = await response(folder + "inventory.json");
+    const allowed = {"millet-class": ["தினை", "திணை"], "fruit-calculate": ["கனி", "கணி"]};
+    if (report.lang !== "ta" || report.speaker !== "Booradleyp" ||
+        report.license !== "https://creativecommons.org/licenses/by-sa/3.0/" ||
+        !Array.isArray(report.pairs) || report.pairs.length !== Object.keys(allowed).length) throw Error("Unexpected inventory");
+    const pairs = new Map();
+    for (const pair of report.pairs) {
+      if (!Object.hasOwn(allowed, pair.id) || pairs.has(pair.id) || pair.tokens?.length !== 2) throw Error("Unexpected pair");
+      pair.tokens.forEach((token, i) => {
+        const stem = pair.id + "-" + roles[i];
+        if (token.role !== roles[i] || token.word !== allowed[pair.id][i] ||
+            !/^https:\/\/commons\.wikimedia\.org\/\?curid=\d+$/.test(token.source) ||
+            typeof token.ipa !== "string" || typeof token.meaning !== "string" ||
+            token.original?.file !== stem + ".ogg" || token.original.metrics?.channels !== 2 ||
+            token.gain?.file !== stem + "-gain.wav" || token.gain.metrics?.channels !== 1 ||
+            ![token.original.sha256, token.gain.sha256].every(hash => hashes.test(hash))) throw Error("Unexpected recording");
+      });
+      pairs.set(pair.id, pair);
+      pairSelect.add(new Option(pair.tokens.map(token => token.word).join(" / "), pair.id));
+    }
+    const current = () => pairs.get(pairSelect.value);
+    const version = () => versionSelect.value === "original" ? "original" : "gain";
+    const selection = i => {
+      const token = current().tokens[i];
+      return {replacement: {path: folder + token[version()].file, sha256: token[version()].sha256,
+        stereo: version() === "original", label: token.word + " · " + versionSelect.selectedOptions[0].textContent}};
+    };
+    const identity = () => [current().id, version(), ...current().tokens.map(token => token[version()].sha256)].join(":");
+    let lastReplacement;
+    function refresh() {
+      if (last?.replacement) {
+        stop();
+        last = null;
+        id("replay").disabled = true;
+      }
+      lastReplacement = null;
+      id("replacement-replay").disabled = true;
+      id("replacement-status").textContent = "Select either word to play.";
+      id("replacement-saved").textContent = "";
+      for (const [i, role] of roles.entries()) {
+        const card = id("replacement-" + role), token = current().tokens[i];
+        card.querySelector(".word").textContent = token.word;
+        card.querySelector(".detail").textContent = token.ipa + " · " + token.meaning;
+        card.querySelector("a").href = token.source;
+      }
+      let saved;
+      try { saved = JSON.parse(localStorage.getItem(ratingKey + identity())); } catch { /* optional local storage */ }
+      id("replacement-notes").value = saved?.notes ?? "";
+      id("replacement-preference").value = saved?.preference ?? "unsure";
+    }
+    for (const [i, role] of roles.entries()) id("replacement-" + role).querySelector("button").addEventListener("click", () => {
+      lastReplacement = selection(i);
+      play(lastReplacement);
+    });
+    for (const select of [pairSelect, versionSelect]) select.addEventListener("change", refresh);
+    id("replacement-replay").addEventListener("click", () => { if (lastReplacement) play(lastReplacement); });
+    id("replacement-stop").addEventListener("click", stopFromButton);
+    id("replacement-feedback").addEventListener("submit", event => {
+      event.preventDefault();
+      try {
+        localStorage.setItem(ratingKey + identity(), JSON.stringify({notes: id("replacement-notes").value,
+          preference: id("replacement-preference").value}));
+        id("replacement-saved").textContent = "Saved for these two recordings and this version.";
+      } catch {
+        id("replacement-saved").textContent = "Could not save notes in this browser.";
+      }
+    });
+    refresh();
+    id("replacement-controls").hidden = false;
+    id("replacement-load").textContent = "";
+  } catch {
+    id("replacement-load").textContent = "Replacement recordings are unavailable. Generate the pinned local audio with scripts/generate_replacement_qa.py.";
+  }
+}
+
+void setupReplacements();
 
 try {
   const report = await response("generated/review.json");
