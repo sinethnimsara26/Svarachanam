@@ -175,3 +175,6 @@ Prior informal positive audition (DEV-011) is withdrawn because the listener con
 ## DEV-016 — subjective review / source inspection
 - Goal #018 report and current code inspected by ChatGPT. Codex reports 39 regression tests, three schema checks and six final focused tests; not independently rerun. Report says mono 44.1 kHz candidates; QA graph uses shared gain 0.8 and direct destination, no explicit pan. These are not device-output measurements.
 - Maintainer reports DFN3 closest to removing noise, residual cue and left/right imbalance in newer trials. No variant-specific channel measurements or phonetic acceptance. Channel-render tests, actual device-path comparison and further denoising NOT RUN. Documentation only.
+
+## DEV-018 — user audition
+- Screenshot shows DFN3 45 dB selected for both N words. Maintainer reports strongest noise improvement but identifiable remaining retroflex background cue. Not a blinded or native phonetic test; exact cause/time unconfirmed. No new automated tests run. #019 digital equality evidence retained, FB-037 withdrawn; no hardware claim. Pi launch observed, actual Pi push not yet verified.

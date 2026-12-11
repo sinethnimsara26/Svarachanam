@@ -46,3 +46,5 @@ Append one short dated entry with changed logic, owning language, exception/debt
 - DEV-016: documentation-only review, no production DSP or ownership changes. Future diagnostics are QA-only; RP-001 remains open.
 
 - **DEV-017 / Goal #019:** Python runs two developer-only settings on the existing upstream Rust DFN3 CLI. Browser diagnostics use Web Audio without changing normal mono routing. Rust/WASM sources, shipped audio, learning logic and eligibility are preserved.
+
+- DEV-018: documentation-only feedback and Pi transition; no DSP, runtime or ownership changes. RP-001 remains open.

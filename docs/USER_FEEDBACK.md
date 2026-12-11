@@ -47,10 +47,13 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-035** | 2026-12-11 | Open; edge-only treatment rejected | With the corrected QA interface, maintainer compared current normalized and edge-only options; both sound identical to them and background cue persists. Requests stronger noise reduction. | DEV-014, KI-007; no accepted cleanup; Goal #018. |
 
 | **FB-036** | 2026-12-11 | Open; partial improvement | DeepFilterNet 3 came closest to removing the reported background cue, but some remains audible. No candidate accepted for production. | DEV-016; KI-007 remains open. |
-| **FB-037** | 2026-12-11 | Open; cause unverified | Newer QA trials reportedly sound left/right imbalanced; earlier versions did not produce the same reported effect. Exact variant scope and affected side not established. Investigate file channels and playback routing before any compensation. | DEV-016; KI-008. |
+| **FB-037** | 2026-12-11 | Withdrawn; see #020 | Newer QA trials reportedly sound left/right imbalanced; earlier versions did not produce the same reported effect. Exact variant scope and affected side not established. Investigate file channels and playback routing before any compensation. | DEV-016; KI-008. |
+
+| **FB-038** | 2026-12-11 | Open; strongest trial still has nuisance cue | Maintainer compared the two N words with DFN3 45 dB selected. Reports it is the best noise reduction so far, but faint background noise remains identifiable on the retroflex token relative to the ordinary token. | DEV-018; KI-007 remains open; no production acceptance. |
+| **FB-039** | 2026-12-11 | Accepted for experiment | Pi replaces Codex as the local execution agent; use GPT-6.2 Sol low effort, authenticated Git/GitHub CLI, and the existing numbered prompt archive. Preserve credit-aware workload split. | Goal #021 launch observed by maintainer; actual Pi push not yet tested. |
 
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.
 
 FB-035 remains open. Goal #018 supplies moderate FFT, strong FFT and DeepFilterNet 3 for both N recordings and signed residues. Await listening review of the newer candidates; the rejected edge-only comparison is retained as a reference.
 
-FB-036 and FB-037 remain open. Goal #019 delivers actual 30 and 45 dB alternatives and a centered reference plus route comparison. The tested app graph showed no digital imbalance. Listener balance and the outcome of the acoustic comparison remain for review.
+FB-036 remains open; FB-037 is withdrawn per #020. Goal #019 delivers actual 30 and 45 dB alternatives and a centered reference plus route comparison. The tested app graph showed no digital imbalance. Listener balance and the outcome of the acoustic comparison remain for review.

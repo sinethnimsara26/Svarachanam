@@ -30,3 +30,5 @@ KI-007 remains open after Goal #018. The edge-only method failed the maintainer'
 DEV-016: DeepFilterNet 3 is the user's closest audible improvement so far, but the cue persists. KI-007 remains open. Separate the playback-channel investigation from noise suppression before further trials.
 
 KI-008 remains open after a digital pass. All tested QA stereo renders had identical non-silent L/R samples and the unmodified learning player was confirmed at volume 0.8. The physical output path has not been measured. KI-007 remains open pending review of the final 18/30/45 dB comparison.
+
+DEV-018: FB-038 reports that the DFN3 45 dB candidate is the best so far but still gives away the retroflex word by a residual background cue. KI-007 remains open; proposed next step is replacement recording research and matched-pair audition, not another strength sweep. KI-008: FB-037 was withdrawn in #020; no project-side digital imbalance demonstrated by #019. Preserve channel guard; no further stereo troubleshooting solely for the withdrawn report.
