@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Advanced Audio QA · Svarachanam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/svarachanam.svg">
+  <link rel="stylesheet" href="../css/styles.css?v=023">
+  <link rel="stylesheet" href="./qa.css?v=023">
+  <script type="module" src="./advanced.js?v=023"></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner">
+    <a class="qa-link" href="./#replacement"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#listen"></use></svg>Audio review</a>
+    <a class="qa-link" href="../"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#library"></use></svg>Practice</a>
+  </div></header>
+  <main class="shell qa">
+    <h1>Advanced audio diagnostics</h1>
+    <p id="replacement-diagnostic" hidden></p>
+    <p>Check left/right balance first. Then compare the three DeepFilterNet strengths on பணி for background sound and naturalness before comparing both words at the same setting.</p>
+    <p><a href="#balance-check" id="jump-balance">Go to left/right audio check</a></p>
+    <p id="load" role="status">Loading review audio…</p>
+    <div id="lab" hidden>
+      <section aria-labelledby="compare-words">
+        <h2 id="compare-words">Compare TWO different words</h2>
+        <p>Hear ordinary N and retroflex N using the same recording version.</p>
+        <label for="pair-version">Version for both words</label>
+        <select id="pair-version">
+          <option value="candidate">Edge-only trial (#016)</option>
+          <option value="baseline">Current normalized</option>
+        </select>
+        <p id="pair-availability" role="status"></p>
+        <div class="qa-pair" data-navigation>
+          <article class="recording">
+            <h3>Ordinary N <span class="ipa">/n/</span></h3>
+            <p class="word" lang="ta">பனி</p>
+            <p>paṉi · Sinhala <span lang="si">න</span></p>
+            <button type="button" id="play-ordinary" data-token="tam-001"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Play ordinary N — <span lang="ta">பனி</span></span></button>
+          </article>
+          <article class="recording">
+            <h3>Retroflex N <span class="ipa">/ɳ/</span></h3>
+            <p class="word" lang="ta">பணி</p>
+            <p>paṇi · Sinhala <span lang="si">ණ</span></p>
+            <button type="button" id="play-retroflex" data-token="tam-002"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Play retroflex N — <span lang="ta">பணி</span></span></button>
+          </article>
+        </div>
+        <p class="qa-note">Sound labels are provisional.</p>
+      </section>
+
+      <section id="audio-controls" aria-label="Playback controls">
+        <p id="audio" role="status">Select a recording to play.</p>
+        <div class="qa-actions" data-navigation>
+          <button type="button" id="replay" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg><span>Replay</span></button>
+          <button type="button" id="stop" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg><span>Stop</span></button>
+        </div>
+      </section>
+
+      <section aria-labelledby="cleanup-versions">
+        <h2 id="cleanup-versions">Compare cleanup versions of ONE word</h2>
+        <label for="token">Word to review</label>
+        <select id="token"></select>
+        <p id="word-detail"></p>
+        <div class="qa-actions" data-navigation>
+          <button type="button" id="play-baseline" data-version="baseline"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Current normalized recording</span></button>
+          <button type="button" id="play-candidate" data-version="candidate"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Edge-only cleanup (#016)</span></button>
+          <button type="button" data-version="original"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#original"></use></svg><span>Original reference</span></button>
+        </div>
+        <div class="qa-actions" id="denoise-versions" data-navigation></div>
+        <p id="denoise-availability" role="status"></p>
+        <p id="cleanup-availability" role="status"></p>
+        <p>Removed material from edge-only cleanup (#016)</p>
+        <div class="qa-actions" data-navigation>
+          <button type="button" data-version="leading"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Removed start</span></button>
+          <button type="button" data-version="trailing"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Removed end</span></button>
+        </div>
+        <div class="qa-actions" id="denoise-residues" data-navigation></div>
+        <p class="qa-note" id="residue-note"></p>
+        <form id="feedback">
+          <label for="feedback-version">Version for feedback</label>
+          <select id="feedback-version"></select>
+          <fieldset>
+            <legend>What did you hear?</legend>
+            <label><input type="checkbox" name="background"> Background still audible</label>
+            <label><input type="checkbox" name="natural"> Speech sounds natural</label>
+            <label><input type="checkbox" name="clipping"> Possible clipping or truncation</label>
+            <label><input type="checkbox" name="unsure"> Unsure</label>
+          </fieldset>
+          <button type="submit"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg>Save version feedback</button>
+          <p id="saved" role="status"></p>
+        </form>
+        <p class="qa-note" id="credit"></p>
+      </section>
+
+      <section aria-labelledby="localize">
+        <h2 id="localize">Locate the background sound in பணி</h2>
+        <p>Play a timed segment of retroflex N at the same volume. Use the time fields to narrow it down.</p>
+        <form id="segment">
+          <label for="segment-version">Retroflex version</label>
+          <select id="segment-version"></select>
+          <label for="region">Time region</label>
+          <select id="region">
+            <option value="0,100">0–100 ms · first edge</option>
+            <option value="100,175" selected>100–175 ms · early fluctuation</option>
+            <option value="175,275">175–275 ms · quiet interior</option>
+            <option value="275,320">275–320 ms · before strong activity</option>
+            <option value="320,380">320–380 ms · strong onset</option>
+            <option value="720,996">720–996 ms · decay and later material</option>
+            <option value="996,1035">996–1035 ms · last edge</option>
+            <option value="">Custom times</option>
+          </select>
+          <div class="qa-times">
+            <label>Start (ms)<input type="number" id="start" min="0" step="1" value="100" required></label>
+            <label>End (ms)<input type="number" id="end" min="1" step="1" value="175" required></label>
+          </div>
+          <div class="qa-actions" data-navigation>
+            <button type="submit"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play segment</button>
+            <button type="button" id="mark"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg><span>Mark suspected sound</span></button>
+          </div>
+          <div class="qa-actions" data-navigation>
+            <button type="button" id="replay-segment" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Replay segment</button>
+            <button type="button" id="stop-segment" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg>Stop segment</button>
+          </div>
+          <p id="segment-status" role="status"></p>
+          <output id="segment-summary" hidden></output>
+        </form>
+      </section>
+      <details class="qa-diagnostics" id="balance-check">
+        <summary>Left/right audio check</summary>
+        <p>At a comfortable volume, compare the same soft tone through both routes. Both are intended to sound centered.</p>
+        <div class="qa-actions" data-navigation>
+          <button type="button" data-balance="tone" data-route="mono"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Centered tone · normal</button>
+          <button type="button" data-balance="tone" data-route="dual"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Centered tone · dual mono</button>
+        </div>
+        <label for="balance-word">Recording for route check</label>
+        <select id="balance-word"></select>
+        <label for="balance-version">Version for both routes</label>
+        <select id="balance-version"></select>
+        <div class="qa-actions" data-navigation>
+          <button type="button" data-balance="speech" data-route="mono"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play normal route</button>
+          <button type="button" data-balance="speech" data-route="dual"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg>Play dual mono</button>
+          <button type="button" id="replay-balance" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Replay</button>
+          <button type="button" id="stop-balance" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg>Stop</button>
+        </div>
+        <p id="balance-status" role="status"></p>
+        <form id="balance-feedback">
+          <label for="balance-result">How did the last route sound?</label>
+          <select id="balance-result">
+            <option value="centered">Centered</option>
+            <option value="left">Louder left</option>
+            <option value="right">Louder right</option>
+            <option value="unsure">Unsure</option>
+          </select>
+          <button type="submit" id="save-balance" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg>Save balance feedback</button>
+          <p id="balance-saved" role="status"></p>
+        </form>
+      </details>
+      <details class="qa-diagnostics" id="acoustic-diagnostics">
+        <summary>Acoustic diagnostics</summary>
+        <label for="plot-token">Recording</label>
+        <select id="plot-token"></select>
+        <p id="timing" role="status"></p>
+        <figure>
+          <canvas id="plot" width="840" height="370" role="img" aria-label="Waveform, 20 ms energy, and wideband and narrowband spectrograms"></canvas>
+          <figcaption>Waveform, energy and spectra. Time in milliseconds. Dashed lines show the region preserved by edge-only cleanup.</figcaption>
+        </figure>
+      </details>
+    </div>
+  </main>
+</body>
+</html>

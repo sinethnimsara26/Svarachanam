@@ -67,7 +67,7 @@ def test_qa_digital_channels(chrome, local):
         code = Path(__file__).with_name("channel_probe.js").read_text(encoding="utf-8")
         observer = chrome.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source": code})
         try:
-            chrome.get(url)
+            chrome.get(url + "advanced.html")
             wait_for(chrome, lambda d: find(d, "lab").is_displayed())
             for index, (token, version, served, probe) in enumerate(assets):
                 Select(find(chrome, "token")).select_by_value(token)
@@ -127,7 +127,7 @@ def test_qa_digital_channels(chrome, local):
                 };
             """})
             try:
-                chrome.get(url)
+                chrome.get(url + "advanced.html")
                 wait_for(chrome, lambda d: find(d, "lab").is_displayed())
                 find(chrome, "play-ordinary").click()
                 wait_for(chrome, lambda d: "Expected a mono recording" in find(d, "audio").text)

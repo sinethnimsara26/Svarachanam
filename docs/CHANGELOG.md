@@ -97,6 +97,9 @@ All notable checkpoints and verified changes are recorded here.
 ## DEV-016 — 2026-12-11
 - Recorded partial DFN3 noise improvement and reported channel imbalance; planned routing verification before additional processing. No runtime or asset changes.
 
+## DEV-020 — 2026-12-11
+- Made Audio QA a one-screen, SVG-led replacement listening view and moved the old experiments to Advanced. Versioned assets and retry/error states prevent mixed-revision or missing-media failures from looking like indefinite loading. Preserved source bytes, legacy controls and feedback.
+
 ## DEV-019 — 2026-12-11
 - Added a review-only Tamil replacement source comparison with two verified-license pairs, local original/gain-only playback, and audio-identity-bound notes. No production pack, shipped recordings or eligibility changed.
 

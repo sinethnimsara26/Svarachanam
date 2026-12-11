@@ -16,6 +16,10 @@ User requirement REQ-012. Follow the established accessibility principles of the
 - Make playback, replay and answer actions obvious; provide visual plus textual/audio-compatible feedback without revealing target labels before blind answers. Separate reference/listening modes and scored modes.
 - Preserve UI state safely during rapid changes. No heavy animation or unnecessary dependencies.
 
+## QA starts with listening (REQ-021)
+
+The default Audio QA screen exposes the current pair and playback version immediately. Keep two clear, genuinely SVG-led word cards, short labels, shared transport and status within the first normal desktop/TV viewport. Keep notes and sources collapsed and put prior experiments and technical diagnostics in Advanced. Preserve zoom, small-screen scrolling, visible focus and no autoplay. Test both clean and warmed browser sessions with actual audio after changing delivery assets.
+
 ## Acceptance evidence
 For UI changes record viewport/zoom and input method, contrast checks, keyboard focus/navigation, overflow/clipping, audio/playback errors, and screenshots where useful. Test at representative mobile, desktop and 1080p TV dimensions; physical TV viewing and subjective legibility require user verification, not just a screenshot. Do not declare a visual complaint resolved without evidence. Log deviations in feedback/issues and rationale in decisions.
 

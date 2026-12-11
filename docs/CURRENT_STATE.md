@@ -1,5 +1,9 @@
 # Current State
 
+## Goal #023 · DEV-020 · 2026-12-11
+
+[Audio review](http://127.0.0.1:8765/qa/#replacement) opens the two new Tamil cards immediately; [Advanced](http://127.0.0.1:8765/qa/advanced.html) holds existing experiments and diagnostics separately. Versioned modules and HTML revalidation prevent the reproduced old-module/new-page mismatch; local manifest failures get a bounded retry. Browser delivery verified; maintainer listening, source quality and native acceptance are still open. No audio, packs, eligibility or WASM changed.
+
 ## Goal #022 · DEV-019 · 2026-12-11
 
 [Replacement Audio QA](http://127.0.0.1:8765/qa/#replacement) offers two review-only Tamil pairs (தினை/திணை and கனி/கணி), four isolated tokens attributed to Booradleyp, CC BY-SA 3.0. Original and gain-matched versions are playable; separate prior DFN3 references remain available. Cleaner source, native labels and recording conditions await review. KI-007/FB-038 remain open; FB-037 was withdrawn under #020. No production, eligibility or shipped audio change. [Evidence and listening instructions](AUDIO_REPLACEMENT_PILOT.md).

@@ -49,3 +49,4 @@ Append one short dated entry with changed logic, owning language, exception/debt
 
 - DEV-018: documentation-only feedback and Pi transition; no DSP, runtime or ownership changes. RP-001 remains open.
 - **DEV-019 / Goal #022:** Python reuses existing developer-only normalization. Browser QA validates and plays source comparisons through the existing shared path. No new production domain logic, Rust/WASM changes or migration debt; RP-001 stays open.
+- **DEV-020 / Goal #023:** Split browser QA presentation and reused one Web Audio decode/integrity/playback graph. Python loopback server adds HTML revalidation only. No production learning logic, audio, Rust or WASM changed; RP-001 unchanged.

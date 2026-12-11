@@ -18,6 +18,8 @@ class PrototypeHandler(SimpleHTTPRequestHandler):
         return None
 
     def end_headers(self):
+        if self.path.split("?", 1)[0] in {"/qa/", "/qa/index.html", "/qa/advanced.html"}:
+            self.send_header("Cache-Control", "no-cache")
         self.send_header("Content-Security-Policy", "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; base-uri 'none'")
         self.send_header("X-Content-Type-Options", "nosniff")
         super().end_headers()

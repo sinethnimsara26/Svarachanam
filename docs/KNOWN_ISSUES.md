@@ -31,6 +31,8 @@ DEV-016: DeepFilterNet 3 is the user's closest audible improvement so far, but t
 
 KI-008 remains open after a digital pass. All tested QA stereo renders had identical non-silent L/R samples and the unmodified learning player was confirmed at volume 0.8. The physical output path has not been measured. KI-007 remains open pending review of the final 18/30/45 dB comparison.
 
+| **KI-009** | Repair verified in isolated Chrome; awaiting maintainer | High | FB-041: #022 displayed loading indefinitely with old QA controls. Browser-cache test reproduced #022 HTML using cached #019 JS, not proof of Brave's exact state. Versioned module/style URLs and QA HTML revalidation, bounded validated manifest and retry. `python -m pytest -q --tb=short tests/test_replacement_qa.py` passed fresh/upgrade/reload, playback and fault recovery (Windows/headless Chrome). |
+
 DEV-019 (#022): KI-007 remains open despite the replacement shortlist; the original cue has not been shown absent and the new pair is not accepted. KI-008 remains withdrawn/unconfirmed per #020; no further stereo troubleshooting.
 
 DEV-018: FB-038 reports that the DFN3 45 dB candidate is the best so far but still gives away the retroflex word by a residual background cue. KI-007 remains open; proposed next step is replacement recording research and matched-pair audition, not another strength sweep. KI-008: FB-037 was withdrawn in #020; no project-side digital imbalance demonstrated by #019. Preserve channel guard; no further stereo troubleshooting solely for the withdrawn report.

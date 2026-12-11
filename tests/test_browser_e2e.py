@@ -498,7 +498,7 @@ def test_live_edge_qa(chrome, local):
         sys.path.insert(0, str(ROOT / "scripts"))
         from generate_edge_qa import generate
         generate(WEB / "qa/generated")
-    for relative in ("", "qa/", "qa/qa.js", "qa/generated/review.json", "wasm/svarachanam_wasm_bg.wasm"):
+    for relative in ("", "qa/advanced.html", "qa/advanced.js", "qa/generated/review.json", "wasm/svarachanam_wasm_bg.wasm"):
         path = WEB / (relative + "index.html" if relative.endswith("/") or not relative else relative)
         with urlopen(base + relative, timeout=5) as reply:
             assert reply.status == 200 and reply.read() == path.read_bytes()
@@ -565,7 +565,7 @@ def test_live_edge_qa(chrome, local):
         """})
 
         def ready():
-            chrome.get(url)
+            chrome.get(url + "advanced.html")
             wait_for(chrome, lambda d: find(d, "lab").is_displayed())
 
         def audition(button, path, version, start=0, length=None):

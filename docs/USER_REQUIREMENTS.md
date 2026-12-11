@@ -27,3 +27,5 @@
 - **REQ-019 (Programmatic local verification):** Use CLI, scoped MCP and isolated headless test browsers. Keep preview access on loopback and avoid automation in desktop sessions and personal profiles. Deliver usable QA materials and verified gate evidence before closing an assignment.
 
 - **REQ-020 (Balanced digital mono presentation):** Known-mono audition audio must decode as one channel and render non-silent, equal-gain, equal-polarity left/right samples in a two-channel speaker destination. Reject unexpected channels for known-mono QA assets. Verify normal playback and segment fades objectively with positive and negative controls. Physical device rendering and listener perception require separate evidence.
+
+- **REQ-021 (Listening-first QA):** Put the active new pair and shared level immediately on screen with large true-SVG play controls, accessible status and keyboard focus. Progressively disclose notes and route previous experiments and diagnostics to Advanced. Verify actual playback on both fresh and warm browser upgrades; failures must resolve to an actionable state.

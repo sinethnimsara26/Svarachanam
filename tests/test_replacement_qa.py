@@ -1,21 +1,29 @@
 """Opt-in local integration check for the pinned replacement pilot."""
 import hashlib
 import json
+import os
+from pathlib import Path
+import subprocess
+import threading
+from urllib.parse import urlsplit
 from urllib.request import urlopen
 
 import pytest
 from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import Select
 
-from test_browser_e2e import ROOT, WEB, chrome, find, local, restrict_test_requests, wait_for
+from test_browser_e2e import ROOT, WEB, FixtureHandler, chrome, find, local, restrict_test_requests, server, wait_for
 
 
 def test_replacement_source_review(chrome, local):
     folder = WEB / 'qa/generated/replacement'
     if not (folder / 'inventory.json').is_file():
         pytest.skip('Generate the pinned local replacement assets first')
-    base = local[0]
+    base = os.environ.get('SVARACHANAM_REVIEW_URL', local[0])
     url = base + 'qa/'
+    with urlopen(url, timeout=5) as reply:
+        assert reply.headers['Cache-Control'] == 'no-cache'
     pinned = json.loads((ROOT / 'docs/replacement-022-sources.json').read_text(encoding='utf-8'))
     with urlopen(url + 'generated/replacement/inventory.json', timeout=5) as reply:
         inventory = json.load(reply)
@@ -36,13 +44,23 @@ def test_replacement_source_review(chrome, local):
     observer = chrome.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument', {'source': '''
         window.replacementStarts = [];
         window.replacementBuffers = [];
+        const urls = new WeakMap();
+        const origRead = Response.prototype.arrayBuffer;
+        Response.prototype.arrayBuffer = async function() {
+          const bytes = await origRead.call(this); urls.set(bytes, this.url); return bytes;
+        };
+        const origDecode = AudioContext.prototype.decodeAudioData;
+        AudioContext.prototype.decodeAudioData = async function(bytes) {
+          const url = urls.get(bytes), b = await origDecode.call(this, bytes);
+          window.nextDecode = [url, b.numberOfChannels]; return b;
+        };
         const make = AudioContext.prototype.createGain;
         AudioContext.prototype.createGain = function() { return window.lastGain = make.call(this); };
         const nativeStart = AudioBufferSourceNode.prototype.start;
         AudioBufferSourceNode.prototype.start = function(...args) {
           if (this.context instanceof AudioContext) {
             const b = this.buffer;
-            window.replacementStarts.push([b.numberOfChannels, b.duration, window.lastGain.gain.value]);
+            window.replacementStarts.push([b.numberOfChannels, b.duration, window.lastGain.gain.value, window.nextDecode]);
             window.replacementBuffers.push(b);
           }
           return nativeStart.apply(this, args);
@@ -51,7 +69,14 @@ def test_replacement_source_review(chrome, local):
     try:
         with restrict_test_requests(chrome, base) as denied:
             chrome.get(url)
-            wait_for(chrome, lambda d: find(d, 'replacement-controls').is_displayed())
+            wait_for(chrome, lambda d: find(d, 'replacement-pair').is_enabled())
+            assert Select(find(chrome, 'replacement-pair')).first_selected_option.get_attribute('value') == 'millet-class'
+            assert not chrome.find_elements(By.ID, 'balance-check')
+            assert not chrome.execute_script("return performance.getEntriesByType('resource').some(x=>/\\.(ogg|wav)$/.test(x.name))")
+            play_buttons = chrome.find_elements(By.CSS_SELECTOR, '.sound-play')
+            play_buttons[0].send_keys(Keys.ARROW_RIGHT)
+            assert chrome.switch_to.active_element == play_buttons[1]
+            check_layout(chrome)
             for pair in inventory['pairs']:
                 Select(find(chrome, 'replacement-pair')).select_by_value(pair['id'])
                 for version in ('gain', 'original'):
@@ -65,7 +90,8 @@ def test_replacement_source_review(chrome, local):
                         count = chrome.execute_script('return replacementStarts.length')
                         play.click()
                         wait_for(chrome, lambda d: d.execute_script('return replacementStarts.length') == count + 1)
-                        channels, duration, level = chrome.execute_script('return replacementStarts.at(-1)')
+                        channels, duration, level, decoded = chrome.execute_script('return replacementStarts.at(-1)')
+                        assert decoded == [url + 'generated/replacement/' + token[version]['file'], 2 if version == 'original' else 1]
                         assert channels == 1 and level == pytest.approx(.8)
                         assert duration == pytest.approx(token[version]['metrics']['duration_sec'], abs=.02)
                         find(chrome, 'replacement-stop').click()
@@ -86,6 +112,7 @@ def test_replacement_source_review(chrome, local):
             ''')
             find(chrome, 'replacement-replay').click()
             wait_for(chrome, lambda d: d.execute_script('return replacementStarts.length') == 9)
+            find(chrome, 'replacement-details').find_element(By.TAG_NAME, 'summary').click()
             find(chrome, 'replacement-notes').send_keys('Evaluation placeholder')
             find(chrome, 'replacement-feedback').find_element(By.TAG_NAME, 'button').click()
             assert 'Saved' in find(chrome, 'replacement-saved').text
@@ -95,6 +122,164 @@ def test_replacement_source_review(chrome, local):
             assert chrome.execute_script('return !!localStorage.getItem(arguments[0])', key)
             Select(find(chrome, 'replacement-version')).select_by_value('gain')
             assert not find(chrome, 'replacement-notes').get_attribute('value')
+            chrome.get(url + '#replacement')
+            chrome.refresh()
+            wait_for(chrome, lambda d: find(d, 'replacement-pair').is_enabled())
+            assert find(chrome, 'replacement-ordinary').find_element(By.CLASS_NAME, 'word').text == 'தினை'
+            find(chrome, 'replacement-ordinary').find_element(By.TAG_NAME, 'button').click()
+            wait_for(chrome, lambda d: 'Finished தினை · Matched' in find(d, 'replacement-status').text)
+            Select(find(chrome, 'replacement-pair')).select_by_value('fruit-calculate')
+            Select(find(chrome, 'replacement-version')).select_by_value('original')
+            assert find(chrome, 'replacement-notes').get_attribute('value') == 'Evaluation placeholder'
             assert not denied
+            assert not [entry for entry in chrome.get_log('browser') if entry['level'] == 'SEVERE']
     finally:
         chrome.execute_cdp_cmd('Page.removeScriptToEvaluateOnNewDocument', observer)
+
+
+def check_layout(chrome):
+    screenshots = os.environ.get('SVARACHANAM_SCREENSHOTS')
+    if screenshots:
+        Path(screenshots).mkdir(parents=True, exist_ok=True)
+    try:
+        for width, height in [(1366, 650), (1600, 780), (1920, 1080), (390, 844)]:
+            chrome.execute_cdp_cmd('Emulation.setDeviceMetricsOverride',
+                                   dict(width=width, height=height, mobile=False, deviceScaleFactor=1))
+            metrics = chrome.execute_script('''
+                const play = [...document.querySelectorAll('.sound-play')];
+                const items = [...play, ...document.querySelectorAll('.review-options select')];
+                return [document.documentElement.scrollWidth, innerWidth,
+                    items.every(e => e.getBoundingClientRect().bottom <= innerHeight && e.getBoundingClientRect().top >= 0),
+                    Math.min(...items.map(e => e.getBoundingClientRect().height)),
+                    Math.min(...play.map(e => e.querySelector('svg').getBoundingClientRect().width))];
+            ''')
+            assert metrics[0] <= metrics[1] and metrics[3] >= 56 and metrics[4] >= 32
+            if width >= 1366:
+                assert metrics[2]
+            if screenshots and width in (390, 1366, 1600, 1920):
+                chrome.save_screenshot(str(Path(screenshots) / f'qa-023-{width}x{height}.png'))
+        chrome.execute_cdp_cmd('Emulation.setDeviceMetricsOverride',
+                               dict(width=1366, height=650, mobile=False, deviceScaleFactor=1))
+        for zoom in (1.25, 1.5):
+            assert chrome.execute_script('''
+                document.documentElement.style.zoom = arguments[0];
+                const b = document.querySelectorAll('.sound-play');
+                return document.documentElement.scrollWidth <= innerWidth && b.length === 2 &&
+                  [...b].every(e => e.getBoundingClientRect().right <= innerWidth && e.offsetHeight >= 56);
+            ''', zoom)
+    finally:
+        chrome.execute_script("document.documentElement.style.zoom = ''; window.scrollTo(0,0)")
+        chrome.execute_cdp_cmd('Emulation.clearDeviceMetricsOverride', {})
+
+
+def test_cached_upgrade_and_recovery(chrome):
+    from time import sleep
+
+    history = {name: {p: subprocess.check_output(['git', 'show', sha + ':web/qa/' + p], cwd=ROOT)
+                      for p in ('index.html','qa.js')}
+               for name, sha in [('019','d860f4c'), ('022','ed0dcd6')]}
+
+    class UpgradeHandler(FixtureHandler):
+        def do_GET(self):
+            path = urlsplit(self.path).path
+            stage, fault = self.server.stage, self.server.fault
+            if stage in history and path in ('/qa/', '/qa/qa.js'):
+                js = path.endswith('.js')
+                data = history[stage]['qa.js' if js else 'index.html']
+                self.send_response(200)
+                self.send_header('Content-Type','text/javascript' if js else 'text/html; charset=utf-8')
+                self.send_header('Cache-Control','max-age=3600' if js else 'no-cache')
+                self.end_headers()
+                self.wfile.write(data)
+                return
+            inventory = path.endswith('/replacement/inventory.json')
+            audio = path.endswith('/millet-class-ordinary-gain.wav')
+            if (inventory and fault == 'missing inventory') or (audio and fault == 'missing audio'):
+                self.send_error(404)
+                return
+            if (inventory and fault == 'invalid') or (audio and fault == 'corrupt'):
+                self.send_response(200)
+                self.end_headers()
+                self.wfile.write(b'{}')
+                return
+            if inventory and fault == 'timeout':
+                sleep(7)
+                return
+            if audio and fault == 'slow audio':
+                sleep(.8)
+            try:
+                super().do_GET()
+            except (ConnectionAbortedError, ConnectionResetError, BrokenPipeError):
+                pass  # Browser cancelled a deliberately delayed loopback response.
+
+    if not (WEB / 'qa/generated/replacement/inventory.json').is_file():
+        pytest.skip('Generate pinned replacement assets first')
+    with server.ThreadingHTTPServer(('127.0.0.1', 0), UpgradeHandler) as httpd:
+        httpd.invalid_pack, httpd.stage, httpd.fault = False, '019', None
+        thread = threading.Thread(target=httpd.serve_forever, daemon=True)
+        thread.start()
+        base = f'http://127.0.0.1:{httpd.server_port}/'
+        url = base + 'qa/'
+        try:
+            with restrict_test_requests(chrome, base) as denied:
+                chrome.get(url)
+                wait_for(chrome, lambda d: find(d,'lab').is_displayed())
+                httpd.stage = '022'
+                chrome.get(url)
+                wait_for(chrome, lambda d: find(d,'lab').is_displayed())
+                assert 'Loading local replacement recordings' in find(chrome,'replacement-load').text
+                assert not find(chrome,'replacement-controls').is_displayed()
+                assert chrome.execute_script("return performance.getEntriesByType('resource').find(x=>x.name.endsWith('/qa.js')).transferSize") == 0
+                httpd.stage = '023'
+                chrome.get(url+'#replacement')
+                chrome.refresh()
+                ready = lambda d: find(d,'replacement-pair').is_enabled()
+                wait_for(chrome, ready)
+                assert not chrome.find_elements(By.ID, 'lab')
+                wait = lambda text: wait_for(chrome, lambda d: text in find(d,'replacement-status').text)
+                ordinary = lambda: find(chrome, 'replacement-ordinary').find_element(By.TAG_NAME,'button')
+                click_retry = lambda: find(chrome, 'replacement-retry').find_element(By.TAG_NAME,'button').click()
+                ordinary().click()
+                wait('Finished தினை · Matched')
+                chrome.refresh()
+                wait_for(chrome, ready)
+                ordinary().click()
+                wait('Finished தினை · Matched')
+                for fault in ('missing inventory', 'invalid', 'timeout'):
+                    httpd.fault = fault
+                    chrome.refresh()
+                    wait('Recordings unavailable')
+                    assert not ordinary().is_enabled() and not chrome.find_elements(By.ID,'lab')
+                    if fault == 'invalid':
+                        chrome.get(url+'advanced.html')
+                        wait_for(chrome, lambda d: 'invalid' in find(d,'replacement-diagnostic').text)
+                        chrome.get(url+'#replacement')
+                        wait('Recordings unavailable')
+                    httpd.fault = None
+                    click_retry()
+                    wait_for(chrome, ready)
+                for fault in ('missing audio','corrupt'):
+                    httpd.fault = fault
+                    ordinary().click()
+                    wait('Could not play தினை · Matched')
+                httpd.fault = 'slow audio'
+                ordinary().click()
+                wait('Preparing')
+                Select(find(chrome,'replacement-pair')).select_by_value('fruit-calculate')
+                wait('Choose a word')
+                sleep(1)
+                assert find(chrome,'replacement-status').text == 'Choose a word to play.'
+                httpd.fault = 'corrupt'
+                Select(find(chrome,'replacement-pair')).select_by_value('millet-class')
+                ordinary().click()
+                wait('Could not play தினை · Matched')
+                httpd.fault = None
+                click_retry()
+                wait('Finished தினை · Matched')
+                chrome.get(base)
+                chrome.get(url + '#balance-check')
+                wait_for(chrome, lambda d: d.current_url.endswith('advanced.html#balance-check'))
+                assert not denied
+        finally:
+            httpd.shutdown()
+            thread.join()
