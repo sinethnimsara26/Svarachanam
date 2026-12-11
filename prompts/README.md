@@ -47,6 +47,7 @@ This is a public repository: no secrets, private transcripts, machine-specific p
 | [#18](PROMPT-018.md) | Actual stronger FFT and offline speech enhancement trials | Codex | Full issued Goal | Implemented at d9efa4e; partial DFN3 improvement, channel issue; follow-up #19 |
 | [#19](PROMPT-019.md) | Verify digital channel balance, final bounded DFN3 comparison | Codex | Full issued Goal | Scope amended by #20; channel complaint withdrawn |
 | [#20](PROMPT-020.md) | Withdraw stereo complaint; retain lightweight channel guard and final DFN3 trial | Codex | Scope amendment | Apply to #19, not a separate batch |
-| [#21](PROMPT-021.md) | Pi launch-only: latest audio QA in Brave | Pi | Full issued Goal | Ready for assignment |
+| [#21](PROMPT-021.md) | Pi launch-only: latest audio QA in Brave | Pi | Full issued Goal | User reviewed DFN3-45; residual cue remains |
+| [#22](PROMPT-022.md) | Cleaner native N recording replacement pilot | Pi | Full issued Goal | Ready for assignment |
 
-Next unused prompt number: **#22**. Prompt #21 is ready for assignment. No assignment #22 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
+Next unused prompt number: **#23**. Prompt #22 is ready for assignment. No assignment #23 has been issued yet. Initial archive base is main ea84b74; PR #5 was open at 2a131efcf17982adaab38e08e6d346e3714bb646 when checked. This branch contains documentation only, not the current prototype. No application tests were run for the archive.
