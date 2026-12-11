@@ -1,0 +1,423 @@
+{
+  "schema": "svarachanam.word-seeds/v1",
+  "status": "discovery leads, not admission or recordings",
+  "date": "2026-12-11",
+  "category": "https://en.wiktionary.org/wiki/Category:Marathi_terms_with_audio_pronunciation",
+  "exact": [
+    {
+      "word": "तीन",
+      "language": "mr",
+      "speaker": "नंदिनी रानडे",
+      "place": "dental",
+      "meaning": "three",
+      "expected_ipa": "t̪in",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A4%E0%A5%80%E0%A4%A8#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-नंदिनी रानडे-तीन.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "दोन",
+      "language": "mr",
+      "speaker": "नंदिनी रानडे",
+      "place": "dental",
+      "meaning": "two",
+      "expected_ipa": "d̪on",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A5%8B%E0%A4%A8#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-नंदिनी रानडे-दोन.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "मान",
+      "language": "mr",
+      "speaker": "नंदिनी रानडे",
+      "place": "dental",
+      "meaning": "neck / honor",
+      "expected_ipa": "man",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%A8#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-नंदिनी रानडे-मान.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "महिना",
+      "language": "mr",
+      "speaker": "नंदिनी रानडे",
+      "place": "dental",
+      "meaning": "month",
+      "expected_ipa": "mə.ɦi.na",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A4%BE#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-नंदिनी रानडे-महिना.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "बाण",
+      "language": "mr",
+      "speaker": "नंदिनी रानडे",
+      "place": "retroflex",
+      "meaning": "arrow",
+      "expected_ipa": "baɳ",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%A3#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-नंदिनी रानडे-बाण.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "एकोणीस",
+      "language": "mr",
+      "speaker": "नंदिनी रानडे",
+      "place": "retroflex",
+      "meaning": "nineteen",
+      "expected_ipa": "e.ko.ɳis",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95%E0%A5%8B%E0%A4%A3%E0%A5%80%E0%A4%B8#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-नंदिनी रानडे-एकोणीस.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "नातू",
+      "language": "mr",
+      "speaker": "SangeetaRH",
+      "place": "dental",
+      "meaning": "grandson",
+      "expected_ipa": "na.t̪u",
+      "context": "initial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%82#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-SangeetaRH-नातू.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "सोने",
+      "language": "mr",
+      "speaker": "SangeetaRH",
+      "place": "dental",
+      "meaning": "gold",
+      "expected_ipa": "so.ne ~ so.nə",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-SangeetaRH-सोने.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "काकण",
+      "language": "mr",
+      "speaker": "SangeetaRH",
+      "place": "retroflex",
+      "meaning": "bangle",
+      "expected_ipa": "ka.kəɳ",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%95%E0%A4%A3#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-SangeetaRH-काकण.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "लावणी",
+      "language": "mr",
+      "speaker": "SangeetaRH",
+      "place": "retroflex",
+      "meaning": "Lavani dance/song",
+      "expected_ipa": null,
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A3%E0%A5%80#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-SangeetaRH-लावणी.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "शहाणे",
+      "language": "mr",
+      "speaker": "SangeetaRH",
+      "place": "retroflex",
+      "meaning": "wise",
+      "expected_ipa": "ɕə.ɦa.ɳe ~ ɕa.ɳe",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B6%E0%A4%B9%E0%A4%BE%E0%A4%A3%E0%A5%87#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-SangeetaRH-शहाणे.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "पाषाण",
+      "language": "mr",
+      "speaker": "SangeetaRH",
+      "place": "retroflex",
+      "meaning": "stone / rock",
+      "expected_ipa": null,
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%B7%E0%A4%BE%E0%A4%A3#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-SangeetaRH-पाषाण.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "चेतना",
+      "language": "mr",
+      "speaker": "Neelima64",
+      "place": "dental",
+      "meaning": "consciousness",
+      "expected_ipa": "t͡ɕet̪.na",
+      "context": "medial cluster",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A5%87%E0%A4%A4%E0%A4%A8%E0%A4%BE#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-Neelima64-चेतना.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "गणपती",
+      "language": "mr",
+      "speaker": "Neelima64",
+      "place": "retroflex",
+      "meaning": "Ganapati (proper name)",
+      "expected_ipa": "ɡəɳ.pə.t̪i",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%AA%E0%A4%A4%E0%A5%80#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-Neelima64-गणपती.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "राजकारण",
+      "language": "mr",
+      "speaker": "Neelima64",
+      "place": "retroflex",
+      "meaning": "politics",
+      "expected_ipa": "ɾad͡ʑ.ka.ɾəɳ",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%A3#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-Neelima64-राजकारण.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "राजकारणी",
+      "language": "mr",
+      "speaker": "Neelima64",
+      "place": "retroflex",
+      "meaning": "politician",
+      "expected_ipa": "ɾad͡ʑ.kaɾ.ɳi",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%A3%E0%A5%80#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-Neelima64-राजकारणी.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "प्राण",
+      "language": "mr",
+      "speaker": "Neelima64",
+      "place": "retroflex",
+      "meaning": "life / life force",
+      "expected_ipa": "pɾaɳ",
+      "context": "final",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-Neelima64-प्राण.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    },
+    {
+      "word": "होणे",
+      "language": "mr",
+      "speaker": "Manjusha Gore",
+      "place": "retroflex",
+      "meaning": "to become / happen",
+      "expected_ipa": "ɦo.ɳe ~ ɦo.ɳə",
+      "context": "medial",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A5%8B%E0%A4%A3%E0%A5%87#Marathi",
+      "file_title": "File:LL-Q1571 (mar)-Manjusha Gore-होणे.wav",
+      "evidence": "Marathi pronunciation section and linked individual file title inspected; file metadata, exact bytes, native realization and quality still require verification."
+    }
+  ],
+  "indexed": [
+    {
+      "word": "नऊ",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "nine",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%8A#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "नव्वद",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "ninety",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%B5%E0%A5%8D%E0%A4%B5%E0%A4%A6#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "नागपूर",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "Nagpur",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%AA%E0%A5%82%E0%A4%B0#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "नियम",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "rule",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "मनुका",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "raisin",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%A8%E0%A5%81%E0%A4%95%E0%A4%BE#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "मने",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "minds",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%A8%E0%A5%87#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "सोनेरी",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "golden",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87%E0%A4%B0%E0%A5%80#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "सामना",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "encounter / match",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%A8%E0%A4%BE#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "सुवासिनी",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "married woman",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%A8%E0%A5%80#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "भगवान",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "lord",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "ध्यान",
+      "language": "mr",
+      "place": "dental",
+      "meaning": "meditation",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "क्षण",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "moment",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "पुणे",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "Pune",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "एकोणतीस",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "twenty-nine",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95%E0%A5%8B%E0%A4%A3%E0%A4%A4%E0%A5%80%E0%A4%B8#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "एकोणचाळीस",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "thirty-nine",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95%E0%A5%8B%E0%A4%A3%E0%A4%9A%E0%A4%BE%E0%A4%B3%E0%A5%80%E0%A4%B8#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "एकोणपन्नास",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "forty-nine",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95%E0%A5%8B%E0%A4%A3%E0%A4%AA%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%B8#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "पैठण",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "Paithan",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%88%E0%A4%A0%E0%A4%A3#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "कुलकर्णी",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "Kulkarni surname",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A5%80#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "असणे",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "to be",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B8%E0%A4%A3%E0%A5%87#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    },
+    {
+      "word": "अंधारणे",
+      "language": "mr",
+      "place": "retroflex",
+      "meaning": "to darken",
+      "lexical_ref": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%A3%E0%A5%87#Marathi",
+      "evidence": "Listed in Marathi audio-pronunciation category; exact Marathi subsection audio and pronunciation not individually confirmed. Verify before admission."
+    }
+  ],
+  "prior_nonminimal": [
+    {
+      "words": [
+        "कान",
+        "कण"
+      ],
+      "speaker": "Manjusha Gore",
+      "pages": [
+        101232083,
+        104657873
+      ],
+      "reason": "vowel difference; familiarization only"
+    },
+    {
+      "words": [
+        "पान",
+        "पाणी"
+      ],
+      "speaker": "Manjusha Gore",
+      "pages": [
+        104655021,
+        101194873
+      ],
+      "reason": "different nasal context and final vowel; familiarization only"
+    }
+  ],
+  "excluded": [
+    {
+      "word": "निरोप",
+      "reason": "linked recording title contains film parenthesis, exact isolated word ambiguous"
+    },
+    {
+      "word": "अचानक",
+      "reason": "linked recording title contains film parenthesis, exact isolated word ambiguous"
+    }
+  ],
+  "policy": "Only independently documented lexical tokens; expected place not independently heard. Same speaker not session. No automatic scoring or minimal-pair claims."
+}

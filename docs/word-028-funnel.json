@@ -1,0 +1,19 @@
+{
+  "schema": "svarachanam.word-acquisition-funnel/v1",
+  "new_originals": 0,
+  "new_lexical_pairs": 0,
+  "new_independent_takes": 0,
+  "audio_bytes_downloaded": 0,
+  "routes": [
+    {"route":"Kannada Commons cached", "unique_file_ids":4074, "isolated_ll_parses":915, "new_exact_word_matches":0, "detail":"One retained exact intersection (ಅನ್ನ / ಅಣ್ಣ); solitary extra ಅಣ್ಣ is not a comparable new pair. Fifteen non-LL spelling intersections mostly alphabet drills."},
+    {"route":"Marathi Commons cached plus parent", "cached_file_ids":16861, "isolated_ll_parses":10220, "additional_parent_files":42, "exact_cached_intersections":12, "new_exact_word_matches":0, "detail":"Nine drills, two already retained word candidates and one linguistically ambiguous हसने / हसणे; no supported additional exact pair in the direct parent set."},
+    {"route":"Malayalam Commons cached", "cached_file_ids":24000, "isolated_ll_parses":19681, "geminate_leads_checked":7, "new_exact_word_matches":0, "detail":"Dental place not established for the candidate recordings with medial n; kanni excluded as documented alveolar in the cited dialect. Cached sweep incomplete; not re-enumerated."},
+    {"route":"Gujarati Commons", "unique_file_ids":168, "isolated_ll_parses":85, "additional_simple_title_combined_unique_words":94, "same_contributor_intersections":0, "all_speaker_word_intersections":0},
+    {"route":"Punjabi Commons", "unique_file_ids":4668, "isolated_ll_parses":809, "additional_simple_title_combined_unique_words":943, "same_contributor_intersections":0, "all_speaker_word_intersections":0},
+    {"route":"OpenSLR and sentence corpora", "new_audio":0, "detail":"Reused prior availability evidence: no materially different authorized selective extraction with trusted word alignment, so no repeated gated requests or bulk downloads."}
+  ],
+  "nonminimal_backlog_not_downloaded": [
+    {"language":"mr", "speaker":"Manjusha Gore", "words":["कान","कण"], "page_ids":[101232083,104657873], "difference":"expected vowel length/quality differs as well as word-final nasal"},
+    {"language":"mr", "speaker":"Manjusha Gore", "words":["पान","पाणी"], "page_ids":[104655021,101194873], "difference":"different following vowel and nasal environment"}
+  ]
+}

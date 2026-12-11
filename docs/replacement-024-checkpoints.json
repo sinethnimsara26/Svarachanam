@@ -1,0 +1,815 @@
+{
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "speaker": "Booradleyp",
+  "binary_sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
+  "model": "DeepFilterNet 3 embedded, v0.5.6, no post-filter",
+  "default": "dfn45",
+  "pairs": [
+    {
+      "id": "millet-class",
+      "tokens": [
+        {
+          "word": "தினை",
+          "role": "ordinary",
+          "source": "https://commons.wikimedia.org/?curid=17924592",
+          "original": {
+            "file": "millet-class-ordinary.ogg",
+            "sha256": "caba93d690675d1bfac6c2223c4bc75e90e793f44ebae8912ed0f3f6d6f4ff08",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 61740,
+              "duration_sec": 1.4,
+              "peak_linear": 0.7033998966217041,
+              "peak_dbfs": -3.055953996941853,
+              "rms_linear": 0.09715019774911664,
+              "rms_dbfs": -20.251126221147537,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9978644557715842,
+              "active_dbfs": -15.423916931098049,
+              "edge_80ms_dbfs": [
+                -46.08713488083942,
+                -46.22453156018152
+              ],
+              "stft_power_fraction_under_150hz": 0.011463660753541008
+            },
+            "true_peak_dbtp": -3.0
+          },
+          "gain_sha256": "fa8274725ef7612ead4ee9a2e6544ddbdb44095726946df93ee6eab859d60434",
+          "baseline": {
+            "samples": 61740,
+            "channels": 1,
+            "sample_rate_hz": 44100,
+            "duration_s": 1.4,
+            "sample_peak_dbfs": -7.81435074479377,
+            "samples_at_or_past_full_scale": 0,
+            "full_rms_dbfs": -24.827365422007777,
+            "active_rms_dbfs": -19.99999768639355,
+            "active_k_rms_db_re_fs": -18.501592098694776,
+            "active_ms": 460.0,
+            "active_band_energy_fraction": {
+              "0-500_hz": 0.6084219041279078,
+              "500-2000_hz": 0.07619225643461833,
+              "2000-8000_hz": 0.31522261467361096
+            },
+            "leading_below_gate_ms": 600.0,
+            "trailing_below_gate_ms": 320.0,
+            "edge_80ms_rms_dbfs": [
+              -50.65799794422497,
+              -50.79502540527946
+            ],
+            "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+            "true_peak_dbtp": -7.8
+          },
+          "variants": {
+            "dfn30": {
+              "file": "millet-class-ordinary-dfn30.wav",
+              "sha256": "0e924de08ba41f7135fab69979a16f219f5b4c7d50cb6ef658a830acbfd30937",
+              "metrics": {
+                "samples": 61740,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 1.4,
+                "sample_peak_dbfs": -11.322174563784412,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -28.319003563835736,
+                "active_rms_dbfs": -23.48751586084618,
+                "active_k_rms_db_re_fs": -22.00000575245049,
+                "active_ms": 460.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.6124111315129439,
+                  "500-2000_hz": 0.07498279420848288,
+                  "2000-8000_hz": 0.312515050706379
+                },
+                "leading_below_gate_ms": 600.0,
+                "trailing_below_gate_ms": 320.0,
+                "edge_80ms_rms_dbfs": [
+                  -77.02395451281706,
+                  -57.561558611248714
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -11.3
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -18.67331199461039,
+                "active_rms_dbfs": -20.160862335232046,
+                "true_peak_dbtp": -8.0,
+                "edge_80ms_rms_dbfs": [
+                  -74.5501318926862,
+                  -54.29818457205103
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -3.3266880053896095,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 30,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9996477543474763,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 41,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 1.900000000000034,
+                  "f2": 2.800000000000182,
+                  "f3": 2.700000000000273
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "millet-class-ordinary-dfn30-residue.wav",
+                "sha256": "708503b48690a9d9fc0a6f97ce8fdb949fc0e075c0ad56dc7c04f0792f933186",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -37.0,
+                "rms_dbfs": -54.63462409730978
+              }
+            },
+            "dfn45": {
+              "file": "millet-class-ordinary-dfn45.wav",
+              "sha256": "28b6375212abed0304ae554149a7e3b2eb3f507bccd4a7abd249bc885f49216e",
+              "metrics": {
+                "samples": 61740,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 1.4,
+                "sample_peak_dbfs": -11.322174563784412,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -28.318656075627192,
+                "active_rms_dbfs": -23.487123769253948,
+                "active_k_rms_db_re_fs": -21.999997982433925,
+                "active_ms": 460.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.6125434333450502,
+                  "500-2000_hz": 0.0749482491164684,
+                  "2000-8000_hz": 0.3124185375489975
+                },
+                "leading_below_gate_ms": 600.0,
+                "trailing_below_gate_ms": 320.0,
+                "edge_80ms_rms_dbfs": [
+                  -79.93114386524513,
+                  -57.582409817823994
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -11.3
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -18.67819120479603,
+                "active_rms_dbfs": -20.165356626433642,
+                "true_peak_dbtp": -8.0,
+                "edge_80ms_rms_dbfs": [
+                  -77.9749744783202,
+                  -54.3254554688372
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -3.321808795203971,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 45,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9996298524601316,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 41,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 2.0,
+                  "f2": 2.900000000000091,
+                  "f3": 2.700000000000273
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "millet-class-ordinary-dfn45-residue.wav",
+                "sha256": "da41506116636dbcaae4dfaa125f4950840ce05beaef8c98e0bf5a0ac905f33e",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -36.7,
+                "rms_dbfs": -54.41468882603523
+              }
+            }
+          }
+        },
+        {
+          "word": "திணை",
+          "role": "retroflex",
+          "source": "https://commons.wikimedia.org/?curid=17924572",
+          "original": {
+            "file": "millet-class-retroflex.ogg",
+            "sha256": "dbbf57cbf70423457e41e203dfe7609efd4062fd74e8c4b3f4d365dfc80d1cc2",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 79380,
+              "duration_sec": 1.8,
+              "peak_linear": 0.9663119912147522,
+              "peak_dbfs": -0.2976526230991678,
+              "rms_linear": 0.12488608179727723,
+              "rms_dbfs": -18.069719196561287,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9988414522221623,
+              "active_dbfs": -12.51209455053625,
+              "edge_80ms_dbfs": [
+                -47.7460973535773,
+                -47.17108938706038
+              ],
+              "stft_power_fraction_under_150hz": 0.031973405263746826
+            },
+            "true_peak_dbtp": -0.3
+          },
+          "gain_sha256": "c97f618bb3b59b966e780f7e2dfeaa8e8af6679ca726e4411b48cd478ca21bfd",
+          "baseline": {
+            "samples": 79380,
+            "channels": 1,
+            "sample_rate_hz": 44100,
+            "duration_s": 1.8,
+            "sample_peak_dbfs": -8.02679156855653,
+            "samples_at_or_past_full_scale": 0,
+            "full_rms_dbfs": -25.557735160652864,
+            "active_rms_dbfs": -20.00000844559887,
+            "active_k_rms_db_re_fs": -18.322581564705487,
+            "active_ms": 500.0,
+            "active_band_energy_fraction": {
+              "0-500_hz": 0.5312761797818479,
+              "500-2000_hz": 0.1145383548986304,
+              "2000-8000_hz": 0.35407024822900307
+            },
+            "leading_below_gate_ms": 680.0,
+            "trailing_below_gate_ms": 620.0,
+            "edge_80ms_rms_dbfs": [
+              -55.23141265241871,
+              -54.65528151287613
+            ],
+            "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+            "true_peak_dbtp": -8.0
+          },
+          "variants": {
+            "dfn30": {
+              "file": "millet-class-retroflex-dfn30.wav",
+              "sha256": "7c18ac2dd6db587e61c11c840ca9bc2cf60989d4843d0ec4839e6856350f3384",
+              "metrics": {
+                "samples": 79380,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 1.8,
+                "sample_peak_dbfs": -11.780091742826572,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -29.244533454972604,
+                "active_rms_dbfs": -23.6844977508167,
+                "active_k_rms_db_re_fs": -22.000012915312517,
+                "active_ms": 500.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.5303252503598546,
+                  "500-2000_hz": 0.11382228582725025,
+                  "2000-8000_hz": 0.35577578081970795
+                },
+                "leading_below_gate_ms": 680.0,
+                "trailing_below_gate_ms": 620.0,
+                "edge_80ms_rms_dbfs": [
+                  -69.10435996009589,
+                  -64.66369001191143
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -11.8
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -18.525609657024027,
+                "active_rms_dbfs": -20.210130936817553,
+                "true_peak_dbtp": -8.3,
+                "edge_80ms_rms_dbfs": [
+                  -65.98994355188579,
+                  -61.31338411258848
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -3.4743903429759726,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 30,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9997143918357,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 43,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 1.1999999999999886,
+                  "f2": 2.300000000000182,
+                  "f3": 1.400000000000091
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "millet-class-retroflex-dfn30-residue.wav",
+                "sha256": "f18f18ca1e1a8d9097986daa5cb27cbec914f7599dce04fcdbd0d167c0c764a1",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -29.5,
+                "rms_dbfs": -54.9836171237796
+              }
+            },
+            "dfn45": {
+              "file": "millet-class-retroflex-dfn45.wav",
+              "sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+              "metrics": {
+                "samples": 79380,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 1.8,
+                "sample_peak_dbfs": -11.782149766681258,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -29.2446359650749,
+                "active_rms_dbfs": -23.684562557949924,
+                "active_k_rms_db_re_fs": -21.999995361496612,
+                "active_ms": 500.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.5303321715415312,
+                  "500-2000_hz": 0.11379853381182195,
+                  "2000-8000_hz": 0.3557933199756929
+                },
+                "leading_below_gate_ms": 680.0,
+                "trailing_below_gate_ms": 620.0,
+                "edge_80ms_rms_dbfs": [
+                  -69.54940359679236,
+                  -64.71190994903199
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -11.8
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -18.53139848370504,
+                "active_rms_dbfs": -20.21600495316391,
+                "true_peak_dbtp": -8.3,
+                "edge_80ms_rms_dbfs": [
+                  -66.46291983813653,
+                  -61.37284277786882
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -3.46860151629496,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 45,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9996995232248032,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 43,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 1.2999999999999545,
+                  "f2": 2.400000000000091,
+                  "f3": 1.5
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "millet-class-retroflex-dfn45-residue.wav",
+                "sha256": "5d66a1ce03974e625ff2b2989c51fd9a80960f2f9b07820bcfae27eff41ac130",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -29.2,
+                "rms_dbfs": -54.75696219440949
+              }
+            }
+          }
+        }
+      ],
+      "gaps_db": {
+        "gain": {
+          "k": 0.17901053398928823,
+          "rms": 1.0759205320454157e-05
+        },
+        "dfn30": {
+          "k": 7.162862026177663e-06,
+          "rms": 0.19698188997051957
+        },
+        "dfn45": {
+          "k": 2.6209373125141155e-06,
+          "rms": 0.1974387886959761
+        }
+      }
+    },
+    {
+      "id": "fruit-calculate",
+      "tokens": [
+        {
+          "word": "கனி",
+          "role": "ordinary",
+          "source": "https://commons.wikimedia.org/?curid=16750025",
+          "original": {
+            "file": "fruit-calculate-ordinary.ogg",
+            "sha256": "df9964fa420453abe0a9eee18386076bb5fd95c8fabe140eacb50c8e9f76b04a",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 74970,
+              "duration_sec": 1.7,
+              "peak_linear": 0.6004267334938049,
+              "peak_dbfs": -4.430799588056681,
+              "rms_linear": 0.07484141166552978,
+              "rms_dbfs": -22.5171605878532,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9984895160884931,
+              "active_dbfs": -17.70530922844864,
+              "edge_80ms_dbfs": [
+                -50.80171389887762,
+                -49.545514517999685
+              ],
+              "stft_power_fraction_under_150hz": 0.012780530944765276
+            },
+            "true_peak_dbtp": -4.3
+          },
+          "gain_sha256": "18ece7af66544b8c3dd6a8de070ed81ddd4194f37168f72fdb91671007a00d36",
+          "baseline": {
+            "samples": 74970,
+            "channels": 1,
+            "sample_rate_hz": 44100,
+            "duration_s": 1.7,
+            "sample_peak_dbfs": -6.741547874994352,
+            "samples_at_or_past_full_scale": 0,
+            "full_rms_dbfs": -24.81208045135412,
+            "active_rms_dbfs": -19.999998405171613,
+            "active_k_rms_db_re_fs": -18.607846225871132,
+            "active_ms": 560.0,
+            "active_band_energy_fraction": {
+              "0-500_hz": 0.5367577378405828,
+              "500-2000_hz": 0.19855596444758028,
+              "2000-8000_hz": 0.26448670767432103
+            },
+            "leading_below_gate_ms": 200.0,
+            "trailing_below_gate_ms": 80.0,
+            "edge_80ms_rms_dbfs": [
+              -53.093226689264846,
+              -51.83738319296022
+            ],
+            "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+            "true_peak_dbtp": -6.7
+          },
+          "variants": {
+            "dfn30": {
+              "file": "fruit-calculate-ordinary-dfn30.wav",
+              "sha256": "9b2e9bd83a5478ef995e6b9a9904380d59bd86ec6c7f9f8b710093c7cfb10ba3",
+              "metrics": {
+                "samples": 74970,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 1.7,
+                "sample_peak_dbfs": -10.151483823842653,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -28.171763959641822,
+                "active_rms_dbfs": -23.355989946543886,
+                "active_k_rms_db_re_fs": -22.000003469669196,
+                "active_ms": 560.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.5496441181356768,
+                  "500-2000_hz": 0.19346715964816716,
+                  "2000-8000_hz": 0.2568092918609972
+                },
+                "leading_below_gate_ms": 200.0,
+                "trailing_below_gate_ms": 80.0,
+                "edge_80ms_rms_dbfs": [
+                  -82.4663685976422,
+                  -59.81606125772917
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -10.0
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -18.708504776278115,
+                "active_rms_dbfs": -20.064559295103447,
+                "true_peak_dbtp": -6.8,
+                "edge_80ms_rms_dbfs": [
+                  -80.58288709133635,
+                  -56.55998167609325
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -3.291495223721885,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 30,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9992424588327729,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 35,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 2.8999999999999773,
+                  "f2": 5.5,
+                  "f3": 2.5
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "fruit-calculate-ordinary-dfn30-residue.wav",
+                "sha256": "2c5e6964ee6a266bfd1eee2e75b520f8b0d59cdeb7c44f6bac53f0105c980556",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -25.7,
+                "rms_dbfs": -52.8681819600819
+              }
+            },
+            "dfn45": {
+              "file": "fruit-calculate-ordinary-dfn45.wav",
+              "sha256": "aafa7759af2d53aff89259e4c78a147defad879ee27150f1c64ea696a80bcb5b",
+              "metrics": {
+                "samples": 74970,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 1.7,
+                "sample_peak_dbfs": -10.151483823842653,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -28.170789186148077,
+                "active_rms_dbfs": -23.354955076340428,
+                "active_k_rms_db_re_fs": -21.999997663844205,
+                "active_ms": 560.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.5500023067930423,
+                  "500-2000_hz": 0.19333196843815018,
+                  "2000-8000_hz": 0.2565881200096207
+                },
+                "leading_below_gate_ms": 200.0,
+                "trailing_below_gate_ms": 80.0,
+                "edge_80ms_rms_dbfs": [
+                  -87.4681459107012,
+                  -59.847348655869936
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -10.0
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -18.711247316942618,
+                "active_rms_dbfs": -20.066265950252973,
+                "true_peak_dbtp": -6.8,
+                "edge_80ms_rms_dbfs": [
+                  -87.19774213901374,
+                  -56.59379462246423
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -3.288752683057382,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 45,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9992021319446506,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 35,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 3.2000000000000455,
+                  "f2": 5.699999999999818,
+                  "f3": 2.699999999999818
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "fruit-calculate-ordinary-dfn45-residue.wav",
+                "sha256": "5a3f73d090c1f809810e9a9599a7340ead2cb5a3276f88d165cb27b0f53765bf",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -25.4,
+                "rms_dbfs": -52.643950875532624
+              }
+            }
+          }
+        },
+        {
+          "word": "கணி",
+          "role": "retroflex",
+          "source": "https://commons.wikimedia.org/?curid=16746682",
+          "original": {
+            "file": "fruit-calculate-retroflex.ogg",
+            "sha256": "69b3bf50cf785e6b4f7a52c60e08ef949c4c5aa73e80edb15f17e884f7b16d2a",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 145530,
+              "duration_sec": 3.3,
+              "peak_linear": 0.844498336315155,
+              "peak_dbfs": -1.468024033283003,
+              "rms_linear": 0.09363172828627213,
+              "rms_dbfs": -20.57153920371656,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9988208687360336,
+              "active_dbfs": -12.032781896412445,
+              "edge_80ms_dbfs": [
+                -40.644421758199044,
+                -47.089336271380226
+              ],
+              "stft_power_fraction_under_150hz": 0.010668900968574292
+            },
+            "true_peak_dbtp": -1.4
+          },
+          "gain_sha256": "73c5e8db6cdd1f36bba0be845e081541d86df4d7f7b7bd02a560ae48ca97f1cd",
+          "baseline": {
+            "samples": 145530,
+            "channels": 1,
+            "sample_rate_hz": 44100,
+            "duration_s": 3.3,
+            "sample_peak_dbfs": -9.61322207417068,
+            "samples_at_or_past_full_scale": 0,
+            "full_rms_dbfs": -28.538958377138623,
+            "active_rms_dbfs": -19.999998364993115,
+            "active_k_rms_db_re_fs": -19.36237036943314,
+            "active_ms": 460.0,
+            "active_band_energy_fraction": {
+              "0-500_hz": 0.7144896327611493,
+              "500-2000_hz": 0.18227774358927068,
+              "2000-8000_hz": 0.10311091957184244
+            },
+            "leading_below_gate_ms": 980.0,
+            "trailing_below_gate_ms": 1860.0,
+            "edge_80ms_rms_dbfs": [
+              -48.60960053809913,
+              -55.053487767473456
+            ],
+            "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+            "true_peak_dbtp": -9.5
+          },
+          "variants": {
+            "dfn30": {
+              "file": "fruit-calculate-retroflex-dfn30.wav",
+              "sha256": "fb6d0c8ac1b648a92d31611ab244de096f00f74f9ba4f84c7dd66a484c05e772",
+              "metrics": {
+                "samples": 145530,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 3.3,
+                "sample_peak_dbfs": -12.464879779678908,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -31.164155683251163,
+                "active_rms_dbfs": -22.618478150592058,
+                "active_k_rms_db_re_fs": -21.999995811524006,
+                "active_ms": 460.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.722312450050927,
+                  "500-2000_hz": 0.1770659506864783,
+                  "2000-8000_hz": 0.10051553924576508
+                },
+                "leading_below_gate_ms": 980.0,
+                "trailing_below_gate_ms": 1860.0,
+                "edge_80ms_rms_dbfs": [
+                  -79.18540756729757,
+                  -66.88459284107353
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -12.4
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -19.483346086123316,
+                "active_rms_dbfs": -20.101854524845937,
+                "true_peak_dbtp": -9.9,
+                "edge_80ms_rms_dbfs": [
+                  -77.141630075814,
+                  -64.34204095560193
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -2.5166539138766844,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 30,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9994829215011907,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 40,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 1.3000000000000114,
+                  "f2": 1.1000000000003638,
+                  "f3": 0.9500000000000455
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "fruit-calculate-retroflex-dfn30-residue.wav",
+                "sha256": "cca43ccb2223756d209a7063dde26d00390f6a9f57e479efe9d13bb5d483037b",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -35.8,
+                "rms_dbfs": -57.835375900764284
+              }
+            },
+            "dfn45": {
+              "file": "fruit-calculate-retroflex-dfn45.wav",
+              "sha256": "4a1e1f234936b5a2cf640e4cd2bfc7797e935941cd5914d8ace6a3f332921af7",
+              "metrics": {
+                "samples": 145530,
+                "channels": 1,
+                "sample_rate_hz": 44100,
+                "duration_s": 3.3,
+                "sample_peak_dbfs": -12.467106645384751,
+                "samples_at_or_past_full_scale": 0,
+                "full_rms_dbfs": -31.163671649631798,
+                "active_rms_dbfs": -22.61791665732227,
+                "active_k_rms_db_re_fs": -22.000004569285533,
+                "active_ms": 460.0,
+                "active_band_energy_fraction": {
+                  "0-500_hz": 0.7225406750989797,
+                  "500-2000_hz": 0.17691498363301855,
+                  "2000-8000_hz": 0.10043867808404569
+                },
+                "leading_below_gate_ms": 980.0,
+                "trailing_below_gate_ms": 1860.0,
+                "edge_80ms_rms_dbfs": [
+                  -87.89977239355763,
+                  -66.94743735935903
+                ],
+                "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+                "true_peak_dbtp": -12.4
+              },
+              "before_final_gain": {
+                "active_k_rms_db_re_fs": -19.486730105536278,
+                "active_rms_dbfs": -20.104665712967,
+                "true_peak_dbtp": -9.9,
+                "edge_80ms_rms_dbfs": [
+                  -86.87707711612377,
+                  -64.40764983269776
+                ]
+              },
+              "target_k_db": -22.0,
+              "gain_db": -2.513269894463722,
+              "alignment": {
+                "model": "DeepFilterNet3 embedded",
+                "attenuation_limit_db": 45,
+                "cli_delay_compensated": true,
+                "work_rate_hz": 48000,
+                "resampling": "SciPy polyphase 160/147 and 147/160",
+                "delay_samples": 0,
+                "similarity": 0.9994556480459929,
+                "gain": 1.0,
+                "padding_samples": 11025
+              },
+              "pitch_formants": {
+                "common_frames": 40,
+                "median_absolute_delta_hz": {
+                  "f0": 0.0,
+                  "f1": 1.450000000000017,
+                  "f2": 1.1500000000003183,
+                  "f3": 1.0
+                }
+              },
+              "speech_change_warning": false,
+              "residue": {
+                "file": "fruit-calculate-retroflex-dfn45-residue.wav",
+                "sha256": "084c54bd2bab954bf3722956cad8c5e889f24fbfdb02697b2a01cd4d9a600742",
+                "gain_db": 0.0,
+                "true_peak_dbtp": -35.5,
+                "rms_dbfs": -57.61298050498531
+              }
+            }
+          }
+        }
+      ],
+      "gaps_db": {
+        "gain": {
+          "k": 0.7545241435620085,
+          "rms": 4.0178498750265135e-08
+        },
+        "dfn30": {
+          "k": 7.658145189992638e-06,
+          "rms": 0.7375117959518285
+        },
+        "dfn45": {
+          "k": 6.905441328086681e-06,
+          "rms": 0.7370384190181589
+        }
+      }
+    }
+  ]
+}

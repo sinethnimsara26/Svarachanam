@@ -1,0 +1,141 @@
+{
+  "schema": "svarachanam.learner-notation/v1",
+  "status": "seed; expected transcription of cited words, not native recording verification",
+  "display_script": "Deva",
+  "language_tags": [
+    "ta-Deva",
+    "kn-Deva",
+    "ml-Deva",
+    "mr-Deva"
+  ],
+  "unicode_source": "https://www.unicode.org/Public/UCD/latest/charts/nameslist/0900/",
+  "sounds": [
+    {
+      "id": "nasal-dental",
+      "ipa": "n̪",
+      "deva": "न",
+      "codepoints": [
+        "U+0928"
+      ],
+      "native_examples": {
+        "ta": "ந",
+        "kn": "ನ",
+        "ml": "ന"
+      }
+    },
+    {
+      "id": "nasal-alveolar",
+      "ipa": "n",
+      "deva": "ऩ",
+      "codepoints": [
+        "U+0929"
+      ],
+      "canonical_decomposition": [
+        "U+0928",
+        "U+093C"
+      ],
+      "native_examples": {
+        "ta": "ன",
+        "ml": "ഩ (historical); modern ന may represent multiple places"
+      }
+    },
+    {
+      "id": "nasal-retroflex",
+      "ipa": "ɳ",
+      "deva": "ण",
+      "codepoints": [
+        "U+0923"
+      ],
+      "native_examples": {
+        "ta": "ண",
+        "kn": "ಣ",
+        "ml": "ണ"
+      }
+    }
+  ],
+  "future_symbols": [
+    {
+      "deva": "ऎ",
+      "dependent": "ॆ",
+      "ipa": "e",
+      "note": "short e, where contrastive"
+    },
+    {
+      "deva": "ऒ",
+      "dependent": "ॊ",
+      "ipa": "o",
+      "note": "short o, where contrastive"
+    },
+    {
+      "deva": "ळ",
+      "ipa": "ɭ",
+      "note": "retroflex lateral"
+    },
+    {
+      "deva": "ऴ",
+      "ipa": "ɻ",
+      "note": "Dravidian retroflex approximant; verify language-specific phonetics"
+    },
+    {
+      "deva": "ऱ",
+      "ipa": "",
+      "note": "Dravidian alveolar r transcription; exact IPA language-dependent"
+    }
+  ],
+  "existing_word_seeds": [
+    {
+      "lang": "ta",
+      "native": "தினை",
+      "deva": "तिऩै",
+      "target": "nasal-alveolar"
+    },
+    {
+      "lang": "ta",
+      "native": "திணை",
+      "deva": "तिणै",
+      "target": "nasal-retroflex"
+    },
+    {
+      "lang": "ta",
+      "native": "கனி",
+      "deva": "कऩि",
+      "target": "nasal-alveolar"
+    },
+    {
+      "lang": "ta",
+      "native": "கணி",
+      "deva": "कणि",
+      "target": "nasal-retroflex"
+    },
+    {
+      "lang": "ta",
+      "native": "பனி",
+      "deva": "पऩि",
+      "target": "nasal-alveolar"
+    },
+    {
+      "lang": "ta",
+      "native": "பணி",
+      "deva": "पणि",
+      "target": "nasal-retroflex"
+    }
+  ],
+  "candidate_word_seeds": [
+    {
+      "lang": "kn",
+      "native": "ಅನ್ನ",
+      "deva": "अन्न",
+      "target": "nasal-dental",
+      "meaning": "cooked rice",
+      "status": "lexical lead; phonetic realization and paired audio not verified"
+    },
+    {
+      "lang": "kn",
+      "native": "ಅಣ್ಣ",
+      "deva": "अण्ण",
+      "target": "nasal-retroflex",
+      "meaning": "elder brother",
+      "status": "lexical lead; phonetic realization and paired audio not verified"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "svarachanam.audio-qa/v1",
+  "pairs": [
+    {
+      "id": "millet-class",
+      "tokens": [
+        {
+          "role": "ordinary",
+          "source_sha256": "28b6375212abed0304ae554149a7e3b2eb3f507bccd4a7abd249bc885f49216e",
+          "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "repaired",
+          "file": "millet-class-ordinary-tail.wav",
+          "sha256": "94e16b00c8ee699c1e1c6454ebe47e365d7200f871aaf52343abd855d367bcd3",
+          "residue_file": "millet-class-ordinary-tail-residue.wav",
+          "residue_sha256": "4c94e294a8820f580b82458dae803a458661fbb8658f9475f6b1395d3462598f",
+          "evidence": {
+            "candidate_sha256": "94e16b00c8ee699c1e1c6454ebe47e365d7200f871aaf52343abd855d367bcd3",
+            "fade_start_sample": 58300,
+            "frames": 61740,
+            "gain_curve": "half-cosine then zero",
+            "mute_from_sample": 58653,
+            "policy": "pilot-1",
+            "residue_sha256": "4c94e294a8820f580b82458dae803a458661fbb8658f9475f6b1395d3462598f",
+            "schema": "svarachanam.audio-qa/v1",
+            "source_sha256": "28b6375212abed0304ae554149a7e3b2eb3f507bccd4a7abd249bc885f49216e",
+            "unchanged_through_sample_exclusive": 58300
+          },
+          "metrics": {
+            "samples": 61740,
+            "channels": 1,
+            "sample_rate_hz": 44100,
+            "duration_s": 1.4,
+            "sample_peak_dbfs": -11.322174563784412,
+            "samples_at_or_past_full_scale": 0,
+            "full_rms_dbfs": -28.31894867329563,
+            "active_rms_dbfs": -23.487123769253948,
+            "active_k_rms_db_re_fs": -21.999997982433925,
+            "active_ms": 460.0,
+            "active_band_energy_fraction": {
+              "0-500_hz": 0.6125434333450502,
+              "500-2000_hz": 0.0749482491164684,
+              "2000-8000_hz": 0.3124185375489975
+            },
+            "leading_below_gate_ms": 600.0,
+            "trailing_below_gate_ms": 320.0,
+            "edge_80ms_rms_dbfs": [
+              -79.93114386524513,
+              -80.71842245021318
+            ],
+            "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+            "true_peak_dbtp": -11.3,
+            "residue_true_peak_dbtp": -48.9
+          }
+        },
+        {
+          "role": "retroflex",
+          "source_sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+          "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "unchanged_review",
+          "file": "millet-class-retroflex-dfn45.wav",
+          "sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+          "metrics": {
+            "samples": 79380,
+            "channels": 1,
+            "sample_rate_hz": 44100,
+            "duration_s": 1.8,
+            "sample_peak_dbfs": -11.782149766681258,
+            "samples_at_or_past_full_scale": 0,
+            "full_rms_dbfs": -29.2446359650749,
+            "active_rms_dbfs": -23.684562557949924,
+            "active_k_rms_db_re_fs": -21.999995361496612,
+            "active_ms": 500.0,
+            "active_band_energy_fraction": {
+              "0-500_hz": 0.5303321715415312,
+              "500-2000_hz": 0.11379853381182195,
+              "2000-8000_hz": 0.3557933199756929
+            },
+            "leading_below_gate_ms": 680.0,
+            "trailing_below_gate_ms": 620.0,
+            "edge_80ms_rms_dbfs": [
+              -69.54940359679236,
+              -64.71190994903199
+            ],
+            "normalization_mask": "Unchanged baseline 20 ms frames: -25 dB relative to peak frame, -70 dBFS floor",
+            "true_peak_dbtp": -11.8
+          }
+        }
+      ],
+      "active_k_gap_db": 2.6209373125141155e-06
+    }
+  ]
+}

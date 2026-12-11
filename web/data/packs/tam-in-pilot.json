@@ -1,0 +1,527 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tam-in-pilot",
+  "version": "0.1.0",
+  "description": "Listening pilot with expected labels pending auditory review.",
+  "language": {
+    "name": "Tamil",
+    "nativeName": "தமிழ்",
+    "iso639_3": "tam",
+    "bcp47": "ta-IN",
+    "script": "Tamil"
+  },
+  "categories": [
+    {
+      "id": "nasal",
+      "label": "Nasal contrasts",
+      "items": [
+        {
+          "id": "tam-001",
+          "orthography": "பனி",
+          "transliteration": "paṉi",
+          "phoneticFocus": [
+            "n"
+          ],
+          "phoneticContext": "Intervocalic between a and i",
+          "phoneticLabelStatus": "expected-from-transcription",
+          "audio": {
+            "originalPath": "./assets/audio/tam-in-pilot/tam-001-original.wav",
+            "normalizedPath": "./assets/audio/tam-in-pilot/tam-001-normalized.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 0.8704761904761905,
+            "normalizedPeakDbfs": -4.49,
+            "normalizedRmsDbfs": -23.59,
+            "originalPeakDbfs": -0.24,
+            "originalRmsDbfs": -19.35
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பனி.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%A9%E0%AE%BF.wav",
+            "commonsMediaId": "M138575626",
+            "contributor": "Sriveenkat",
+            "speakerId": "Lingua Libre:Q909934",
+            "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "c220d25bf97e93e8f8873dda6171139f46c38eef",
+            "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+          },
+          "processing": {
+            "method": "speech-rms",
+            "parameters": {
+              "target_rms_dbfs": -20.0,
+              "peak_ceiling_dbfs": -1.0,
+              "frame_ms": 20.0,
+              "relative_gate_db": -25.0,
+              "floor_dbfs": -70.0
+            },
+            "gain_linear": 0.6135261892453465,
+            "gain_db": -4.243337881168836,
+            "peak_ceiling_limited": false,
+            "before": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 38388,
+              "duration_sec": 0.8704761904761905,
+              "peak_linear": 0.9722900390625,
+              "peak_dbfs": -0.2440832698921046,
+              "rms_linear": 0.1078106604255209,
+              "rms_dbfs": -19.346765871098203,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -15.756662118831164
+            },
+            "after": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 38388,
+              "duration_sec": 0.8704761904761905,
+              "peak_linear": 0.596527099609375,
+              "peak_dbfs": -4.487396439923827,
+              "rms_linear": 0.06614461725970912,
+              "rms_dbfs": -23.59010984419994,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -20.00000576136955
+            },
+            "original_sha256": "3ce1df3a8ed48d0e7db34d2bb710996692fb29b140a6edcc46a6cbb1c06789fc",
+            "processed_sha256": "7d463d278741ea6af06f527bbec0244514da0ec94898a902a4712d33b6f8e169"
+          }
+        },
+        {
+          "id": "tam-002",
+          "orthography": "பணி",
+          "transliteration": "paṇi",
+          "phoneticFocus": [
+            "ɳ"
+          ],
+          "phoneticContext": "Intervocalic between a and i",
+          "phoneticLabelStatus": "expected-from-transcription",
+          "audio": {
+            "originalPath": "./assets/audio/tam-in-pilot/tam-002-original.wav",
+            "normalizedPath": "./assets/audio/tam-in-pilot/tam-002-normalized.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 1.0359183673469388,
+            "normalizedPeakDbfs": -4.04,
+            "normalizedRmsDbfs": -24.13,
+            "originalPeakDbfs": -6.09,
+            "originalRmsDbfs": -26.17
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பணி.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%A3%E0%AE%BF.wav",
+            "commonsMediaId": "M135875539",
+            "contributor": "Sriveenkat",
+            "speakerId": "Lingua Libre:Q909934",
+            "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "bbc635061670c4e7be565df328b4705fb00cb247",
+            "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+          },
+          "processing": {
+            "method": "speech-rms",
+            "parameters": {
+              "target_rms_dbfs": -20.0,
+              "peak_ceiling_dbfs": -1.0,
+              "frame_ms": 20.0,
+              "relative_gate_db": -25.0,
+              "floor_dbfs": -70.0
+            },
+            "gain_linear": 1.2654888124818742,
+            "gain_db": 2.045166202862708,
+            "peak_ceiling_limited": false,
+            "before": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 45684,
+              "duration_sec": 1.0359183673469388,
+              "peak_linear": 0.4962158203125,
+              "peak_dbfs": -6.086587874033372,
+              "rms_linear": 0.04912924550108715,
+              "rms_dbfs": -26.173198109215047,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -22.045166202862706
+            },
+            "after": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 45684,
+              "duration_sec": 1.0359183673469388,
+              "peak_linear": 0.627960205078125,
+              "peak_dbfs": -4.041357547631373,
+              "rms_linear": 0.06217253869201286,
+              "rms_dbfs": -24.128027974360506,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -19.999995886385534
+            },
+            "original_sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+            "processed_sha256": "ce86f5a9e7bfe994242962cd8316ac6bdf523195bf5b1d5f75d1c5f6961412bc"
+          }
+        },
+        {
+          "id": "tam-003",
+          "orthography": "மணம்",
+          "transliteration": "maṇam",
+          "phoneticFocus": [
+            "ɳ"
+          ],
+          "phoneticContext": "Intervocalic between a and a",
+          "phoneticLabelStatus": "expected-from-transcription",
+          "audio": {
+            "originalPath": "./assets/audio/tam-in-pilot/tam-003-original.wav",
+            "normalizedPath": "./assets/audio/tam-in-pilot/tam-003-normalized.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 1.0359183673469388,
+            "normalizedPeakDbfs": -4.88,
+            "normalizedRmsDbfs": -21.83,
+            "originalPeakDbfs": -8.91,
+            "originalRmsDbfs": -25.85
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-மணம்.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AE%E0%AE%A3%E0%AE%AE%E0%AF%8D.wav",
+            "commonsMediaId": "M135875519",
+            "contributor": "Sriveenkat",
+            "speakerId": "Lingua Libre:Q909934",
+            "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "164591b53d7f2ea091c1f173c1475188073a4684",
+            "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+          },
+          "processing": {
+            "method": "speech-rms",
+            "parameters": {
+              "target_rms_dbfs": -20.0,
+              "peak_ceiling_dbfs": -1.0,
+              "frame_ms": 20.0,
+              "relative_gate_db": -25.0,
+              "floor_dbfs": -70.0
+            },
+            "gain_linear": 1.5894293939280129,
+            "gain_db": 4.024824806594679,
+            "peak_ceiling_limited": false,
+            "before": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 45684,
+              "duration_sec": 1.0359183673469388,
+              "peak_linear": 0.358612060546875,
+              "peak_dbfs": -8.907502173843792,
+              "rms_linear": 0.05098677494320122,
+              "rms_dbfs": -25.85084915020429,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -24.02482480659468
+            },
+            "after": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 45684,
+              "duration_sec": 1.0359183673469388,
+              "peak_linear": 0.569976806640625,
+              "peak_dbfs": -4.882856323495067,
+              "rms_linear": 0.08103987919929857,
+              "rms_dbfs": -21.826024300417796,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -20.00000019940334
+            },
+            "original_sha256": "653de9e3c57522dbfd53cd575a497a65851b7303196fda3502bf585a75f200a9",
+            "processed_sha256": "c1351cd6b4700bee7d8b94db93a6ed83aa0b34394cfd0ddc0d6bc02921460868"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lateral",
+      "label": "Lateral contrasts",
+      "items": [
+        {
+          "id": "tam-004",
+          "orthography": "பல்லி",
+          "transliteration": "palli",
+          "phoneticFocus": [
+            "lː"
+          ],
+          "phoneticContext": "Medial geminate between a and i",
+          "phoneticLabelStatus": "expected-from-transcription",
+          "audio": {
+            "originalPath": "./assets/audio/tam-in-pilot/tam-004-original.wav",
+            "normalizedPath": "./assets/audio/tam-in-pilot/tam-004-normalized.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 1.128798185941043,
+            "normalizedPeakDbfs": -4.2,
+            "normalizedRmsDbfs": -23.2,
+            "originalPeakDbfs": -8.72,
+            "originalRmsDbfs": -27.72
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பல்லி.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF.wav",
+            "commonsMediaId": "M135875475",
+            "contributor": "Sriveenkat",
+            "speakerId": "Lingua Libre:Q909934",
+            "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "df5e27636200c1522266ea5c5054e4ff70edb098",
+            "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+          },
+          "processing": {
+            "method": "speech-rms",
+            "parameters": {
+              "target_rms_dbfs": -20.0,
+              "peak_ceiling_dbfs": -1.0,
+              "frame_ms": 20.0,
+              "relative_gate_db": -25.0,
+              "floor_dbfs": -70.0
+            },
+            "gain_linear": 1.682588786607145,
+            "gain_db": 4.519559805809502,
+            "peak_ceiling_limited": false,
+            "before": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 49780,
+              "duration_sec": 1.128798185941043,
+              "peak_linear": 0.366455078125,
+              "peak_dbfs": -8.71958511449008,
+              "rms_linear": 0.04111973092486225,
+              "rms_dbfs": -27.71899471791606,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -24.5195598058095
+            },
+            "after": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 49780,
+              "duration_sec": 1.128798185941043,
+              "peak_linear": 0.616607666015625,
+              "peak_dbfs": -4.199821603621022,
+              "rms_linear": 0.06918766331598582,
+              "rms_dbfs": -23.19942673266484,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -19.999991964353356
+            },
+            "original_sha256": "ebebee415d66b8e11794e4a0cb4fc9a07980f01b19e7f2e40c90a229834decb8",
+            "processed_sha256": "6291e4745136a37e4dabaf521a5d1403a01e42d1ee778dcc59e045777d287770"
+          }
+        },
+        {
+          "id": "tam-005",
+          "orthography": "பள்ளி",
+          "transliteration": "paḷḷi",
+          "phoneticFocus": [
+            "ɭː"
+          ],
+          "phoneticContext": "Medial geminate between a and i",
+          "phoneticLabelStatus": "expected-from-transcription",
+          "audio": {
+            "originalPath": "./assets/audio/tam-in-pilot/tam-005-original.wav",
+            "normalizedPath": "./assets/audio/tam-in-pilot/tam-005-normalized.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 0.9894784580498867,
+            "normalizedPeakDbfs": -5.77,
+            "normalizedRmsDbfs": -22.96,
+            "originalPeakDbfs": -0.69,
+            "originalRmsDbfs": -17.88
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பள்ளி.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF.wav",
+            "commonsMediaId": "M138575531",
+            "contributor": "Sriveenkat",
+            "speakerId": "Lingua Libre:Q909934",
+            "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "9c694d87d70775f7ecea17e1273fb3827014bfce",
+            "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+          },
+          "processing": {
+            "method": "speech-rms",
+            "parameters": {
+              "target_rms_dbfs": -20.0,
+              "peak_ceiling_dbfs": -1.0,
+              "frame_ms": 20.0,
+              "relative_gate_db": -25.0,
+              "floor_dbfs": -70.0
+            },
+            "gain_linear": 0.5570682611303122,
+            "gain_db": -5.0818316938027355,
+            "peak_ceiling_limited": false,
+            "before": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 43636,
+              "duration_sec": 0.9894784580498867,
+              "peak_linear": 0.92352294921875,
+              "peak_dbfs": -0.6910461605066015,
+              "rms_linear": 0.12766447201453437,
+              "rms_dbfs": -17.878598930974295,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -14.918168306197263
+            },
+            "after": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 43636,
+              "duration_sec": 0.9894784580498867,
+              "peak_linear": 0.51446533203125,
+              "peak_dbfs": -5.772877709179809,
+              "rms_linear": 0.07111780786584736,
+              "rms_dbfs": -22.960432770351524,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -20.000002100520632
+            },
+            "original_sha256": "c7b55688947a3385ef6ab708384a0f24eaf3c29d214541a43b5310c088e835e2",
+            "processed_sha256": "1e89daeae2ca441eb1e5a7680c35914747c1720da8cbf7210215dc501ce8305c"
+          }
+        },
+        {
+          "id": "tam-006",
+          "orthography": "நீலம்",
+          "transliteration": "nīlam",
+          "phoneticFocus": [
+            "l"
+          ],
+          "phoneticContext": "Intervocalic after long ī and before a",
+          "phoneticLabelStatus": "expected-from-transcription",
+          "audio": {
+            "originalPath": "./assets/audio/tam-in-pilot/tam-006-original.wav",
+            "normalizedPath": "./assets/audio/tam-in-pilot/tam-006-normalized.wav",
+            "format": "audio/wav",
+            "codec": "pcm_s16le",
+            "sampleRateHz": 44100,
+            "channels": 1,
+            "durationSec": 1.2216780045351474,
+            "normalizedPeakDbfs": -4.81,
+            "normalizedRmsDbfs": -23.23,
+            "originalPeakDbfs": -3.37,
+            "originalRmsDbfs": -21.79
+          },
+          "attribution": {
+            "sourceProject": "Lingua Libre / Wikimedia Commons",
+            "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-நீலம்.wav",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%A8%E0%AF%80%E0%AE%B2%E0%AE%AE%E0%AF%8D.wav",
+            "commonsMediaId": "M135875497",
+            "contributor": "Sriveenkat",
+            "speakerId": "Lingua Libre:Q909934",
+            "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sha1Original": "aa98eab60b6d3ec1dae9a25d51d43d0ce955aa58",
+            "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+          },
+          "processing": {
+            "method": "speech-rms",
+            "parameters": {
+              "target_rms_dbfs": -20.0,
+              "peak_ceiling_dbfs": -1.0,
+              "frame_ms": 20.0,
+              "relative_gate_db": -25.0,
+              "floor_dbfs": -70.0
+            },
+            "gain_linear": 0.8474779079453971,
+            "gain_db": -1.4374322833226434,
+            "peak_ceiling_limited": false,
+            "before": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 53876,
+              "duration_sec": 1.2216780045351474,
+              "peak_linear": 0.67828369140625,
+              "peak_dbfs": -3.371772498959644,
+              "rms_linear": 0.08135032712453293,
+              "rms_dbfs": -21.792813926922555,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -18.562567716677357
+            },
+            "after": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 53876,
+              "duration_sec": 1.2216780045351474,
+              "peak_linear": 0.5748291015625,
+              "peak_dbfs": -4.809225063780661,
+              "rms_linear": 0.06894262615856261,
+              "rms_dbfs": -23.230243549849604,
+              "clipped_samples": 0,
+              "speech_active_rms_dbfs": -19.999997551064162
+            },
+            "original_sha256": "d810be741959133fa3c04ca0177f86d541275741effd47ea2c9aafd2ffe6067a",
+            "processed_sha256": "b5c9ae9d35b469d4a1a7a87f751aeb244a93e96b301cc834f2f9ee0d84d73a06"
+          }
+        }
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "n-contrast",
+      "label": "Ordinary and retroflex N",
+      "sounds": [
+        {
+          "label": "ன்",
+          "ipa": "n",
+          "guide": "Ordinary N",
+          "sinhala": "න"
+        },
+        {
+          "label": "ண்",
+          "ipa": "ɳ",
+          "guide": "Retroflex N",
+          "sinhala": "ණ"
+        }
+      ],
+      "pairs": [
+        [
+          "tam-001",
+          "tam-002"
+        ]
+      ]
+    },
+    {
+      "id": "l-contrast",
+      "label": "Ordinary and retroflex L",
+      "sounds": [
+        {
+          "label": "ல்",
+          "ipa": "lː",
+          "guide": "Ordinary L",
+          "sinhala": "ල"
+        },
+        {
+          "label": "ள்",
+          "ipa": "ɭː",
+          "guide": "Retroflex L",
+          "sinhala": "ළ"
+        }
+      ],
+      "pairs": [
+        [
+          "tam-004",
+          "tam-005"
+        ]
+      ]
+    }
+  ]
+}

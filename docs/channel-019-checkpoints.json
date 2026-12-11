@@ -1,0 +1,665 @@
+{
+  "stage_a": {
+    "file_count": 22,
+    "render_count": 28,
+    "max_difference": 0,
+    "rms_range": [
+      0.000415610621785179,
+      0.1487594568389373
+    ],
+    "peak_range": [
+      0.001615571090951562,
+      0.7773470282554626
+    ],
+    "min_correlation": 1
+  },
+  "final": {
+    "file_count": 30,
+    "render_count": 36,
+    "max_difference": 0,
+    "rms_range": [
+      0.000415610621785179,
+      0.14325028139639842
+    ],
+    "peak_range": [
+      0.001615571090951562,
+      0.7773470282554626
+    ],
+    "min_correlation": 1
+  },
+  "negative_and_positive_controls": [
+    {
+      "correlation": 1,
+      "leftPeak": 0.08000000566244125,
+      "leftRms": 0.056508825660238224,
+      "maxDifference": 0,
+      "rightPeak": 0.08000000566244125,
+      "rightRms": 0.056508825660238224
+    },
+    {
+      "correlation": null,
+      "leftPeak": 0.08000000566244125,
+      "leftRms": 0.056508825660238224,
+      "maxDifference": 0.08000000566244125,
+      "rightPeak": 0,
+      "rightRms": 0
+    },
+    {
+      "correlation": 1,
+      "leftPeak": 0.08000000566244125,
+      "leftRms": 0.056508825660238224,
+      "maxDifference": 0.04000000283122063,
+      "rightPeak": 0.04000000283122063,
+      "rightRms": 0.028254412830119112
+    }
+  ],
+  "destination": {
+    "rate": 48000,
+    "destination": 2,
+    "maxDestination": 2,
+    "destinationMode": "explicit",
+    "destinationInterpretation": "speakers"
+  },
+  "files": [
+    {
+      "id": "tam-001",
+      "version": "original",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.9722900390625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.7773470282554626,
+        "leftRms": 0.08624933262389269,
+        "maxDifference": 0,
+        "rightPeak": 0.7773470282554626,
+        "rightRms": 0.08624933262389269
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "baseline",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.596527099609375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.47692370414733887,
+        "leftRms": 0.05291618726378987,
+        "maxDifference": 0,
+        "rightPeak": 0.47692370414733887,
+        "rightRms": 0.05291618726378987
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "candidate",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.596527099609375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.47692370414733887,
+        "leftRms": 0.05291392462668935,
+        "maxDifference": 0,
+        "rightPeak": 0.47692370414733887,
+        "rightRms": 0.05291392462668935
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "leading",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.080000",
+      "layout": null,
+      "sample_peak": 0.00579833984375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 3840,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.004647956229746342,
+        "leftRms": 0.0015677393348669747,
+        "maxDifference": 0,
+        "rightPeak": 0.004647956229746342,
+        "rightRms": 0.0015677393348669747
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "trailing",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.040000",
+      "layout": null,
+      "sample_peak": 0.00201416015625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 1920,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.001615571090951562,
+        "leftRms": 0.0004450095921787594,
+        "maxDifference": 0,
+        "rightPeak": 0.001615571090951562,
+        "rightRms": 0.0004450095921787594
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "fft_moderate",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.595733642578125,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.4766526222229004,
+        "leftRms": 0.05290959561592137,
+        "maxDifference": 0,
+        "rightPeak": 0.4766526222229004,
+        "rightRms": 0.05290959561592137
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "fft_moderate_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.00982666015625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.007191311102360487,
+        "leftRms": 0.000415610621785179,
+        "maxDifference": 0,
+        "rightPeak": 0.007191311102360487,
+        "rightRms": 0.000415610621785179
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "fft_strong",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.595458984375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.47634705901145935,
+        "leftRms": 0.05289540752411337,
+        "maxDifference": 0,
+        "rightPeak": 0.47634705901145935,
+        "rightRms": 0.05289540752411337
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "fft_strong_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.012664794921875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.009293046779930592,
+        "leftRms": 0.0007765308127337864,
+        "maxDifference": 0,
+        "rightPeak": 0.009293046779930592,
+        "rightRms": 0.0007765308127337864
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "deepfilter",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.58258056640625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.4657895565032959,
+        "leftRms": 0.05165846392519551,
+        "maxDifference": 0,
+        "rightPeak": 0.4657895565032959,
+        "rightRms": 0.05165846392519551
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "deepfilter_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.01593017578125,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.012741366401314735,
+        "leftRms": 0.0017018923279870821,
+        "maxDifference": 0,
+        "rightPeak": 0.012741366401314735,
+        "rightRms": 0.0017018923279870821
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "deepfilter_30",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.58099365234375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.46455812454223633,
+        "leftRms": 0.05151854888061902,
+        "maxDifference": 0,
+        "rightPeak": 0.46455812454223633,
+        "rightRms": 0.05151854888061902
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "deepfilter_30_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.017730712890625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.014178074896335602,
+        "leftRms": 0.001889136231657297,
+        "maxDifference": 0,
+        "rightPeak": 0.014178074896335602,
+        "rightRms": 0.001889136231657297
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "deepfilter_45",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.580535888671875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.46421119570732117,
+        "leftRms": 0.051479900358640966,
+        "maxDifference": 0,
+        "rightPeak": 0.46421119570732117,
+        "rightRms": 0.051479900358640966
+      }
+    },
+    {
+      "id": "tam-001",
+      "version": "deepfilter_45_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "0.870476",
+      "layout": null,
+      "sample_peak": 0.018218994140625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 41782,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.014571189880371094,
+        "leftRms": 0.0019401795650868302,
+        "maxDifference": 0,
+        "rightPeak": 0.014571189880371094,
+        "rightRms": 0.0019401795650868302
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "original",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.4962158203125,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.39901596307754517,
+        "leftRms": 0.03930354316105458,
+        "maxDifference": 0,
+        "rightPeak": 0.39901596307754517,
+        "rightRms": 0.03930354316105458
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "baseline",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.627960205078125,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.5049489140510559,
+        "leftRms": 0.04973821660545539,
+        "maxDifference": 0,
+        "rightPeak": 0.5049489140510559,
+        "rightRms": 0.04973821660545539
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "candidate",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.627960205078125,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.5049489140510559,
+        "leftRms": 0.04973456675375222,
+        "maxDifference": 0,
+        "rightPeak": 0.5049489140510559,
+        "rightRms": 0.04973456675375222
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "leading",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.100000",
+      "layout": null,
+      "sample_peak": 0.0106201171875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 4800,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.008546930737793446,
+        "leftRms": 0.0017994895027135045,
+        "maxDifference": 0,
+        "rightPeak": 0.008546930737793446,
+        "rightRms": 0.0017994895027135045
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "trailing",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "0.040000",
+      "layout": null,
+      "sample_peak": 0.005584716796875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 1920,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.004469078034162521,
+        "leftRms": 0.0010498503549268587,
+        "maxDifference": 0,
+        "rightPeak": 0.004469078034162521,
+        "rightRms": 0.0010498503549268587
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "fft_moderate",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.62713623046875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.5043256878852844,
+        "leftRms": 0.04973004250998999,
+        "maxDifference": 0,
+        "rightPeak": 0.5043256878852844,
+        "rightRms": 0.04973004250998999
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "fft_moderate_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.003814697265625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.00308070401661098,
+        "leftRms": 0.00046047892457380603,
+        "maxDifference": 0,
+        "rightPeak": 0.00308070401661098,
+        "rightRms": 0.00046047892457380603
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "fft_strong",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.62567138671875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.5032309889793396,
+        "leftRms": 0.049712186777426115,
+        "maxDifference": 0,
+        "rightPeak": 0.5032309889793396,
+        "rightRms": 0.049712186777426115
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "fft_strong_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.00872802734375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.007038917392492294,
+        "leftRms": 0.0009358830586363043,
+        "maxDifference": 0,
+        "rightPeak": 0.007038917392492294,
+        "rightRms": 0.0009358830586363043
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "deepfilter",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.60302734375,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.4848112165927887,
+        "leftRms": 0.04722201675692344,
+        "maxDifference": 0,
+        "rightPeak": 0.4848112165927887,
+        "rightRms": 0.04722201675692344
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "deepfilter_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.03631591796875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.028863921761512756,
+        "leftRms": 0.0036273386814732987,
+        "maxDifference": 0,
+        "rightPeak": 0.028863921761512756,
+        "rightRms": 0.0036273386814732987
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "deepfilter_30",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.60028076171875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.4825880229473114,
+        "leftRms": 0.04695547294813818,
+        "maxDifference": 0,
+        "rightPeak": 0.4825880229473114,
+        "rightRms": 0.04695547294813818
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "deepfilter_30_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.040252685546875,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.03196638450026512,
+        "leftRms": 0.004019134126179191,
+        "maxDifference": 0,
+        "rightPeak": 0.03196638450026512,
+        "rightRms": 0.004019134126179191
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "deepfilter_45",
+      "codec": "pcm_s16le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.599517822265625,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.481966495513916,
+        "leftRms": 0.04688235365745563,
+        "maxDifference": 0,
+        "rightPeak": 0.481966495513916,
+        "rightRms": 0.04688235365745563
+      }
+    },
+    {
+      "id": "tam-002",
+      "version": "deepfilter_45_residue",
+      "codec": "pcm_f32le",
+      "sample_rate": "44100",
+      "duration": "1.035918",
+      "layout": null,
+      "sample_peak": 0.04132080078125,
+      "decoded_channels": 1,
+      "decoded_rate": 48000,
+      "decoded_frames": 49724,
+      "stereo": {
+        "correlation": 1,
+        "leftPeak": 0.03284390643239021,
+        "leftRms": 0.004126621410940188,
+        "maxDifference": 0,
+        "rightPeak": 0.03284390643239021,
+        "rightRms": 0.004126621410940188
+      }
+    }
+  ]
+}

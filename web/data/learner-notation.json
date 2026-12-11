@@ -1,0 +1,1001 @@
+{
+  "schema": "svarachanam.learner-notation/v2",
+  "sounds": [
+    {
+      "id": "nasal-dental",
+      "ipa": "n̪",
+      "deva": "न",
+      "codepoints": [
+        "U+0928"
+      ],
+      "native_examples": {
+        "ta": "ந",
+        "kn": "ನ",
+        "ml": "ന"
+      }
+    },
+    {
+      "id": "nasal-alveolar",
+      "ipa": "n",
+      "deva": "ऩ",
+      "codepoints": [
+        "U+0929"
+      ],
+      "canonical_decomposition": [
+        "U+0928",
+        "U+093C"
+      ],
+      "native_examples": {
+        "ta": "ன",
+        "ml": "ഩ (historical); modern ന may represent multiple places"
+      }
+    },
+    {
+      "id": "nasal-retroflex",
+      "ipa": "ɳ",
+      "deva": "ण",
+      "codepoints": [
+        "U+0923"
+      ],
+      "native_examples": {
+        "ta": "ண",
+        "kn": "ಣ",
+        "ml": "ണ"
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "nasal-dental-retroflex",
+      "roles": [
+        "dental",
+        "retroflex"
+      ]
+    },
+    {
+      "id": "nasal-alveolar-retroflex",
+      "roles": [
+        "ordinary",
+        "retroflex"
+      ],
+      "stable_legacy_ids": [
+        "millet-class",
+        "fruit-calculate",
+        "n-contrast"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "lang": "ta",
+      "native": "தினை",
+      "learner_deva": "तिऩै",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "திணை",
+      "learner_deva": "तिणै",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "கனி",
+      "learner_deva": "कऩि",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "கணி",
+      "learner_deva": "कणि",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "பனி",
+      "learner_deva": "पऩि",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "பணி",
+      "learner_deva": "पणि",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "அரசு",
+      "learner_deva": "अरसु",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "மணம்",
+      "learner_deva": "मणम्",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "பல்லி",
+      "learner_deva": "पल्लि",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "பள்ளி",
+      "learner_deva": "पळ्ळि",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "ta",
+      "native": "நீலம்",
+      "learner_deva": "नीलम्",
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": null
+    },
+    {
+      "lang": "kn",
+      "native": "ಅನ್ನ",
+      "learner_deva": "अन्न",
+      "expected_ipa": "/an̪ːa/",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": "de2f13effea41d3f15d0267cc8f7bf3f17b81e75526076bc5989da53671ca5ff"
+    },
+    {
+      "lang": "kn",
+      "native": "ಅಣ್ಣ",
+      "learner_deva": "अण्ण",
+      "expected_ipa": "/aɳːa/",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Provisional lexical guide; not a recording transcription.",
+      "source_sha256": "6b74b4c45c1f5a984716f7902f98b72dc3dbd285c2946fe9cf644b5832985cdc"
+    },
+    {
+      "lang": "mr",
+      "native": "अनुक्रमांक",
+      "learner_deva": null,
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "partial-observation",
+      "evidence": "A voiced vowel follows the stop release in this recording; exact quality is uncertain. The listener reported an O-like ending.",
+      "source_sha256": "831d8fa0ab162b78f8a9cb20f8bc752cf8ad4fbd370ec62d0592e8ecdaecf730",
+      "revision": "marathi-ending-027",
+      "observed_final": {
+        "vowel_present": true,
+        "quality": null,
+        "observation": "voicing and sustained formants",
+        "time_s": [
+          1.32,
+          1.44
+        ]
+      }
+    },
+    {
+      "lang": "mr",
+      "native": "अणुक्रमांक",
+      "learner_deva": null,
+      "expected_ipa": null,
+      "observed_ipa": null,
+      "notation_status": "partial-observation",
+      "evidence": "A voiced vowel follows the stop release in this recording; exact quality is uncertain. The listener reported an O-like ending.",
+      "source_sha256": "b2a134d083bb345a67c7555c313734b5636ef6c5645722821384ce913788ad82",
+      "revision": "marathi-ending-027",
+      "observed_final": {
+        "vowel_present": true,
+        "quality": null,
+        "observation": "voicing and sustained formants",
+        "time_s": [
+          1.3,
+          1.38
+        ]
+      }
+    },
+    {
+      "lang": "mr",
+      "native": "न",
+      "learner_deva": "न",
+      "expected_ipa": "/n̪ə/",
+      "observed_ipa": null,
+      "source_sha256": "d338524926f65703e68f2e2cb52c72c30cfcaab516bc3dcfb0731b77d66fabba",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "ण",
+      "learner_deva": "ण",
+      "expected_ipa": "/ɳə/",
+      "observed_ipa": null,
+      "source_sha256": "2cb2cf040d6d37108361460f7ba8893a400adb56c15aee5b2c7179bf282f6d14",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "ना",
+      "learner_deva": "ना",
+      "expected_ipa": "/n̪aː/",
+      "observed_ipa": null,
+      "source_sha256": "462dbd04a55edb422fa9eaa6014a73a21f91cef20acaf01ce34cfd27f53295bc",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णा",
+      "learner_deva": "णा",
+      "expected_ipa": "/ɳaː/",
+      "observed_ipa": null,
+      "source_sha256": "a5eb3022c7f09d21ac54665fc0f057052cdba440bfa85aadbfae51a2eb25e2fb",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "नि",
+      "learner_deva": "नि",
+      "expected_ipa": "/n̪i/",
+      "observed_ipa": null,
+      "source_sha256": "047b61e3dcd98ed648b48f6dff8348f8fd482fa632366bac30c5bbe776d46832",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णि",
+      "learner_deva": "णि",
+      "expected_ipa": "/ɳi/",
+      "observed_ipa": null,
+      "source_sha256": "1696a5990ce9efafeb23dfe210f3d330cfc56b36f557afe08ec57f2938494ed2",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "नी",
+      "learner_deva": "नी",
+      "expected_ipa": "/n̪iː/",
+      "observed_ipa": null,
+      "source_sha256": "757e1f89740417a07e2dead33f3c6e0f0110e76d0cd0908845d01667ab4ce161",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णी",
+      "learner_deva": "णी",
+      "expected_ipa": "/ɳiː/",
+      "observed_ipa": null,
+      "source_sha256": "d22f320fc3ac7dec2e85b6449161095e2dc6224437942c6dcc33e80da279ee96",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "नु",
+      "learner_deva": "नु",
+      "expected_ipa": "/n̪u/",
+      "observed_ipa": null,
+      "source_sha256": "f9b8b2311c290f03bcd6a716db3cf9a0a418eb516d36dbcee1276cdd756fe440",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णु",
+      "learner_deva": "णु",
+      "expected_ipa": "/ɳu/",
+      "observed_ipa": null,
+      "source_sha256": "8c32ae1caa5c878b81f5e282e47391d79f44d30b513d681ee8b6fb4862b5588b",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "नू",
+      "learner_deva": "नू",
+      "expected_ipa": "/n̪uː/",
+      "observed_ipa": null,
+      "source_sha256": "c7b1ebed44ab6dd071c2ada6be550d943c136484df77f188e277bff1e1e96b2f",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णू",
+      "learner_deva": "णू",
+      "expected_ipa": "/ɳuː/",
+      "observed_ipa": null,
+      "source_sha256": "867e16806f94fad14f4c2960fc58baf26fae08a2204eb6f2eaeaa39e3187f391",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "ने",
+      "learner_deva": "ने",
+      "expected_ipa": "/n̪e/",
+      "observed_ipa": null,
+      "source_sha256": "97f67c6d7d46c1ded3b4cf20e173a49836159e6ba650b48b920439994d21252c",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णे",
+      "learner_deva": "णे",
+      "expected_ipa": "/ɳe/",
+      "observed_ipa": null,
+      "source_sha256": "34a631f7b55bb34ef826a9c8a55544a97d1c18519c7b0b1ea12b86d1e8f657a6",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "नो",
+      "learner_deva": "नो",
+      "expected_ipa": "/n̪o/",
+      "observed_ipa": null,
+      "source_sha256": "31c58fd2aa7b29aba77fc337be5e170132bccbfa5751ce8284471f6992040e3f",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णो",
+      "learner_deva": "णो",
+      "expected_ipa": "/ɳo/",
+      "observed_ipa": null,
+      "source_sha256": "15fbd53f4485407b149026eb8ab786e78dde833f7d9b33787d05ff2a9b57771b",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "नं",
+      "learner_deva": "नं",
+      "expected_ipa": "/n̪ə̃/",
+      "observed_ipa": null,
+      "source_sha256": "afed112afc252ba8265c45d169a4f99972b1618a2d81a53d053043b8b3015492",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "णं",
+      "learner_deva": "णं",
+      "expected_ipa": "/ɳə̃/",
+      "observed_ipa": null,
+      "source_sha256": "379d5f8f7ac2b152eb33d4ada83709aade9374237db6bc5000216c50a6c555f9",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "मन",
+      "learner_deva": "मन्",
+      "expected_ipa": "/mən̪/",
+      "observed_ipa": null,
+      "source_sha256": "d4fbbbd8a00fd7e50613b546a0984ce11925588550cf73888962e99f03012c3e",
+      "notation_status": "expected",
+      "evidence": "Lexical candidate; verify spoken final vowel and nasal place independently."
+    },
+    {
+      "lang": "mr",
+      "native": "मण",
+      "learner_deva": "मण्",
+      "expected_ipa": "/məɳ/",
+      "observed_ipa": null,
+      "source_sha256": "a6bde278fcdfcb8d357d355ba192b82e23116e0f411f5ac3bed39f6cc76a8e02",
+      "notation_status": "expected",
+      "evidence": "Lexical candidate; verify spoken final vowel and nasal place independently."
+    },
+    {
+      "lang": "kn",
+      "native": "ನೀ",
+      "learner_deva": "नी",
+      "expected_ipa": "/n̪iː/",
+      "observed_ipa": null,
+      "source_sha256": "5f846f7c23c7f27d7117289bf43ad387282b0a8d0e2c7bd18b0414d4b588f2ce",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣೀ",
+      "learner_deva": "णी",
+      "expected_ipa": "/ɳiː/",
+      "observed_ipa": null,
+      "source_sha256": "6bd2358fe2ae2b2747f846486f3da0fdfef2b552448264cdbd93fce9c7b7e327",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನು",
+      "learner_deva": "नु",
+      "expected_ipa": "/n̪u/",
+      "observed_ipa": null,
+      "source_sha256": "9ffec0bd7eef05fa364495ddaaef36a1bf8f4e11123c6093d0bac7c1b77a86bc",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣು",
+      "learner_deva": "णु",
+      "expected_ipa": "/ɳu/",
+      "observed_ipa": null,
+      "source_sha256": "775957ceb3d4a1354e531a32e692ac60df440bb3fe11edd0baa36b5a666328e2",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನೂ",
+      "learner_deva": "नू",
+      "expected_ipa": "/n̪uː/",
+      "observed_ipa": null,
+      "source_sha256": "38655b6699515ad9ac826c83ad313b631ac4a52b422cb1f86b40abd4e043f149",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣೂ",
+      "learner_deva": "णू",
+      "expected_ipa": "/ɳuː/",
+      "observed_ipa": null,
+      "source_sha256": "1248f514a5255dbb9d762fd837e670b2ca26ad40f3d7a9b86caf9db5d86bcfe4",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನೆ",
+      "learner_deva": "नॆ",
+      "expected_ipa": "/n̪e/",
+      "observed_ipa": null,
+      "source_sha256": "3f001a13145d42c72181e13d6d9c02676245077fc280fecdb0315d272917bc1d",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣೆ",
+      "learner_deva": "णॆ",
+      "expected_ipa": "/ɳe/",
+      "observed_ipa": null,
+      "source_sha256": "ee5288a11ab90a984e269df10d049c0a1a207c7b4f53676748160b1d86593efb",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನೇ",
+      "learner_deva": "ने",
+      "expected_ipa": "/n̪eː/",
+      "observed_ipa": null,
+      "source_sha256": "f43f73d599e313861e1ee23b6ca4b53ff5645fdd8428913ebace3a9ad0012fbc",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣೇ",
+      "learner_deva": "णे",
+      "expected_ipa": "/ɳeː/",
+      "observed_ipa": null,
+      "source_sha256": "dd98be5518efe22b378ae10cd7f5d809cda164108597eb016fa3ea8ecef3a80e",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನೊ",
+      "learner_deva": "नॊ",
+      "expected_ipa": "/n̪o/",
+      "observed_ipa": null,
+      "source_sha256": "7a4a156a71b19edc5c0774a91b618c298652c524ae820511c48cf5d53600b236",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣೊ",
+      "learner_deva": "णॊ",
+      "expected_ipa": "/ɳo/",
+      "observed_ipa": null,
+      "source_sha256": "a96679c54df8e3e337e385ec2b32a890386432eb5465ae4e30f5a71d0301e239",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನೋ",
+      "learner_deva": "नो",
+      "expected_ipa": "/n̪oː/",
+      "observed_ipa": null,
+      "source_sha256": "c46f95692954bb02bbac757d9fc520a50e338642b693d2517c3f6311abca2fda",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣೋ",
+      "learner_deva": "णो",
+      "expected_ipa": "/ɳoː/",
+      "observed_ipa": null,
+      "source_sha256": "cfa5caf9b37b3ede5da21dae3a468b6ad1bfa45f3a589a9afd017b28281b7065",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನ",
+      "learner_deva": "न",
+      "expected_ipa": "/n̪a/",
+      "observed_ipa": null,
+      "source_sha256": "cb50e013c74ab65737b30eda244c40b059b99b166c20fbd6c397ae61ee1e4b05",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣ",
+      "learner_deva": "ण",
+      "expected_ipa": "/ɳa/",
+      "observed_ipa": null,
+      "source_sha256": "ec60d4dfc9e087089bb25a40f1c4d2e4a9de987dd78bc782c685437392f0f579",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನಾ",
+      "learner_deva": "ना",
+      "expected_ipa": "/n̪aː/",
+      "observed_ipa": null,
+      "source_sha256": "96fa5ae1f5287cc50862d38d22a62c129b164f81718f84f58231e704b63f025b",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣಾ",
+      "learner_deva": "णा",
+      "expected_ipa": "/ɳaː/",
+      "observed_ipa": null,
+      "source_sha256": "f0cd8f92a6afb845bcff157d66b04165b98251f06e53153da78e0bf7b3d9bb14",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ನಿ",
+      "learner_deva": "नि",
+      "expected_ipa": "/n̪i/",
+      "observed_ipa": null,
+      "source_sha256": "1076d1b0dea2c90c0572c47107514dbaf52a1673ed65ce67686ebd5b4f78b954",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "kn",
+      "native": "ಣಿ",
+      "learner_deva": "णि",
+      "expected_ipa": "/ɳi/",
+      "observed_ipa": null,
+      "source_sha256": "5b3878002abc6554942b527808e4b2ce256d50a8225eeceeb3e7a57230f98ad7",
+      "notation_status": "expected",
+      "evidence": "Source prompt and language-specific vowel notation; exact realization not verified."
+    },
+    {
+      "lang": "mr",
+      "native": "तीन",
+      "learner_deva": null,
+      "expected_ipa": "t̪in",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "05985345a676a5a0c62597b19ae18dea8e1f02c24060a0adf2b11a467e0b80b0"
+    },
+    {
+      "lang": "mr",
+      "native": "बाण",
+      "learner_deva": null,
+      "expected_ipa": "baɳ",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "17353bfb883e2965b0e9c87b0eade3d15e53b5dfd94f673366b7e1481e223acd"
+    },
+    {
+      "lang": "mr",
+      "native": "दोन",
+      "learner_deva": null,
+      "expected_ipa": "d̪on",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "3851c1158a9c415a94f1d23237cb335e289a40f60fcec04acb3d0d57af20242e"
+    },
+    {
+      "lang": "mr",
+      "native": "एकोणीस",
+      "learner_deva": null,
+      "expected_ipa": "e.ko.ɳis",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "214e4c64eea1a1128ca749263b267bd737a831619b02511b4c5551de1a0c3729"
+    },
+    {
+      "lang": "mr",
+      "native": "महिना",
+      "learner_deva": null,
+      "expected_ipa": "mə.ɦi.na",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "d7cb28c2686d4acc3bc642ea523e02c043de125b30523bb60c98f2aea122fbdd"
+    },
+    {
+      "lang": "mr",
+      "native": "क्षण",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "628cf9a8ed7da23a6b740e1b4dd5442c675d0d8e791978e863f0799d6e51256f"
+    },
+    {
+      "lang": "mr",
+      "native": "मान",
+      "learner_deva": null,
+      "expected_ipa": "man",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "fcec5c10eb21eded8ad4b3834aab1174e2f3c3a8ca04675541c836bbce3c53ad"
+    },
+    {
+      "lang": "mr",
+      "native": "एकोणतीस",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "5c37c46d2641985b757f0a5b36d4a9e644238ccede9586cac3349e3364b1083f"
+    },
+    {
+      "lang": "mr",
+      "native": "नऊ",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "b60bdaebfeef37515480ce4136d06b931e70b679cfd833e36fa80d5b595e7631"
+    },
+    {
+      "lang": "mr",
+      "native": "एकोणचाळीस",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "396d195dc69674e53ecefd6a4dbda1842f597088cb7e29a88289ea784c0b2598"
+    },
+    {
+      "lang": "mr",
+      "native": "नातू",
+      "learner_deva": null,
+      "expected_ipa": "na.t̪u",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "a4ecb4957f05f9128a5e71330e51bbe69af9377a03cc721e8261fbf0e83cfe44"
+    },
+    {
+      "lang": "mr",
+      "native": "काकण",
+      "learner_deva": null,
+      "expected_ipa": "ka.kəɳ",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "085fabdfdd6e097da9a9d37288e96a655c643b2f8fdb41c2614c0d047b5be0db"
+    },
+    {
+      "lang": "mr",
+      "native": "सोने",
+      "learner_deva": null,
+      "expected_ipa": "so.ne ~ so.nə",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "66044f99f80678a034fb6285127ca122957e3914c9d080806ee109f7abfa7d10"
+    },
+    {
+      "lang": "mr",
+      "native": "पाषाण",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "e956a24c21be2f47eeb702cbbc9311a079bb4a8988f051e193a8d34dcbb1f3bb"
+    },
+    {
+      "lang": "mr",
+      "native": "सामना",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "81ecdd82c72a0eb68614a3af9dd55e446a64bef5eacad92ea65e574d53caae21"
+    },
+    {
+      "lang": "mr",
+      "native": "लावणी",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "e903bdf4d3ab4127d4613dc348596cc44cd0ebf15c755f0f0008a5160fcfeaf0"
+    },
+    {
+      "lang": "mr",
+      "native": "सोनेरी",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "217303ca4d36ccd813224523cbdaeec1a0ce949aa055218b6e8fbb9343240c8f"
+    },
+    {
+      "lang": "mr",
+      "native": "शहाणे",
+      "learner_deva": null,
+      "expected_ipa": "ɕə.ɦa.ɳe ~ ɕa.ɳe",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "af3e7152728271bb4449423d01aac377242b7d7960b7328d496d5456c76bb346"
+    },
+    {
+      "lang": "mr",
+      "native": "सुवासिनी",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "6f0cfc6249579fbdeaada5bbb6758c6d5fc624ddc0f5b6528e5d66ee8a9137bb"
+    },
+    {
+      "lang": "mr",
+      "native": "पुणे",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "9a5657478e7a2601478a4a52f50b7954bce0ad50024bc1bf0011b46a21d45ad3"
+    },
+    {
+      "lang": "mr",
+      "native": "चेतना",
+      "learner_deva": null,
+      "expected_ipa": "t͡ɕet̪.na",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "8c7204d40c4a7a7c978901dc4cb77d3e968886c8522ac25583db16c0f1efc565"
+    },
+    {
+      "lang": "mr",
+      "native": "गणपती",
+      "learner_deva": null,
+      "expected_ipa": "ɡəɳ.pə.t̪i",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "60bd20323c36a57912e58091f14bb428cdfc4eb586682bc2f704bec5a651f169"
+    },
+    {
+      "lang": "mr",
+      "native": "ध्यान",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "041a48f4193acb5e847926d141c96ad88c040a0ab4207031a2d7ea18e37b2f02"
+    },
+    {
+      "lang": "mr",
+      "native": "प्राण",
+      "learner_deva": null,
+      "expected_ipa": "pɾaɳ",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "d07300586edb0e032dca5e0c227270c4b5cb8cf90cce68e92e3791b01a40d62c"
+    },
+    {
+      "lang": "mr",
+      "native": "नियम",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "4df2637c1cddc55c3e8dd83a0fce1d71c319c3b1ab84165bea4160a02d1eb815"
+    },
+    {
+      "lang": "mr",
+      "native": "राजकारण",
+      "learner_deva": null,
+      "expected_ipa": "ɾad͡ʑ.ka.ɾəɳ",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "5b8178a5b52aaa41de6eedc0ccc407a24e53453d2e44b148d706667a8e6163b4"
+    },
+    {
+      "lang": "mr",
+      "native": "मनुका",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "d2bf678992c519df999a0a3b81501bc33481fd4431d3052b72495a9d57f6b59a"
+    },
+    {
+      "lang": "mr",
+      "native": "राजकारणी",
+      "learner_deva": null,
+      "expected_ipa": "ɾad͡ʑ.kaɾ.ɳi",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "2162bb8b662fa00e2dfc0a53937b9b403fc158b28e0c2d5a1d7bd48cd118c6ed"
+    },
+    {
+      "lang": "mr",
+      "native": "कान",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "14642ab69264b5c507f96f3a47b1980cdc717adbd77e579a8f3ad183ace5cad0"
+    },
+    {
+      "lang": "mr",
+      "native": "कण",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "449f4dfa4f4e8250c4941eccd74b7c609b620a6d76b63ebb3fdccc22517dd4d5"
+    },
+    {
+      "lang": "mr",
+      "native": "पान",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "baef67725b81529a91598f9182dd42b6267458e0d8c1f9218a33445e177d61d8"
+    },
+    {
+      "lang": "mr",
+      "native": "पाणी",
+      "learner_deva": null,
+      "expected_ipa": "/ɳ/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "118cdc4cc45336c6b6f0d725c91933bbf5f44924dfde6db40d823d2da4cc416e"
+    },
+    {
+      "lang": "mr",
+      "native": "भगवान",
+      "learner_deva": null,
+      "expected_ipa": "/n̪/ target",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "4398da43f1682c5b1938a0b8e2403c555818520c35428886ce358fdf51296ddb"
+    },
+    {
+      "lang": "mr",
+      "native": "होणे",
+      "learner_deva": null,
+      "expected_ipa": "ɦo.ɳe ~ ɦo.ɳə",
+      "observed_ipa": null,
+      "notation_status": "expected",
+      "evidence": "Original Marathi spelling; expected sound from lexical context, not an observed whole-word transcription.",
+      "source_sha256": "ec1020f809c2d8ab9950bd6b9a471b735b265081d08b427c0e1cf086d7ec6ca6"
+    }
+  ],
+  "legacy": {
+    "lang": "ta",
+    "speaker": "Booradleyp",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "pairs": [
+      {
+        "id": "millet-class",
+        "words": [
+          "தினை",
+          "திணை"
+        ]
+      },
+      {
+        "id": "fruit-calculate",
+        "words": [
+          "கனி",
+          "கணி"
+        ]
+      }
+    ]
+  }
+}

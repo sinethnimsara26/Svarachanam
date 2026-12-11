@@ -1,0 +1,11 @@
+{
+  "mr-mind-unit": [
+    {
+      "role": "dental",
+      "source_sha256": "d4fbbbd8a00fd7e50613b546a0984ce11925588550cf73888962e99f03012c3e",
+      "start": 31680,
+      "end": 32640,
+      "evidence": "Independent Praat check at frame midpoint estimates F0 182.81 Hz before and 181.90 Hz after DFN; waveform remains periodic. DFN45 reduced this voiced 20 ms region at 0.660 s by 11.19 dB RMS. Nasal or adjacent voiced energy may be attenuated; do not assume removable noise."
+    }
+  ]
+}

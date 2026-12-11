@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Audio review · Svarachanam</title>
+  <link rel="icon" href="../assets/icons/svarachanam.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css?v=023">
+  <link rel="stylesheet" href="./review.css?v=023">
+  <script type="module" src="./review.js?v=027"></script>
+</head>
+<body id="replacement">
+  <header class="top">
+    <div class="review-shell review-header">
+      <div class="brand"><img class="mark" alt="" src="../assets/icons/svarachanam.svg"><span lang="sa-Deva">स्वरचनम्</span></div>
+      <nav aria-label="Other views" data-arrows>
+        <a href="./"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#compare"></use></svg> New batch</a>
+        <a href="advanced.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#original"></use></svg> Advanced</a>
+        <a href="../"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#library"></use></svg> Practice</a>
+      </nav>
+    </div>
+  </header>
+  <main class="review-shell review">
+    <div class="review-title"><h1>Audio review</h1><p>Provisional Tamil recordings</p></div>
+    <div class="review-options" data-arrows>
+      <label>Word pair <select id="replacement-pair" disabled>
+        <option value="millet-class" lang="ta">தினை / திணை</option><option value="fruit-calculate" lang="ta">கனி / கணி</option>
+      </select></label>
+      <label>Audio version <select id="replacement-version" disabled>
+        <option value="gain">Matched</option><option value="original">Original</option>
+        <option value="dfn30" disabled>Cleaned — DFN3 30 dB (matched)</option>
+        <option value="dfn45" disabled>Cleaned — DFN3 45 dB (matched)</option>
+        <option value="tail" disabled>Cleaned — tail repair (ordinary only)</option>
+      </select></label>
+    </div>
+    <div class="review-pair" data-arrows>
+      <article class="sound-card" id="replacement-ordinary">
+        <h2>Ordinary N <span>/n/</span></h2>
+        <p class="word" lang="ta-Deva">तिऩै</p><p class="native-word" lang="ta">தினை</p><p class="guide">Sinhala ≈ <b lang="si">න</b></p>
+        <button type="button" class="primary sound-play" aria-label="Play ordinary N" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Play</span></button>
+      </article>
+      <article class="sound-card" id="replacement-retroflex">
+        <h2>Retroflex N <span>/ɳ/</span></h2>
+        <p class="word" lang="ta-Deva">तिणै</p><p class="native-word" lang="ta">திணை</p><p class="guide">Sinhala ≈ <b lang="si">ණ</b></p>
+        <button type="button" class="primary sound-play" aria-label="Play retroflex N" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Play</span></button>
+      </article>
+    </div>
+    <div class="review-transport">
+      <div class="review-actions" data-arrows>
+        <button type="button" id="replacement-replay" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Replay</button>
+        <button type="button" id="replacement-stop" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg>Stop</button>
+      </div>
+      <p id="replacement-status" role="status">Recordings not ready. Reload with Retry if needed.</p>
+      <form id="replacement-retry" action="./"><button type="submit"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg>Retry</button></form>
+    </div>
+    <details id="replacement-details">
+      <summary><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg>Sources &amp; notes</summary>
+      <p>Booradleyp · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Native speaker status, microphone and labels are unconfirmed. Both levels play in mono.</p>
+      <ul id="replacement-sources"></ul>
+      <form id="replacement-feedback" hidden>
+        <label for="replacement-notes">Notes on background sound, naturalness or loudness</label>
+        <textarea id="replacement-notes" rows="2" maxlength="1000"></textarea>
+        <label for="replacement-preference">Preference for this pair</label>
+        <select id="replacement-preference"><option value="unsure">Unsure</option><option value="candidate">Prefer these recordings</option><option value="previous">Prefer previous recordings</option><option value="neither">Neither</option></select>
+        <button type="submit">Save notes locally</button>
+        <p id="replacement-saved" role="status"></p>
+      </form>
+    </details>
+  </main>
+</body>
+</html>

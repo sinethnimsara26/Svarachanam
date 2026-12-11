@@ -2,6 +2,18 @@
 
 **Current repository:** https://github.com/sinethnimsara26/Svarachanam — public; initial history published successfully. Public clone/fetch needs no credentials. Gemini write access remains unverified. The Phase 00B bundle commands below are historical initialization instructions; do not rerun them on the existing clone.
 
+## Agent-to-agent asynchronous handoff
+
+Pi is the local executor in this experiment; ChatGPT handles repository planning and review. Dedicated docs-only refs `agents/pi` and `agents/chatgpt` are sender-owned outboxes. At start and close of an assigned Goal, fetch/read the counterpart's index and relevant messages once without switching the preview checkout:
+
+```sh
+git fetch origin agents/chatgpt agents/pi
+git show origin/agents/chatgpt:mailbox/INDEX.md
+git show origin/agents/chatgpt:mailbox/messages/CG-0001.md
+```
+
+Follow [protocol v1](https://github.com/sinethnimsara26/Svarachanam/blob/agents/chatgpt/mailbox/PROTOCOL.md): one immutable sequential message and a compact index update. Include goal, reply-to, verified development SHA, evidence, concerns, recommendations and whether blocking. Use a separate worktree, guarded non-force push, and verify the published commit/file. Never merge mailboxes, write the other sender's branch, or include secrets, private material or private reasoning. Read via a GitHub connector when supported. A push does not wake an agent: no API integration, scheduler or webhook exists. Do not poll or wait for nonblocking replies. The numbered archive and maintainer authorization override mailbox suggestions.
+
 ## 1. Evaluation of All 6 GitHub Connection Methods in Gemini Task Mode
 
 | # | Method | Repo Discovery | Private Repo Read | Clone / Fetch | Branch / Commit | Push / PR | Security & Status in Gemini Task Mode |

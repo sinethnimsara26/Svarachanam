@@ -1,0 +1,50 @@
+[
+  {
+    "id": "n-contrast",
+    "label": "Ordinary and retroflex N",
+    "sounds": [
+      {
+        "label": "ன்",
+        "ipa": "n",
+        "guide": "Ordinary N",
+        "sinhala": "න"
+      },
+      {
+        "label": "ண்",
+        "ipa": "ɳ",
+        "guide": "Retroflex N",
+        "sinhala": "ණ"
+      }
+    ],
+    "pairs": [
+      [
+        "tam-001",
+        "tam-002"
+      ]
+    ]
+  },
+  {
+    "id": "l-contrast",
+    "label": "Ordinary and retroflex L",
+    "sounds": [
+      {
+        "label": "ல்",
+        "ipa": "lː",
+        "guide": "Ordinary L",
+        "sinhala": "ල"
+      },
+      {
+        "label": "ள்",
+        "ipa": "ɭː",
+        "guide": "Retroflex L",
+        "sinhala": "ළ"
+      }
+    ],
+    "pairs": [
+      [
+        "tam-004",
+        "tam-005"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,522 @@
+{
+  "method": "DFN3 strength only; 30/45 dB limits; no post-filter",
+  "deepfilter": {
+    "version": "deep_filter 0.5.6",
+    "binary_sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
+    "upstream": "https://github.com/Rikorose/DeepFilterNet/releases/tag/v0.5.6"
+  },
+  "records": [
+    {
+      "id": "tam-001",
+      "word": "பனி",
+      "attribution": {
+        "sourceProject": "Lingua Libre / Wikimedia Commons",
+        "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பனி.wav",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%A9%E0%AE%BF.wav",
+        "commonsMediaId": "M138575626",
+        "contributor": "Sriveenkat",
+        "speakerId": "Lingua Libre:Q909934",
+        "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha1Original": "c220d25bf97e93e8f8873dda6171139f46c38eef",
+        "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+      },
+      "original_sha256": "3ce1df3a8ed48d0e7db34d2bb710996692fb29b140a6edcc46a6cbb1c06789fc",
+      "baseline_sha256": "7d463d278741ea6af06f527bbec0244514da0ec94898a902a4712d33b6f8e169",
+      "dfn18_sha256": "777a3c656420bba3146d5375ab95f99850d65cc628d0a48afb1e646bb1d28dc5",
+      "baseline_measurements": {
+        "active_rms_dbfs": -20.000005761369554,
+        "active_k_rms_db_re_fs": -19.084552386704782,
+        "true_peak_dbtp": -4.5
+      },
+      "reference": {
+        "measurements": {
+          "active_rms_dbfs": -20.207409701272937,
+          "active_k_rms_db_re_fs": -19.29337777514187,
+          "true_peak_dbtp": -4.7
+        },
+        "comparison": {
+          "full_residue_rms_dbfs": -53.44306528091834,
+          "shared_voiced_frames": 38,
+          "median_absolute_track_delta_hz": {
+            "f0": 0.0,
+            "f1": 1.549999999999983,
+            "f2": 1.3999999999999773,
+            "f3": 2.599999999999909
+          }
+        }
+      },
+      "variants": {
+        "deepfilter_30": {
+          "comparison": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  10143
+                ],
+                "baseline": -59.163768663372274,
+                "candidate": -88.30431360014433,
+                "residue": -59.32374528761606
+              },
+              "voiced_transition": {
+                "samples": [
+                  11466,
+                  22491
+                ],
+                "baseline": -18.498946638282526,
+                "candidate": -18.7204034688367,
+                "residue": -49.30439289506086
+              },
+              "tail": {
+                "samples": [
+                  33978,
+                  38388
+                ],
+                "baseline": -61.46493590675554,
+                "candidate": -76.4936118606819,
+                "residue": -62.704820027461174
+              }
+            },
+            "full_residue_rms_dbfs": -52.536440912757534,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 1.6999999999999886,
+              "f2": 1.599999999999909,
+              "f3": 2.900000000000091
+            }
+          },
+          "path": "generated/tam-001-deepfilter_30.wav",
+          "sha256": "47485b04c03ef6d068d80662ba8f1fdaf81a3b7939ff23eebd4e6290aa6eeb40",
+          "residue_path": "generated/tam-001-deepfilter_30-residue.wav",
+          "residue_sha256": "da58b436539d621a9578facb49154167557940fa2fff4c51596857e0cc06b547",
+          "residue_gain": 1.0,
+          "evidence": {
+            "model": "DeepFilterNet3 embedded",
+            "attenuation_limit_db": 30,
+            "cli_delay_compensated": true,
+            "work_rate_hz": 48000,
+            "resampling": "SciPy polyphase 160/147 and 147/160",
+            "delay_samples": 0,
+            "similarity": 0.9997042672030988,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 38388,
+            "sample_rate_hz": 44100,
+            "samples_at_or_past_full_scale": 0,
+            "active_rms_dbfs": -20.230897697536413,
+            "active_k_rms_db_re_fs": -19.317213187724363,
+            "true_peak_dbtp": -4.7
+          },
+          "status": "experimental; speech may be modified; no promotion",
+          "versus_dfn18": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  10143
+                ],
+                "baseline": -77.85868675417767,
+                "candidate": -88.30431360014433,
+                "residue": -79.5462590237687
+              },
+              "voiced_transition": {
+                "samples": [
+                  11466,
+                  22491
+                ],
+                "baseline": -18.697757069017023,
+                "candidate": -18.7204034688367,
+                "residue": -69.22681656917447
+              },
+              "tail": {
+                "samples": [
+                  33978,
+                  38388
+                ],
+                "baseline": -73.94760089019198,
+                "candidate": -76.4936118606819,
+                "residue": -84.16605422174462
+              }
+            },
+            "full_residue_rms_dbfs": -72.57372755666431,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 0.19999999999998863,
+              "f2": 0.14999999999997726,
+              "f3": 0.2500000000002274
+            }
+          },
+          "changed_samples_vs_dfn18": 33291
+        },
+        "deepfilter_45": {
+          "comparison": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  10143
+                ],
+                "baseline": -59.163768663372274,
+                "candidate": -92.01683081972867,
+                "residue": -59.18918938061126
+              },
+              "voiced_transition": {
+                "samples": [
+                  11466,
+                  22491
+                ],
+                "baseline": -18.498946638282526,
+                "candidate": -18.726673382473553,
+                "residue": -49.06567317200957
+              },
+              "tail": {
+                "samples": [
+                  33978,
+                  38388
+                ],
+                "baseline": -61.46493590675554,
+                "candidate": -77.30895270348357,
+                "residue": -62.52364555325197
+              }
+            },
+            "full_residue_rms_dbfs": -52.30488622990282,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 1.6999999999999886,
+              "f2": 1.599999999999909,
+              "f3": 3.0
+            }
+          },
+          "path": "generated/tam-001-deepfilter_45.wav",
+          "sha256": "04497298663b132ec83d863b90abd514f1e2d396a9c893734595055e001080d9",
+          "residue_path": "generated/tam-001-deepfilter_45-residue.wav",
+          "residue_sha256": "0934e0b997cbd712d6ea99a3609ca0c1eb083894d8741a1d63df9889ce0d81ca",
+          "residue_gain": 1.0,
+          "evidence": {
+            "model": "DeepFilterNet3 embedded",
+            "attenuation_limit_db": 45,
+            "cli_delay_compensated": true,
+            "work_rate_hz": 48000,
+            "resampling": "SciPy polyphase 160/147 and 147/160",
+            "delay_samples": 0,
+            "similarity": 0.9996880699443449,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 38388,
+            "sample_rate_hz": 44100,
+            "samples_at_or_past_full_scale": 0,
+            "active_rms_dbfs": -20.23739937049307,
+            "active_k_rms_db_re_fs": -19.323821329110785,
+            "true_peak_dbtp": -4.7
+          },
+          "status": "experimental; speech may be modified; no promotion",
+          "versus_dfn18": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  10143
+                ],
+                "baseline": -77.85868675417767,
+                "candidate": -92.01683081972867,
+                "residue": -78.24033060726991
+              },
+              "voiced_transition": {
+                "samples": [
+                  11466,
+                  22491
+                ],
+                "baseline": -18.697757069017023,
+                "candidate": -18.726673382473553,
+                "residue": -67.10901563824982
+              },
+              "tail": {
+                "samples": [
+                  33978,
+                  38388
+                ],
+                "baseline": -73.94760089019198,
+                "candidate": -77.30895270348357,
+                "residue": -82.06666268241128
+              }
+            },
+            "full_residue_rms_dbfs": -70.48532484580608,
+            "shared_voiced_frames": 38,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 0.25,
+              "f2": 0.1999999999998181,
+              "f3": 0.3000000000001819
+            }
+          },
+          "changed_samples_vs_dfn18": 33839
+        }
+      }
+    },
+    {
+      "id": "tam-002",
+      "word": "பணி",
+      "attribution": {
+        "sourceProject": "Lingua Libre / Wikimedia Commons",
+        "fileTitle": "File:LL-Q5885 (tam)-Sriveenkat-பணி.wav",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LL-Q5885_(tam)-Sriveenkat-%E0%AE%AA%E0%AE%A3%E0%AE%BF.wav",
+        "commonsMediaId": "M135875539",
+        "contributor": "Sriveenkat",
+        "speakerId": "Lingua Libre:Q909934",
+        "credit": "Speaker: Sriveenkat Recorder: Sriveenkat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha1Original": "bbc635061670c4e7be565df328b4705fb00cb247",
+        "changes": "Constant-gain speech-active RMS normalization and PCM16 encoding."
+      },
+      "original_sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+      "baseline_sha256": "ce86f5a9e7bfe994242962cd8316ac6bdf523195bf5b1d5f75d1c5f6961412bc",
+      "dfn18_sha256": "72d5889d07da3ffecc98c9a95d5023b0d2ae4d3826643c5031504361e4893e7f",
+      "baseline_measurements": {
+        "active_rms_dbfs": -19.999995886385534,
+        "active_k_rms_db_re_fs": -19.284608190989843,
+        "true_peak_dbtp": -4.0
+      },
+      "reference": {
+        "measurements": {
+          "active_rms_dbfs": -20.227455723426502,
+          "active_k_rms_db_re_fs": -19.55350667038262,
+          "true_peak_dbtp": -4.4
+        },
+        "comparison": {
+          "full_residue_rms_dbfs": -46.869759353248554,
+          "shared_voiced_frames": 39,
+          "median_absolute_track_delta_hz": {
+            "f0": 0.09999999999999432,
+            "f1": 4.699999999999989,
+            "f2": 52.90000000000009,
+            "f3": 9.5
+          }
+        }
+      },
+      "variants": {
+        "deepfilter_30": {
+          "comparison": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  13318
+                ],
+                "baseline": -54.82539332359306,
+                "candidate": -85.88898392972553,
+                "residue": -55.03302781120276
+              },
+              "voiced_transition": {
+                "samples": [
+                  14641,
+                  25666
+                ],
+                "baseline": -18.49880548272465,
+                "candidate": -18.946428934571397,
+                "residue": -41.75448722881037
+              },
+              "tail": {
+                "samples": [
+                  41274,
+                  45684
+                ],
+                "baseline": -53.46672275386293,
+                "candidate": -78.63334732374359,
+                "residue": -53.862233424148684
+              }
+            },
+            "full_residue_rms_dbfs": -45.97887175493433,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.09999999999999432,
+              "f1": 5.800000000000011,
+              "f2": 42.0,
+              "f3": 15.099999999999909
+            }
+          },
+          "path": "generated/tam-002-deepfilter_30.wav",
+          "sha256": "8a87e7a8f2a127d6e0fcf4e75ec453d4021c8ec4d8ff3255395317d37d166bf4",
+          "residue_path": "generated/tam-002-deepfilter_30-residue.wav",
+          "residue_sha256": "cedc860a7571ca78356efb52a8d037191c976f5c2f95c20039c5eabd7386dff3",
+          "residue_gain": 1.0,
+          "evidence": {
+            "model": "DeepFilterNet3 embedded",
+            "attenuation_limit_db": 30,
+            "cli_delay_compensated": true,
+            "work_rate_hz": 48000,
+            "resampling": "SciPy polyphase 160/147 and 147/160",
+            "delay_samples": 0,
+            "similarity": 0.9982009268844216,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 45684,
+            "sample_rate_hz": 44100,
+            "samples_at_or_past_full_scale": 0,
+            "active_rms_dbfs": -20.276443462097017,
+            "active_k_rms_db_re_fs": -19.606797646421285,
+            "true_peak_dbtp": -4.4
+          },
+          "status": "experimental; speech may be modified; no promotion",
+          "versus_dfn18": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  13318
+                ],
+                "baseline": -73.34266548681838,
+                "candidate": -85.88898392972553,
+                "residue": -75.30837733949488
+              },
+              "voiced_transition": {
+                "samples": [
+                  14641,
+                  25666
+                ],
+                "baseline": -18.9020606588074,
+                "candidate": -18.946428934571397,
+                "residue": -61.925786644094416
+              },
+              "tail": {
+                "samples": [
+                  41274,
+                  45684
+                ],
+                "baseline": -70.81837514081067,
+                "candidate": -78.63334732374359,
+                "residue": -74.81129479740594
+              }
+            },
+            "full_residue_rms_dbfs": -66.18361365237307,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 0.39999999999997726,
+              "f2": 8.5,
+              "f3": 1.300000000000182
+            }
+          },
+          "changed_samples_vs_dfn18": 42066
+        },
+        "deepfilter_45": {
+          "comparison": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  13318
+                ],
+                "baseline": -54.82539332359306,
+                "candidate": -96.58047366589213,
+                "residue": -54.83130523285389
+              },
+              "voiced_transition": {
+                "samples": [
+                  14641,
+                  25666
+                ],
+                "baseline": -18.49880548272465,
+                "candidate": -18.958655203118678,
+                "residue": -41.52294506732683
+              },
+              "tail": {
+                "samples": [
+                  41274,
+                  45684
+                ],
+                "baseline": -53.46672275386293,
+                "candidate": -82.07567616348757,
+                "residue": -53.672374621797275
+              }
+            },
+            "full_residue_rms_dbfs": -45.74963207822223,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.09999999999999432,
+              "f1": 6.100000000000023,
+              "f2": 46.700000000000045,
+              "f3": 9.199999999999818
+            }
+          },
+          "path": "generated/tam-002-deepfilter_45.wav",
+          "sha256": "bfed9d921be3421254cf78b9f4be7457aa64aa367ac2a2dd1dd95a6b3681f5e8",
+          "residue_path": "generated/tam-002-deepfilter_45-residue.wav",
+          "residue_sha256": "1f78328d0a1efe0bad7b40aca516f928de525cff53372f85307cd1c4deccfa73",
+          "residue_gain": 1.0,
+          "evidence": {
+            "model": "DeepFilterNet3 embedded",
+            "attenuation_limit_db": 45,
+            "cli_delay_compensated": true,
+            "work_rate_hz": 48000,
+            "resampling": "SciPy polyphase 160/147 and 147/160",
+            "delay_samples": 0,
+            "similarity": 0.9980983298552214,
+            "gain": 1.0,
+            "padding_samples": 11025
+          },
+          "measurements": {
+            "samples": 45684,
+            "sample_rate_hz": 44100,
+            "samples_at_or_past_full_scale": 0,
+            "active_rms_dbfs": -20.28994028839113,
+            "active_k_rms_db_re_fs": -19.621468074502623,
+            "true_peak_dbtp": -4.4
+          },
+          "status": "experimental; speech may be modified; no promotion",
+          "versus_dfn18": {
+            "windows": {
+              "early": {
+                "samples": [
+                  4410,
+                  13318
+                ],
+                "baseline": -73.34266548681838,
+                "candidate": -96.58047366589213,
+                "residue": -73.40918755632119
+              },
+              "voiced_transition": {
+                "samples": [
+                  14641,
+                  25666
+                ],
+                "baseline": -18.9020606588074,
+                "candidate": -18.958655203118678,
+                "residue": -59.812046950417454
+              },
+              "tail": {
+                "samples": [
+                  41274,
+                  45684
+                ],
+                "baseline": -70.81837514081067,
+                "candidate": -82.07567616348757,
+                "residue": -72.77400187896639
+              }
+            },
+            "full_residue_rms_dbfs": -64.07931745732986,
+            "shared_voiced_frames": 39,
+            "median_absolute_track_delta_hz": {
+              "f0": 0.0,
+              "f1": 0.5,
+              "f2": 11.0,
+              "f3": 1.5
+            }
+          },
+          "changed_samples_vs_dfn18": 42325
+        }
+      }
+    }
+  ]
+}

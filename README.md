@@ -6,6 +6,10 @@ An extensible, offline-capable, multilingual phonetic auditory training platform
 
 **Initial Language Focus:** Tamil and Malayalam nasal and lateral retroflex contrasts (Phase 01).
 
+## Review Prototype v0.1 on Windows
+
+Extract the review ZIP and double-click `Start-Svarachanam.cmd`. It uses installed Python 3.9+ and opens the default browser. The ZIP includes the Rust WASM, both Tamil packs and all recordings. See the [review guide](docs/PROTOTYPE_REVIEW.md) for controls and scope.
+
 ## Quick Start (Linux & Windows)
 
 ### Prerequisites
@@ -16,29 +20,19 @@ An extensible, offline-capable, multilingual phonetic auditory training platform
 **Linux / macOS:**
 ```bash
 bash scripts/bootstrap.sh
-uv run pytest
 ```
 
 **Windows (PowerShell):**
 ```powershell
 .\scripts\bootstrap.ps1
-uv run pytest
 ```
 
-### Run the Web Application Locally
-**Windows (PowerShell):**
-```powershell
-py -m http.server 8000 --directory web
-```
-**Linux / macOS:**
-```bash
-python3 -m http.server 8000 --directory web
-```
-Open `http://localhost:8000` in your browser.
+Build the locked web bindings first, then run the local server and regression suite. See [Prototype build and verification](docs/DEVELOPMENT_ENVIRONMENT.md#prototype-build-and-verification).
 
 ## Repository Layout
 
 - `web/` — Static HTML/CSS/JS frontend, language-pack manifests (`web/data/`), and small verified audio samples (`web/assets/audio/`).
+- `crates/` — Shared Rust validation, contrast and listening logic, plus native CLI and browser WASM adapters.
 - `schemas/` — JSON Schema (Draft-07) definitions validating pack indexes and language-pack manifests.
 - `scripts/` — Reproducible bootstrap (`bootstrap.sh`, `bootstrap.ps1`), environment check, audio processing, and Git bundle export tools.
 - `tests/` — Automated Pytest suite (JSON Schema validation via Python `jsonschema` + Node `ajv`, acoustic analysis via `soundfile` + `praat-parselmouth` + `ffmpeg`, local HTTP serving, and headless Chromium E2E tests).

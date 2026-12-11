@@ -1,0 +1,1113 @@
+{
+  "policy": "word-restoration-1",
+  "acquisition": {
+    "downloaded": 35,
+    "staged_words": 34,
+    "holds": {
+      "mr-example-18": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    "downloads": {
+      "100276899": "05985345a676a5a0c62597b19ae18dea8e1f02c24060a0adf2b11a467e0b80b0",
+      "100373994": "17353bfb883e2965b0e9c87b0eade3d15e53b5dfd94f673366b7e1481e223acd",
+      "100276838": "3851c1158a9c415a94f1d23237cb335e289a40f60fcec04acb3d0d57af20242e",
+      "100276861": "214e4c64eea1a1128ca749263b267bd737a831619b02511b4c5551de1a0c3729",
+      "100374662": "d7cb28c2686d4acc3bc642ea523e02c043de125b30523bb60c98f2aea122fbdd",
+      "100375003": "628cf9a8ed7da23a6b740e1b4dd5442c675d0d8e791978e863f0799d6e51256f",
+      "101149722": "fcec5c10eb21eded8ad4b3834aab1174e2f3c3a8ca04675541c836bbce3c53ad",
+      "100276982": "5c37c46d2641985b757f0a5b36d4a9e644238ccede9586cac3349e3364b1083f",
+      "100276846": "b60bdaebfeef37515480ce4136d06b931e70b679cfd833e36fa80d5b595e7631",
+      "100277000": "396d195dc69674e53ecefd6a4dbda1842f597088cb7e29a88289ea784c0b2598",
+      "100986103": "a4ecb4957f05f9128a5e71330e51bbe69af9377a03cc721e8261fbf0e83cfe44",
+      "100240593": "085fabdfdd6e097da9a9d37288e96a655c643b2f8fdb41c2614c0d047b5be0db",
+      "99454052": "66044f99f80678a034fb6285127ca122957e3914c9d080806ee109f7abfa7d10",
+      "101200010": "e956a24c21be2f47eeb702cbbc9311a079bb4a8988f051e193a8d34dcbb1f3bb",
+      "99542702": "81ecdd82c72a0eb68614a3af9dd55e446a64bef5eacad92ea65e574d53caae21",
+      "99958867": "e903bdf4d3ab4127d4613dc348596cc44cd0ebf15c755f0f0008a5160fcfeaf0",
+      "99542704": "217303ca4d36ccd813224523cbdaeec1a0ce949aa055218b6e8fbb9343240c8f",
+      "100985868": "af3e7152728271bb4449423d01aac377242b7d7960b7328d496d5456c76bb346",
+      "99453883": "6f0cfc6249579fbdeaada5bbb6758c6d5fc624ddc0f5b6528e5d66ee8a9137bb",
+      "99959550": "9a5657478e7a2601478a4a52f50b7954bce0ad50024bc1bf0011b46a21d45ad3",
+      "99353353": "8c7204d40c4a7a7c978901dc4cb77d3e968886c8522ac25583db16c0f1efc565",
+      "99724715": "60bd20323c36a57912e58091f14bb428cdfc4eb586682bc2f704bec5a651f169",
+      "99353010": "041a48f4193acb5e847926d141c96ad88c040a0ab4207031a2d7ea18e37b2f02",
+      "99352992": "d07300586edb0e032dca5e0c227270c4b5cb8cf90cce68e92e3791b01a40d62c",
+      "99353331": "4df2637c1cddc55c3e8dd83a0fce1d71c319c3b1ab84165bea4160a02d1eb815",
+      "98852690": "5b8178a5b52aaa41de6eedc0ccc407a24e53453d2e44b148d706667a8e6163b4",
+      "98959309": "d2bf678992c519df999a0a3b81501bc33481fd4431d3052b72495a9d57f6b59a",
+      "98852693": "2162bb8b662fa00e2dfc0a53937b9b403fc158b28e0c2d5a1d7bd48cd118c6ed",
+      "101232083": "14642ab69264b5c507f96f3a47b1980cdc717adbd77e579a8f3ad183ace5cad0",
+      "104657873": "449f4dfa4f4e8250c4941eccd74b7c609b620a6d76b63ebb3fdccc22517dd4d5",
+      "104655021": "baef67725b81529a91598f9182dd42b6267458e0d8c1f9218a33445e177d61d8",
+      "101194873": "118cdc4cc45336c6b6f0d725c91933bbf5f44924dfde6db40d823d2da4cc416e",
+      "99310338": "4398da43f1682c5b1938a0b8e2403c555818520c35428886ce358fdf51296ddb",
+      "106457185": "ec1020f809c2d8ab9950bd6b9a471b735b265081d08b427c0e1cf086d7ec6ca6",
+      "100277693": "ca73f78746d3d0a0e3681bbf0013e5989b43ce0bf8b478ce1286c701df43cc31",
+      "104657462": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    }
+  },
+  "selection": [
+    {
+      "id": "mr-example-01",
+      "reused": false,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-02",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-03",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-04",
+      "reused": false,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-05",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-06",
+      "reason": "DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED",
+      "status": "HELD"
+    },
+    {
+      "id": "mr-example-07",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-08",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-09",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-10",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-11",
+      "reason": "DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED",
+      "status": "HELD"
+    },
+    {
+      "id": "mr-example-12",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-13",
+      "reason": "DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED",
+      "status": "HELD"
+    },
+    {
+      "id": "mr-example-14",
+      "reason": "DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED",
+      "status": "HELD"
+    },
+    {
+      "id": "mr-example-15",
+      "reused": true,
+      "status": "REVIEW"
+    },
+    {
+      "id": "mr-example-16",
+      "reason": "DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED",
+      "status": "HELD"
+    },
+    {
+      "id": "mr-example-17",
+      "reason": "DFN_ENERGY_GUARD_RAW_ALTERNATE_FAILED",
+      "status": "HELD"
+    },
+    {
+      "id": "mr-example-18",
+      "reason": "NO_BOUND_INPUT",
+      "status": "HELD"
+    }
+  ],
+  "published": [
+    {
+      "id": "mr-example-01",
+      "selection": "gain-only-dfn-energy-guard",
+      "tokens": [
+        {
+          "id": 100276899,
+          "word": "तीन",
+          "role": "dental",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "05985345a676a5a0c62597b19ae18dea8e1f02c24060a0adf2b11a467e0b80b0",
+          "assets": {
+            "source": {
+              "file": "mr-example-01-dental-source.wav",
+              "sha256": "c2010f4f2ccbf54d355a08f8748e5235eb3aa3247aff4132c9cd287968476592"
+            },
+            "preferred": {
+              "file": "mr-example-01-dental-preferred.wav",
+              "sha256": "9da7f828c49695035bb88882cfdf37813191c702ff6097772fced7a6b3a9f536"
+            }
+          },
+          "reference": {
+            "active_k_db": -21.9999863778741,
+            "true_peak_dbtp": -14.0
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 58752,
+          "rate": 48000,
+          "dfn_similarity": 0.9966548693563905,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.6685018716792896,
+          "dfn_worst_active_frame_db": -2.2679801675740556,
+          "declick_changed_above_1_lsb": 3
+        },
+        {
+          "id": 100373994,
+          "word": "बाण",
+          "role": "retroflex",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "17353bfb883e2965b0e9c87b0eade3d15e53b5dfd94f673366b7e1481e223acd",
+          "assets": {
+            "source": {
+              "file": "mr-example-01-retroflex-source.wav",
+              "sha256": "804243831dd59a86f663a3984447c7fa3c94f6c277d3873c3ecbf24ff0c2a79e"
+            },
+            "preferred": {
+              "file": "mr-example-01-retroflex-preferred.wav",
+              "sha256": "bc2f9e092903215e040161205b27eb4acc5ae61d1b02786f532a589a5b9464fd"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.00000149679181,
+            "true_peak_dbtp": -8.7
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 58752,
+          "rate": 48000,
+          "dfn_similarity": 0.9797106019297896,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -2.6882299778493017,
+          "dfn_worst_active_frame_db": -15.542848262554521,
+          "declick_changed_above_1_lsb": 1
+        }
+      ]
+    },
+    {
+      "id": "mr-example-02",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 100276838,
+          "word": "दोन",
+          "role": "dental",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "3851c1158a9c415a94f1d23237cb335e289a40f60fcec04acb3d0d57af20242e",
+          "assets": {
+            "source": {
+              "file": "mr-example-02-dental-source.wav",
+              "sha256": "1496ac9e7458162ad88a06d78780a756aec1eb7c0f62f5051e47bb3e82fa2814"
+            },
+            "preferred": {
+              "file": "mr-example-02-dental-preferred.wav",
+              "sha256": "6294d9b26f7e47caa90ce5974c5cf2cecda5075056855d474becf7aaf42884c3"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.000004462012694,
+            "true_peak_dbtp": -11.4
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 66944,
+          "rate": 48000,
+          "dfn_similarity": 0.9844471549364616,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -3.0166828131493446,
+          "dfn_worst_active_frame_db": -8.859102909925795,
+          "declick_changed_above_1_lsb": 1
+        },
+        {
+          "id": 100276861,
+          "word": "एकोणीस",
+          "role": "retroflex",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "214e4c64eea1a1128ca749263b267bd737a831619b02511b4c5551de1a0c3729",
+          "assets": {
+            "source": {
+              "file": "mr-example-02-retroflex-source.wav",
+              "sha256": "09bb4218116f3b27babeb7b2430f132c3c15dfdd1107d58592146dee75a63eee"
+            },
+            "preferred": {
+              "file": "mr-example-02-retroflex-preferred.wav",
+              "sha256": "33d803e8bd2dabb0a06721b5e5a6d1f13d502e10d8fd6239bd08ee21b70ab47b"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.0000057291109,
+            "true_peak_dbtp": -9.5
+          },
+          "qualification": {
+            "axes": {
+              "digital": "REVIEW",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "FINAL_ACTIVITY_UNCERTAIN",
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 62848,
+          "rate": 48000,
+          "dfn_similarity": 0.9731620672729077,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -3.7562391088027063,
+          "dfn_worst_active_frame_db": -7.319316352537971,
+          "declick_changed_above_1_lsb": 1
+        }
+      ]
+    },
+    {
+      "id": "mr-example-03",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 100374662,
+          "word": "महिना",
+          "role": "dental",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "d7cb28c2686d4acc3bc642ea523e02c043de125b30523bb60c98f2aea122fbdd",
+          "assets": {
+            "source": {
+              "file": "mr-example-03-dental-source.wav",
+              "sha256": "0be718b1ec7b506e1799f73478ba9a6aeee94edbe575243a950fe154d59d3aa8"
+            },
+            "preferred": {
+              "file": "mr-example-03-dental-preferred.wav",
+              "sha256": "745b8d3db0de65dafc5f48b7c72547bc1d9e4a2b5f84b95838b7cccdb3521b31"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.000001409500385,
+            "true_peak_dbtp": -10.4
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 58752,
+          "rate": 48000,
+          "dfn_similarity": 0.9776281968620824,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -3.6557933378112626,
+          "dfn_worst_active_frame_db": -9.98443130039681,
+          "declick_changed_above_1_lsb": 1
+        },
+        {
+          "id": 100375003,
+          "word": "क्षण",
+          "role": "retroflex",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "628cf9a8ed7da23a6b740e1b4dd5442c675d0d8e791978e863f0799d6e51256f",
+          "assets": {
+            "source": {
+              "file": "mr-example-03-retroflex-source.wav",
+              "sha256": "20241594d883755a47d4df7710e8892263d04c0b9a60d8eacc8819d658e29d0c"
+            },
+            "preferred": {
+              "file": "mr-example-03-retroflex-preferred.wav",
+              "sha256": "eefd27872b39deac656d535ff31adcf17510adb370da6bf542889062d2acbbf8"
+            }
+          },
+          "reference": {
+            "active_k_db": -21.99999869236228,
+            "true_peak_dbtp": -10.7
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 54656,
+          "rate": 48000,
+          "dfn_similarity": 0.9999063960031559,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.1580974049172319,
+          "dfn_worst_active_frame_db": -0.48488980081763344,
+          "declick_changed_above_1_lsb": 2
+        }
+      ]
+    },
+    {
+      "id": "mr-example-04",
+      "selection": "gain-only-dfn-energy-guard",
+      "tokens": [
+        {
+          "id": 101149722,
+          "word": "मान",
+          "role": "dental",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "fcec5c10eb21eded8ad4b3834aab1174e2f3c3a8ca04675541c836bbce3c53ad",
+          "assets": {
+            "source": {
+              "file": "mr-example-04-dental-source.wav",
+              "sha256": "42c7fb6e73a2980a7a904eb0cab5f37a8d7ef3c96b425f6d96b25fc59cba6ec8"
+            },
+            "preferred": {
+              "file": "mr-example-04-dental-preferred.wav",
+              "sha256": "42c7fb6e73a2980a7a904eb0cab5f37a8d7ef3c96b425f6d96b25fc59cba6ec8"
+            }
+          },
+          "reference": {
+            "active_k_db": -24.417910068116395,
+            "true_peak_dbtp": -15.2
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 50560,
+          "rate": 48000,
+          "dfn_similarity": 0.9110281246809095,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -3.3872893289489845,
+          "dfn_worst_active_frame_db": -47.1272100486681,
+          "declick_changed_above_1_lsb": 1
+        },
+        {
+          "id": 100276982,
+          "word": "एकोणतीस",
+          "role": "retroflex",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "5c37c46d2641985b757f0a5b36d4a9e644238ccede9586cac3349e3364b1083f",
+          "assets": {
+            "source": {
+              "file": "mr-example-04-retroflex-source.wav",
+              "sha256": "f95b1307abe5db5c62958baf50a4f0c67fd3c340132709a2d9ae195bfa4b780b"
+            },
+            "preferred": {
+              "file": "mr-example-04-retroflex-preferred.wav",
+              "sha256": "d70da584a0a2e99df671ecbc0405649d0d7be032a6c39dd8562557b569700bb0"
+            }
+          },
+          "reference": {
+            "active_k_db": -24.41791689645334,
+            "true_peak_dbtp": -12.9
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 62848,
+          "rate": 48000,
+          "dfn_similarity": 0.9813786639851815,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -2.7925855111946554,
+          "dfn_worst_active_frame_db": -6.407107514431111,
+          "declick_changed_above_1_lsb": 2
+        }
+      ]
+    },
+    {
+      "id": "mr-example-05",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 100276846,
+          "word": "नऊ",
+          "role": "dental",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "b60bdaebfeef37515480ce4136d06b931e70b679cfd833e36fa80d5b595e7631",
+          "assets": {
+            "source": {
+              "file": "mr-example-05-dental-source.wav",
+              "sha256": "dfb20422b35b4f384fca01fac2d286a750412a5288c5b7ee7bcadb560bba64c6"
+            },
+            "preferred": {
+              "file": "mr-example-05-dental-preferred.wav",
+              "sha256": "00106ae8073e1a61fd3bdad87b44688c79fb2aa364a657981ff0203d66d7e7fe"
+            }
+          },
+          "reference": {
+            "active_k_db": -21.99998879617176,
+            "true_peak_dbtp": -10.2
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 58752,
+          "rate": 48000,
+          "dfn_similarity": 0.9811454705416756,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -2.897318364907818,
+          "dfn_worst_active_frame_db": -7.447048726866846,
+          "declick_changed_above_1_lsb": 1
+        },
+        {
+          "id": 100277000,
+          "word": "एकोणचाळीस",
+          "role": "retroflex",
+          "speaker": "नंदिनी रानडे",
+          "sha256": "396d195dc69674e53ecefd6a4dbda1842f597088cb7e29a88289ea784c0b2598",
+          "assets": {
+            "source": {
+              "file": "mr-example-05-retroflex-source.wav",
+              "sha256": "466051193ff7b76c29891d224b802c777e79e9df1ca8c01a1108cb2f643b5682"
+            },
+            "preferred": {
+              "file": "mr-example-05-retroflex-preferred.wav",
+              "sha256": "18281f1c931facd5e005b18560f176d75184424a198eedefe606de3237d22e3c"
+            }
+          },
+          "reference": {
+            "active_k_db": -21.999997499680187,
+            "true_peak_dbtp": -10.3
+          },
+          "qualification": {
+            "axes": {
+              "digital": "REVIEW",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "FINAL_ACTIVITY_UNCERTAIN",
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 71040,
+          "rate": 48000,
+          "dfn_similarity": 0.9864918592040626,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -3.9470795471450177,
+          "dfn_worst_active_frame_db": -8.556749876856856,
+          "declick_changed_above_1_lsb": 2
+        }
+      ]
+    },
+    {
+      "id": "mr-example-07",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 99454052,
+          "word": "सोने",
+          "role": "dental",
+          "speaker": "SangeetaRH",
+          "sha256": "66044f99f80678a034fb6285127ca122957e3914c9d080806ee109f7abfa7d10",
+          "assets": {
+            "source": {
+              "file": "mr-example-07-dental-source.wav",
+              "sha256": "b99bf72c1d38c07671acef894abc3cd9bb105a8616343a6906fd5f2dd4583c43"
+            },
+            "preferred": {
+              "file": "mr-example-07-dental-preferred.wav",
+              "sha256": "1da21d1ea9c639b5bfa1f07da99ecce187558f95d26a1493073b022c50de4a34"
+            }
+          },
+          "reference": {
+            "active_k_db": -26.813442504431798,
+            "true_peak_dbtp": -14.7
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 50560,
+          "rate": 48000,
+          "dfn_similarity": 0.9985890363776586,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.4202944745053472,
+          "dfn_worst_active_frame_db": -4.045681872131958,
+          "declick_changed_above_1_lsb": 0
+        },
+        {
+          "id": 101200010,
+          "word": "पाषाण",
+          "role": "retroflex",
+          "speaker": "SangeetaRH",
+          "sha256": "e956a24c21be2f47eeb702cbbc9311a079bb4a8988f051e193a8d34dcbb1f3bb",
+          "assets": {
+            "source": {
+              "file": "mr-example-07-retroflex-source.wav",
+              "sha256": "8eea2bcb6c56f9179edaeb4df09354eb81ac422f1f3da3f94e8e80a7839a1944"
+            },
+            "preferred": {
+              "file": "mr-example-07-retroflex-preferred.wav",
+              "sha256": "aa6f2b5e177f1de83595fd2ce64316b6d96be9045f019beb467c5da72fb3e233"
+            }
+          },
+          "reference": {
+            "active_k_db": -26.81343050865606,
+            "true_peak_dbtp": -10.8
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 54656,
+          "rate": 48000,
+          "dfn_similarity": 0.998634170147368,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.3470714589660666,
+          "dfn_worst_active_frame_db": -2.1554285993022333,
+          "declick_changed_above_1_lsb": 1
+        }
+      ]
+    },
+    {
+      "id": "mr-example-08",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 99542702,
+          "word": "सामना",
+          "role": "dental",
+          "speaker": "SangeetaRH",
+          "sha256": "81ecdd82c72a0eb68614a3af9dd55e446a64bef5eacad92ea65e574d53caae21",
+          "assets": {
+            "source": {
+              "file": "mr-example-08-dental-source.wav",
+              "sha256": "fbeb9f1eafd74d9c0266fdfb76c8bf53abdd07fb338d57342ac7cf4b1ff322fc"
+            },
+            "preferred": {
+              "file": "mr-example-08-dental-preferred.wav",
+              "sha256": "74463381d88ae409ff314cdc2a5e304d1fad98b06e9b37cf9d5d9cdd961de5e8"
+            }
+          },
+          "reference": {
+            "active_k_db": -27.308687049001424,
+            "true_peak_dbtp": -12.5
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 54656,
+          "rate": 48000,
+          "dfn_similarity": 0.9976375649937066,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.31741492917080905,
+          "dfn_worst_active_frame_db": -7.347856287983937,
+          "declick_changed_above_1_lsb": 0
+        },
+        {
+          "id": 99958867,
+          "word": "लावणी",
+          "role": "retroflex",
+          "speaker": "SangeetaRH",
+          "sha256": "e903bdf4d3ab4127d4613dc348596cc44cd0ebf15c755f0f0008a5160fcfeaf0",
+          "assets": {
+            "source": {
+              "file": "mr-example-08-retroflex-source.wav",
+              "sha256": "def5e29d0f39ca268206d81c1daeccfd1dde1b117955abaa6418f6d829d68594"
+            },
+            "preferred": {
+              "file": "mr-example-08-retroflex-preferred.wav",
+              "sha256": "61c1e577eb5209215ff36c83e33d0e4e58e74a5f105dfd666602d81a7b4d2e80"
+            }
+          },
+          "reference": {
+            "active_k_db": -27.30867581368201,
+            "true_peak_dbtp": -12.7
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 50560,
+          "rate": 48000,
+          "dfn_similarity": 0.9998227072016107,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.2157193193367135,
+          "dfn_worst_active_frame_db": -1.6075284977214466,
+          "declick_changed_above_1_lsb": 0
+        }
+      ]
+    },
+    {
+      "id": "mr-example-09",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 99542704,
+          "word": "सोनेरी",
+          "role": "dental",
+          "speaker": "SangeetaRH",
+          "sha256": "217303ca4d36ccd813224523cbdaeec1a0ce949aa055218b6e8fbb9343240c8f",
+          "assets": {
+            "source": {
+              "file": "mr-example-09-dental-source.wav",
+              "sha256": "86f4a19088f808cb2708ba9644b67b62a2779045c7689ed25d48264ed58e96f4"
+            },
+            "preferred": {
+              "file": "mr-example-09-dental-preferred.wav",
+              "sha256": "5c326bf6a92f9c970f2c90377af894cb10ce9eef72635ec2b5465087e33cdb8f"
+            }
+          },
+          "reference": {
+            "active_k_db": -29.714317226343432,
+            "true_peak_dbtp": -14.9
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 58752,
+          "rate": 48000,
+          "dfn_similarity": 0.9997325183011685,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.11670333602014793,
+          "dfn_worst_active_frame_db": -0.9885841133898907,
+          "declick_changed_above_1_lsb": 0
+        },
+        {
+          "id": 100985868,
+          "word": "शहाणे",
+          "role": "retroflex",
+          "speaker": "SangeetaRH",
+          "sha256": "af3e7152728271bb4449423d01aac377242b7d7960b7328d496d5456c76bb346",
+          "assets": {
+            "source": {
+              "file": "mr-example-09-retroflex-source.wav",
+              "sha256": "b127edd9df0c33b4b0ff1fbe54d50cce8e85d8816d99c1ff3464df2c91500c72"
+            },
+            "preferred": {
+              "file": "mr-example-09-retroflex-preferred.wav",
+              "sha256": "7761948ec70eeeec0ad3552c40528870c51220a2715d56d43cc2df4e94f6337e"
+            }
+          },
+          "reference": {
+            "active_k_db": -29.714326729720625,
+            "true_peak_dbtp": -13.8
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 58752,
+          "rate": 48000,
+          "dfn_similarity": 0.9972762945852617,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.5916817787898481,
+          "dfn_worst_active_frame_db": -2.336034120067424,
+          "declick_changed_above_1_lsb": 0
+        }
+      ]
+    },
+    {
+      "id": "mr-example-10",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 99453883,
+          "word": "सुवासिनी",
+          "role": "dental",
+          "speaker": "SangeetaRH",
+          "sha256": "6f0cfc6249579fbdeaada5bbb6758c6d5fc624ddc0f5b6528e5d66ee8a9137bb",
+          "assets": {
+            "source": {
+              "file": "mr-example-10-dental-source.wav",
+              "sha256": "d1202f227e51bd59285e407505c8939740f3d7baf0392631795c9d467f9bdaf7"
+            },
+            "preferred": {
+              "file": "mr-example-10-dental-preferred.wav",
+              "sha256": "3ef34a7f930724beec9432798c486c8c59a51b27cbb2b72c4c220990b1846fb9"
+            }
+          },
+          "reference": {
+            "active_k_db": -25.442692947273805,
+            "true_peak_dbtp": -10.2
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 75136,
+          "rate": 48000,
+          "dfn_similarity": 0.9998191716153686,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.1581149091296261,
+          "dfn_worst_active_frame_db": -1.4859915769064074,
+          "declick_changed_above_1_lsb": 3
+        },
+        {
+          "id": 99959550,
+          "word": "पुणे",
+          "role": "retroflex",
+          "speaker": "SangeetaRH",
+          "sha256": "9a5657478e7a2601478a4a52f50b7954bce0ad50024bc1bf0011b46a21d45ad3",
+          "assets": {
+            "source": {
+              "file": "mr-example-10-retroflex-source.wav",
+              "sha256": "c2ff2f8b3ebfbe086c17cc1477376ce3c67e30263c5633fb84d51e9426417e77"
+            },
+            "preferred": {
+              "file": "mr-example-10-retroflex-preferred.wav",
+              "sha256": "0a59497cf29a3342a9c9b8db55fb923fba677358cf5f5513b61b7610e90ae02b"
+            }
+          },
+          "reference": {
+            "active_k_db": -25.442679326403734,
+            "true_peak_dbtp": -15.1
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 38272,
+          "rate": 48000,
+          "dfn_similarity": 0.9998496721694892,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.1218493747103544,
+          "dfn_worst_active_frame_db": -0.5825948311292635,
+          "declick_changed_above_1_lsb": 3
+        }
+      ]
+    },
+    {
+      "id": "mr-example-12",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 99353010,
+          "word": "ध्यान",
+          "role": "dental",
+          "speaker": "Neelima64",
+          "sha256": "041a48f4193acb5e847926d141c96ad88c040a0ab4207031a2d7ea18e37b2f02",
+          "assets": {
+            "source": {
+              "file": "mr-example-12-dental-source.wav",
+              "sha256": "8f7e2fed8df1a1fcb935348f375d9477ee00aad435871e50bd0a7ad2c3743641"
+            },
+            "preferred": {
+              "file": "mr-example-12-dental-preferred.wav",
+              "sha256": "47a0dea9d8c7257487ceb7f71436618070e4cdf2ac57a68a1dcaf45f33f12f65"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.000007160691354,
+            "true_peak_dbtp": -8.4
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 50560,
+          "rate": 48000,
+          "dfn_similarity": 0.9986638004362179,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.3487346162693825,
+          "dfn_worst_active_frame_db": -3.740704530792751,
+          "declick_changed_above_1_lsb": 3
+        },
+        {
+          "id": 99352992,
+          "word": "प्राण",
+          "role": "retroflex",
+          "speaker": "Neelima64",
+          "sha256": "d07300586edb0e032dca5e0c227270c4b5cb8cf90cce68e92e3791b01a40d62c",
+          "assets": {
+            "source": {
+              "file": "mr-example-12-retroflex-source.wav",
+              "sha256": "0cb40353436f366d03654b451deb4bb4732fb1f370985abd9eb1986c0ad50c75"
+            },
+            "preferred": {
+              "file": "mr-example-12-retroflex-preferred.wav",
+              "sha256": "476ff5e1bd5f9d4079f4123f3d6c14b8eccb9c231554d001b013f5428d007876"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.00001335825188,
+            "true_peak_dbtp": -12.3
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 50560,
+          "rate": 48000,
+          "dfn_similarity": 0.9998247396230927,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.2483690313005642,
+          "dfn_worst_active_frame_db": -1.0295253379013793,
+          "declick_changed_above_1_lsb": 2
+        }
+      ]
+    },
+    {
+      "id": "mr-example-15",
+      "selection": "dfn3-45",
+      "tokens": [
+        {
+          "id": 101232083,
+          "word": "कान",
+          "role": "dental",
+          "speaker": "Manjusha Gore",
+          "sha256": "14642ab69264b5c507f96f3a47b1980cdc717adbd77e579a8f3ad183ace5cad0",
+          "assets": {
+            "source": {
+              "file": "mr-example-15-dental-source.wav",
+              "sha256": "859749e7fd858f8f0cd121154c40e34457d0707ca712494f5f0dbb77e2dd925e"
+            },
+            "preferred": {
+              "file": "mr-example-15-dental-preferred.wav",
+              "sha256": "cfc7719f97db83d984e29ce34ec2787508d70a533a55155fb34bb3c2a8559300"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.000009295501567,
+            "true_peak_dbtp": -8.0
+          },
+          "qualification": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 54656,
+          "rate": 48000,
+          "dfn_similarity": 0.9959475292714433,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.6486925890079149,
+          "dfn_worst_active_frame_db": -3.8658020976160934,
+          "declick_changed_above_1_lsb": 5
+        },
+        {
+          "id": 104657873,
+          "word": "कण",
+          "role": "retroflex",
+          "speaker": "Manjusha Gore",
+          "sha256": "449f4dfa4f4e8250c4941eccd74b7c609b620a6d76b63ebb3fdccc22517dd4d5",
+          "assets": {
+            "source": {
+              "file": "mr-example-15-retroflex-source.wav",
+              "sha256": "5bf6f94c00db89a20365ebffba0661f060034b5ee36bc846eae0d2e759d0d450"
+            },
+            "preferred": {
+              "file": "mr-example-15-retroflex-preferred.wav",
+              "sha256": "5f4c35b2275ab99ad09caad6f201e7e540225d06a6ac3b17b56840ed6c803c85"
+            }
+          },
+          "reference": {
+            "active_k_db": -22.00000993208598,
+            "true_peak_dbtp": -9.3
+          },
+          "qualification": {
+            "axes": {
+              "digital": "REVIEW",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "FINAL_ACTIVITY_UNCERTAIN",
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "samples": 50560,
+          "rate": 48000,
+          "dfn_similarity": 0.9997393504224824,
+          "delay_samples": 0,
+          "dfn_active_k_delta": -0.13820389037655545,
+          "dfn_worst_active_frame_db": -1.6755891074224145,
+          "declick_changed_above_1_lsb": 1
+        }
+      ]
+    }
+  ]
+}

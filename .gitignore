@@ -6,6 +6,10 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
+# Rust
+/target/
+/web/wasm/
+
 # Node.js
 node_modules/
 npm-debug.log*
@@ -30,3 +34,7 @@ tmp/
 .env.*
 *.pem
 *.key
+
+# Local generated audio QA
+/web/qa/generated/
+/.codex/config.toml

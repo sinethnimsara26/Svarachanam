@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
+  <title>Nasal batch review · Svarachanam</title>
+  <link rel="icon" href="../assets/icons/svarachanam.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css?v=026"><link rel="stylesheet" href="./review.css?v=026">
+  <script type="module" src="./batch.js?v=029"></script>
+</head>
+<body id="replacement">
+  <header class="top"><div class="review-shell review-header">
+    <div class="brand"><img class="mark" alt="" src="../assets/icons/svarachanam.svg"><span lang="sa-Deva">स्वरचनम्</span></div>
+    <nav aria-label="Other views" data-arrows>
+      <a href="./replacements.html#replacement"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#compare"></use></svg> Tamil review</a>
+      <a href="./advanced.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#original"></use></svg> Advanced</a>
+      <a id="batch-track" href="./?batch=029"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#next"></use></svg> <span>New examples</span></a>
+      <a href="../"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#library"></use></svg> Practice</a>
+    </nav>
+  </div></header>
+  <main class="review-shell review batch">
+    <div class="review-title"><h1 id="batch-title">Dental / retroflex N</h1><p id="batch-scope" hidden></p><p id="batch-count" aria-live="polite">Provisional listening</p></div>
+    <div class="batch-nav" data-arrows>
+      <button type="button" id="batch-prev" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#previous"></use></svg> Previous</button>
+      <label><span class="field-label"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#compare"></use></svg> <span id="batch-selector-label">Pair</span></span><select id="batch-pair" disabled></select></label>
+      <button type="button" id="batch-next" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#next"></use></svg> Next</button>
+    </div>
+    <div class="review-pair" data-arrows>
+      <article class="sound-card" id="batch-dental"><h2>Dental N <span>/n̪/</span></h2><p class="word">न</p><p class="native-word"></p>
+        <button type="button" class="primary sound-play" aria-label="Play dental N" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Play</span></button></article>
+      <article class="sound-card" id="batch-retroflex"><h2>Retroflex N <span>/ɳ/</span></h2><p class="word">ण</p><p class="native-word"></p>
+        <button type="button" class="primary sound-play" aria-label="Play retroflex N" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#play"></use></svg><span>Play</span></button></article>
+    </div>
+    <div class="review-transport">
+      <div class="review-actions" data-arrows>
+        <button type="button" id="batch-replay" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg> Replay</button>
+        <button type="button" id="batch-stop" disabled><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#stop"></use></svg> Stop</button>
+      </div>
+      <p id="batch-status" role="status">Batch not ready. Retry to load it.</p>
+      <form id="batch-retry" action="./"><button type="submit"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg> Retry</button></form>
+    </div>
+    <div id="batch-feedback" class="review-actions" data-arrows hidden>
+      <button type="button" id="batch-accept"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#check"></use></svg> Accept for listening</button>
+      <button type="button" id="batch-flag"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#flag"></use></svg> Flag issue</button>
+      <button type="button" id="batch-skip"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#next"></use></svg> Skip / unsure</button>
+    </div>
+    <form id="batch-flag-form" class="batch-flag" hidden>
+      <label>Affected <select id="batch-affected"><option value="both">Both</option><option value="dental">Dental N</option><option value="retroflex">Retroflex N</option></select></label>
+      <label>Reason <select id="batch-reason"><option value="noise">Noise</option><option value="breath">Breath</option><option value="pop">Pop</option><option value="level">Loudness</option><option value="naturalness">Pronunciation / naturalness</option><option value="other">Other</option></select></label>
+      <label>Optional note <input id="batch-note" maxlength="280"></label>
+      <button type="submit"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#check"></use></svg> Save flag</button>
+    </form>
+    <p id="batch-feedback-status" role="status"></p>
+    <details id="batch-sources" hidden>
+      <summary><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#source"></use></svg> Sources, original level &amp; review export</summary>
+      <p id="batch-provenance"></p><p id="batch-notation"></p><ul id="batch-links"></ul>
+      <p><a href="./?batch=026">Goal #026 notes</a> · <a href="./?batch=027-all">Goal #027 archive (including drills)</a></p>
+      <label>Optional comparison version <select id="batch-version"><option value="preferred">Preferred · matched gain</option><option value="source">Original level · same PCM</option></select></label>
+      <div class="review-actions" data-arrows>
+        <button type="button" id="batch-undo"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#replay"></use></svg> Undo review</button>
+        <button type="button" id="batch-export"><svg class="icon" aria-hidden="true"><use href="../assets/icons/ui.svg#save"></use></svg> Export review JSON</button>
+      </div>
+    </details>
+  </main>
+</body>
+</html>

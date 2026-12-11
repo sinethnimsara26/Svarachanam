@@ -1,0 +1,634 @@
+{
+  "policy": "word-restoration-1",
+  "pairs": [
+    {
+      "id": "mr-mind-unit",
+      "tokens": [
+        {
+          "id": 101150126,
+          "assets": {
+            "source": {
+              "file": "mr-mind-unit-dental-source.wav",
+              "sha256": "9d8a24e7f7403211f496e1875f051f267f2396503d7976240a1748a4164be555"
+            },
+            "preferred": {
+              "file": "mr-mind-unit-dental-preferred.wav",
+              "sha256": "2828a7e816eaa0840565c1d36196a565bdffb752b7a1cc8bd3597972896f53e7"
+            }
+          },
+          "native": "मन",
+          "dfn": {
+            "active_k_change_db": -4.676194296191866,
+            "declick_stage": "trial-held-no-independent-isolated-nuisance-evidence",
+            "declick_trial": {
+              "candidate_outliers": [],
+              "changed_above_1_lsb": 5,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.00054931640625,
+              "residual_rms": 4.533199128528118e-06,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "declick_trial_sha256": "0a59a514136011ad636b18f2756b2505c1993584dbe7f7cad44428bd5a49694d",
+            "dfn_delay_samples": 0,
+            "dfn_edges": {
+              "duration_ms": 1138.6666666666667,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 8.141225299463969,
+              "frames": 54656,
+              "last_above_frame_gate_sample": 38400,
+              "last_sustained_gate_sample": 38400,
+              "peak_dbfs": -7.403827159882176,
+              "relative_gate_dbfs": -39.216004810647384,
+              "rms_dbfs": -21.606763811919336,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -59.182948683848615,
+              "tail_max_frame_crest_db": 7.6348513593371266,
+              "tail_max_frame_rms_dbfs": -49.78040230166759
+            },
+            "dfn_input_gain": 1.0,
+            "dfn_output_gain": 1.0,
+            "dfn_residue_sha256": "cbafad09fb76bb383607ecce43d6edc940e6afed3cc60cd7067ef3bbcd3feabf",
+            "dfn_similarity": 0.9693010400076201,
+            "dfn_stage": "trial-held-protected-voicing",
+            "edge_stage": "checked-no-supported-nonspeech-cut",
+            "ffmpeg_true_peak_dbtp": -11.7,
+            "preferred_sha256": "2828a7e816eaa0840565c1d36196a565bdffb752b7a1cc8bd3597972896f53e7",
+            "raw_edges": {
+              "duration_ms": 1138.6666666666667,
+              "endpoint_dbfs": [
+                -160.0,
+                -90.30899869919436
+              ],
+              "final_activity_crest_db": 8.66160814602802,
+              "frames": 54656,
+              "last_above_frame_gate_sample": 38400,
+              "last_sustained_gate_sample": 38400,
+              "peak_dbfs": -3.377636456900977,
+              "relative_gate_dbfs": -35.13222854288348,
+              "rms_dbfs": -16.897819781094373,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -60.48176482250891,
+              "tail_max_frame_crest_db": 22.16101279939039,
+              "tail_max_frame_rms_dbfs": -44.19204369860405
+            },
+            "raw_vs_dfn": {
+              "candidate_outliers": [],
+              "changed_above_1_lsb": 35790,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.359649658203125,
+              "residual_rms": 0.06562775004839272,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "role": "dental",
+            "source_sha256": "d4fbbbd8a00fd7e50613b546a0984ce11925588550cf73888962e99f03012c3e",
+            "source_stage": "verified-sample-exact",
+            "token_index": 0,
+            "worst_active_frame_rms_change_db": -11.194893593076948,
+            "protected_voicing_checks": [
+              {
+                "guard": {
+                  "end": 32640,
+                  "evidence": "Independent Praat check at frame midpoint estimates F0 182.81 Hz before and 181.90 Hz after DFN; waveform remains periodic. DFN45 reduced this voiced 20 ms region at 0.660 s by 11.19 dB RMS. Nasal or adjacent voiced energy may be attenuated; do not assume removable noise.",
+                  "role": "dental",
+                  "source_sha256": "d4fbbbd8a00fd7e50613b546a0984ce11925588550cf73888962e99f03012c3e",
+                  "start": 31680
+                },
+                "rms_change_db": -11.194893593076948
+              }
+            ]
+          },
+          "k_true_peak": {
+            "active_k_db": -22.000004882347778,
+            "true_peak_dbtp": -11.7
+          },
+          "quality": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "normalization": {
+            "after": {
+              "active_k_db": -22.000004882347763,
+              "active_samples": 25920,
+              "sample_peak_dbfs": -11.659523405651292,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "true_peak_dbtp": -11.652330290878187
+            },
+            "baseline_sha256": "9d8a24e7f7403211f496e1875f051f267f2396503d7976240a1748a4164be555",
+            "before": {
+              "active_k_db": -13.718490460377616,
+              "active_samples": 25920,
+              "sample_peak_dbfs": -3.377636456900977,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "true_peak_dbtp": -3.3703933641835886
+            },
+            "gain_db": -8.281509539622384,
+            "input_sha256": "9d8a24e7f7403211f496e1875f051f267f2396503d7976240a1748a4164be555",
+            "output_sha256": "2828a7e816eaa0840565c1d36196a565bdffb752b7a1cc8bd3597972896f53e7"
+          },
+          "worst_20ms_start_s": 0.66,
+          "worst_frame_f0_before_after": [
+            182.81,
+            181.9
+          ],
+          "median_joint_voiced_f0_delta_hz": 0.14527338918622945,
+          "joint_voiced_frames": 53
+        },
+        {
+          "id": 100374250,
+          "assets": {
+            "source": {
+              "file": "mr-mind-unit-retroflex-source.wav",
+              "sha256": "33c2c0711a44330dbd14d36b1d4a1bc8e213185ea03ad29b172792cce7d61005"
+            },
+            "preferred": {
+              "file": "mr-mind-unit-retroflex-preferred.wav",
+              "sha256": "fe64acc064b5748c77f6232bc9d92ea8e6848198f221dd26b30845ad2f2f9325"
+            }
+          },
+          "native": "मण",
+          "dfn": {
+            "active_k_change_db": -1.1980676584362264,
+            "declick_stage": "trial-held-no-independent-isolated-nuisance-evidence",
+            "declick_trial": {
+              "candidate_outliers": [],
+              "changed_above_1_lsb": 1,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.000701904296875,
+              "residual_rms": 3.00233382207309e-06,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "declick_trial_sha256": "1ada40dedba786e062c8ff09fae82bf5e612e3db4b6a48376f147cc6ecd18733",
+            "dfn_delay_samples": 0,
+            "dfn_edges": {
+              "duration_ms": 1138.6666666666667,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 5.371769718271569,
+              "frames": 54656,
+              "last_above_frame_gate_sample": 40320,
+              "last_sustained_gate_sample": 40320,
+              "peak_dbfs": -6.125134784803778,
+              "relative_gate_dbfs": -36.92548970826936,
+              "rms_dbfs": -19.576290337259138,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -57.05384206556288,
+              "tail_max_frame_crest_db": 10.041746026198602,
+              "tail_max_frame_rms_dbfs": -39.19182312435342
+            },
+            "dfn_input_gain": 1.0,
+            "dfn_output_gain": 1.0,
+            "dfn_residue_sha256": "7afdcb855cb702cc0536ba4a1745e8a49b57dca9841f27d9c258a81e44b00baa",
+            "dfn_similarity": 0.9891866838025167,
+            "dfn_stage": "trial-held-protected-voicing",
+            "edge_stage": "checked-no-supported-nonspeech-cut",
+            "ffmpeg_true_peak_dbtp": -12.4,
+            "preferred_sha256": "fe64acc064b5748c77f6232bc9d92ea8e6848198f221dd26b30845ad2f2f9325",
+            "raw_edges": {
+              "duration_ms": 1138.6666666666667,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 5.5865921873904085,
+              "frames": 54656,
+              "last_above_frame_gate_sample": 40320,
+              "last_sustained_gate_sample": 40320,
+              "peak_dbfs": -5.8619539142382955,
+              "relative_gate_dbfs": -36.637773889513944,
+              "rms_dbfs": -18.369200559106417,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -55.98893182649838,
+              "tail_max_frame_crest_db": 11.399394092684645,
+              "tail_max_frame_rms_dbfs": -37.322719830123404
+            },
+            "raw_vs_dfn": {
+              "candidate_outliers": [],
+              "changed_above_1_lsb": 37125,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.1259765625,
+              "residual_rms": 0.022782416770317993,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "role": "retroflex",
+            "source_sha256": "a6bde278fcdfcb8d357d355ba192b82e23116e0f411f5ac3bed39f6cc76a8e02",
+            "source_stage": "verified-sample-exact",
+            "token_index": 1,
+            "worst_active_frame_rms_change_db": -3.6397256129263624,
+            "protected_voicing_checks": []
+          },
+          "k_true_peak": {
+            "active_k_db": -22.000002133881242,
+            "true_peak_dbtp": -12.4
+          },
+          "quality": {
+            "axes": {
+              "digital": "TECHNICAL_PASS",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "normalization": {
+            "after": {
+              "active_k_db": -22.000002133881246,
+              "active_samples": 27840,
+              "sample_peak_dbfs": -12.406074911674516,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "true_peak_dbtp": -12.400449034471281
+            },
+            "baseline_sha256": "33c2c0711a44330dbd14d36b1d4a1bc8e213185ea03ad29b172792cce7d61005",
+            "before": {
+              "active_k_db": -15.456168396259915,
+              "active_samples": 27840,
+              "sample_peak_dbfs": -5.8619539142382955,
+              "sample_rate_hz": 48000,
+              "samples": 54656,
+              "true_peak_dbtp": -5.8563659047544
+            },
+            "gain_db": -6.5438316037400845,
+            "input_sha256": "33c2c0711a44330dbd14d36b1d4a1bc8e213185ea03ad29b172792cce7d61005",
+            "output_sha256": "fe64acc064b5748c77f6232bc9d92ea8e6848198f221dd26b30845ad2f2f9325"
+          },
+          "worst_20ms_start_s": 0.66,
+          "worst_frame_f0_before_after": [
+            232.98,
+            233.07
+          ],
+          "median_joint_voiced_f0_delta_hz": 0.05927437507949662,
+          "joint_voiced_frames": 59
+        }
+      ],
+      "dfn_sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
+      "ffmpeg_sha256": "6de576f371de489d091a59e2b6906c8e14611d85627869100ee6fc12cdc47e33",
+      "declick_filter": "adeclick=w=25:o=75:a=2:t=8:b=0:m=save",
+      "selection": "gain-only-speech-guard",
+      "review": "provisional"
+    },
+    {
+      "id": "mr-index-atomic",
+      "tokens": [
+        {
+          "id": 104852572,
+          "assets": {
+            "source": {
+              "file": "mr-index-atomic-dental-source.wav",
+              "sha256": "278e0f21e9353843ba78034d050ca202b95e8bf85afe40f9480bb1f2276a4eab"
+            },
+            "preferred": {
+              "file": "mr-index-atomic-dental-preferred.wav",
+              "sha256": "dc50b3a15fa3f891d187e5a397d29fca2569540fde5501c70e897697a8e34a00"
+            }
+          },
+          "native": "अनुक्रमांक",
+          "dfn": {
+            "active_k_change_db": -0.21716666792189798,
+            "declick_stage": "trial-held-no-independent-isolated-nuisance-evidence",
+            "declick_trial": {
+              "candidate_outliers": [
+                {
+                  "curvature": 0.0045013427734375,
+                  "neighbor_peak_norm": 0.0003601203528200057,
+                  "sample": 71039,
+                  "support_samples_in_10ms": 2,
+                  "time_s": 1.4799791666666666,
+                  "trial_curvature": 0.0022735595703125
+                }
+              ],
+              "changed_above_1_lsb": 3,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.00445556640625,
+              "residual_rms": 1.51142857131479e-05,
+              "sample_rate_hz": 48000,
+              "samples": 87424,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "declick_trial_sha256": "dcd3ce0ac851a2d9fc88564e787c4a7c9fbf49025e349e10cfb450d184392ccc",
+            "dfn_delay_samples": 0,
+            "dfn_edges": {
+              "duration_ms": 1821.3333333333333,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 8.240068677288775,
+              "frames": 87424,
+              "last_above_frame_gate_sample": 71040,
+              "last_sustained_gate_sample": 71040,
+              "peak_dbfs": -6.184358212668362,
+              "relative_gate_dbfs": -39.81502091153659,
+              "rms_dbfs": -22.805318584840553,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -41.03113891947621,
+              "tail_max_frame_crest_db": 0.0,
+              "tail_max_frame_rms_dbfs": -160.0
+            },
+            "dfn_input_gain": 1.0,
+            "dfn_output_gain": 1.0,
+            "dfn_residue_sha256": "28ee5e14f8659967d697c0868c1a1289daf3b1a247da38b377d83ac5166ee800",
+            "dfn_similarity": 0.9998017841705509,
+            "dfn_stage": "selected-for-review",
+            "edge_stage": "checked-no-supported-nonspeech-cut",
+            "ffmpeg_true_peak_dbtp": -8.1,
+            "preferred_sha256": "dc50b3a15fa3f891d187e5a397d29fca2569540fde5501c70e897697a8e34a00",
+            "raw_edges": {
+              "duration_ms": 1821.3333333333333,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 8.262685000366666,
+              "frames": 87424,
+              "last_above_frame_gate_sample": 71040,
+              "last_sustained_gate_sample": 71040,
+              "peak_dbfs": -5.919403937891579,
+              "relative_gate_dbfs": -39.637742622847185,
+              "rms_dbfs": -22.590452804459886,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -62.70477386496224,
+              "tail_max_frame_crest_db": 15.374171566069137,
+              "tail_max_frame_rms_dbfs": -47.02883307238088
+            },
+            "raw_vs_dfn": {
+              "candidate_outliers": [],
+              "changed_above_1_lsb": 60554,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.04107666015625,
+              "residual_rms": 0.0023276723989602193,
+              "sample_rate_hz": 48000,
+              "samples": 87424,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "role": "dental",
+            "source_sha256": "831d8fa0ab162b78f8a9cb20f8bc752cf8ad4fbd370ec62d0592e8ecdaecf730",
+            "source_stage": "verified-sample-exact",
+            "token_index": 0,
+            "worst_active_frame_rms_change_db": -1.2329778152518074,
+            "protected_voicing_checks": []
+          },
+          "k_true_peak": {
+            "active_k_db": -22.0000014987611,
+            "true_peak_dbtp": -8.1
+          },
+          "quality": {
+            "axes": {
+              "digital": "REVIEW",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "FINAL_ACTIVITY_UNCERTAIN",
+              "KNOWN_CUE_REPORTED",
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "normalization": {
+            "after": {
+              "active_k_db": -22.000001498761105,
+              "active_samples": 47040,
+              "sample_peak_dbfs": -8.105962128828928,
+              "sample_rate_hz": 48000,
+              "samples": 87424,
+              "true_peak_dbtp": -8.091149311491586
+            },
+            "baseline_sha256": "278e0f21e9353843ba78034d050ca202b95e8bf85afe40f9480bb1f2276a4eab",
+            "before": {
+              "active_k_db": -20.07847802634756,
+              "active_samples": 47040,
+              "sample_peak_dbfs": -6.184358212668362,
+              "sample_rate_hz": 48000,
+              "samples": 87424,
+              "true_peak_dbtp": -6.1695776567439475
+            },
+            "gain_db": -1.921521973652439,
+            "input_sha256": "fc96f698c1e7f5fd0b678b114edbb6dc099e594cc049cfd6c9334cfbb3d2e836",
+            "output_sha256": "dc50b3a15fa3f891d187e5a397d29fca2569540fde5501c70e897697a8e34a00"
+          },
+          "worst_20ms_start_s": 0.34,
+          "worst_frame_f0_before_after": [
+            223.33,
+            222.86
+          ],
+          "median_joint_voiced_f0_delta_hz": 0.008476590844026077,
+          "joint_voiced_frames": 95
+        },
+        {
+          "id": 104852158,
+          "assets": {
+            "source": {
+              "file": "mr-index-atomic-retroflex-source.wav",
+              "sha256": "3151745e4efaf529c65d03281fded0b74030481bc124b3b31342d3b8c934f4b9"
+            },
+            "preferred": {
+              "file": "mr-index-atomic-retroflex-preferred.wav",
+              "sha256": "c854437c66dbb0c105be577a8548711d0a725785764305baa81d1d686c1098d1"
+            }
+          },
+          "native": "अणुक्रमांक",
+          "dfn": {
+            "active_k_change_db": -0.1697171609503485,
+            "declick_stage": "trial-held-no-independent-isolated-nuisance-evidence",
+            "declick_trial": {
+              "candidate_outliers": [
+                {
+                  "curvature": 0.0061798095703125,
+                  "neighbor_peak_norm": 0.00043800964643577036,
+                  "sample": 54108,
+                  "support_samples_in_10ms": 12,
+                  "time_s": 1.12725,
+                  "trial_curvature": 0.0061798095703125
+                },
+                {
+                  "curvature": 0.00201416015625,
+                  "neighbor_peak_norm": 0.00037376247295885896,
+                  "sample": 60206,
+                  "support_samples_in_10ms": 167,
+                  "time_s": 1.2542916666666666,
+                  "trial_curvature": 0.00201416015625
+                }
+              ],
+              "changed_above_1_lsb": 5,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.00091552734375,
+              "residual_rms": 6.488620824468874e-06,
+              "sample_rate_hz": 48000,
+              "samples": 83328,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "declick_trial_sha256": "fc36b66a769ace114f5fee1c26af1e170fbf6a37d23a9e0d309d84ca70fdbcbc",
+            "dfn_delay_samples": 0,
+            "dfn_edges": {
+              "duration_ms": 1736.0,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 11.804773829790399,
+              "frames": 83328,
+              "last_above_frame_gate_sample": 66720,
+              "last_sustained_gate_sample": 66720,
+              "peak_dbfs": -7.781824157808964,
+              "relative_gate_dbfs": -40.32208394219741,
+              "rms_dbfs": -24.284374238210624,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -54.60240199897902,
+              "tail_max_frame_crest_db": 10.051512875217348,
+              "tail_max_frame_rms_dbfs": -51.9944857480168
+            },
+            "dfn_input_gain": 1.0,
+            "dfn_output_gain": 1.0,
+            "dfn_residue_sha256": "69ae15fc4c68cd27e7652ee92a7373013571b4a0564512e05ffe4eb30239d472",
+            "dfn_similarity": 0.9998597743716748,
+            "dfn_stage": "selected-for-review",
+            "edge_stage": "checked-no-supported-nonspeech-cut",
+            "ffmpeg_true_peak_dbtp": -8.2,
+            "preferred_sha256": "c854437c66dbb0c105be577a8548711d0a725785764305baa81d1d686c1098d1",
+            "raw_edges": {
+              "duration_ms": 1736.0,
+              "endpoint_dbfs": [
+                -160.0,
+                -160.0
+              ],
+              "final_activity_crest_db": 11.829077731649164,
+              "frames": 83328,
+              "last_above_frame_gate_sample": 66720,
+              "last_sustained_gate_sample": 66720,
+              "peak_dbfs": -7.613984977022069,
+              "relative_gate_dbfs": -40.207677489430154,
+              "rms_dbfs": -24.11908762315104,
+              "sample_rate_hz": 48000,
+              "separated_tail_event_sample": null,
+              "tail_max_delta_dbfs": -62.70477386496224,
+              "tail_max_frame_crest_db": 11.121709240552562,
+              "tail_max_frame_rms_dbfs": -51.03382585168284
+            },
+            "raw_vs_dfn": {
+              "candidate_outliers": [
+                {
+                  "curvature": 0.00653076171875,
+                  "neighbor_peak_norm": 0.00046105788970148096,
+                  "sample": 54108,
+                  "support_samples_in_10ms": 12,
+                  "time_s": 1.12725,
+                  "trial_curvature": 0.0061798095703125
+                },
+                {
+                  "curvature": 0.0020751953125,
+                  "neighbor_peak_norm": 0.00017925018500474136,
+                  "sample": 60206,
+                  "support_samples_in_10ms": 169,
+                  "time_s": 1.2542916666666666,
+                  "trial_curvature": 0.00201416015625
+                }
+              ],
+              "changed_above_1_lsb": 58886,
+              "decision": "REVIEW_ONLY",
+              "residual_max": 0.010833740234375,
+              "residual_rms": 0.0015627020155565754,
+              "sample_rate_hz": 48000,
+              "samples": 83328,
+              "schema": "svarachanam.impulse-evidence/v1"
+            },
+            "role": "retroflex",
+            "source_sha256": "b2a134d083bb345a67c7555c313734b5636ef6c5645722821384ce913788ad82",
+            "source_stage": "verified-sample-exact",
+            "token_index": 1,
+            "worst_active_frame_rms_change_db": -0.38425586609337614,
+            "protected_voicing_checks": []
+          },
+          "k_true_peak": {
+            "active_k_db": -21.999997787498234,
+            "true_peak_dbtp": -8.2
+          },
+          "quality": {
+            "axes": {
+              "digital": "REVIEW",
+              "linguistic": "provisional",
+              "pair": "REVIEW",
+              "rights": "DOCUMENTED",
+              "scored_eligible": false
+            },
+            "status": "REVIEW",
+            "reasons": [
+              "KNOWN_CUE_REPORTED",
+              "PAIR_COMPARABILITY_UNCONFIRMED"
+            ]
+          },
+          "normalization": {
+            "after": {
+              "active_k_db": -21.999997787498195,
+              "active_samples": 45120,
+              "sample_peak_dbfs": -8.250039339086886,
+              "sample_rate_hz": 48000,
+              "samples": 83328,
+              "true_peak_dbtp": -8.24075224023407
+            },
+            "baseline_sha256": "3151745e4efaf529c65d03281fded0b74030481bc124b3b31342d3b8c934f4b9",
+            "before": {
+              "active_k_db": -21.531630393118988,
+              "active_samples": 45120,
+              "sample_peak_dbfs": -7.781824157808964,
+              "sample_rate_hz": 48000,
+              "samples": 83328,
+              "true_peak_dbtp": -7.772350212027446
+            },
+            "gain_db": -0.46836960688101215,
+            "input_sha256": "4b5f72907e59c415ac23ce386e9d9b8c6ba2231ed8746cda433b07c3188b71b7",
+            "output_sha256": "c854437c66dbb0c105be577a8548711d0a725785764305baa81d1d686c1098d1"
+          },
+          "worst_20ms_start_s": 0.72,
+          "worst_frame_f0_before_after": [
+            200.36,
+            200.35
+          ],
+          "median_joint_voiced_f0_delta_hz": 0.014823521304293763,
+          "joint_voiced_frames": 88
+        }
+      ],
+      "dfn_sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
+      "ffmpeg_sha256": "6de576f371de489d091a59e2b6906c8e14611d85627869100ee6fc12cdc47e33",
+      "declick_filter": "adeclick=w=25:o=75:a=2:t=8:b=0:m=save",
+      "selection": "dfn3-45",
+      "review": "provisional"
+    }
+  ]
+}

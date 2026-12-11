@@ -1,0 +1,121 @@
+{
+  "method": "Unity gain; half-cosine edge ramps; no time shift; residue is source minus candidate.",
+  "candidate_b": "Skipped: no defensible stationary noise-only region.",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "parselmouth": "0.4.7",
+    "praat": "6.1.38"
+  },
+  "records": [
+    {
+      "id": "tam-001",
+      "original": {
+        "path": "../assets/audio/tam-in-pilot/tam-001-original.wav",
+        "sha256": "3ce1df3a8ed48d0e7db34d2bb710996692fb29b140a6edcc46a6cbb1c06789fc"
+      },
+      "baseline": {
+        "path": "../assets/audio/tam-in-pilot/tam-001-normalized.wav",
+        "sha256": "7d463d278741ea6af06f527bbec0244514da0ec94898a902a4712d33b6f8e169"
+      },
+      "sample_rate": 44100,
+      "protected_samples": [
+        3528,
+        36624
+      ],
+      "ramp_samples": 441,
+      "protected_pcm_sha256": "32acdea8c6050177a8b873613893262c599d7b3dfb3535d29c0f597cd3f13651",
+      "candidate": {
+        "path": "generated/tam-001-candidate.wav",
+        "sha256": "1c904adb67c71fc5d6deb31558129befd182d5b5cf64dccd679938a3df71a855"
+      },
+      "leading": {
+        "path": "generated/tam-001-leading.wav",
+        "sha256": "d1b79a48331b1772a4002271f808ad842a2710360108dc885c02d895a69eef77"
+      },
+      "trailing": {
+        "path": "generated/tam-001-trailing.wav",
+        "sha256": "2802f96963f3218b554c9658f0618901f9ac1049871df6022554c59022a4332d"
+      }
+    },
+    {
+      "id": "tam-002",
+      "original": {
+        "path": "../assets/audio/tam-in-pilot/tam-002-original.wav",
+        "sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90"
+      },
+      "baseline": {
+        "path": "../assets/audio/tam-in-pilot/tam-002-normalized.wav",
+        "sha256": "ce86f5a9e7bfe994242962cd8316ac6bdf523195bf5b1d5f75d1c5f6961412bc"
+      },
+      "sample_rate": 44100,
+      "protected_samples": [
+        4410,
+        43920
+      ],
+      "ramp_samples": 441,
+      "protected_pcm_sha256": "59a3c80035543a9d52b35ae45a4a357885adb8eb7a368d5c9c097112ab6eeaa8",
+      "candidate": {
+        "path": "generated/tam-002-candidate.wav",
+        "sha256": "8938b2acde4438668078f150f96f804ca12a608d5465905699a47775ca84353c"
+      },
+      "leading": {
+        "path": "generated/tam-002-leading.wav",
+        "sha256": "fd15cb4cbccb2f57208e7fb9712243d5ca5476675a352ba5b2508f8e4a55f3a4"
+      },
+      "trailing": {
+        "path": "generated/tam-002-trailing.wav",
+        "sha256": "12942b53814180c3838b3459078cb535e670b43fb4a6b07db30f05af690445ce"
+      }
+    },
+    {
+      "id": "tam-003",
+      "original": {
+        "path": "../assets/audio/tam-in-pilot/tam-003-original.wav",
+        "sha256": "653de9e3c57522dbfd53cd575a497a65851b7303196fda3502bf585a75f200a9"
+      },
+      "baseline": {
+        "path": "../assets/audio/tam-in-pilot/tam-003-normalized.wav",
+        "sha256": "c1351cd6b4700bee7d8b94db93a6ed83aa0b34394cfd0ddc0d6bc02921460868"
+      },
+      "sample_rate": 44100
+    },
+    {
+      "id": "tam-004",
+      "original": {
+        "path": "../assets/audio/tam-in-pilot/tam-004-original.wav",
+        "sha256": "ebebee415d66b8e11794e4a0cb4fc9a07980f01b19e7f2e40c90a229834decb8"
+      },
+      "baseline": {
+        "path": "../assets/audio/tam-in-pilot/tam-004-normalized.wav",
+        "sha256": "6291e4745136a37e4dabaf521a5d1403a01e42d1ee778dcc59e045777d287770"
+      },
+      "sample_rate": 44100
+    },
+    {
+      "id": "tam-005",
+      "original": {
+        "path": "../assets/audio/tam-in-pilot/tam-005-original.wav",
+        "sha256": "c7b55688947a3385ef6ab708384a0f24eaf3c29d214541a43b5310c088e835e2"
+      },
+      "baseline": {
+        "path": "../assets/audio/tam-in-pilot/tam-005-normalized.wav",
+        "sha256": "1e89daeae2ca441eb1e5a7680c35914747c1720da8cbf7210215dc501ce8305c"
+      },
+      "sample_rate": 44100
+    },
+    {
+      "id": "tam-006",
+      "original": {
+        "path": "../assets/audio/tam-in-pilot/tam-006-original.wav",
+        "sha256": "d810be741959133fa3c04ca0177f86d541275741effd47ea2c9aafd2ffe6067a"
+      },
+      "baseline": {
+        "path": "../assets/audio/tam-in-pilot/tam-006-normalized.wav",
+        "sha256": "b5c9ae9d35b469d4a1a7a87f751aeb244a93e96b301cc834f2f9ee0d84d73a06"
+      },
+      "sample_rate": 44100
+    }
+  ]
+}

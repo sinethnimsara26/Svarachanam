@@ -1,0 +1,432 @@
+{
+  "language": "Tamil",
+  "lang": "ta",
+  "speaker": "Booradleyp",
+  "dialect": "Unknown",
+  "native_status": "Not independently documented; self-authored Tamil word pronunciations, pending native review",
+  "project": "Wikimedia Commons / Tamil Wikipedia media project",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "pairs": [
+    {
+      "id": "millet-class",
+      "session": "Uploads 48 seconds apart; session and microphone undocumented",
+      "tokens": [
+        {
+          "word": "தினை",
+          "ipa": "/t̪inai̯/",
+          "meaning": "foxtail millet",
+          "pageid": 17924592,
+          "recorded": "2012-01-05",
+          "upload": "f/f6",
+          "bytes": 22136,
+          "sha1": "001850bf6748322e541010ef20b958bbd983f274",
+          "role": "ordinary",
+          "filename": "Ta-தினை.ogg",
+          "source": "https://commons.wikimedia.org/?curid=17924592",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ta-%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%88.ogg",
+          "gain_db": -4.571149334191697,
+          "original": {
+            "file": "millet-class-ordinary.ogg",
+            "sha256": "caba93d690675d1bfac6c2223c4bc75e90e793f44ebae8912ed0f3f6d6f4ff08",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 61740,
+              "duration_sec": 1.4,
+              "peak_linear": 0.7033998966217041,
+              "peak_dbfs": -3.055953996941853,
+              "rms_linear": 0.09715019774911664,
+              "rms_dbfs": -20.251126221147537,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9978644557715842,
+              "active_dbfs": -15.423916931098049,
+              "edge_80ms_dbfs": [
+                -46.08713488083942,
+                -46.22453156018152
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -32.46471894390293,
+                -37.29498827838194,
+                -36.814604156492294,
+                -37.024770560046164,
+                -40.32593570507791,
+                -4.446135342842912,
+                -3.2431380151141713,
+                -3.564632374305838,
+                -13.397195813378469,
+                -24.25515112668468,
+                -29.616705657476583,
+                -36.84959588232055
+              ],
+              "stft_power_fraction_under_150hz": 0.011463660753541008
+            }
+          },
+          "gain": {
+            "file": "millet-class-ordinary-gain.wav",
+            "sha256": "fa8274725ef7612ead4ee9a2e6544ddbdb44095726946df93ee6eab859d60434",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 61740,
+              "duration_sec": 1.4,
+              "peak_linear": 0.406707763671875,
+              "peak_dbfs": -7.81435074479377,
+              "rms_linear": 0.05736298318413413,
+              "rms_dbfs": -24.82736542200778,
+              "clipped_samples": 0,
+              "active_dbfs": -19.99999768639355,
+              "edge_80ms_dbfs": [
+                -50.65799794422497,
+                -50.79502540527946
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -37.034980191401395,
+                -41.87692016179774,
+                -41.39691463372241,
+                -41.58574575837924,
+                -44.91873981483603,
+                -9.017592854313843,
+                -7.81435074479377,
+                -8.135669048114922,
+                -17.96899187677638,
+                -28.82730491862948,
+                -34.18539921951662,
+                -41.42810278083283
+              ],
+              "stft_power_fraction_under_150hz": 0.011463781723182229
+            }
+          }
+        },
+        {
+          "word": "திணை",
+          "ipa": "/t̪iɳai̯/",
+          "meaning": "class or poetic landscape category",
+          "pageid": 17924572,
+          "recorded": "2012-01-05",
+          "upload": "a/a2",
+          "bytes": 26922,
+          "sha1": "60cd390a80112345ebd88e02b2acbecda0c53899",
+          "role": "retroflex",
+          "filename": "Ta-திணை.ogg",
+          "source": "https://commons.wikimedia.org/?curid=17924572",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ta-%E0%AE%A4%E0%AE%BF%E0%AE%A3%E0%AF%88.ogg",
+          "gain_db": -7.48517192788463,
+          "original": {
+            "file": "millet-class-retroflex.ogg",
+            "sha256": "dbbf57cbf70423457e41e203dfe7609efd4062fd74e8c4b3f4d365dfc80d1cc2",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 79380,
+              "duration_sec": 1.8,
+              "peak_linear": 0.9663119912147522,
+              "peak_dbfs": -0.2976526230991678,
+              "rms_linear": 0.12488608179727723,
+              "rms_dbfs": -18.069719196561287,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9988414522221623,
+              "active_dbfs": -12.51209455053625,
+              "edge_80ms_dbfs": [
+                -47.7460973535773,
+                -47.17108938706038
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -38.939797561066236,
+                -33.83789040112602,
+                -34.69142118213678,
+                -34.20680822051496,
+                -3.5689194754661084,
+                -2.4966537223346656,
+                -0.5417339205702933,
+                -5.220191280491855,
+                -29.06397617896446,
+                -37.053575556725534,
+                -30.09097557692658,
+                -29.588126453781626
+              ],
+              "stft_power_fraction_under_150hz": 0.031973405263746826
+            }
+          },
+          "gain": {
+            "file": "millet-class-retroflex-gain.wav",
+            "sha256": "c97f618bb3b59b966e780f7e2dfeaa8e8af6679ca726e4411b48cd478ca21bfd",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 79380,
+              "duration_sec": 1.8,
+              "peak_linear": 0.396881103515625,
+              "peak_dbfs": -8.02679156855653,
+              "rms_linear": 0.052736735414695333,
+              "rms_dbfs": -25.557735160652864,
+              "clipped_samples": 0,
+              "active_dbfs": -20.00000844559887,
+              "edge_80ms_dbfs": [
+                -55.23141265241871,
+                -54.65528151287613
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -46.44650673210513,
+                -41.33487230109276,
+                -42.17819509051526,
+                -41.68172341601461,
+                -11.054037632021547,
+                -9.981705110068479,
+                -8.02679156855653,
+                -12.70530764266569,
+                -36.540602259140144,
+                -44.55296410058984,
+                -37.57924077212705,
+                -37.07274498844913
+              ],
+              "stft_power_fraction_under_150hz": 0.03197312286027961
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fruit-calculate",
+      "session": "Same date; uploads about 2 h 47 min apart; session and microphone undocumented",
+      "tokens": [
+        {
+          "word": "கனி",
+          "ipa": "/kani/",
+          "meaning": "fruit",
+          "pageid": 16750025,
+          "recorded": "2011-09-28",
+          "upload": "7/77",
+          "bytes": 25775,
+          "sha1": "eb81236a9684127a180a107e030f11f7c047c550",
+          "role": "ordinary",
+          "filename": "Ta-கனி.ogg",
+          "source": "https://commons.wikimedia.org/?curid=16750025",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ta-%E0%AE%95%E0%AE%A9%E0%AE%BF.ogg",
+          "gain_db": -2.291423058885424,
+          "original": {
+            "file": "fruit-calculate-ordinary.ogg",
+            "sha256": "df9964fa420453abe0a9eee18386076bb5fd95c8fabe140eacb50c8e9f76b04a",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 74970,
+              "duration_sec": 1.7,
+              "peak_linear": 0.6004267334938049,
+              "peak_dbfs": -4.430799588056681,
+              "rms_linear": 0.07484141166552978,
+              "rms_dbfs": -22.5171605878532,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9984895160884931,
+              "active_dbfs": -17.70530922844864,
+              "edge_80ms_dbfs": [
+                -50.80171389887762,
+                -49.545514517999685
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -38.88910613380436,
+                -7.598455422349879,
+                -4.450301038020184,
+                -4.712760544672175,
+                -14.011201418640738,
+                -35.17116228378396,
+                -38.36558304605121,
+                -38.2445986154313,
+                -27.689661320827504,
+                -28.004560896923827,
+                -30.707093164696282,
+                -26.98431864340572
+              ],
+              "stft_power_fraction_under_150hz": 0.012780530944765276
+            }
+          },
+          "gain": {
+            "file": "fruit-calculate-ordinary-gain.wav",
+            "sha256": "18ece7af66544b8c3dd6a8de070ed81ddd4194f37168f72fdb91671007a00d36",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 74970,
+              "duration_sec": 1.7,
+              "peak_linear": 0.460174560546875,
+              "peak_dbfs": -6.741547874994352,
+              "rms_linear": 0.05746401640808834,
+              "rms_dbfs": -24.81208045135412,
+              "clipped_samples": 0,
+              "active_dbfs": -19.999998405171613,
+              "edge_80ms_dbfs": [
+                -53.093226689264846,
+                -51.83738319296022
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -41.1816780366135,
+                -9.890177501947955,
+                -6.741547874994352,
+                -7.0041121766881425,
+                -16.301848142741157,
+                -37.459708294351934,
+                -40.651527027019284,
+                -40.53798436918547,
+                -29.985051628945577,
+                -30.300317149607988,
+                -32.995077500872945,
+                -29.27823088888781
+              ],
+              "stft_power_fraction_under_150hz": 0.01278033369739534
+            }
+          }
+        },
+        {
+          "word": "கணி",
+          "ipa": "/kaɳi/",
+          "meaning": "calculate or count",
+          "pageid": 16746682,
+          "recorded": "2011-09-28",
+          "upload": "9/9e",
+          "bytes": 46223,
+          "sha1": "db072dafcab0b9049808f83cfcfdfd62d652ad86",
+          "role": "retroflex",
+          "filename": "Ta-கணி.ogg",
+          "source": "https://commons.wikimedia.org/?curid=16746682",
+          "audio_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ta-%E0%AE%95%E0%AE%A3%E0%AE%BF.ogg",
+          "gain_db": -7.9645191456478015,
+          "original": {
+            "file": "fruit-calculate-retroflex.ogg",
+            "sha256": "69b3bf50cf785e6b4f7a52c60e08ef949c4c5aa73e80edb15f17e884f7b16d2a",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 2,
+              "num_samples": 145530,
+              "duration_sec": 3.3,
+              "peak_linear": 0.844498336315155,
+              "peak_dbfs": -1.468024033283003,
+              "rms_linear": 0.09363172828627213,
+              "rms_dbfs": -20.57153920371656,
+              "clipped_samples": 0,
+              "stereo_correlation": 0.9988208687360336,
+              "active_dbfs": -12.032781896412445,
+              "edge_80ms_dbfs": [
+                -40.644421758199044,
+                -47.089336271380226
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -27.589104547673355,
+                -30.377569306508775,
+                -37.111946790043746,
+                -1.6488163319075113,
+                -1.7831939775277805,
+                -11.925491247177805,
+                -34.87132084085789,
+                -27.99220321420861,
+                -35.499515696245936,
+                -36.48476738072114,
+                -28.796026894097118,
+                -27.952657049802923
+              ],
+              "stft_power_fraction_under_150hz": 0.010668900968574292
+            }
+          },
+          "gain": {
+            "file": "fruit-calculate-retroflex-gain.wav",
+            "sha256": "73c5e8db6cdd1f36bba0be845e081541d86df4d7f7b7bd02a560ae48ca97f1cd",
+            "metrics": {
+              "sample_rate_hz": 44100,
+              "channels": 1,
+              "num_samples": 145530,
+              "duration_sec": 3.3,
+              "peak_linear": 0.33062744140625,
+              "peak_dbfs": -9.61322207417068,
+              "rms_linear": 0.03741554547767163,
+              "rms_dbfs": -28.538958377138623,
+              "clipped_samples": 0,
+              "active_dbfs": -19.999998364993115,
+              "edge_80ms_dbfs": [
+                -48.60960053809913,
+                -55.05348776747344
+              ],
+              "waveform_bin_peaks_dbfs": [
+                -35.54925217252575,
+                -38.33318856393206,
+                -45.059976904585774,
+                -9.61322207417068,
+                -9.747338558837589,
+                -19.88885365102228,
+                -42.850758639792225,
+                -35.95558863914911,
+                -43.46054508275024,
+                -44.46387727206484,
+                -36.7568596447845,
+                -35.92237295951983
+              ],
+              "stft_power_fraction_under_150hz": 0.01066877212254657
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "old_tamil_dfn45_reference": {
+    "tam-001": {
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "num_samples": 38388,
+      "duration_sec": 0.8704761904761905,
+      "peak_linear": 0.580535888671875,
+      "peak_dbfs": -4.7234185410618785,
+      "rms_linear": 0.06434926849026552,
+      "rms_dbfs": -23.829127714103112,
+      "clipped_samples": 0,
+      "active_dbfs": -20.23739937049307,
+      "edge_80ms_dbfs": [
+        -114.64485094072381,
+        -77.83271696978986
+      ],
+      "waveform_bin_peaks_dbfs": [
+        -84.28839878591474,
+        -90.30899869919436,
+        null,
+        -4.7234185410618785,
+        -5.724067458843144,
+        -10.518222632784312,
+        -18.025824509010857,
+        -22.063148512733427,
+        -26.407618769822555,
+        -33.40703789890922,
+        -42.9246815509915,
+        -66.22659904607586
+      ],
+      "stft_power_fraction_under_150hz": 0.013495321994775267
+    },
+    "tam-002": {
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "num_samples": 45684,
+      "duration_sec": 1.0359183673469388,
+      "peak_linear": 0.599517822265625,
+      "peak_dbfs": -4.44395803623786,
+      "rms_linear": 0.058602698167581777,
+      "rms_dbfs": -24.64164775734611,
+      "clipped_samples": 0,
+      "active_dbfs": -20.28994028839113,
+      "edge_80ms_dbfs": [
+        -97.95955822212932,
+        -82.48278576946566
+      ],
+      "waveform_bin_peaks_dbfs": [
+        -84.28839878591474,
+        -84.28839878591474,
+        null,
+        -7.158050187638202,
+        -4.44395803623786,
+        -14.517384455905848,
+        -13.614228321117537,
+        -17.316460962383772,
+        -26.66641441813439,
+        -57.63962958760263,
+        -67.3864379856296,
+        -71.22414851040786
+      ],
+      "stft_power_fraction_under_150hz": 0.001660172367919963
+    }
+  },
+  "retrieved_for_goal": "2026-12-11"
+}

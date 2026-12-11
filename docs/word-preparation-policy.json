@@ -1,0 +1,87 @@
+{
+  "schema": "svarachanam.word-preparation-policy/v1",
+  "status": "implemented for local review; calibration and broader format support pending",
+  "lexical_gate": {
+    "allowed": [
+      "documented-real-word"
+    ],
+    "excluded": [
+      "elicited-syllable",
+      "alphabet",
+      "isolated-letter",
+      "nonword",
+      "unverified-lexical-status"
+    ],
+    "evidence_required": [
+      "language_specific_lexical_reference_for_each_word",
+      "meaning_for_each_word",
+      "target_place_context_evidence",
+      "source_identity_and_rights"
+    ],
+    "note": "Real monosyllabic lexical words may qualify with positive evidence; character length alone is not a lexical test. Unknown is hold, not a count. Count unique lexical pairs and additional takes separately."
+  },
+  "default_stages": [
+    {
+      "id": "source-integrity",
+      "required": true
+    },
+    {
+      "id": "raw-audit",
+      "required": true
+    },
+    {
+      "id": "dfn3",
+      "required": true,
+      "default_attenuation_limit_db": 45,
+      "alternate_limit_db": 30,
+      "postfilter": false,
+      "selection": "Generate default candidate for admitted words. Prefer same method per pair. A hash-bound, independently identified voiced span of 10–100 ms attenuated by over 9 dB RMS holds DFN for the pair and permits gain-only; severe generic integrity or active-energy failures hold the candidate. These are conservative review rules, not validated intelligibility thresholds."
+    },
+    {
+      "id": "impulse-audit-and-declick",
+      "required": true,
+      "method": "FFmpeg adeclick or evidence-bounded localized repair",
+      "selection": "Run detection and trial on each word; retain repair only if isolated nuisance event and preservation gates justify it. #027 conservative adeclick was ineffective for the reported Marathi outliers; do not represent it as proven."
+    },
+    {
+      "id": "safe-edge-treatment",
+      "required": true,
+      "selection": "Check both edges and browser boundary. No fixed cuts; only bounded supported fades outside protected speech."
+    },
+    {
+      "id": "rust-pair-normalize",
+      "required": true,
+      "target_active_k_db_re_fs": -22,
+      "max_pair_gap_db": 0.5,
+      "max_true_peak_dbtp": -1.5,
+      "independent_ffmpeg_peak_guard": true
+    },
+    {
+      "id": "qualification-and-preferred-selection",
+      "required": true,
+      "selection": "Compare raw and processed candidates; one preferred version; hold unresolved severe nuisance cue or speech damage. No scored promotion."
+    }
+  ],
+  "limits": {
+    "new_distinct_originals": 48,
+    "preferred_unique_word_pairs_target": [
+      12,
+      20
+    ],
+    "new_download_mib": 200,
+    "alternate_per_pair": 1
+  },
+  "preserve": [
+    "source hashes",
+    "original native spelling",
+    "recording-based learner notation and uncertainty",
+    "previous feedback",
+    "archived elicitation stimuli"
+  ],
+  "notes": [
+    "DFN3 45 dB was user-favored for earlier Tamil breath/air, not universally validated.",
+    "Pops may be actual speech; no global automatic plosive removal.",
+    "All new originals remain provisional pending linguistic and listening evidence.",
+    "Familiarization only: measured DFN active-energy failure may use one pairwise gain-only alternate if both selected words pass digital qualification and neither source shows a narrow raw curvature outlier. Controlled-pair selection is unchanged."
+  ]
+}
