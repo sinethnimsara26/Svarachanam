@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/svarachanam-core", "crates/svarachanam-cli", "crates/svarachanam-wasm"]
+members = ["crates/svarachanam-core", "crates/svarachanam-cli", "crates/svarachanam-wasm", "crates/svarachanam-audio-qa"]
 resolver = "3"
 
 [workspace.package]

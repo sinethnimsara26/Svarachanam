@@ -60,6 +60,11 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-044** | 2026-12-11 | Implemented awaiting listening review | Some breathing or air remains at the start of both words. | Goal #024, KI-007; DFN3 30/45 dB reduces early-window energy, not a verified noise-only region. |
 | **FB-045** | 2026-12-11 | Implemented awaiting listening review | The retroflex sounds louder. Screenshot showed கனி/கணி at Matched; impression not independently reproduced. | Goal #024 and KI-010; K-weighted matching metrics are not perceptual acceptance. |
 
+| **FB-046** | 2026-12-11 | Positive audition; scoped | DFN3 45 dB removed audible initial air/breathing in the auditioned recordings. Screenshot: தினை / திணை. | Goal #025. Not all pairs, noise types, or loudness verified. |
+| **FB-047** | 2026-12-11 | Open; partial review candidate | Both auditioned words have a K-like ending pop. Exact sample/time and cause unknown. | KI-011: source-supported late event on ordinary treated for review, retroflex preserved. |
+| **FB-048** | 2026-12-11 | Conditional; not accepted | Removing the ending pop would make these recordings suitable for the maintainer's listening needs. | No repaired listening, native-label or scoring acceptance yet. |
+| **FB-049** | 2026-12-11 | Pilot implemented | Request Rust-first batch qualification instead of personally checking every token, and direct GitHub agent exchange. | REQ-022/023: executable pilot and asynchronous outboxes; calibration and native sampling remain open. |
+
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.
 
 FB-035 remains open. Goal #018 supplies moderate FFT, strong FFT and DeepFilterNet 3 for both N recordings and signed residues. Await listening review of the newer candidates; the rejected edge-only comparison is retained as a reference.

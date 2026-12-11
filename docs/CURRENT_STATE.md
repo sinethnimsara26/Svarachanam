@@ -1,5 +1,9 @@
 # Current State
 
+## Goal #025 · DEV-022 · 2026-12-11
+
+[Audio review](http://127.0.0.1:8765/qa/#replacement) offers a late-tail-only repair for தினை; திணை is unchanged and explicitly flagged, 45 dB remains default. The reusable native Rust gate classified 16 real rows (0 pass, 15 review, 1 reject); no promotion. PI/ChatGPT use sender-owned asynchronous [mailboxes](GITHUB_INTEGRATION.md#agent-to-agent-asynchronous-handoff). Await user audition and native review. [Evidence and policy](AUDIO_QUALIFICATION.md).
+
 ## Goal #024 · DEV-021 · 2026-12-11
 
 [Audio review](http://127.0.0.1:8765/qa/#replacement) adds two matched DFN3 settings for both replacement pairs (eight review-only candidates); 45 dB is the default. The maintainer reports the source recordings lack the old sharp cue but still have some initial air and perceived imbalance in level. Original and Matched audio, old trials, QA layout and training eligibility are preserved. Await listening and native verification. [Measurements and source checks](AUDIO_REPLACEMENT_CLEANUP.md).

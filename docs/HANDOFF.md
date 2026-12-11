@@ -1,5 +1,9 @@
 # Multi-Agent Handoff
 
+## Goal #025 · DEV-022
+
+Archive `ce4e7a405715d360fcc638bb7022c32be23aa25f:prompts/PROMPT-025.md`, base `daf79ace2b66177caf06344684fbe5881f87d346`, `prototype/v0.1-review` / [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Compare 45 dB and tail repair for தினை in the [review](http://127.0.0.1:8765/qa/#replacement), then note when the still-untreated திணை cue occurs if present. No automatic cut or additional processing. [Rust CLI and calibration plan](AUDIO_QUALIFICATION.md); Pi's independent reply to CG-0001 belongs at `agents/pi:mailbox/messages/PI-0001.md`. No new milestone or training promotion without maintainer authorization.
+
 ## Goal #024 · DEV-021
 
 Archive `f039804892763685888906e04a984ffd02291c66:prompts/PROMPT-024.md`; verified base `d527feea2cdb867ea163452d08361d1d0c4ed0c0`, `prototype/v0.1-review`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). On [Audio review](http://127.0.0.1:8765/qa/#replacement) compare கனி/கணி at Matched, DFN3 45 and 30; repeat on தினை/திணை. No native or production acceptance. Retain generated artifacts on the existing loopback checkout, regenerate only if missing using the [pinned procedure](AUDIO_REPLACEMENT_CLEANUP.md), and wait for listening before changing treatments or eligibility.

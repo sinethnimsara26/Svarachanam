@@ -33,6 +33,15 @@ def test_replacement_source_review(chrome, local):
         cleanup = json.load(reply)
     checkpoints = json.loads((ROOT / 'docs/replacement-024-checkpoints.json').read_text(encoding='utf-8'))
     assert cleanup['binary_sha256'] == checkpoints['binary_sha256']
+    with urlopen(url + 'generated/replacement/tail.json', timeout=5) as reply:
+        tail = json.load(reply)['pairs'][0]
+    tail_checkpoint = json.loads((ROOT/'docs/replacement-025-tail.json').read_text(encoding='utf-8'))['pairs'][0]
+    for token, expected in zip(tail['tokens'], tail_checkpoint['tokens'], strict=True):
+        assert token['sha256'] == expected['sha256'] and token['status'] == expected['status']
+        for f, h in (('file','sha256'), ('residue_file','residue_sha256')):
+            if f in token:
+                with urlopen(url + 'generated/replacement/' + token[f], timeout=5) as reply:
+                    assert hashlib.sha256(reply.read()).hexdigest() == token[h]
     for pair, checkpoint, old in zip(cleanup['pairs'], checkpoints['pairs'], inventory['pairs'], strict=True):
         assert pair['id'] == checkpoint['id'] == old['id']
         for token, recorded, source in zip(pair['tokens'], checkpoint['tokens'], old['tokens'], strict=True):
@@ -124,7 +133,9 @@ def test_replacement_source_review(chrome, local):
                     source.start();
                     const rendered = await ctx.startRendering();
                     const left = rendered.getChannelData(0), right = rendered.getChannelData(1);
-                    return left.some(x => x !== 0) && left.every((x, j) => x === right[j]);
+                    const dfn45 = replacementStarts[i][3][0].endsWith('-dfn45.wav');
+                    return left.some(x => x !== 0) && left.every((x, j) => x === right[j]) &&
+                       (!dfn45 || Math.abs(left.at(-1)) < .0001);
                 })).then(checks => done(checks.length === 16 && checks.every(Boolean)), () => done(false));
             ''')
             find(chrome, 'replacement-replay').click()
@@ -148,6 +159,31 @@ def test_replacement_source_review(chrome, local):
             Select(find(chrome, 'replacement-pair')).select_by_value('fruit-calculate')
             Select(find(chrome, 'replacement-version')).select_by_value('original')
             assert find(chrome, 'replacement-notes').get_attribute('value') == 'Evaluation placeholder'
+            select = lambda: Select(find(chrome, 'replacement-version'))
+            assert not next(o for o in select().options if o.get_attribute('value') == 'tail').is_enabled()
+            Select(find(chrome, 'replacement-pair')).select_by_value('millet-class')
+            select().select_by_value('tail')
+            assert 'Retroflex unchanged' in find(chrome,'replacement-status').text
+            for token, label in zip(tail['tokens'], ['Tail repair','45 dB unchanged (review)'], strict=True):
+                play = find(chrome, 'replacement-' + token['role']).find_element(By.TAG_NAME,'button')
+                play.click()
+                wait_for(chrome, lambda d: label in find(d,'replacement-status').text and 'Finished' in find(d,'replacement-status').text)
+                assert chrome.execute_script('return replacementStarts.at(-1)[3][0]').endswith('/'+token['file'])
+            assert chrome.execute_async_script('''
+                const done = arguments[0];
+                Promise.all(replacementBuffers.slice(-2).map(async b => {
+                    const ctx = new OfflineAudioContext(2, b.length, b.sampleRate);
+                    const src = ctx.createBufferSource(), gain = ctx.createGain();
+                    src.buffer = b; gain.gain.value = .8;
+                    src.connect(gain).connect(ctx.destination); src.start();
+                    const a = await ctx.startRendering(), x = a.getChannelData(0), y = a.getChannelData(1);
+                    return b.numberOfChannels === 1 && x.some(v => v !== 0) && x.every((v,i) => v === y[i]) && Math.abs(x.at(-1)) < .0001;
+                })).then(a => done(a.length === 2 && a.every(Boolean)), () => done(false));
+            ''')
+            find(chrome, 'replacement-replay').click()
+            wait_for(chrome, lambda d: 'Playing' in find(d,'replacement-status').text)
+            find(chrome, 'replacement-stop').click()
+            assert 'stopped' in find(chrome,'replacement-status').text
             assert not denied
             assert not [entry for entry in chrome.get_log('browser') if entry['level'] == 'SEVERE']
     finally:

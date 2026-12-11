@@ -15,7 +15,7 @@ const problemKey = 'svarachanam-qa-problem';
 const decode = decoder();
 const cleaned = ['dfn30', 'dfn45'];
 const labels = {gain:'Matched', original:'Original', dfn30:'Cleaned 30 dB (matched)', dfn45:'Cleaned 45 dB (matched)'};
-let pairs, context, node, action, loading, last, cleanupProblem;
+let pairs, context, node, action, loading, last, cleanupProblem, tailProblem;
 
 function rememberProblem(message) {
   try {
@@ -75,6 +75,24 @@ function validateCleanup(report, base) {
   return verified;
 }
 
+function bindTail(report, base) {
+  const row = report?.pairs?.[0];
+  if (report?.schema !== 'svarachanam.audio-qa/v1' || report.pairs.length !== 1 || row.id !== 'millet-class' ||
+      row.tokens?.length !== 2 || !(row.active_k_gap_db >= 0 && row.active_k_gap_db <= .5)) throw Error('Invalid tail inventory');
+  const source = base.get(row.id);
+  const items = source.map((token, i) => {
+    const v = row.tokens[i], prior = token.dfn45;
+    if (v?.role !== token.role || v.source_sha256 !== prior.sha256 || v.license !== license ||
+        v.metrics?.channels !== 1 || v.metrics.sample_rate_hz !== prior.metrics.sample_rate_hz ||
+        v.metrics.samples !== prior.metrics.samples || !Number.isFinite(v.metrics.true_peak_dbtp) ||
+        v.metrics.true_peak_dbtp > -1.5 || !hashes.test(v.sha256)) throw Error('Invalid tail recording');
+    if (i === 0 ? v.status !== 'repaired' || v.file !== 'millet-class-ordinary-tail.wav' || v.sha256 === prior.sha256
+                : v.status !== 'unchanged_review' || v.file !== prior.file || v.sha256 !== prior.sha256) throw Error('Invalid tail identity');
+    return {...token, tail:v};
+  });
+  base.set(row.id, items);
+}
+
 function stop() {
   action?.abort();
   action = null;
@@ -96,7 +114,13 @@ function showPair(message = 'Choose a word to play.') {
   stop();
   last = undefined;
   replay.disabled = true;
-  retry.hidden = !cleanupProblem;
+  const hasTail = tokens().every(t => t.tail);
+  version.querySelector('option[value="tail"]').disabled = !hasTail;
+  if (level() === 'tail' && !hasTail) {
+    version.value = 'dfn45';
+    message = 'No tail repair for this pair. 45 dB selected.';
+  }
+  retry.hidden = !(cleanupProblem || tailProblem && pair.value === 'millet-class');
   const sources = id('replacement-sources');
   sources.replaceChildren();
   tokens().forEach((t, i) => {
@@ -114,6 +138,8 @@ function showPair(message = 'Choose a word to play.') {
   id('replacement-saved').textContent = '';
   const warning = tokens().some(t => t[level()]?.speech_change_warning);
   status.textContent = cleanupProblem ? 'Cleaned versions unavailable. Matched and Original are ready; Retry for cleanup.' :
+    tailProblem && pair.value === 'millet-class' ? 'Tail repair unavailable. Retry, or use the prior versions.' :
+    level() === 'tail' ? 'Tail repair: ordinary N only. Retroflex unchanged for review.' :
     warning ? 'Provisional: this version may alter speech. Compare with Matched.' : message;
 }
 
@@ -123,8 +149,8 @@ async function load() {
   stop();
   last = undefined;
   pairs = undefined;
-  cleanupProblem = false;
-  for (const option of version.options) if (cleaned.includes(option.value)) option.disabled = true;
+  cleanupProblem = tailProblem = false;
+  for (const option of version.options) if (cleaned.includes(option.value) || option.value === 'tail') option.disabled = true;
   for (const control of [pair, version, ...buttons, replay]) control.disabled = true;
   id('replacement-feedback').hidden = retry.hidden = true;
   status.textContent = 'Loading recordings…';
@@ -142,6 +168,17 @@ async function load() {
     }
     if (request.signal.aborted) return;
     cleanupProblem = Boolean(optionalError);
+    if (!cleanupProblem) {
+      try {
+        const tail = await localResponse(folder + 'tail.json', {signal:request.signal});
+        bindTail(JSON.parse(new TextDecoder().decode(tail)), verified);
+      } catch (error) {
+        if (request.signal.aborted) return;
+        tailProblem = true;
+        optionalError = detail(error, 'Tail inventory is invalid or does not match 45 dB sources.');
+      }
+    }
+    if (request.signal.aborted) return;
     pairs = verified;
     for (const option of version.options) if (cleaned.includes(option.value)) option.disabled = cleanupProblem;
     version.value = cleanupProblem ? 'gain' : [...verified.values()].some(row => row.some(t => t.dfn45.speech_change_warning)) ? 'dfn30' : 'dfn45';
@@ -166,7 +203,8 @@ async function play(index) {
     retry.hidden = false;
     return;
   }
-  const name = `${token.word} · ${labels[selected]}`;
+  const name = `${token.word} · ${selected === 'tail' ?
+    (entry.status === 'repaired' ? 'Tail repair' : '45 dB unchanged (review)') : labels[selected]}`;
   last = index;
   replay.disabled = stopButton.disabled = false;
   retry.hidden = true;
@@ -182,9 +220,9 @@ async function play(index) {
       node = null;
       stop();
       status.textContent = 'Finished ' + name;
-      if (cleanupProblem) retry.hidden = false;
+      if (cleanupProblem || tailProblem && pair.value === 'millet-class') retry.hidden = false;
     });
-    if (!cleanupProblem) rememberProblem(null);
+    if (!cleanupProblem && !tailProblem) rememberProblem(null);
     buttons[index].setAttribute('data-active', '');
     buttons[index].querySelector('span').textContent = 'Playing';
     status.textContent = 'Playing ' + name;
@@ -202,7 +240,7 @@ replay.addEventListener('click', () => { if (last !== undefined) play(last); });
 stopButton.addEventListener('click', () => { stop(); status.textContent = 'Playback stopped.'; });
 retry.addEventListener('submit', event => {
   event.preventDefault();
-  if (pairs && !cleanupProblem && last !== undefined) play(last);
+  if (pairs && !cleanupProblem && !tailProblem && last !== undefined) play(last);
   else void load();
 });
 for (const select of [pair, version]) select.addEventListener('change', () => showPair());

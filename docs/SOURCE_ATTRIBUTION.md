@@ -30,6 +30,10 @@ The local QA generator uses normalized tam-001 and tam-002 as inputs. It writes 
 
 The six generated denoise candidates and six signed residues derive from normalized tam-001 and tam-002 by Sriveenkat via Lingua Libre / Wikimedia Commons. They carry CC BY-SA 4.0. Changes are FFT fixed-floor suppression or DeepFilterNet 3 enhancement, aligned to the original recording duration, with the signed source-minus-candidate difference exported separately. The [checkpoint inventory](denoise-018-checkpoints.json) records exact attribution and input/output hashes. No source or production derivative changed.
 
+## Goal #025 tail audition
+
+Booradleyp CC BY-SA 3.0 remains applicable to the sample-bounded தினை fade and signed residue; source and hashes in [tail inventory](replacement-025-tail.json). திணை reuses the unchanged 45 dB file. No attribution, redistributed rights or originals changed.
+
 ## Goal #024 replacement cleanup audition
 
 The same four Booradleyp Commons originals and gain-only sources remain intact. 30/45 dB DFN3, constant K-weighted matching gain, PCM16 output, and signed differences are CC BY-SA 3.0 derivatives. See [exact sources, methods and hashes](replacement-024-checkpoints.json). No review audio binaries entered Git.

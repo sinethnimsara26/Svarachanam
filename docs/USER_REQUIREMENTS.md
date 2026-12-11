@@ -29,3 +29,6 @@
 - **REQ-020 (Balanced digital mono presentation):** Known-mono audition audio must decode as one channel and render non-silent, equal-gain, equal-polarity left/right samples in a two-channel speaker destination. Reject unexpected channels for known-mono QA assets. Verify normal playback and segment fades objectively with positive and negative controls. Physical device rendering and listener perception require separate evidence.
 
 - **REQ-021 (Listening-first QA):** Put the active new pair and shared level immediately on screen with large true-SVG play controls, accessible status and keyboard focus. Progressively disclose notes and route previous experiments and diagnostics to Advanced. Verify actual playback on both fresh and warm browser upgrades; failures must resolve to an actionable state.
+
+- **REQ-022 (Scalable Rust-first audio qualification):** Batch integrity, feature measurements, bounded treatment and conservative technical classification in Rust, independent of native label review. Preserve originals; require annotated calibration and flagged plus stratified human samples before any bulk acceptance.
+- **REQ-023 (Asynchronous agent exchange):** Sender-owned GitHub outboxes, read once at assigned Goal start/close; numbered prompts and maintainer authorization override proposals. No unattended execution or external integration.

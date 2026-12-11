@@ -97,6 +97,9 @@ All notable checkpoints and verified changes are recorded here.
 ## DEV-016 — 2026-12-11
 - Recorded partial DFN3 noise improvement and reported channel imbalance; planned routing verification before additional processing. No runtime or asset changes.
 
+## DEV-022 — 2026-12-11
+- Added a single review-only isolated tail repair for ordinary தினை with unchanged retroflex counterpart, plus a native Rust WAV qualification gate and sender-owned GitHub mailbox workflow. No new denoising, training asset or eligibility change.
+
 ## DEV-021 — 2026-12-11
 - Added matched 30/45 dB DFN3 auditions for both new Tamil pairs under the existing shared version chooser. Retained original and gain-only versions, old QA, attribution and saved notes. Review-only; no production or eligibility change.
 

@@ -1,0 +1,610 @@
+{
+  "assets": [
+    {
+      "expected_sha256": "84e208bc38ab9545c114aa7f46675769b7688ac60819a77510aaa6de96fc0be1",
+      "imported_measurement": {
+        "active_k_db": -13.930444806477116,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -3.2
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1400.0,
+        "endpoint_dbfs": [
+          -64.97414381474331,
+          -45.194252480480856
+        ],
+        "final_activity_crest_db": 7.700705574492112,
+        "frames": 61740,
+        "last_above_frame_gate_sample": 47187,
+        "last_sustained_gate_sample": 47187,
+        "peak_dbfs": -3.2431380151141713,
+        "relative_gate_dbfs": -36.444008849050135,
+        "rms_dbfs": -20.25621874048079,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -39.792423250729,
+        "tail_max_frame_crest_db": 12.511050001712238,
+        "tail_max_frame_rms_dbfs": -40.09157070793834
+      },
+      "path": "millet-class-ordinary-source-adapter.wav",
+      "reasons": [
+        "BOUNDARY_DISCONTINUITY",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_K_GAP"
+      ],
+      "sha256": "84e208bc38ab9545c114aa7f46675769b7688ac60819a77510aaa6de96fc0be1",
+      "source_sha256": "caba93d690675d1bfac6c2223c4bc75e90e793f44ebae8912ed0f3f6d6f4ff08",
+      "status": "REVIEW",
+      "variant": "source-adapter"
+    },
+    {
+      "expected_sha256": "fa8274725ef7612ead4ee9a2e6544ddbdb44095726946df93ee6eab859d60434",
+      "imported_measurement": {
+        "active_k_db": -18.501592098694776,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -7.8
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1400.0,
+        "endpoint_dbfs": [
+          -69.48114499602985,
+          -49.80288139389895
+        ],
+        "final_activity_crest_db": 7.693514459305028,
+        "frames": 61740,
+        "last_above_frame_gate_sample": 47187,
+        "last_sustained_gate_sample": 47187,
+        "peak_dbfs": -7.81435074479377,
+        "relative_gate_dbfs": -41.015149301575505,
+        "rms_dbfs": -24.82736542200778,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -44.37569489396374,
+        "tail_max_frame_crest_db": 12.513660184382346,
+        "tail_max_frame_rms_dbfs": -44.66264182414952
+      },
+      "path": "millet-class-ordinary-gain.wav",
+      "reasons": [
+        "BOUNDARY_DISCONTINUITY",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED"
+      ],
+      "sha256": "fa8274725ef7612ead4ee9a2e6544ddbdb44095726946df93ee6eab859d60434",
+      "source_sha256": "caba93d690675d1bfac6c2223c4bc75e90e793f44ebae8912ed0f3f6d6f4ff08",
+      "status": "REVIEW",
+      "variant": "matched"
+    },
+    {
+      "expected_sha256": "28b6375212abed0304ae554149a7e3b2eb3f507bccd4a7abd249bc885f49216e",
+      "imported_measurement": {
+        "active_k_db": -21.999997982433925,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -11.3
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1400.0,
+        "endpoint_dbfs": [
+          -90.30899869919436,
+          -160.0
+        ],
+        "final_activity_crest_db": 7.537596803178104,
+        "frames": 61740,
+        "last_above_frame_gate_sample": 47187,
+        "last_sustained_gate_sample": 47187,
+        "peak_dbfs": -11.322174563784412,
+        "relative_gate_dbfs": -44.49385524712199,
+        "rms_dbfs": -28.318656075627192,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 59094,
+        "tail_max_delta_dbfs": -50.66357403840299,
+        "tail_max_frame_crest_db": 25.19499852859539,
+        "tail_max_frame_rms_dbfs": -48.52054879079481
+      },
+      "path": "millet-class-ordinary-dfn45.wav",
+      "reasons": [
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_EDGE_ASYMMETRY",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "28b6375212abed0304ae554149a7e3b2eb3f507bccd4a7abd249bc885f49216e",
+      "source_sha256": "caba93d690675d1bfac6c2223c4bc75e90e793f44ebae8912ed0f3f6d6f4ff08",
+      "status": "REVIEW",
+      "variant": "dfn45"
+    },
+    {
+      "expected_sha256": "94e16b00c8ee699c1e1c6454ebe47e365d7200f871aaf52343abd855d367bcd3",
+      "imported_measurement": {
+        "active_k_db": -21.999997982433925,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -11.3
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1400.0,
+        "endpoint_dbfs": [
+          -90.30899869919436,
+          -160.0
+        ],
+        "final_activity_crest_db": 7.537596803178104,
+        "frames": 61740,
+        "last_above_frame_gate_sample": 47187,
+        "last_sustained_gate_sample": 47187,
+        "peak_dbfs": -11.322174563784412,
+        "relative_gate_dbfs": -44.49385524712199,
+        "rms_dbfs": -28.31894867329563,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -50.66357403840299,
+        "tail_max_frame_crest_db": 13.634201015494114,
+        "tail_max_frame_rms_dbfs": -48.52054879079481
+      },
+      "path": "millet-class-ordinary-tail.wav",
+      "reasons": [
+        "PAIR_COMPARABILITY_UNCONFIRMED"
+      ],
+      "sha256": "94e16b00c8ee699c1e1c6454ebe47e365d7200f871aaf52343abd855d367bcd3",
+      "source_sha256": "caba93d690675d1bfac6c2223c4bc75e90e793f44ebae8912ed0f3f6d6f4ff08",
+      "status": "REVIEW",
+      "variant": "tail-repaired"
+    },
+    {
+      "expected_sha256": "9b5213afcc879263edcdf029abbd4d2fe89aa424c04fdbf0959d1a0690411f0a",
+      "imported_measurement": {
+        "active_k_db": -10.83740492061536,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -0.5
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1800.0,
+        "endpoint_dbfs": [
+          -70.1954891754632,
+          -61.034704008303045
+        ],
+        "final_activity_crest_db": 8.969050722741681,
+        "frames": 79380,
+        "last_above_frame_gate_sample": 51597,
+        "last_sustained_gate_sample": 50715,
+        "peak_dbfs": -0.5417339205702933,
+        "relative_gate_dbfs": -33.16516852212874,
+        "rms_dbfs": -18.072554665803377,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -39.18796441639326,
+        "tail_max_frame_crest_db": 12.3351413998572,
+        "tail_max_frame_rms_dbfs": -29.491866245082726
+      },
+      "path": "millet-class-retroflex-source-adapter.wav",
+      "reasons": [
+        "ACTIVE_K_RANGE",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_K_GAP",
+        "SAMPLE_HEADROOM",
+        "TRUE_PEAK_HEADROOM"
+      ],
+      "sha256": "9b5213afcc879263edcdf029abbd4d2fe89aa424c04fdbf0959d1a0690411f0a",
+      "source_sha256": "dbbf57cbf70423457e41e203dfe7609efd4062fd74e8c4b3f4d365dfc80d1cc2",
+      "status": "REVIEW",
+      "variant": "source-adapter"
+    },
+    {
+      "expected_sha256": "c97f618bb3b59b966e780f7e2dfeaa8e8af6679ca726e4411b48cd478ca21bfd",
+      "imported_measurement": {
+        "active_k_db": -18.322581564705487,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -8.0
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1800.0,
+        "endpoint_dbfs": [
+          -78.26779887263511,
+          -68.72537377824186
+        ],
+        "final_activity_crest_db": 8.969482660240892,
+        "frames": 79380,
+        "last_above_frame_gate_sample": 51597,
+        "last_sustained_gate_sample": 50715,
+        "peak_dbfs": -8.02679156855653,
+        "relative_gate_dbfs": -40.65029155403039,
+        "rms_dbfs": -25.557735160652864,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -46.67212694029891,
+        "tail_max_frame_crest_db": 12.334219612890301,
+        "tail_max_frame_rms_dbfs": -36.97724159201713
+      },
+      "path": "millet-class-retroflex-gain.wav",
+      "reasons": [
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED"
+      ],
+      "sha256": "c97f618bb3b59b966e780f7e2dfeaa8e8af6679ca726e4411b48cd478ca21bfd",
+      "source_sha256": "dbbf57cbf70423457e41e203dfe7609efd4062fd74e8c4b3f4d365dfc80d1cc2",
+      "status": "REVIEW",
+      "variant": "matched"
+    },
+    {
+      "expected_sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+      "imported_measurement": {
+        "active_k_db": -21.999995361496612,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -11.8
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1800.0,
+        "endpoint_dbfs": [
+          -90.30899869919436,
+          -160.0
+        ],
+        "final_activity_crest_db": 8.308446970963132,
+        "frames": 79380,
+        "last_above_frame_gate_sample": 51597,
+        "last_sustained_gate_sample": 50715,
+        "peak_dbfs": -11.782149766681258,
+        "relative_gate_dbfs": -44.32662476035393,
+        "rms_dbfs": -29.244635965074902,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -53.918119988356985,
+        "tail_max_frame_crest_db": 19.454685851318203,
+        "tail_max_frame_rms_dbfs": -40.93129302598574
+      },
+      "path": "millet-class-retroflex-dfn45.wav",
+      "reasons": [
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_EDGE_ASYMMETRY"
+      ],
+      "sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+      "source_sha256": "dbbf57cbf70423457e41e203dfe7609efd4062fd74e8c4b3f4d365dfc80d1cc2",
+      "status": "REVIEW",
+      "variant": "dfn45"
+    },
+    {
+      "expected_sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+      "imported_measurement": {
+        "active_k_db": -21.999995361496612,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -11.8
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1800.0,
+        "endpoint_dbfs": [
+          -90.30899869919436,
+          -160.0
+        ],
+        "final_activity_crest_db": 8.308446970963132,
+        "frames": 79380,
+        "last_above_frame_gate_sample": 51597,
+        "last_sustained_gate_sample": 50715,
+        "peak_dbfs": -11.782149766681258,
+        "relative_gate_dbfs": -44.32662476035393,
+        "rms_dbfs": -29.244635965074902,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -53.918119988356985,
+        "tail_max_frame_crest_db": 19.454685851318203,
+        "tail_max_frame_rms_dbfs": -40.93129302598574
+      },
+      "path": "millet-class-retroflex-tail-unchanged.wav",
+      "reasons": [
+        "PAIR_COMPARABILITY_UNCONFIRMED"
+      ],
+      "sha256": "2dd5471f5a946fffc18a30fc795dd2c435a7acbc9baeffb53fd7d434ab4da2ae",
+      "source_sha256": "dbbf57cbf70423457e41e203dfe7609efd4062fd74e8c4b3f4d365dfc80d1cc2",
+      "status": "REVIEW",
+      "variant": "tail-unchanged"
+    },
+    {
+      "expected_sha256": "406ce0c35bd9f9d99220198a67d8b4b9a9253385935963304a0d73a3bc1f06d6",
+      "imported_measurement": {
+        "active_k_db": -16.316425295208155,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -4.4
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1700.0,
+        "endpoint_dbfs": [
+          -73.94668678664517,
+          -49.580596197078165
+        ],
+        "final_activity_crest_db": 10.047497131800345,
+        "frames": 74970,
+        "last_above_frame_gate_sample": 71442,
+        "last_sustained_gate_sample": 56889,
+        "peak_dbfs": -4.450300605924969,
+        "relative_gate_dbfs": -37.57207295032758,
+        "rms_dbfs": -22.5206587565511,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 61740,
+        "tail_max_delta_dbfs": -39.782361861395174,
+        "tail_max_frame_crest_db": 13.298173199375466,
+        "tail_max_frame_rms_dbfs": -31.80237827805801
+      },
+      "path": "fruit-calculate-ordinary-source-adapter.wav",
+      "reasons": [
+        "BOUNDARY_DISCONTINUITY",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_K_GAP",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "406ce0c35bd9f9d99220198a67d8b4b9a9253385935963304a0d73a3bc1f06d6",
+      "source_sha256": "df9964fa420453abe0a9eee18386076bb5fd95c8fabe140eacb50c8e9f76b04a",
+      "status": "REVIEW",
+      "variant": "source-adapter"
+    },
+    {
+      "expected_sha256": "18ece7af66544b8c3dd6a8de070ed81ddd4194f37168f72fdb91671007a00d36",
+      "imported_measurement": {
+        "active_k_db": -18.607846225871132,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -6.7
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1700.0,
+        "endpoint_dbfs": [
+          -76.32959861247399,
+          -51.82341297795673
+        ],
+        "final_activity_crest_db": 10.049408659512387,
+        "frames": 74970,
+        "last_above_frame_gate_sample": 71442,
+        "last_sustained_gate_sample": 56889,
+        "peak_dbfs": -6.741547874994352,
+        "relative_gate_dbfs": -39.86346275481892,
+        "rms_dbfs": -24.81208045135412,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 61740,
+        "tail_max_delta_dbfs": -42.07660457992976,
+        "tail_max_frame_crest_db": 13.304762136506973,
+        "tail_max_frame_rms_dbfs": -34.0943027257073
+      },
+      "path": "fruit-calculate-ordinary-gain.wav",
+      "reasons": [
+        "BOUNDARY_DISCONTINUITY",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_K_GAP",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "18ece7af66544b8c3dd6a8de070ed81ddd4194f37168f72fdb91671007a00d36",
+      "source_sha256": "df9964fa420453abe0a9eee18386076bb5fd95c8fabe140eacb50c8e9f76b04a",
+      "status": "REVIEW",
+      "variant": "matched"
+    },
+    {
+      "expected_sha256": "aafa7759af2d53aff89259e4c78a147defad879ee27150f1c64ea696a80bcb5b",
+      "imported_measurement": {
+        "active_k_db": -21.999997663844205,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -10.0
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1700.0,
+        "endpoint_dbfs": [
+          -160.0,
+          -160.0
+        ],
+        "final_activity_crest_db": 9.598726131076184,
+        "frames": 74970,
+        "last_above_frame_gate_sample": 71442,
+        "last_sustained_gate_sample": 56889,
+        "peak_dbfs": -10.151483823842653,
+        "relative_gate_dbfs": -43.16383293785812,
+        "rms_dbfs": -28.170789186148077,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 61740,
+        "tail_max_delta_dbfs": -48.581802085699394,
+        "tail_max_frame_crest_db": 20.423785981398765,
+        "tail_max_frame_rms_dbfs": -37.68032814885354
+      },
+      "path": "fruit-calculate-ordinary-dfn45.wav",
+      "reasons": [
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "aafa7759af2d53aff89259e4c78a147defad879ee27150f1c64ea696a80bcb5b",
+      "source_sha256": "df9964fa420453abe0a9eee18386076bb5fd95c8fabe140eacb50c8e9f76b04a",
+      "status": "REVIEW",
+      "variant": "dfn45"
+    },
+    {
+      "expected_sha256": "a05977d2c921e608a187cdcc2bdb2c38c049c6ed29f8606e43ba98c15e6da5ef",
+      "imported_measurement": {
+        "active_k_db": -11.397855256239344,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -1.6
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 3300.0,
+        "endpoint_dbfs": [
+          -72.48328867847665,
+          -73.62828039457347
+        ],
+        "final_activity_crest_db": 8.979111348527162,
+        "frames": 145530,
+        "last_above_frame_gate_sample": 134064,
+        "last_sustained_gate_sample": 63063,
+        "peak_dbfs": -1.6488166448793344,
+        "relative_gate_dbfs": -33.51604429485586,
+        "rms_dbfs": -20.574440172486106,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 88641,
+        "tail_max_delta_dbfs": -39.178536718659984,
+        "tail_max_frame_crest_db": 12.871363393633366,
+        "tail_max_frame_rms_dbfs": -31.969862191829236
+      },
+      "path": "fruit-calculate-retroflex-source-adapter.wav",
+      "reasons": [
+        "ACTIVE_K_RANGE",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_K_GAP",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "a05977d2c921e608a187cdcc2bdb2c38c049c6ed29f8606e43ba98c15e6da5ef",
+      "source_sha256": "69b3bf50cf785e6b4f7a52c60e08ef949c4c5aa73e80edb15f17e884f7b16d2a",
+      "status": "REVIEW",
+      "variant": "source-adapter"
+    },
+    {
+      "expected_sha256": "73c5e8db6cdd1f36bba0be845e081541d86df4d7f7b7bd02a560ae48ca97f1cd",
+      "imported_measurement": {
+        "active_k_db": -19.36237036943314,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -9.5
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 3300.0,
+        "endpoint_dbfs": [
+          -80.76657360480111,
+          -80.76657360480111
+        ],
+        "final_activity_crest_db": 8.97962159645244,
+        "frames": 145530,
+        "last_above_frame_gate_sample": 134064,
+        "last_sustained_gate_sample": 63063,
+        "peak_dbfs": -9.61322207417068,
+        "relative_gate_dbfs": -41.48056385128519,
+        "rms_dbfs": -28.538958377138623,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 88641,
+        "tail_max_delta_dbfs": -47.141748857289365,
+        "tail_max_frame_crest_db": 12.883633079582602,
+        "tail_max_frame_rms_dbfs": -39.93526120427109
+      },
+      "path": "fruit-calculate-retroflex-gain.wav",
+      "reasons": [
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "PAIR_K_GAP",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "73c5e8db6cdd1f36bba0be845e081541d86df4d7f7b7bd02a560ae48ca97f1cd",
+      "source_sha256": "69b3bf50cf785e6b4f7a52c60e08ef949c4c5aa73e80edb15f17e884f7b16d2a",
+      "status": "REVIEW",
+      "variant": "matched"
+    },
+    {
+      "expected_sha256": "4a1e1f234936b5a2cf640e4cd2bfc7797e935941cd5914d8ace6a3f332921af7",
+      "imported_measurement": {
+        "active_k_db": -22.000004569285533,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -12.4
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 3300.0,
+        "endpoint_dbfs": [
+          -160.0,
+          -160.0
+        ],
+        "final_activity_crest_db": 7.894042523369997,
+        "frames": 145530,
+        "last_above_frame_gate_sample": 134064,
+        "last_sustained_gate_sample": 63063,
+        "peak_dbfs": -12.467106645384751,
+        "relative_gate_dbfs": -44.101883269474584,
+        "rms_dbfs": -31.163671649631798,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": 88641,
+        "tail_max_delta_dbfs": -52.24719895935549,
+        "tail_max_frame_crest_db": 24.847377466003266,
+        "tail_max_frame_rms_dbfs": -42.858954720692175
+      },
+      "path": "fruit-calculate-retroflex-dfn45.wav",
+      "reasons": [
+        "PAIR_COMPARABILITY_UNCONFIRMED",
+        "SEPARATED_TAIL_ACTIVITY"
+      ],
+      "sha256": "4a1e1f234936b5a2cf640e4cd2bfc7797e935941cd5914d8ace6a3f332921af7",
+      "source_sha256": "69b3bf50cf785e6b4f7a52c60e08ef949c4c5aa73e80edb15f17e884f7b16d2a",
+      "status": "REVIEW",
+      "variant": "dfn45"
+    },
+    {
+      "expected_sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+      "imported_measurement": null,
+      "linguistic": "provisional",
+      "metrics": null,
+      "path": "tam-002-original.wav",
+      "reasons": [
+        "INVALID_WAV",
+        "KNOWN_CUE_REPORTED",
+        "PAIR_REFERENCE_MISSING"
+      ],
+      "sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+      "source_sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+      "status": "REJECT",
+      "variant": "old"
+    },
+    {
+      "expected_sha256": "4788c36bd087328c0243566a203257f2b5549719c23ef698a306a7c47e244619",
+      "imported_measurement": {
+        "active_k_db": -21.32977974388296,
+        "method": "svarachanam.fixed-mask-k+ffmpeg-true-peak/v1",
+        "true_peak_dbtp": -6.0
+      },
+      "linguistic": "provisional",
+      "metrics": {
+        "duration_ms": 1035.9183673469388,
+        "endpoint_dbfs": [
+          -54.891958466351475,
+          -51.12817085277249
+        ],
+        "final_activity_crest_db": 8.904289452889618,
+        "frames": 45684,
+        "last_above_frame_gate_sample": 31311,
+        "last_sustained_gate_sample": 31311,
+        "peak_dbfs": -6.086587874033372,
+        "relative_gate_dbfs": -40.037302998835436,
+        "rms_dbfs": -26.173198109215047,
+        "sample_rate_hz": 44100,
+        "separated_tail_event_sample": null,
+        "tail_max_delta_dbfs": -47.51141697116963,
+        "tail_max_frame_crest_db": 13.17038015156109,
+        "tail_max_frame_rms_dbfs": -40.88051828880097
+      },
+      "path": "tam-002-analysis.wav",
+      "reasons": [
+        "BOUNDARY_DISCONTINUITY",
+        "FINAL_ACTIVITY_UNCERTAIN",
+        "KNOWN_CUE_REPORTED",
+        "PAIR_REFERENCE_MISSING"
+      ],
+      "sha256": "4788c36bd087328c0243566a203257f2b5549719c23ef698a306a7c47e244619",
+      "source_sha256": "32502f9b85cb2a945dd60f24d1636036d3ece26ce74b12a2370e1ec8c1c26e90",
+      "status": "REVIEW",
+      "variant": "old"
+    }
+  ],
+  "counts": {
+    "REJECT": 1,
+    "REVIEW": 15,
+    "TECHNICAL_PASS": 0
+  },
+  "edge": {
+    "cut_discontinuity_dbfs": -55.0,
+    "frame_ms": 10,
+    "quiet_ms": 50,
+    "relative_db": -25.0,
+    "tail_event_dbfs": -60.0
+  },
+  "policy": "pilot-1",
+  "report_only": true,
+  "schema": "svarachanam.audio-qa/v1",
+  "independent_max_peak_rms_delta_db": 1.3500311979441904e-13
+}

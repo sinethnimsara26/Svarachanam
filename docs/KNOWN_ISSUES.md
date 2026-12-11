@@ -35,6 +35,10 @@ KI-008 remains open after a digital pass. All tested QA stereo renders had ident
 
 | **KI-010** | Review pending | Medium | FB-045: retroflex perceived louder on gain-only replacements. Screenshot: கனி/கணி at Matched. Cross-check shows existing active RMS equal and K-weighted energy favors ordinary, so cause/subjective equality unknown. Goal #024 adds common K-target auditions; see [exact tests and evidence](AUDIO_REPLACEMENT_CLEANUP.md). |
 
+| **KI-011** | Open; partial audition only | High | FB-047: K-like ending in 45 dB தினை / திணை. Source-supported late ordinary event attenuated in a separate candidate; uncertain earlier or retroflex features preserved. No demonstrated digital playback end discontinuity. Listen for exact cue before further edits. [Evidence](AUDIO_QUALIFICATION.md). |
+
+DEV-022: KI-007 and KI-010 stay open. FB-046 is scoped positive initial-air feedback, not proof of complete cleanup, perceived level match or native acceptance.
+
 DEV-021 (#024): KI-007 remains open. Maintainer notes relative source improvement but starting air remains (FB-043/044). No candidate accepted as free of identifiable cues. FB-041 user observed playback works; no UI accessibility acceptance implied.
 
 DEV-019 (#022): KI-007 remains open despite the replacement shortlist; the original cue has not been shown absent and the new pair is not accepted. KI-008 remains withdrawn/unconfirmed per #020; no further stereo troubleshooting.
