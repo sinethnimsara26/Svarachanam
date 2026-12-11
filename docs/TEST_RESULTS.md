@@ -4,7 +4,9 @@
 
 - **Passed:** Windows native `cargo fmt -p svarachanam-audio-qa`, locked build, 15 tests and Clippy `-D warnings`, v2 notation check (55), npm schema check (3). The archived lexical regression excludes all drills plus the unverified lexical candidate unless supplied positive evidence. Corrupt cached report held one pair and did not block the other; default review summary accepted current and refused stale compound hashes.
 - **Passed:** pinned DFN3/FFmpeg real integration (two pairs), resume, signed-residue and sample-count verification, independent K and peak remeasurement. An initial four-byte RIFF interpretation was corrected without removing any PCM; an initial Windows publish rename failure was fixed by closing the report before atomic rename. No rerun of the accepted compound trial was needed for the guarded alternative.
-- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2): both archival views, six default playbacks, warm reload, lexical-only options, changed candidate feedback isolation, controls, viewport. **Not run:** full bootstrap/suite, human/native listening, independent coverage of extra corpora. [Detailed evidence](NASAL_028_DELIVERY.md).
+- **Passed:** `python -m pytest -q --tb=short tests/test_nasal_027.py tests/test_nasal_batch.py` (2): both archival views, six default playbacks, warm reload, lexical-only options, changed candidate feedback isolation, controls, viewport.
+- **Passed live at 8765:** 12 exact HTTP asset hashes, all six preferred playbacks, blocked inventory/retry (no fallback), warm reload, 3 word pairs and 21/2 archival entries, nonzero sample-exact equal digital left/right. Local screenshots `work/qa-028-screenshots/qa-028-{1366x650,390x844}.png`.
+- **Not run:** full bootstrap/suite, human/native listening, independent coverage of extra corpora. [Detailed evidence](NASAL_028_DELIVERY.md).
 
 ## DEV-025 / Goal #027
 
