@@ -1,5 +1,9 @@
 # Multi-Agent Handoff
 
+## Goal #024 · DEV-021
+
+Archive `f039804892763685888906e04a984ffd02291c66:prompts/PROMPT-024.md`; verified base `d527feea2cdb867ea163452d08361d1d0c4ed0c0`, `prototype/v0.1-review`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). On [Audio review](http://127.0.0.1:8765/qa/#replacement) compare கனி/கணி at Matched, DFN3 45 and 30; repeat on தினை/திணை. No native or production acceptance. Retain generated artifacts on the existing loopback checkout, regenerate only if missing using the [pinned procedure](AUDIO_REPLACEMENT_CLEANUP.md), and wait for listening before changing treatments or eligibility.
+
 ## Goal #023 · DEV-020
 
 Archive `851b74d6c5a83deec7b4fdf0294c0e8d07c739d5:prompts/PROMPT-023.md`, base `ed0dcd632ab63782f6875075957f3797526e1ca0`, `prototype/v0.1-review`, [PR #5](https://github.com/sinethnimsara26/Svarachanam/pull/5). Open [Audio review](http://127.0.0.1:8765/qa/#replacement); start with matched தினை/திணை, use Advanced only for old references and diagnostics. Preserve existing generated assets and the loopback listener. On UI revisions, bump module/style revision URLs, verify revalidation, warm upgrade and real playback before launch. Wait for maintainer listening; no promotion or further denoising.

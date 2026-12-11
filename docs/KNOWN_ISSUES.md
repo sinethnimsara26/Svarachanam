@@ -31,7 +31,11 @@ DEV-016: DeepFilterNet 3 is the user's closest audible improvement so far, but t
 
 KI-008 remains open after a digital pass. All tested QA stereo renders had identical non-silent L/R samples and the unmodified learning player was confirmed at volume 0.8. The physical output path has not been measured. KI-007 remains open pending review of the final 18/30/45 dB comparison.
 
-| **KI-009** | Repair verified in isolated Chrome; awaiting maintainer | High | FB-041: #022 displayed loading indefinitely with old QA controls. Browser-cache test reproduced #022 HTML using cached #019 JS, not proof of Brave's exact state. Versioned module/style URLs and QA HTML revalidation, bounded validated manifest and retry. `python -m pytest -q --tb=short tests/test_replacement_qa.py` passed fresh/upgrade/reload, playback and fault recovery (Windows/headless Chrome). |
+| **KI-009** | Repair verified in isolated Chrome and playback confirmed by maintainer (#024) | High | FB-041: #022 displayed loading indefinitely with old QA controls. Browser-cache test reproduced #022 HTML using cached #019 JS, not proof of Brave's exact state. Versioned module/style URLs and QA HTML revalidation, bounded validated manifest and retry. `python -m pytest -q --tb=short tests/test_replacement_qa.py` passed fresh/upgrade/reload, playback and fault recovery (Windows/headless Chrome). |
+
+| **KI-010** | Review pending | Medium | FB-045: retroflex perceived louder on gain-only replacements. Screenshot: கனி/கணி at Matched. Cross-check shows existing active RMS equal and K-weighted energy favors ordinary, so cause/subjective equality unknown. Goal #024 adds common K-target auditions; see [exact tests and evidence](AUDIO_REPLACEMENT_CLEANUP.md). |
+
+DEV-021 (#024): KI-007 remains open. Maintainer notes relative source improvement but starting air remains (FB-043/044). No candidate accepted as free of identifiable cues. FB-041 user observed playback works; no UI accessibility acceptance implied.
 
 DEV-019 (#022): KI-007 remains open despite the replacement shortlist; the original cue has not been shown absent and the new pair is not accepted. KI-008 remains withdrawn/unconfirmed per #020; no further stereo troubleshooting.
 

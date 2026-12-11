@@ -68,7 +68,7 @@ def meter(path, duration):
     }
 
 
-def analyze(samples, rate, floor_db=-70):
+def analyze(samples, rate, floor_db=-70, *, activity_reference=None):
     if not samples.size or not np.isfinite(samples).all() or rate <= 0:
         raise ValueError("Expected nonempty, finite audio and a positive sample rate.")
     length = max(1, round(rate * .02))
@@ -77,8 +77,13 @@ def analyze(samples, rate, floor_db=-70):
     energy = np.array([power(frame) for frame in frames])
     if not np.isfinite(energy).all():
         raise ValueError("Frame energy exceeds finite measurement range.")
-    threshold = max(10 ** (floor_db / 10), energy.max() * 10 ** (-25 / 10))
-    active = np.flatnonzero(energy >= threshold)
+    gate_energy = energy
+    if activity_reference is not None:
+        if activity_reference.shape != samples.shape or not np.isfinite(activity_reference).all():
+            raise ValueError("Expected an aligned finite activity reference")
+        gate_energy = np.array([power(frame) for frame in np.split(activity_reference, edges[1:-1], axis=0)])
+    threshold = max(10 ** (floor_db / 10), gate_energy.max() * 10 ** (-25 / 10))
+    active = np.flatnonzero(gate_energy >= threshold)
     frame_sizes = np.diff(edges)
     active_samples = int(frame_sizes[active].sum())
     overall = db(power(samples))

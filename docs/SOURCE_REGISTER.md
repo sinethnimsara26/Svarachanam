@@ -36,6 +36,8 @@ New source entries must distinguish directly verified evidence from leads or inf
 
 - **SRC-019** — 2026-12-11: [W3C Web Audio 1.0 §4.4](https://www.w3.org/TR/webaudio-1.0/#up-mix). The normative stereo speaker upmix copies mono equally to left and right. Applied as a testable requirement with measured offline stereo renders. The graph result does not establish physical output.
 
+- **Goal #024 reuse:** SRC-020 unchanged; reused prior pinned SRC-018 DeepFilterNet v0.5.6 CLI (matching hash/flags), SRC-010 K-filter coefficients and SRC-011 FFmpeg metering. No downloaded assets, binaries or new sources. See [cleanup method](AUDIO_REPLACEMENT_CLEANUP.md).
+
 - **SRC-020** — 2026-12-11, Goal #022: English Wiktionary media links and [Commons per-file metadata](replacement-022-sources.json) identified four self-attributed Tamil recordings by Booradleyp, CC BY-SA 3.0. Retrieved four exact Ogg originals and verified published SHA-1. No native or same-session guarantee. SRC-002/003 and Funetics/UCLA/LMU fallback checks and limitations are in the [replacement pilot](AUDIO_REPLACEMENT_PILOT.md).
 
 - 2026-12-11 — DEV-018 source leads: [Funetics Jaffna Tamil](https://www.funetics.com/topic/j3) documents matched nasal and lateral words, reuse permission not established; [UCLA Malayalam word list](https://archive.phonetics.ucla.edu/Language/MAL/mal_word-list_1973_01.html) lists nasal/lateral contrasts, audio rights and quality not confirmed this turn; [OpenSLR Tamil SLR65](https://www.openslr.org/65/) and [Malayalam SLR63](https://www.openslr.org/63/) list CC BY-SA 4.0 and downloadable transcript indexes; sentence material, isolated pairs not yet located. No new audio downloaded or audited.

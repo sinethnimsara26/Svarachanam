@@ -13,7 +13,9 @@ const expected = {'millet-class': ['தினை', 'திணை'], 'fruit-calcu
 const license = 'https://creativecommons.org/licenses/by-sa/3.0/';
 const problemKey = 'svarachanam-qa-problem';
 const decode = decoder();
-let pairs, context, node, action, loading, last;
+const cleaned = ['dfn30', 'dfn45'];
+const labels = {gain:'Matched', original:'Original', dfn30:'Cleaned 30 dB (matched)', dfn45:'Cleaned 45 dB (matched)'};
+let pairs, context, node, action, loading, last, cleanupProblem;
 
 function rememberProblem(message) {
   try {
@@ -45,6 +47,34 @@ function validate(report) {
   return result;
 }
 
+function validateCleanup(report, base) {
+  if (report?.license !== license || report.speaker !== 'Booradleyp' || !Array.isArray(report.pairs) ||
+      report.pairs.length !== base.size) throw Error('Invalid cleanup inventory');
+  const verified = new Map();
+  for (const row of report.pairs) {
+    const tokens = base.get(row?.id);
+    if (!tokens || verified.has(row.id) || row.tokens?.length !== 2) throw Error('Invalid cleanup pair');
+    verified.set(row.id, row.tokens.map((t, i) => {
+      const source = tokens[i];
+      if (t?.role !== roles[i] || t.word !== source.word || t.original?.sha256 !== source.original.sha256 ||
+          t.gain_sha256 !== source.gain.sha256) throw Error('Cleanup source mismatch');
+      const variants = {};
+      for (const key of cleaned) {
+        const entry = t.variants?.[key];
+        const name = `${row.id}-${roles[i]}-${key}.wav`;
+        if (entry?.file !== name || entry.metrics?.channels !== 1 ||
+            entry.metrics.samples !== source.gain.metrics.num_samples ||
+            entry.metrics.sample_rate_hz !== source.gain.metrics.sample_rate_hz ||
+            !Number.isFinite(entry.metrics.true_peak_dbtp) || entry.metrics.true_peak_dbtp > -1.5 ||
+            !hashes.test(entry.sha256) || typeof entry.speech_change_warning !== 'boolean') throw Error('Invalid cleanup recording');
+        variants[key] = entry;
+      }
+      return {...source, ...variants};
+    }));
+  }
+  return verified;
+}
+
 function stop() {
   action?.abort();
   action = null;
@@ -60,13 +90,13 @@ function stop() {
 }
 
 const tokens = () => pairs.get(pair.value);
-const level = () => version.value === 'original' ? 'original' : 'gain';
+const level = () => version.value;
 const identity = () => 'svarachanam-source-022:' + [pair.value, level(), ...tokens().map(t => t[level()].sha256)].join(':');
 function showPair(message = 'Choose a word to play.') {
   stop();
   last = undefined;
   replay.disabled = true;
-  retry.hidden = true;
+  retry.hidden = !cleanupProblem;
   const sources = id('replacement-sources');
   sources.replaceChildren();
   tokens().forEach((t, i) => {
@@ -82,7 +112,9 @@ function showPair(message = 'Choose a word to play.') {
   notes.value = saved?.notes ?? '';
   preference.value = saved?.preference ?? 'unsure';
   id('replacement-saved').textContent = '';
-  status.textContent = message;
+  const warning = tokens().some(t => t[level()]?.speech_change_warning);
+  status.textContent = cleanupProblem ? 'Cleaned versions unavailable. Matched and Original are ready; Retry for cleanup.' :
+    warning ? 'Provisional: this version may alter speech. Compare with Matched.' : message;
 }
 
 async function load() {
@@ -91,6 +123,8 @@ async function load() {
   stop();
   last = undefined;
   pairs = undefined;
+  cleanupProblem = false;
+  for (const option of version.options) if (cleaned.includes(option.value)) option.disabled = true;
   for (const control of [pair, version, ...buttons, replay]) control.disabled = true;
   id('replacement-feedback').hidden = retry.hidden = true;
   status.textContent = 'Loading recordings…';
@@ -98,12 +132,22 @@ async function load() {
   try {
     const bytes = await localResponse(folder + 'inventory.json', {signal:request.signal});
     stage = 'Replacement inventory is invalid or does not match the two pinned pairs.';
-    const verified = validate(JSON.parse(new TextDecoder().decode(bytes)));
+    let verified = validate(JSON.parse(new TextDecoder().decode(bytes)));
+    let optionalError;
+    try {
+      const cleanup = await localResponse(folder + 'cleanup.json', {signal:request.signal});
+      verified = validateCleanup(JSON.parse(new TextDecoder().decode(cleanup)), verified);
+    } catch (error) {
+      optionalError = detail(error, 'Cleanup inventory is invalid or does not match the pinned sources.');
+    }
     if (request.signal.aborted) return;
+    cleanupProblem = Boolean(optionalError);
     pairs = verified;
+    for (const option of version.options) if (cleaned.includes(option.value)) option.disabled = cleanupProblem;
+    version.value = cleanupProblem ? 'gain' : [...verified.values()].some(row => row.some(t => t.dfn45.speech_change_warning)) ? 'dfn30' : 'dfn45';
     for (const control of [pair, version, ...buttons]) control.disabled = false;
     id('replacement-feedback').hidden = false;
-    rememberProblem(null);
+    rememberProblem(optionalError);
     showPair();
   } catch (error) {
     if (request.signal.aborted) return;
@@ -117,7 +161,12 @@ async function play(index) {
   stop();
   const request = action = new AbortController();
   const token = tokens()[index], selected = level(), entry = token[selected];
-  const name = `${token.word} · ${selected === 'gain' ? 'Matched' : 'Original'}`;
+  if (!entry) {
+    status.textContent = 'That audio version is unavailable.';
+    retry.hidden = false;
+    return;
+  }
+  const name = `${token.word} · ${labels[selected]}`;
   last = index;
   replay.disabled = stopButton.disabled = false;
   retry.hidden = true;
@@ -133,8 +182,9 @@ async function play(index) {
       node = null;
       stop();
       status.textContent = 'Finished ' + name;
+      if (cleanupProblem) retry.hidden = false;
     });
-    rememberProblem(null);
+    if (!cleanupProblem) rememberProblem(null);
     buttons[index].setAttribute('data-active', '');
     buttons[index].querySelector('span').textContent = 'Playing';
     status.textContent = 'Playing ' + name;
@@ -152,7 +202,7 @@ replay.addEventListener('click', () => { if (last !== undefined) play(last); });
 stopButton.addEventListener('click', () => { stop(); status.textContent = 'Playback stopped.'; });
 retry.addEventListener('submit', event => {
   event.preventDefault();
-  if (pairs && last !== undefined) play(last);
+  if (pairs && !cleanupProblem && last !== undefined) play(last);
   else void load();
 });
 for (const select of [pair, version]) select.addEventListener('change', () => showPair());

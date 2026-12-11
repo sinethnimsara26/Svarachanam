@@ -1,5 +1,9 @@
 # Current State
 
+## Goal #024 · DEV-021 · 2026-12-11
+
+[Audio review](http://127.0.0.1:8765/qa/#replacement) adds two matched DFN3 settings for both replacement pairs (eight review-only candidates); 45 dB is the default. The maintainer reports the source recordings lack the old sharp cue but still have some initial air and perceived imbalance in level. Original and Matched audio, old trials, QA layout and training eligibility are preserved. Await listening and native verification. [Measurements and source checks](AUDIO_REPLACEMENT_CLEANUP.md).
+
 ## Goal #023 · DEV-020 · 2026-12-11
 
 [Audio review](http://127.0.0.1:8765/qa/#replacement) opens the two new Tamil cards immediately; [Advanced](http://127.0.0.1:8765/qa/advanced.html) holds existing experiments and diagnostics separately. Versioned modules and HTML revalidation prevent the reproduced old-module/new-page mismatch; local manifest failures get a bounded retry. Browser delivery verified; maintainer listening, source quality and native acceptance are still open. No audio, packs, eligibility or WASM changed.

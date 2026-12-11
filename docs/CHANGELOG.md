@@ -97,6 +97,9 @@ All notable checkpoints and verified changes are recorded here.
 ## DEV-016 — 2026-12-11
 - Recorded partial DFN3 noise improvement and reported channel imbalance; planned routing verification before additional processing. No runtime or asset changes.
 
+## DEV-021 — 2026-12-11
+- Added matched 30/45 dB DFN3 auditions for both new Tamil pairs under the existing shared version chooser. Retained original and gain-only versions, old QA, attribution and saved notes. Review-only; no production or eligibility change.
+
 ## DEV-020 — 2026-12-11
 - Made Audio QA a one-screen, SVG-led replacement listening view and moved the old experiments to Advanced. Versioned assets and retry/error states prevent mixed-revision or missing-media failures from looking like indefinite loading. Preserved source bytes, legacy controls and feedback.
 

@@ -53,8 +53,12 @@ Maintain stable `FB-XXX` identifiers. Never mark a feedback item resolved withou
 | **FB-039** | 2026-12-11 | Accepted for experiment | Pi replaces Codex as the local execution agent; use GPT-6.2 Sol low effort, authenticated Git/GitHub CLI, and the existing numbered prompt archive. Preserve credit-aware workload split. | Goal #021 launch observed by maintainer; see DEV-019 and PR #5 for the Goal #022 checkpoint. |
 | **FB-040** | 2026-12-11 | Implemented awaiting listening review | Goal #022: stop further denoising and deliver cleaner-source matched recordings for audition, Tamil first. | DEV-019: two provisional licensed Tamil pairs available; no claim of cleaner playback or native acceptance. FB-038/KI-007 remain open; see [pilot](AUDIO_REPLACEMENT_PILOT.md). |
 
-| **FB-041** | 2026-12-11 | Implemented; awaiting maintainer verification | Launched `/qa/#replacement` stayed on “Loading local replacement recordings…” while old DFN3 controls appeared. | KI-009, DEV-020. Matching stale-module symptom reproduced in controlled Chrome cache; corrected upgrade and real playback verified programmatically. |
+| **FB-041** | 2026-12-11 | Verified by maintainer in #024 | Launched `/qa/#replacement` stayed on “Loading local replacement recordings…” while old DFN3 controls appeared. | KI-009, DEV-020. Matching stale-module symptom reproduced in controlled Chrome cache; corrected upgrade verified programmatically and maintainer subsequently played the replacement recordings. |
 | **FB-042** | 2026-12-11 | Implemented; awaiting maintainer verification | Long Audio QA lab was cluttered and hard to understand. Request one-screen, icon-first low-vision listening with Advanced separate. | REQ-021, DEV-020. Scripted viewport, focus and playback checks passed; visual comfort and TV use not user-verified. |
+
+| **FB-043** | 2026-12-11 | Positive comparison; not acceptance | Replacement recordings lack the sharp voice-like cue heard in the old retroflex. | Goal #024; exact per-pair preference and native verification not established. |
+| **FB-044** | 2026-12-11 | Implemented awaiting listening review | Some breathing or air remains at the start of both words. | Goal #024, KI-007; DFN3 30/45 dB reduces early-window energy, not a verified noise-only region. |
+| **FB-045** | 2026-12-11 | Implemented awaiting listening review | The retroflex sounds louder. Screenshot showed கனி/கணி at Matched; impression not independently reproduced. | Goal #024 and KI-010; K-weighted matching metrics are not perceptual acceptance. |
 
 FB-025/026 remain open for actual listening. See [the QA procedure](AUDIO_EDGE_QA.md). FB-028 source and browser checks are recorded in TEST_RESULTS; hands-on appearance remains pending. FB-029/030 remain deferred.
 

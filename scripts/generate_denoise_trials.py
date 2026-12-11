@@ -4,6 +4,7 @@ Run after generate_edge_qa.py; integrate denoise_review.json into QA UI.
 import argparse
 import hashlib
 import json
+from math import gcd
 from pathlib import Path
 import subprocess
 import tempfile
@@ -43,13 +44,13 @@ def fft_trial(data, reduction, floor):
     return aligned, dict(filter=spec, **evidence)
 
 
-def align(x, y, pad):
+def align(x, y, pad, rate=RATE):
     if y.ndim != 1 or not np.isfinite(y).all() or not np.any(y):
         raise ValueError("Invalid enhancement output")
     # Bound alignment search; record rather than silently assume filter latency.
     corr = correlate(y, x, mode="full", method="fft")
     lags = correlation_lags(len(y), len(x), mode="full")
-    valid = (lags >= pad - RATE//10) & (lags <= pad + RATE//10) & (lags >= 0) & (lags+len(x) <= len(y))
+    valid = (lags >= pad - rate//10) & (lags <= pad + rate//10) & (lags >= 0) & (lags+len(x) <= len(y))
     if not valid.any():
         raise ValueError("Cannot align candidate within padded output")
     start = int(lags[valid][np.argmax(corr[valid])])
@@ -64,28 +65,33 @@ def align(x, y, pad):
     return aligned, dict(delay_samples=start-pad, similarity=similarity, gain=float(gain), padding_samples=pad)
 
 
-def deepfilter_trial(x, binary, attenuation_db=18):
+def deepfilter_trial(x, binary, attenuation_db=18, *, rate=RATE):
     """Run the pinned offline CLI on a padded 48 kHz copy."""
     if attenuation_db not in (18, 30, 45):
         raise ValueError("Unsupported review attenuation limit")
-    pad = RATE // 4
+    x = np.asarray(x, dtype=np.float64)
+    if not isinstance(rate, int) or not 8000 <= rate <= 192000 or x.ndim != 1 or len(x) < rate // 10 or not np.isfinite(x).all() or not np.any(x) or np.max(np.abs(x)) > 1:
+        raise ValueError("Expected finite, nonzero mono audio at a supported sample rate")
+    pad = rate // 4
+    divisor = gcd(rate, 48000)
+    up, down = 48000 // divisor, rate // divisor
     with tempfile.TemporaryDirectory() as folder:
         work = Path(folder)
         inp = work / "input.wav"
         output = work / "enhanced"
-        sf.write(inp, resample_poly(np.pad(x, pad), 160, 147), 48000, subtype="PCM_16")
+        sf.write(inp, resample_poly(np.pad(x, pad), up, down), 48000, subtype="PCM_16")
         flags = ["--compensate-delay", "--atten-lim-db", str(attenuation_db), "--output-dir", str(output)]
         subprocess.run([str(binary), *flags, str(inp)], check=True, capture_output=True, timeout=45)
         files = list(output.glob("*.wav"))
         if len(files) != 1:
             raise ValueError("Expected one offline enhancement output")
-        y, rate = sf.read(files[0], dtype="float64")
-    if rate != 48000 or y.ndim != 1 or np.any((y <= -1) | (y >= 32767/32768)):
+        y, work_rate = sf.read(files[0], dtype="float64")
+    if work_rate != 48000 or y.ndim != 1 or np.any((y <= -1) | (y >= 32767/32768)):
         raise ValueError("Unexpected DeepFilterNet output rate, channels or clipping")
-    aligned, evidence = align(x, resample_poly(y, 147, 160), pad)
+    aligned, evidence = align(x, resample_poly(y, down, up), pad, rate)
     return aligned, dict(model="DeepFilterNet3 embedded", attenuation_limit_db=attenuation_db,
                          cli_delay_compensated=True, work_rate_hz=48000,
-                         resampling="SciPy polyphase 160/147 and 147/160",
+                         resampling=f"SciPy polyphase {up}/{down} and {down}/{up}",
                          **evidence)
 
 

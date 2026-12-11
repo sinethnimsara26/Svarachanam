@@ -30,6 +30,10 @@ The local QA generator uses normalized tam-001 and tam-002 as inputs. It writes 
 
 The six generated denoise candidates and six signed residues derive from normalized tam-001 and tam-002 by Sriveenkat via Lingua Libre / Wikimedia Commons. They carry CC BY-SA 4.0. Changes are FFT fixed-floor suppression or DeepFilterNet 3 enhancement, aligned to the original recording duration, with the signed source-minus-candidate difference exported separately. The [checkpoint inventory](denoise-018-checkpoints.json) records exact attribution and input/output hashes. No source or production derivative changed.
 
+## Goal #024 replacement cleanup audition
+
+The same four Booradleyp Commons originals and gain-only sources remain intact. 30/45 dB DFN3, constant K-weighted matching gain, PCM16 output, and signed differences are CC BY-SA 3.0 derivatives. See [exact sources, methods and hashes](replacement-024-checkpoints.json). No review audio binaries entered Git.
+
 ## Goal #022 replacement-source audition
 
 Four Tamil word recordings credited to Booradleyp on Wikimedia Commons, **CC BY-SA 3.0**. Byte-identical original Oggs and QA-only audition derivatives (L/R average, constant gain, PCM16; no timing edits) retain the same license. Exact source URLs, credits, changes and hashes are in the [pilot](AUDIO_REPLACEMENT_PILOT.md) and [inventory](replacement-022-measurements.json). No review audio binaries entered Git or the training packs.

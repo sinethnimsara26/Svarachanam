@@ -29,6 +29,22 @@ def test_replacement_source_review(chrome, local):
         inventory = json.load(reply)
     assert inventory['license'] == pinned['license']
     assert inventory['speaker'] == pinned['speaker']
+    with urlopen(url + 'generated/replacement/cleanup.json', timeout=5) as reply:
+        cleanup = json.load(reply)
+    checkpoints = json.loads((ROOT / 'docs/replacement-024-checkpoints.json').read_text(encoding='utf-8'))
+    assert cleanup['binary_sha256'] == checkpoints['binary_sha256']
+    for pair, checkpoint, old in zip(cleanup['pairs'], checkpoints['pairs'], inventory['pairs'], strict=True):
+        assert pair['id'] == checkpoint['id'] == old['id']
+        for token, recorded, source in zip(pair['tokens'], checkpoint['tokens'], old['tokens'], strict=True):
+            assert token['gain_sha256'] == source['gain']['sha256']
+            for version in ('dfn30', 'dfn45'):
+                variant = token['variants'][version]
+                assert variant['file'] == f"{pair['id']}-{source['role']}-{version}.wav"
+                assert variant['sha256'] == recorded['variants'][version]['sha256']
+                for item in (variant, variant['residue']):
+                    with urlopen(url + 'generated/replacement/' + item['file'], timeout=5) as reply:
+                        assert hashlib.sha256(reply.read()).hexdigest() == item['sha256']
+                source[version] = variant
     for pair, expected in zip(inventory['pairs'], pinned['pairs'], strict=True):
         for token, source in zip(pair['tokens'], expected['tokens'], strict=True):
             assert token['pageid'] == source['pageid'] and token['word'] == source['word']
@@ -71,6 +87,7 @@ def test_replacement_source_review(chrome, local):
             chrome.get(url)
             wait_for(chrome, lambda d: find(d, 'replacement-pair').is_enabled())
             assert Select(find(chrome, 'replacement-pair')).first_selected_option.get_attribute('value') == 'millet-class'
+            assert find(chrome, 'replacement-version').get_property('value') == 'dfn45'
             assert not chrome.find_elements(By.ID, 'balance-check')
             assert not chrome.execute_script("return performance.getEntriesByType('resource').some(x=>/\\.(ogg|wav)$/.test(x.name))")
             play_buttons = chrome.find_elements(By.CSS_SELECTOR, '.sound-play')
@@ -79,7 +96,7 @@ def test_replacement_source_review(chrome, local):
             check_layout(chrome)
             for pair in inventory['pairs']:
                 Select(find(chrome, 'replacement-pair')).select_by_value(pair['id'])
-                for version in ('gain', 'original'):
+                for version in ('gain', 'dfn30', 'dfn45', 'original'):
                     Select(find(chrome, 'replacement-version')).select_by_value(version)
                     for token in pair['tokens']:
                         card = find(chrome, 'replacement-' + token['role'])
@@ -93,7 +110,7 @@ def test_replacement_source_review(chrome, local):
                         channels, duration, level, decoded = chrome.execute_script('return replacementStarts.at(-1)')
                         assert decoded == [url + 'generated/replacement/' + token[version]['file'], 2 if version == 'original' else 1]
                         assert channels == 1 and level == pytest.approx(.8)
-                        assert duration == pytest.approx(token[version]['metrics']['duration_sec'], abs=.02)
+                        assert duration == pytest.approx(token[version]['metrics'].get('duration_s', token['gain']['metrics']['duration_sec']), abs=.02)
                         find(chrome, 'replacement-stop').click()
                         assert 'stopped' in find(chrome, 'replacement-status').text
             assert chrome.execute_async_script('''
@@ -108,10 +125,10 @@ def test_replacement_source_review(chrome, local):
                     const rendered = await ctx.startRendering();
                     const left = rendered.getChannelData(0), right = rendered.getChannelData(1);
                     return left.some(x => x !== 0) && left.every((x, j) => x === right[j]);
-                })).then(checks => done(checks.length === 8 && checks.every(Boolean)), () => done(false));
+                })).then(checks => done(checks.length === 16 && checks.every(Boolean)), () => done(false));
             ''')
             find(chrome, 'replacement-replay').click()
-            wait_for(chrome, lambda d: d.execute_script('return replacementStarts.length') == 9)
+            wait_for(chrome, lambda d: d.execute_script('return replacementStarts.length') == 17)
             find(chrome, 'replacement-details').find_element(By.TAG_NAME, 'summary').click()
             find(chrome, 'replacement-notes').send_keys('Evaluation placeholder')
             find(chrome, 'replacement-feedback').find_element(By.TAG_NAME, 'button').click()
@@ -127,7 +144,7 @@ def test_replacement_source_review(chrome, local):
             wait_for(chrome, lambda d: find(d, 'replacement-pair').is_enabled())
             assert find(chrome, 'replacement-ordinary').find_element(By.CLASS_NAME, 'word').text == 'தினை'
             find(chrome, 'replacement-ordinary').find_element(By.TAG_NAME, 'button').click()
-            wait_for(chrome, lambda d: 'Finished தினை · Matched' in find(d, 'replacement-status').text)
+            wait_for(chrome, lambda d: 'Finished தினை · Cleaned 45 dB (matched)' in find(d, 'replacement-status').text)
             Select(find(chrome, 'replacement-pair')).select_by_value('fruit-calculate')
             Select(find(chrome, 'replacement-version')).select_by_value('original')
             assert find(chrome, 'replacement-notes').get_attribute('value') == 'Evaluation placeholder'
@@ -193,7 +210,10 @@ def test_cached_upgrade_and_recovery(chrome):
                 self.wfile.write(data)
                 return
             inventory = path.endswith('/replacement/inventory.json')
-            audio = path.endswith('/millet-class-ordinary-gain.wav')
+            audio = path.endswith('/millet-class-ordinary-dfn45.wav')
+            if path.endswith('/replacement/cleanup.json') and fault == 'missing cleanup':
+                self.send_error(404)
+                return
             if (inventory and fault == 'missing inventory') or (audio and fault == 'missing audio'):
                 self.send_error(404)
                 return
@@ -240,11 +260,11 @@ def test_cached_upgrade_and_recovery(chrome):
                 ordinary = lambda: find(chrome, 'replacement-ordinary').find_element(By.TAG_NAME,'button')
                 click_retry = lambda: find(chrome, 'replacement-retry').find_element(By.TAG_NAME,'button').click()
                 ordinary().click()
-                wait('Finished தினை · Matched')
+                wait('Finished தினை · Cleaned 45 dB (matched)')
                 chrome.refresh()
                 wait_for(chrome, ready)
                 ordinary().click()
-                wait('Finished தினை · Matched')
+                wait('Finished தினை · Cleaned 45 dB (matched)')
                 for fault in ('missing inventory', 'invalid', 'timeout'):
                     httpd.fault = fault
                     chrome.refresh()
@@ -258,10 +278,19 @@ def test_cached_upgrade_and_recovery(chrome):
                     httpd.fault = None
                     click_retry()
                     wait_for(chrome, ready)
+                httpd.fault = 'missing cleanup'
+                chrome.refresh()
+                wait('Cleaned versions unavailable')
+                assert find(chrome,'replacement-version').get_property('value') == 'gain'
+                assert not Select(find(chrome,'replacement-version')).options[-1].is_enabled()
+                httpd.fault = None
+                click_retry()
+                wait_for(chrome, ready)
+                assert find(chrome,'replacement-version').get_property('value') == 'dfn45'
                 for fault in ('missing audio','corrupt'):
                     httpd.fault = fault
                     ordinary().click()
-                    wait('Could not play தினை · Matched')
+                    wait('Could not play தினை · Cleaned 45 dB (matched)')
                 httpd.fault = 'slow audio'
                 ordinary().click()
                 wait('Preparing')
@@ -272,10 +301,10 @@ def test_cached_upgrade_and_recovery(chrome):
                 httpd.fault = 'corrupt'
                 Select(find(chrome,'replacement-pair')).select_by_value('millet-class')
                 ordinary().click()
-                wait('Could not play தினை · Matched')
+                wait('Could not play தினை · Cleaned 45 dB (matched)')
                 httpd.fault = None
                 click_retry()
-                wait('Finished தினை · Matched')
+                wait('Finished தினை · Cleaned 45 dB (matched)')
                 chrome.get(base)
                 chrome.get(url + '#balance-check')
                 wait_for(chrome, lambda d: d.current_url.endswith('advanced.html#balance-check'))
