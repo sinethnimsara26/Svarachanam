@@ -1,0 +1,65 @@
+group_id,candidate_id,words,asset_ids,credited_speakers,same_credited_speaker,session_confirmed,linguistic_tier,scope,production_scored_ready
+SV-NAS-011+AUD-048+AUD-047,SV-NAS-011,"[""என்"", ""எண்""]","[""AUD-048"", ""AUD-047""]","[""Sriveenkat"", ""Sriveenkat""]",true,false,V2,within_credit,false
+SV-NAS-028+WC-138575626+WC-135875539,SV-NAS-028,"[""பனி"", ""பணி""]","[""WC-138575626"", ""WC-135875539""]","[""Sriveenkat"", ""Sriveenkat""]",true,false,V1,within_credit,false
+SV-NAS-044+AUD-006+AUD-005,SV-NAS-044,"[""ಅನ್ನ"", ""ಅಣ್ಣ""]","[""AUD-006"", ""AUD-005""]","[""AnshulBhagwat"", ""AnshulBhagwat""]",true,false,V1,within_credit,false
+SV-NAS-082+WC-185186712+WC-182423038,SV-NAS-082,"[""ആന"", ""ആണ""]","[""WC-185186712"", ""WC-182423038""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V2,within_credit,false
+SV-NAS-087+AUD-010+AUD-009,SV-NAS-087,"[""എന്ന"", ""എണ്ണ""]","[""AUD-010"", ""AUD-009""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+SV-NAS-087+AUD-010+AUD-030,SV-NAS-087,"[""എന്ന"", ""എണ്ണ""]","[""AUD-010"", ""AUD-030""]","[""BhagyaMohan"", ""Vis M""]",false,false,V1,cross_credit,false
+SV-NAS-087+AUD-031+AUD-009,SV-NAS-087,"[""എന്ന"", ""എണ്ണ""]","[""AUD-031"", ""AUD-009""]","[""Vis M"", ""BhagyaMohan""]",false,false,V1,cross_credit,false
+SV-NAS-087+AUD-031+AUD-030,SV-NAS-087,"[""എന്ന"", ""എണ്ണ""]","[""AUD-031"", ""AUD-030""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+SV-NAS-088+AUD-010+AUD-011+AUD-009,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-010"", ""AUD-011"", ""AUD-009""]","[""BhagyaMohan"", ""BhagyaMohan"", ""BhagyaMohan""]",true,false,F,within_credit,false
+SV-NAS-088+AUD-010+AUD-011+AUD-030,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-010"", ""AUD-011"", ""AUD-030""]","[""BhagyaMohan"", ""BhagyaMohan"", ""Vis M""]",false,false,F,cross_credit,false
+SV-NAS-088+AUD-010+AUD-032+AUD-009,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-010"", ""AUD-032"", ""AUD-009""]","[""BhagyaMohan"", ""Vis M"", ""BhagyaMohan""]",false,false,F,cross_credit,false
+SV-NAS-088+AUD-010+AUD-032+AUD-030,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-010"", ""AUD-032"", ""AUD-030""]","[""BhagyaMohan"", ""Vis M"", ""Vis M""]",false,false,F,cross_credit,false
+SV-NAS-088+AUD-031+AUD-011+AUD-009,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-031"", ""AUD-011"", ""AUD-009""]","[""Vis M"", ""BhagyaMohan"", ""BhagyaMohan""]",false,false,F,cross_credit,false
+SV-NAS-088+AUD-031+AUD-011+AUD-030,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-031"", ""AUD-011"", ""AUD-030""]","[""Vis M"", ""BhagyaMohan"", ""Vis M""]",false,false,F,cross_credit,false
+SV-NAS-088+AUD-031+AUD-032+AUD-009,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-031"", ""AUD-032"", ""AUD-009""]","[""Vis M"", ""Vis M"", ""BhagyaMohan""]",false,false,F,cross_credit,false
+SV-NAS-088+AUD-031+AUD-032+AUD-030,SV-NAS-088,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]","[""AUD-031"", ""AUD-032"", ""AUD-030""]","[""Vis M"", ""Vis M"", ""Vis M""]",true,false,F,within_credit,false
+SV-NAS-090+AUD-011+AUD-010,SV-NAS-090,"[""എന്നെ"", ""എന്ന""]","[""AUD-011"", ""AUD-010""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,F,within_credit,false
+SV-NAS-090+AUD-011+AUD-031,SV-NAS-090,"[""എന്നെ"", ""എന്ന""]","[""AUD-011"", ""AUD-031""]","[""BhagyaMohan"", ""Vis M""]",false,false,F,cross_credit,false
+SV-NAS-090+AUD-032+AUD-010,SV-NAS-090,"[""എന്നെ"", ""എന്ന""]","[""AUD-032"", ""AUD-010""]","[""Vis M"", ""BhagyaMohan""]",false,false,F,cross_credit,false
+SV-NAS-090+AUD-032+AUD-031,SV-NAS-090,"[""എന്നെ"", ""എന്ന""]","[""AUD-032"", ""AUD-031""]","[""Vis M"", ""Vis M""]",true,false,F,within_credit,false
+SV-NAS-095+AUD-034+AUD-033,SV-NAS-095,"[""കന്നി"", ""കണ്ണി""]","[""AUD-034"", ""AUD-033""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+SV-NAS-096+AUD-042+AUD-033,SV-NAS-096,"[""പന്നി"", ""കണ്ണി""]","[""AUD-042"", ""AUD-033""]","[""Vis M"", ""Vis M""]",true,false,F,within_credit,false
+SV-NAS-097+AUD-042+AUD-034+AUD-033,SV-NAS-097,"[""പന്നി"", ""കന്നി"", ""കണ്ണി""]","[""AUD-042"", ""AUD-034"", ""AUD-033""]","[""Vis M"", ""Vis M"", ""Vis M""]",true,false,F,within_credit,false
+SV-NAS-099+AUD-042+AUD-034,SV-NAS-099,"[""പന്നി"", ""കന്നി""]","[""AUD-042"", ""AUD-034""]","[""Vis M"", ""Vis M""]",true,false,F,within_credit,false
+SV-NAS-100+AUD-039+AUD-038,SV-NAS-100,"[""കാനം"", ""കാണം""]","[""AUD-039"", ""AUD-038""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+SV-NAS-109+AUD-013+AUD-012,SV-NAS-109,"[""പനി"", ""പണി""]","[""AUD-013"", ""AUD-012""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+SV-NAS-109+AUD-013+AUD-040,SV-NAS-109,"[""പനി"", ""പണി""]","[""AUD-013"", ""AUD-040""]","[""BhagyaMohan"", ""Vis M""]",false,false,V1,cross_credit,false
+SV-NAS-109+AUD-041+AUD-012,SV-NAS-109,"[""പനി"", ""പണി""]","[""AUD-041"", ""AUD-012""]","[""Vis M"", ""BhagyaMohan""]",false,false,V1,cross_credit,false
+SV-NAS-109+AUD-041+AUD-040,SV-NAS-109,"[""പനി"", ""പണി""]","[""AUD-041"", ""AUD-040""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+SV-NAS-114+AUD-018+AUD-014,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-018"", ""AUD-014""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+SV-NAS-114+AUD-018+AUD-022,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-018"", ""AUD-022""]","[""BhagyaMohan"", ""Netha Hussain""]",false,false,V1,cross_credit,false
+SV-NAS-114+AUD-018+AUD-043,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-018"", ""AUD-043""]","[""BhagyaMohan"", ""Vis M""]",false,false,V1,cross_credit,false
+SV-NAS-114+AUD-026+AUD-014,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-026"", ""AUD-014""]","[""Netha Hussain"", ""BhagyaMohan""]",false,false,V1,cross_credit,false
+SV-NAS-114+AUD-026+AUD-022,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-026"", ""AUD-022""]","[""Netha Hussain"", ""Netha Hussain""]",true,false,V1,within_credit,false
+SV-NAS-114+AUD-026+AUD-043,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-026"", ""AUD-043""]","[""Netha Hussain"", ""Vis M""]",false,false,V1,cross_credit,false
+SV-NAS-114+AUD-044+AUD-014,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-044"", ""AUD-014""]","[""Vis M"", ""BhagyaMohan""]",false,false,V1,cross_credit,false
+SV-NAS-114+AUD-044+AUD-022,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-044"", ""AUD-022""]","[""Vis M"", ""Netha Hussain""]",false,false,V1,cross_credit,false
+SV-NAS-114+AUD-044+AUD-043,SV-NAS-114,"[""മനം"", ""മണം""]","[""AUD-044"", ""AUD-043""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+SV-NAS-115+AUD-017+AUD-015,SV-NAS-115,"[""മന"", ""മണി""]","[""AUD-017"", ""AUD-015""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,F,within_credit,false
+SV-NAS-115+AUD-017+AUD-023,SV-NAS-115,"[""മന"", ""മണി""]","[""AUD-017"", ""AUD-023""]","[""BhagyaMohan"", ""Netha Hussain""]",false,false,F,cross_credit,false
+SV-NAS-115+AUD-025+AUD-015,SV-NAS-115,"[""മന"", ""മണി""]","[""AUD-025"", ""AUD-015""]","[""Netha Hussain"", ""BhagyaMohan""]",false,false,F,cross_credit,false
+SV-NAS-115+AUD-025+AUD-023,SV-NAS-115,"[""മന"", ""മണി""]","[""AUD-025"", ""AUD-023""]","[""Netha Hussain"", ""Netha Hussain""]",true,false,F,within_credit,false
+SV-NAS-116+AUD-019+AUD-016,SV-NAS-116,"[""മന്ന്"", ""മണ്ണ്""]","[""AUD-019"", ""AUD-016""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V2,within_credit,false
+SV-NAS-116+AUD-019+AUD-024,SV-NAS-116,"[""മന്ന്"", ""മണ്ണ്""]","[""AUD-019"", ""AUD-024""]","[""BhagyaMohan"", ""Netha Hussain""]",false,false,V2,cross_credit,false
+SV-NAS-116+AUD-027+AUD-016,SV-NAS-116,"[""മന്ന്"", ""മണ്ണ്""]","[""AUD-027"", ""AUD-016""]","[""Netha Hussain"", ""BhagyaMohan""]",false,false,V2,cross_credit,false
+SV-NAS-116+AUD-027+AUD-024,SV-NAS-116,"[""മന്ന്"", ""മണ്ണ്""]","[""AUD-027"", ""AUD-024""]","[""Netha Hussain"", ""Netha Hussain""]",true,false,V2,within_credit,false
+SV-NAS-117+AUD-020+AUD-021,SV-NAS-117,"[""വനം"", ""വേണം""]","[""AUD-020"", ""AUD-021""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,F,within_credit,false
+SV-NAS-118+AUD-029+AUD-028,SV-NAS-118,"[""വാനം"", ""വാണം""]","[""AUD-029"", ""AUD-028""]","[""Netha Hussain"", ""Netha Hussain""]",true,false,V1,within_credit,false
+SV-NAS-141+AUD-004+AUD-003,SV-NAS-141,"[""मन"", ""मण""]","[""AUD-004"", ""AUD-003""]","[""नंदिनी रानडे"", ""नंदिनी रानडे""]",true,false,V1,within_credit,false
+SV-SEC-018+WC-135875475+WC-138575531,SV-SEC-018,"[""பல்லி"", ""பள்ளி""]","[""WC-135875475"", ""WC-138575531""]","[""Sriveenkat"", ""Sriveenkat""]",true,false,V1,within_credit,false
+SV-SEC-048+AUD-007+AUD-008,SV-SEC-048,"[""ಹುಲಿ"", ""ಹುಳಿ""]","[""AUD-007"", ""AUD-008""]","[""AnshulBhagwat"", ""AnshulBhagwat""]",true,false,V1,within_credit,false
+SV-SEC-054+AUD-035+AUD-036,SV-SEC-054,"[""കലി"", ""കളി""]","[""AUD-035"", ""AUD-036""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+SV-SEC-055+AUD-035+AUD-036+AUD-037,SV-SEC-055,"[""കലി"", ""കളി"", ""കഴി""]","[""AUD-035"", ""AUD-036"", ""AUD-037""]","[""Vis M"", ""Vis M"", ""Vis M""]",true,false,V2,within_credit,false
+ML-N01+WC-182186977+WC-181898270,ML-N01,"[""എന്നുക"", ""എണ്ണുക""]","[""WC-182186977"", ""WC-181898270""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-N02+WC-181439838+WC-181439366,ML-N02,"[""ലവനം"", ""ലവണം""]","[""WC-181439838"", ""WC-181439366""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-N03+AUD-020+WC-181949097,ML-N03,"[""വനം"", ""വണം""]","[""AUD-020"", ""WC-181949097""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-N04+WC-183754180+WC-183753995,ML-N04,"[""ആപനം"", ""ആപണം""]","[""WC-183754180"", ""WC-183753995""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-N05+WC-131703661+WC-131703640,ML-N05,"[""കാന"", ""കാണ""]","[""WC-131703661"", ""WC-131703640""]","[""Vis M"", ""Vis M""]",true,false,V1,within_credit,false
+ML-N06+WC-128983236+WC-130147037,ML-N06,"[""ഞാൻ"", ""ഞാൺ""]","[""WC-128983236"", ""WC-130147037""]","[""Vis M"", ""Vis M""]",true,false,V2,within_credit,false
+ML-N12+WC-183007685+WC-181109581,ML-N12,"[""തനിക്കുക"", ""തണിക്കുക""]","[""WC-183007685"", ""WC-181109581""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-N14+WC-183219100+WC-183219001,ML-N14,"[""ഭാനം"", ""ഭാണം""]","[""WC-183219100"", ""WC-183219001""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-L01+WC-182217602+WC-182217630+WC-182217658,ML-L01,"[""ഒലിക്കുക"", ""ഒളിക്കുക"", ""ഒഴിക്കുക""]","[""WC-182217602"", ""WC-182217630"", ""WC-182217658""]","[""BhagyaMohan"", ""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-L04+WC-182183409+WC-182183655,ML-L04,"[""എല്ല്"", ""എള്ള്""]","[""WC-182183409"", ""WC-182183655""]","[""BhagyaMohan"", ""BhagyaMohan""]",true,false,V1,within_credit,false
+ML-L04+WC-182183409+WC-129753044,ML-L04,"[""എല്ല്"", ""എള്ള്""]","[""WC-182183409"", ""WC-129753044""]","[""BhagyaMohan"", ""Vis M""]",false,false,V1,cross_credit,false

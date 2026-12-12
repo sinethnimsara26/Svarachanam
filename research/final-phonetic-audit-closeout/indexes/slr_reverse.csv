@@ -1,0 +1,41 @@
+code,track,forms,quantity,shared_prefixes
+mal,nasal,എന്ന / എണ്ണ,geminate,mlf_03435
+mal,nasal,കന്നി / കണ്ണി,geminate,mlm_03048
+mal,secondary,കളിക്കാൻ / കഴിക്കാൻ,singleton,
+mal,secondary,മംഗലം / മംഗളം,singleton,mlf_02484 mlm_08822
+mal,secondary,അബ്ദുൽ / അബ്ദുൾ,singleton,
+mal,secondary,മാർബിൽ / മാർബിൾ,singleton,
+mar,secondary,वेली / वेळी,singleton,mrt_03397 mrt_03398
+tam,nasal,அனல் / அணல்,singleton,
+tam,nasal,ஆன் / ஆண்,singleton,
+tam,nasal,என் / எண்,singleton,tag_09162
+tam,nasal,என்பதை / எண்பதை,singleton,
+tam,nasal,தொன்னூற்று / தொண்ணூற்று,geminate,
+tam,nasal,பனி / பணி,singleton,
+tam,nasal,பனியில் / பணியில்,singleton,
+tam,nasal,பென் / பெண்,singleton,taf_05572 taf_09705
+tam,secondary,அலகு / அழகு,singleton,
+tam,secondary,அளிக்க / அழிக்க,singleton,taf_02916
+tam,secondary,அளிக்கும் / அழிக்கும்,singleton,
+tam,secondary,அளித்தது / அழித்தது,singleton,
+tam,secondary,ஆல் / ஆள்,singleton,
+tam,secondary,மலை / மழை,singleton,
+tam,secondary,முன்னால் / முன்னாள்,singleton,taf_04696
+tam,secondary,மூலை / மூளை,singleton,
+tam,secondary,வலி / வழி,singleton,
+tam,secondary,விலை / விளை,singleton,taf_02330
+tam,secondary,வேலை / வேளை,singleton,
+kan,nasal,ಅನ್ನ / ಅಣ್ಣ,geminate,
+kan,nasal,ಪ್ರಮಾನದ / ಪ್ರಮಾಣದ,singleton,
+kan,secondary,ಆಲ / ಆಳ,singleton,
+kan,secondary,ಆಲದ / ಆಳದ,singleton,
+kan,secondary,ಎಲೆಗಳನ್ನು / ಎಳೆಗಳನ್ನು,singleton,knf_09123
+kan,secondary,ಕೆಲ / ಕೆಳ,singleton,
+kan,secondary,ಕೊಲ್ಲುತ್ತಾನೆ / ಕೊಳ್ಳುತ್ತಾನೆ,geminate,
+kan,secondary,ಚಾಲುಕ್ಯರು / ಚಾಳುಕ್ಯರು,singleton,
+kan,secondary,ಪಾಲಿ / ಪಾಳಿ,singleton,
+kan,secondary,ಬೆಲೆ / ಬೆಳೆ,singleton,
+kan,secondary,ಬೆಲೆಗಳನ್ನು / ಬೆಳೆಗಳನ್ನು,singleton,
+kan,secondary,ಬೆಲೆಗಳು / ಬೆಳೆಗಳು,singleton,
+kan,secondary,ಬೆಲೆಯ / ಬೆಳೆಯ,singleton,
+kan,secondary,ಮಂಡಲಿ / ಮಂಡಳಿ,singleton,

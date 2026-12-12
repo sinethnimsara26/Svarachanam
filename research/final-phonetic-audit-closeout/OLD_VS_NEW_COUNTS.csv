@@ -1,0 +1,265 @@
+stage,track,language,variety,contrast,quantity,tier,review,recording,production,records
+corrected,primary,Indian Tamil,Tamil Nadu,? ~ ?,unresolved,F,False,False,False,1
+corrected,primary,Indian Tamil,Tamil Nadu,? ~ ?,unresolved,U,False,False,False,2
+corrected,primary,Indian Tamil,Tamil Nadu,? ~ ?,unresolved,V2,False,False,False,8
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,geminate,U,False,False,False,2
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,geminate,V1,False,False,False,1
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,geminate,V2,False,False,False,1
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,U,False,False,False,1
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V1,False,False,False,9
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V2,False,False,False,16
+corrected,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V2,True,False,False,1
+corrected,primary,Kannada,Dharwad hypothesis,? ~ ?,unresolved,V2,False,False,False,1
+corrected,primary,Kannada,Standard Karnataka,? ~ ?,unresolved,F,False,False,False,1
+corrected,primary,Kannada,Standard Karnataka,? ~ ?,unresolved,U,False,False,False,6
+corrected,primary,Kannada,Standard Karnataka,? ~ ?,unresolved,V2,False,False,False,5
+corrected,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,U,False,False,False,1
+corrected,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,V1,False,False,False,1
+corrected,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,V1,True,False,False,1
+corrected,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,V2,False,False,False,1
+corrected,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,singleton,V1,False,False,False,9
+corrected,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,singleton,V2,False,False,False,14
+corrected,primary,Malayalam,Kerala,? ~ ?,unresolved,F,False,False,False,3
+corrected,primary,Malayalam,Kerala,? ~ ?,unresolved,F,True,False,False,2
+corrected,primary,Malayalam,Kerala,? ~ ?,unresolved,U,False,False,False,5
+corrected,primary,Malayalam,Kerala,? ~ ?,unresolved,V2,False,False,False,4
+corrected,primary,Malayalam,Kerala,? ~ ?,unresolved,V2,True,False,False,1
+corrected,primary,Malayalam,Kerala,? ~ ?,unresolved,X,False,False,False,1
+corrected,primary,Malayalam,Kerala,n ~ n̪,unresolved,F,True,False,False,1
+corrected,primary,Malayalam,Kerala,n ~ ɳ,geminate,V1,True,False,False,1
+corrected,primary,Malayalam,Kerala,n ~ ɳ,geminate,V2,False,False,False,1
+corrected,primary,Malayalam,Kerala,n ~ ɳ,singleton,U,False,False,False,1
+corrected,primary,Malayalam,Kerala,n ~ ɳ,singleton,V1,False,False,False,5
+corrected,primary,Malayalam,Kerala,n ~ ɳ,singleton,V1,True,False,False,4
+corrected,primary,Malayalam,Kerala,n ~ ɳ,singleton,V2,False,False,False,2
+corrected,primary,Malayalam,Kerala,n̪ ~ n ~ ɳ,unresolved,F,True,False,False,2
+corrected,primary,Malayalam,Kerala,n̪ ~ n,geminate,V2,False,False,False,2
+corrected,primary,Malayalam,Kerala,n̪ ~ n,unresolved,F,True,False,False,1
+corrected,primary,Malayalam,Kerala,n̪ ~ ɳ,geminate,V1,True,False,False,1
+corrected,primary,Malayalam,Kerala,n̪ ~ ɳ,geminate,V2,False,False,False,2
+corrected,primary,Malayalam,Kerala,n̪ ~ ɳ,unresolved,F,True,False,False,1
+corrected,primary,Malayalam,Kerala,ɳ ~ ɳ,unresolved,X,False,False,False,1
+corrected,primary,Marathi,Standard Maharashtra,? ~ ?,unresolved,F,False,False,False,1
+corrected,primary,Marathi,Standard Maharashtra,? ~ ?,unresolved,U,False,False,False,13
+corrected,primary,Marathi,Standard Maharashtra,? ~ ?,unresolved,V2,False,False,False,1
+corrected,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,U,False,False,False,3
+corrected,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,V1,False,False,False,6
+corrected,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,V1,True,False,False,1
+corrected,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,V2,False,False,False,4
+corrected,primary,Sri Lankan Tamil,Colombo,? ~ ?,unresolved,U,False,False,False,1
+corrected,primary,Sri Lankan Tamil,Jaffna,n ~ ɳ,singleton,V1,False,False,False,1
+corrected,primary,Sri Lankan Tamil,Sri Lanka • district unresolved,? ~ ?,unresolved,F,False,False,False,1
+corrected,primary,Sri Lankan Tamil,Sri Lanka • district unresolved,? ~ ?,unresolved,U,False,False,False,2
+corrected,primary,Sri Lankan Tamil,Sri Lanka • district unresolved,? ~ ?,unresolved,V2,False,False,False,23
+corrected,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ ~ ɻ,singleton,V1,False,False,False,3
+corrected,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ ~ ɻ,singleton,V2,False,False,False,2
+corrected,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ,geminate,V1,False,False,False,1
+corrected,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ,singleton,V1,False,False,False,13
+corrected,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ,singleton,V2,False,False,False,3
+corrected,secondary,Indian Tamil,Tamil Nadu,l ~ ɻ,singleton,V1,False,False,False,4
+corrected,secondary,Indian Tamil,Tamil Nadu,ɭ ~ ɻ,singleton,V1,False,False,False,1
+corrected,secondary,Indian Tamil,Tamil Nadu,ɭ ~ ɻ,singleton,V2,False,False,False,1
+corrected,secondary,Kannada,Standard Karnataka,l ~ ɭ,geminate,V1,False,False,False,2
+corrected,secondary,Kannada,Standard Karnataka,l ~ ɭ,singleton,V1,False,False,False,16
+corrected,secondary,Kannada,Standard Karnataka,l ~ ɭ,singleton,V1,True,False,False,1
+corrected,secondary,Kannada,Standard Karnataka,l ~ ɭ,singleton,V2,False,False,False,3
+corrected,secondary,Malayalam,Kerala,? ~ ?,unresolved,F,False,False,False,1
+corrected,secondary,Malayalam,Kerala,l ~ ɭ ~ ɻ,singleton,V2,False,False,False,1
+corrected,secondary,Malayalam,Kerala,l ~ ɭ ~ ɻ,singleton,V2,True,False,False,1
+corrected,secondary,Malayalam,Kerala,l ~ ɭ,geminate,V1,False,False,False,2
+corrected,secondary,Malayalam,Kerala,l ~ ɭ,geminate,V2,False,False,False,1
+corrected,secondary,Malayalam,Kerala,l ~ ɭ,singleton,U,False,False,False,1
+corrected,secondary,Malayalam,Kerala,l ~ ɭ,singleton,V1,False,False,False,8
+corrected,secondary,Malayalam,Kerala,l ~ ɭ,singleton,V1,True,False,False,1
+corrected,secondary,Malayalam,Kerala,l ~ ɭ,singleton,V2,False,False,False,2
+corrected,secondary,Malayalam,Kerala,l ~ ɻ,singleton,V1,False,False,False,1
+corrected,secondary,Malayalam,Kerala,ɭ ~ ɻ,singleton,V1,False,False,False,3
+corrected,secondary,Malayalam,Kerala,ɭ ~ ɻ,singleton,V2,False,False,False,1
+corrected,secondary,Marathi,Standard Maharashtra,l ~ ɭ,singleton,U,False,False,False,11
+corrected,secondary,Marathi,Standard Maharashtra,l ~ ɭ,singleton,V1,False,False,False,3
+corrected,secondary,Marathi,Standard Maharashtra,l ~ ɭ,singleton,V2,False,False,False,1
+corrected,secondary,Sri Lankan Tamil,Jaffna,l ~ ɭ,singleton,V1,False,False,False,1
+expanded,primary,Indian Tamil,Tamil Nadu,? ~ ?,unresolved,F,False,False,False,1
+expanded,primary,Indian Tamil,Tamil Nadu,? ~ ?,unresolved,U,False,False,False,2
+expanded,primary,Indian Tamil,Tamil Nadu,? ~ ?,unresolved,V2,False,False,False,9
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,geminate,U,False,False,False,2
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,geminate,V1,False,False,False,1
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,geminate,V2,False,False,False,1
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,U,False,False,False,1
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V1,False,False,False,8
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V1,True,False,False,1
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V2,False,False,False,17
+expanded,primary,Indian Tamil,Tamil Nadu,n ~ ɳ,singleton,V2,True,False,False,1
+expanded,primary,Kannada,Dharwad hypothesis,? ~ ?,unresolved,V2,False,False,False,1
+expanded,primary,Kannada,Standard Karnataka,? ~ ?,unresolved,F,False,False,False,1
+expanded,primary,Kannada,Standard Karnataka,? ~ ?,unresolved,U,False,False,False,6
+expanded,primary,Kannada,Standard Karnataka,? ~ ?,unresolved,V2,False,False,False,5
+expanded,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,U,False,False,False,1
+expanded,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,V1,False,False,False,1
+expanded,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,V1,True,False,False,1
+expanded,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,geminate,V2,False,False,False,1
+expanded,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,singleton,V1,False,False,False,9
+expanded,primary,Kannada,Standard Karnataka,anterior? ~ ɳ,singleton,V2,False,False,False,14
+expanded,primary,Malayalam,Kerala,? ~ ?,unresolved,F,False,False,False,3
+expanded,primary,Malayalam,Kerala,? ~ ?,unresolved,F,True,False,False,2
+expanded,primary,Malayalam,Kerala,? ~ ?,unresolved,U,False,False,False,5
+expanded,primary,Malayalam,Kerala,? ~ ?,unresolved,V2,False,False,False,9
+expanded,primary,Malayalam,Kerala,? ~ ?,unresolved,V2,True,False,False,1
+expanded,primary,Malayalam,Kerala,? ~ ?,unresolved,X,False,False,False,1
+expanded,primary,Malayalam,Kerala,anterior? ~ ɳ,singleton,V2,False,False,False,1
+expanded,primary,Malayalam,Kerala,anterior? ~ ɳ,singleton,V2,True,False,False,1
+expanded,primary,Malayalam,Kerala,n ~ n̪,unresolved,F,True,False,False,1
+expanded,primary,Malayalam,Kerala,n ~ ɳ,geminate,V1,True,False,False,1
+expanded,primary,Malayalam,Kerala,n ~ ɳ,geminate,V2,False,False,False,1
+expanded,primary,Malayalam,Kerala,n ~ ɳ,singleton,U,False,False,False,1
+expanded,primary,Malayalam,Kerala,n ~ ɳ,singleton,V1,False,False,False,7
+expanded,primary,Malayalam,Kerala,n ~ ɳ,singleton,V1,True,False,False,10
+expanded,primary,Malayalam,Kerala,n ~ ɳ,singleton,V2,False,False,False,2
+expanded,primary,Malayalam,Kerala,n ~ ɳ,singleton,V2,True,False,False,1
+expanded,primary,Malayalam,Kerala,n̪ ~ n ~ ɳ,unresolved,F,True,False,False,2
+expanded,primary,Malayalam,Kerala,n̪ ~ n,geminate,V2,False,False,False,2
+expanded,primary,Malayalam,Kerala,n̪ ~ n,unresolved,F,True,False,False,1
+expanded,primary,Malayalam,Kerala,n̪ ~ ɳ,geminate,V1,True,False,False,2
+expanded,primary,Malayalam,Kerala,n̪ ~ ɳ,geminate,V2,False,False,False,2
+expanded,primary,Malayalam,Kerala,n̪ ~ ɳ,unresolved,F,True,False,False,1
+expanded,primary,Malayalam,Kerala,ɳ ~ ɳ,unresolved,X,False,False,False,1
+expanded,primary,Marathi,Standard Maharashtra,? ~ ?,unresolved,F,False,False,False,1
+expanded,primary,Marathi,Standard Maharashtra,? ~ ?,unresolved,U,False,False,False,13
+expanded,primary,Marathi,Standard Maharashtra,? ~ ?,unresolved,V2,False,False,False,1
+expanded,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,U,False,False,False,3
+expanded,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,V1,False,False,False,6
+expanded,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,V1,True,False,False,1
+expanded,primary,Marathi,Standard Maharashtra,anterior? ~ ɳ,singleton,V2,False,False,False,4
+expanded,primary,Sri Lankan Tamil,Colombo,? ~ ?,unresolved,U,False,False,False,1
+expanded,primary,Sri Lankan Tamil,Jaffna,n ~ ɳ,singleton,V1,False,False,False,1
+expanded,primary,Sri Lankan Tamil,Sri Lanka • district unresolved,? ~ ?,unresolved,F,False,False,False,1
+expanded,primary,Sri Lankan Tamil,Sri Lanka • district unresolved,? ~ ?,unresolved,U,False,False,False,2
+expanded,primary,Sri Lankan Tamil,Sri Lanka • district unresolved,? ~ ?,unresolved,V2,False,False,False,23
+expanded,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ ~ ɻ,singleton,V1,False,False,False,3
+expanded,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ ~ ɻ,singleton,V2,False,False,False,2
+expanded,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ,geminate,V1,True,False,False,1
+expanded,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ,singleton,V1,False,False,False,14
+expanded,secondary,Indian Tamil,Tamil Nadu,l ~ ɭ,singleton,V2,False,False,False,4
+expanded,secondary,Indian Tamil,Tamil Nadu,l ~ ɻ,singleton,V1,False,False,False,4
+expanded,secondary,Indian Tamil,Tamil Nadu,ɭ ~ ɻ,singleton,V1,False,False,False,1
+expanded,secondary,Indian Tamil,Tamil Nadu,ɭ ~ ɻ,singleton,V2,False,False,False,1
+expanded,secondary,Kannada,Standard Karnataka,l ~ ɭ,geminate,V1,False,False,False,2
+expanded,secondary,Kannada,Standard Karnataka,l ~ ɭ,geminate,V2,False,False,False,1
+expanded,secondary,Kannada,Standard Karnataka,l ~ ɭ,singleton,V1,False,False,False,16
+expanded,secondary,Kannada,Standard Karnataka,l ~ ɭ,singleton,V1,True,False,False,1
+expanded,secondary,Kannada,Standard Karnataka,l ~ ɭ,singleton,V2,False,False,False,3
+expanded,secondary,Malayalam,Kerala,? ~ ?,unresolved,F,False,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ ~ ɻ,singleton,V1,False,False,False,4
+expanded,secondary,Malayalam,Kerala,l ~ ɭ ~ ɻ,singleton,V1,True,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ ~ ɻ,singleton,V2,False,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ ~ ɻ,singleton,V2,True,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,geminate,V1,False,False,False,3
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,geminate,V1,True,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,geminate,V2,False,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,singleton,U,False,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,singleton,V1,False,False,False,9
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,singleton,V1,True,False,False,1
+expanded,secondary,Malayalam,Kerala,l ~ ɭ,singleton,V2,False,False,False,2
+expanded,secondary,Malayalam,Kerala,l ~ ɻ,singleton,V1,False,False,False,1
+expanded,secondary,Malayalam,Kerala,ɭ ~ ɻ,singleton,V1,False,False,False,4
+expanded,secondary,Malayalam,Kerala,ɭ ~ ɻ,singleton,V2,False,False,False,1
+expanded,secondary,Marathi,Standard Maharashtra,? ~ ?,unresolved,V2,False,False,False,2
+expanded,secondary,Marathi,Standard Maharashtra,l ~ ɭ,singleton,U,False,False,False,11
+expanded,secondary,Marathi,Standard Maharashtra,l ~ ɭ,singleton,V1,False,False,False,3
+expanded,secondary,Marathi,Standard Maharashtra,l ~ ɭ,singleton,V2,False,False,False,1
+expanded,secondary,Sri Lankan Tamil,Jaffna,l ~ ɭ,singleton,V1,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],singleton,U,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],singleton,V1,False,False,False,11
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],singleton,V1,True,False,False,4
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],singleton,V2,False,False,False,4
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],singleton,V2,True,False,False,2
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],singleton,X,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],unspecified,F,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],unspecified,V2,False,False,False,4
+previous,primary,Indian Tamil,Indian Tamil,[n] vs [ɳ],unspecified,X,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[nː] vs [ɳː],geminate,V1,False,False,False,2
+previous,primary,Indian Tamil,Indian Tamil,[nː] vs [ɳː],unspecified,U,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[nː] vs [ɳː],unspecified,V2,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,[n̪ː] vs [nː],unspecified,X,False,False,False,1
+previous,primary,Indian Tamil,Indian Tamil,n–ɳ,geminate,U,False,False,False,2
+previous,primary,Indian Tamil,Indian Tamil,n–ɳ,singleton,V2,False,False,False,5
+previous,primary,Kannada,Kannada,[n̪] vs [ɳ],singleton,V1,False,False,False,17
+previous,primary,Kannada,Kannada,[n̪] vs [ɳ],singleton,V2,False,False,False,2
+previous,primary,Kannada,Kannada,[n̪] vs [ɳ],unspecified,F,False,False,False,1
+previous,primary,Kannada,Kannada,[n̪] vs [ɳ],unspecified,U,False,False,False,2
+previous,primary,Kannada,Kannada,[n̪] vs [ɳ],unspecified,V2,False,False,False,4
+previous,primary,Kannada,Kannada,[n̪] vs [ɳ],unspecified,X,False,False,False,4
+previous,primary,Kannada,Kannada,[n̪ː] vs [ɳː],geminate,U,False,False,False,1
+previous,primary,Kannada,Kannada,[n̪ː] vs [ɳː],geminate,V1,False,False,False,2
+previous,primary,Kannada,Kannada,[n̪ː] vs [ɳː],geminate,V1,True,False,False,1
+previous,primary,Kannada,Kannada,[n̪ː] vs [ɳː],unspecified,V2,False,False,False,2
+previous,primary,Kannada,Kannada,anterior–ɳ,singleton,V2,False,False,False,1
+previous,primary,Malayalam,Malayalam,N?–ɳ,geminate,V2,True,False,False,1
+previous,primary,Malayalam,Malayalam,[n] vs [ɳ],singleton,V1,False,False,False,3
+previous,primary,Malayalam,Malayalam,[n] vs [ɳ],singleton,V1,True,False,False,4
+previous,primary,Malayalam,Malayalam,[n] vs [ɳ],singleton,V2,False,False,False,2
+previous,primary,Malayalam,Malayalam,[n] vs [ɳ],unspecified,U,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n] vs [ɳ],unspecified,V2,False,False,False,6
+previous,primary,Malayalam,Malayalam,[n] vs [ɳ],unspecified,X,False,False,False,3
+previous,primary,Malayalam,Malayalam,[nː] vs [ɳː],geminate,U,False,False,False,1
+previous,primary,Malayalam,Malayalam,[nː] vs [ɳː],geminate,V1,True,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː/nː] vs [ɳː],unspecified,V2,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [nː],geminate,V2,False,False,False,2
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [nː],unspecified,V2,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [ɳː],geminate,U,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [ɳː],geminate,V1,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [ɳː],geminate,V1,True,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [ɳː],unspecified,V2,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː] vs [ɳː],unspecified,X,False,False,False,1
+previous,primary,Malayalam,Malayalam,[n̪ː]/[nː]/[ɳː] (triplet test),unspecified,F,False,False,False,2
+previous,primary,Malayalam,Malayalam,length only,mixed,X,False,False,False,1
+previous,primary,Malayalam,Malayalam,n̪–n,geminate,F,True,False,False,2
+previous,primary,Malayalam,Malayalam,n̪–ɳ,geminate,F,True,False,False,1
+previous,primary,Malayalam,Malayalam,n–ɳ,singleton,F,False,False,False,1
+previous,primary,Malayalam,Malayalam,n–ɳ,singleton,F,True,False,False,2
+previous,primary,Malayalam,Malayalam,n–ɳ,singleton,U,False,False,False,1
+previous,primary,Marathi,Marathi,[n] vs [ɳ],singleton,U,False,False,False,2
+previous,primary,Marathi,Marathi,[n] vs [ɳ],singleton,V1,False,False,False,9
+previous,primary,Marathi,Marathi,[n] vs [ɳ],singleton,V1,True,False,False,1
+previous,primary,Marathi,Marathi,[n] vs [ɳ],singleton,V2,False,False,False,1
+previous,primary,Marathi,Marathi,[n] vs [ɳ],unspecified,U,False,False,False,11
+previous,primary,Marathi,Marathi,[n] vs [ɳ],unspecified,X,False,False,False,4
+previous,primary,Marathi,Marathi,anterior–ɳ,singleton,U,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Colombo),[n] vs [ɳ],unspecified,X,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n] vs [ɳ],singleton,V1,False,False,False,12
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n] vs [ɳ],singleton,V2,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n] vs [ɳ],unspecified,F,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n] vs [ɳ],unspecified,U,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n] vs [ɳ],unspecified,V2,False,False,False,7
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n] vs [ɳ],unspecified,X,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[nː] vs [ɳː],geminate,V1,False,False,False,2
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),[n̪ː] vs [nː],unspecified,X,False,False,False,1
+previous,primary,Sri Lankan Tamil,Sri Lankan Tamil (Jaffna / Batticaloa),n–ɳ,singleton,V2,False,False,False,1
+previous,secondary,Indian Tamil,Indian Tamil,3-way [l]/[ɭ]/[ɻ],singleton_or_unspecified,V1,False,False,False,2
+previous,secondary,Indian Tamil,Indian Tamil,3-way [l]/[ɭ]/[ɻ],singleton_or_unspecified,V1,True,False,False,3
+previous,secondary,Indian Tamil,Indian Tamil,[l] vs [ɭ],singleton_or_unspecified,V1,False,False,False,9
+previous,secondary,Indian Tamil,Indian Tamil,[l] vs [ɭ],singleton_or_unspecified,V1,True,False,False,2
+previous,secondary,Indian Tamil,Indian Tamil,[l] vs [ɻ],singleton_or_unspecified,V1,False,False,False,4
+previous,secondary,Indian Tamil,Indian Tamil,[lː] vs [ɭː],singleton_or_unspecified,V1,False,False,False,1
+previous,secondary,Indian Tamil,Indian Tamil,l–ɭ,singleton_or_unspecified,V1,False,False,False,5
+previous,secondary,Indian Tamil,Indian Tamil,ɭ–ɻ,singleton_or_unspecified,V1,False,False,False,2
+previous,secondary,Kannada,Kannada,[l] vs [ɭ],singleton_or_unspecified,V1,False,False,False,14
+previous,secondary,Kannada,Kannada,[l] vs [ɭ],singleton_or_unspecified,V1,True,False,False,1
+previous,secondary,Kannada,Kannada,[lː] vs [ɭː],singleton_or_unspecified,V1,False,False,False,2
+previous,secondary,Kannada,Kannada,l–ɭ,singleton_or_unspecified,V1,False,False,False,4
+previous,secondary,Malayalam,Malayalam,3-way [l]/[ɭ]/[ɻ],singleton_or_unspecified,V1,False,False,False,1
+previous,secondary,Malayalam,Malayalam,3-way [l]/[ɭ]/[ɻ],singleton_or_unspecified,V1,True,False,False,1
+previous,secondary,Malayalam,Malayalam,[l] vs [ɭ],singleton_or_unspecified,V1,False,False,False,8
+previous,secondary,Malayalam,Malayalam,[lː] vs [ɭː],singleton_or_unspecified,V1,False,False,False,2
+previous,secondary,Malayalam,Malayalam,[ɭ] vs [ɻ],singleton_or_unspecified,V1,False,False,False,3
+previous,secondary,Malayalam,Malayalam,l–ɭ,singleton_or_unspecified,F,False,False,False,1
+previous,secondary,Malayalam,Malayalam,l–ɭ,singleton_or_unspecified,U,False,False,False,1
+previous,secondary,Malayalam,Malayalam,l–ɭ,singleton_or_unspecified,V1,False,False,False,3
+previous,secondary,Malayalam,Malayalam,l–ɭ,singleton_or_unspecified,V1,True,False,False,1
+previous,secondary,Malayalam,Malayalam,l–ɻ,singleton_or_unspecified,V1,False,False,False,1
+previous,secondary,Malayalam,Malayalam,ɭ–ɻ,singleton_or_unspecified,V1,False,False,False,1
+previous,secondary,Marathi,Marathi,[l] vs [ɭ],singleton_or_unspecified,U,False,False,False,7
+previous,secondary,Marathi,Marathi,[l] vs [ɭ],singleton_or_unspecified,V1,False,False,False,3
+previous,secondary,Marathi,Marathi,l–ɭ,singleton_or_unspecified,U,False,False,False,4
+previous,secondary,Marathi,Marathi,l–ɭ,singleton_or_unspecified,V1,False,False,False,1
+previous,secondary,Sri Lankan Tamil,Sri Lankan Tamil,l–ɭ,singleton_or_unspecified,V1,False,False,False,1

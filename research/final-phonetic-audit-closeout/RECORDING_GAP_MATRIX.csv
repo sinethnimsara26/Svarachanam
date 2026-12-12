@@ -1,0 +1,303 @@
+candidate_id,language,variety,tier,words,status,missing_local,next_action
+SV-NAS-001,Indian Tamil,Tamil Nadu,U,"[""அணி"", ""அனி""]",partial_title_hit,"[""அணி"", ""அனி""]",Hold outside the strict recording queue. A missing definition for அனி does not exclude all senses. Request a dated independent use and reading.
+SV-NAS-002,Indian Tamil,Tamil Nadu,V2,"[""அன்னம்"", ""அண்ணம்""]",all_titles_incomplete_decode,"[""அன்னம்"", ""அண்ணம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-003,Indian Tamil,Tamil Nadu,V2,"[""அரன்"", ""அரண்""]",partial_title_hit,"[""அரன்"", ""அரண்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-004,Indian Tamil,Tamil Nadu,V2,"[""ஆனி"", ""ஆணி""]",partial_title_hit,"[""ஆனி"", ""ஆணி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-005,Indian Tamil,Tamil Nadu,V1,"[""ஆனை"", ""ஆணை""]",all_titles_incomplete_decode,"[""ஆனை"", ""ஆணை""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-006,Indian Tamil,Tamil Nadu,V2,"[""ஆன்"", ""ஆண்""]",partial_title_hit,"[""ஆன்"", ""ஆண்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-007,Indian Tamil,Tamil Nadu,V2,"[""இந்நாள்"", ""இன்னாள்""]",no_title_in_snapshot,"[""இந்நாள்"", ""இன்னாள்""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-008,Indian Tamil,Tamil Nadu,V2,"[""உன்"", ""உண்""]",all_titles_incomplete_decode,"[""உன்"", ""உண்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-009,Indian Tamil,Tamil Nadu,U,"[""உன்னு"", ""உண்ணு""]",no_title_in_snapshot,"[""உன்னு"", ""உண்ணு""]","Hold outside the strict recording queue. Check உன்னு and உண்ணு independently. Primary target-language lexicon verification incomplete (உன்னு:confirmed, உண்ணு:unresolved)."
+SV-NAS-010,Indian Tamil,Tamil Nadu,V2,"[""ஊன்"", ""ஊண்""]",no_title_in_snapshot,"[""ஊன்"", ""ஊண்""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-011,Indian Tamil,Tamil Nadu,V2,"[""என்"", ""எண்""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-012,Indian Tamil,Tamil Nadu,U,"[""என்ன"", ""எண்ண""]",partial_title_hit,"[""என்ன"", ""எண்ண""]","Hold outside the strict recording queue. Check என்ன and எண்ண independently. Primary target-language lexicon verification incomplete (என்ன:confirmed, எண்ண:unresolved)."
+SV-NAS-013,Indian Tamil,Tamil Nadu,V1,"[""கனம்"", ""கணம்""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-NAS-014,Indian Tamil,Tamil Nadu,V1,"[""கனி"", ""கணி""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-NAS-015,Indian Tamil,Tamil Nadu,V2,"[""கனை"", ""கணை""]",no_title_in_snapshot,"[""கனை"", ""கணை""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-016,Indian Tamil,Tamil Nadu,V2,"[""கன்னன்"", ""கண்ணன்""]",all_titles_incomplete_decode,"[""கன்னன்"", ""கண்ணன்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-017,Indian Tamil,Tamil Nadu,V1,"[""கன்னி"", ""கண்ணி""]",partial_title_hit,"[""கன்னி"", ""கண்ணி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-018,Indian Tamil,Tamil Nadu,V2,"[""கான்"", ""காண்""]",all_titles_incomplete_decode,"[""கான்"", ""காண்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-019,Indian Tamil,Tamil Nadu,V1,"[""தனி"", ""தணி""]",partial_title_hit,"[""தனி"", ""தணி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-020,Indian Tamil,Tamil Nadu,V2,"[""தன்மை"", ""தண்மை""]",partial_title_hit,"[""தன்மை"", ""தண்மை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-021,Indian Tamil,Tamil Nadu,V1,"[""தினை"", ""திணை""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-NAS-022,Indian Tamil,Tamil Nadu,V2,"[""தின்மை"", ""திண்மை""]",partial_title_hit,"[""தின்மை"", ""திண்மை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-023,Indian Tamil,Tamil Nadu,V2,"[""துனி"", ""துணி""]",no_title_in_snapshot,"[""துனி"", ""துணி""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-024,Indian Tamil,Tamil Nadu,V2,"[""நானம்"", ""நாணம்""]",no_title_in_snapshot,"[""நானம்"", ""நாணம்""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-025,Indian Tamil,Tamil Nadu,V2,"[""நான்"", ""நாண்""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-NAS-026,Indian Tamil,Tamil Nadu,F,"[""பட்டணம்"", ""பட்டினம்""]",all_titles_incomplete_decode,"[""பட்டணம்"", ""பட்டினம்""]",Hold outside the strict recording queue. Check பட்டணம் and பட்டினம் independently. TA-IN-C01(C): Near-minimal: differs in second-syllable vowel (/ɐ/ vs /i/) as well as ண vs ன
+SV-NAS-027,Indian Tamil,Tamil Nadu,V2,"[""பனம்"", ""பணம்""]",all_titles_incomplete_decode,"[""பனம்"", ""பணம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-028,Indian Tamil,Tamil Nadu,V1,"[""பனி"", ""பணி""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-029,Indian Tamil,Tamil Nadu,V2,"[""பனித்தல்"", ""பணித்தல்""]",no_title_in_snapshot,"[""பனித்தல்"", ""பணித்தல்""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-030,Indian Tamil,Tamil Nadu,V2,"[""பனை"", ""பணை""]",partial_title_hit,"[""பனை"", ""பணை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-031,Indian Tamil,Tamil Nadu,V2,"[""பன்"", ""பண்""]",no_title_in_snapshot,"[""பன்"", ""பண்""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-032,Indian Tamil,Tamil Nadu,U,"[""பன்னி"", ""பண்ணி""]",no_title_in_snapshot,"[""பன்னி"", ""பண்ணி""]","Hold outside the strict recording queue. Check பன்னி and பண்ணி independently. Primary target-language lexicon verification incomplete (பன்னி:confirmed, பண்ணி:unresolved)."
+SV-NAS-033,Indian Tamil,Tamil Nadu,U,"[""பன்மை"", ""பண்மை""]",partial_title_hit,"[""பன்மை"", ""பண்மை""]","Hold outside the strict recording queue. Check பன்மை and பண்மை independently. Primary target-language lexicon verification incomplete (பன்மை:confirmed, பண்மை:unresolved)."
+SV-NAS-034,Indian Tamil,Tamil Nadu,V1,"[""பானம்"", ""பாணம்""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-NAS-035,Indian Tamil,Tamil Nadu,V2,"[""பேன்"", ""பேண்""]",partial_title_hit,"[""பேன்"", ""பேண்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-036,Indian Tamil,Tamil Nadu,V1,"[""மனம்"", ""மணம்""]",all_titles_incomplete_decode,"[""மனம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-037,Indian Tamil,Tamil Nadu,V1,"[""மனை"", ""மணை""]",partial_title_hit,"[""மனை"", ""மணை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-038,Indian Tamil,Tamil Nadu,V2,"[""மன்"", ""மண்""]",partial_title_hit,"[""மன்"", ""மண்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-039,Indian Tamil,Tamil Nadu,V2,"[""மான்"", ""மாண்""]",partial_title_hit,"[""மான்"", ""மாண்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-040,Indian Tamil,Tamil Nadu,V2,"[""வன்மை"", ""வண்மை""]",no_title_in_snapshot,"[""வன்மை"", ""வண்மை""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-041,Indian Tamil,Tamil Nadu,V2,"[""வானம்"", ""வாணம்""]",partial_title_hit,"[""வானம்"", ""வாணம்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-042,Kannada,Standard Karnataka,V2,"[""ಅನು"", ""ಅಣು""]",partial_title_hit,"[""ಅನು"", ""ಅಣು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-043,Kannada,Standard Karnataka,U,"[""ಅನೆ"", ""ಅಣೆ""]",no_title_in_snapshot,"[""ಅನೆ"", ""ಅಣೆ""]",Hold outside the strict recording queue. No exact first entry in this Alar snapshot. Check historical and regional spellings before exclusion.
+SV-NAS-044,Kannada,Standard Karnataka,V1,"[""ಅನ್ನ"", ""ಅಣ್ಣ""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-045,Kannada,Standard Karnataka,V1,"[""ಆನೆ"", ""ಆಣೆ""]",partial_title_hit,"[""ಆನೆ"", ""ಆಣೆ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-046,Kannada,Standard Karnataka,U,"[""ಎನೆ"", ""ಎಣೆ""]",no_title_in_snapshot,"[""ಎನೆ"", ""ಎಣೆ""]",Hold outside the strict recording queue. First headword absent from the snapshot. Seek exact modern usage for the proposed form.
+SV-NAS-047,Kannada,Standard Karnataka,V1,"[""ಏನು"", ""ಏಣು""]",partial_title_hit,"[""ಏನು"", ""ಏಣು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-048,Kannada,Standard Karnataka,V2,"[""ಕನ"", ""ಕಣ""]",no_title_in_snapshot,"[""ಕನ"", ""ಕಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-049,Kannada,Standard Karnataka,V2,"[""ಕನಿ"", ""ಕಣಿ""]",no_title_in_snapshot,"[""ಕನಿ"", ""ಕಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-050,Kannada,Standard Karnataka,V1,"[""ಕನೆ"", ""ಕಣೆ""]",no_title_in_snapshot,"[""ಕನೆ"", ""ಕಣೆ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-051,Kannada,Standard Karnataka,U,"[""ಕನ್ನ"", ""ಕಣ್ಣ""]",no_title_in_snapshot,"[""ಕನ್ನ"", ""ಕಣ್ಣ""]",Hold outside the strict recording queue. No exact ಕಣ್ಣ in the indexed snapshot. Verify the independent agricultural noun and long retroflex reading.
+SV-NAS-052,Kannada,Standard Karnataka,V2,"[""ಕನ್ನಿ"", ""ಕಣ್ಣಿ""]",no_title_in_snapshot,"[""ಕನ್ನಿ"", ""ಕಣ್ಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-053,Kannada,Standard Karnataka,V2,"[""ಕಾನು"", ""ಕಾಣು""]",partial_title_hit,"[""ಕಾನು"", ""ಕಾಣು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-054,Kannada,Standard Karnataka,V1,"[""ಕೋನ"", ""ಕೋಣ""]",no_title_in_snapshot,"[""ಕೋನ"", ""ಕೋಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-055,Kannada,Standard Karnataka,V1,"[""ಗಾನ"", ""ಗಾಣ""]",no_title_in_snapshot,"[""ಗಾನ"", ""ಗಾಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-056,Kannada,Standard Karnataka,V2,"[""ಗುನಿ"", ""ಗುಣಿ""]",no_title_in_snapshot,"[""ಗುನಿ"", ""ಗುಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-057,Kannada,Standard Karnataka,V2,"[""ಚಿನ್ನ"", ""ಚಿಣ್ಣ""]",partial_title_hit,"[""ಚಿನ್ನ"", ""ಚಿಣ್ಣ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-058,Kannada,Standard Karnataka,V2,"[""ಜಾನ"", ""ಜಾಣ""]",no_title_in_snapshot,"[""ಜಾನ"", ""ಜಾಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-059,Kannada,Standard Karnataka,V2,"[""ತನಿ"", ""ತಣಿ""]",no_title_in_snapshot,"[""ತನಿ"", ""ತಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-060,Kannada,Standard Karnataka,V2,"[""ತನು"", ""ತಣು""]",no_title_in_snapshot,"[""ತನು"", ""ತಣು""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-061,Kannada,Standard Karnataka,V2,"[""ತಾನ"", ""ತಾಣ""]",no_title_in_snapshot,"[""ತಾನ"", ""ತಾಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-062,Kannada,Standard Karnataka,V1,"[""ನಾನು"", ""ನಾಣು""]",partial_title_hit,"[""ನಾನು"", ""ನಾಣು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-063,Kannada,Standard Karnataka,V1,"[""ಪನೆ"", ""ಪಣೆ""]",no_title_in_snapshot,"[""ಪನೆ"", ""ಪಣೆ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-064,Kannada,Standard Karnataka,V2,"[""ಬನ"", ""ಬಣ""]",partial_title_hit,"[""ಬನ"", ""ಬಣ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-065,Kannada,Standard Karnataka,V1,"[""ಬನ್ನ"", ""ಬಣ್ಣ""]",partial_title_hit,"[""ಬನ್ನ"", ""ಬಣ್ಣ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-066,Kannada,Standard Karnataka,V2,"[""ಬಾನ"", ""ಬಾಣ""]",partial_title_hit,"[""ಬಾನ"", ""ಬಾಣ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-067,Kannada,Standard Karnataka,V1,"[""ಮನ"", ""ಮಣ""]",no_title_in_snapshot,"[""ಮನ"", ""ಮಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-068,Kannada,Dharwad hypothesis,V2,"[""ಮನಿ"", ""ಮಣಿ""]",no_title_in_snapshot,"[""ಮನಿ"", ""ಮಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-069,Kannada,Standard Karnataka,F,"[""ಮನೆ"", ""ಮಣಿ""]",partial_title_hit,"[""ಮನೆ"", ""ಮಣಿ""]",Hold outside the strict recording queue. Standard citation has final e versus i. Keep Dharwad mani separate.
+SV-NAS-070,Kannada,Standard Karnataka,V1,"[""ಮನೆ"", ""ಮಣೆ""]",partial_title_hit,"[""ಮನೆ"", ""ಮಣೆ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-071,Kannada,Standard Karnataka,U,"[""ಮಾನ"", ""ಮಾಣ""]",no_title_in_snapshot,"[""ಮಾನ"", ""ಮಾಣ""]",Hold outside the strict recording queue. Exact retroflex form absent from this snapshot. Seek dated usage before exclusion.
+SV-NAS-072,Kannada,Standard Karnataka,V2,"[""ಮುನಿ"", ""ಮುಣಿ""]",no_title_in_snapshot,"[""ಮುನಿ"", ""ಮುಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-073,Kannada,Standard Karnataka,U,"[""ಮೇನ"", ""ಮೇಣ""]",no_title_in_snapshot,"[""ಮೇನ"", ""ಮೇಣ""]","Hold outside the strict recording queue. Check ಮೇನ and ಮೇಣ independently. Primary target-language lexicon verification incomplete (ಮೇನ:unresolved, ಮೇಣ:confirmed)."
+SV-NAS-074,Kannada,Standard Karnataka,V2,"[""ಸುನ್ನ"", ""ಸುಣ್ಣ""]",no_title_in_snapshot,"[""ಸುನ್ನ"", ""ಸುಣ್ಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-075,Kannada,Standard Karnataka,U,"[""ಹನ"", ""ಹಣ""]",partial_title_hit,"[""ಹನ"", ""ಹಣ""]",Hold outside the strict recording queue. Check the first lemma without lengthening its vowel. No exact snapshot hit.
+SV-NAS-076,Kannada,Standard Karnataka,V2,"[""ಹನಿ"", ""ಹಣಿ""]",no_title_in_snapshot,"[""ಹನಿ"", ""ಹಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-077,Kannada,Standard Karnataka,V2,"[""ಹನೆ"", ""ಹಣೆ""]",no_title_in_snapshot,"[""ಹನೆ"", ""ಹಣೆ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-078,Kannada,Standard Karnataka,U,"[""ಹೇನು"", ""ಹೇಣು""]",no_title_in_snapshot,"[""ಹೇನು"", ""ಹೇಣು""]","Hold outside the strict recording queue. Check ಹೇನು and ಹೇಣು independently. Primary target-language lexicon verification incomplete (ಹೇನು:confirmed, ಹೇಣು:unresolved)."
+SV-NAS-079,Malayalam,Kerala,X,"[""na"", ""ṇa""]",no_title_in_snapshot,"[""na"", ""ṇa""]",Hold outside the strict recording queue. UCLA labels these as sounds. No contrasting lexical prompts.
+SV-NAS-080,Malayalam,Kerala,V2,"[""അന്നം"", ""അണ്ണം""]",partial_title_hit,"[""അന്നം"", ""അണ്ണം""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-081,Malayalam,Kerala,V1,"[""അനൽ"", ""അണൽ""]",partial_title_hit,"[""അനൽ"", ""അണൽ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-082,Malayalam,Kerala,V2,"[""ആന"", ""ആണ""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-083,Malayalam,Kerala,F,"[""ആന"", ""ആണു്""]",partial_title_hit,"[""ആണു്""]",Hold outside the strict recording queue. Historical spelling mapped to the copula hypothesis only. Reduced ending differs from elephant in the documented comparison.
+SV-NAS-084,Malayalam,Kerala,F,"[""ആന"", ""ആണ്""]",all_titles_incomplete_decode,"[""ആണ്""]",Hold outside the strict recording queue. Different final vowels in Table 3. Use only to explain the ending cue.
+SV-NAS-085,Malayalam,Kerala,U,"[""ഇന"", ""ഇണ""]",partial_title_hit,"[""ഇന"", ""ഇണ""]",Hold outside the strict recording queue. Find an independent noun for the first form and rule out truncation of ഇനം.
+SV-NAS-086,Malayalam,Kerala,V2,"[""ഊൻ"", ""ഊൺ""]",partial_title_hit,"[""ഊൻ"", ""ഊൺ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-087,Malayalam,Kerala,V1,"[""എന്ന"", ""എണ്ണ""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-088,Malayalam,Kerala,F,"[""എന്ന"", ""എന്നെ"", ""എണ്ണ""]",credited_set_decoded,[],Hold outside the strict recording queue. The middle item has final e. Preserve the three words and use only 13 versus 15 for a binary place test.
+SV-NAS-089,Malayalam,Kerala,V2,"[""എന്ന്"", ""എണ്ണ്""]",all_titles_incomplete_decode,"[""എന്ന്"", ""എണ്ണ്""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-090,Malayalam,Kerala,F,"[""എന്നെ"", ""എന്ന""]",credited_set_decoded,[],Hold outside the strict recording queue. Final e versus central vowel. Khan and UCLA support an alveolar reading for me. The community entry instead marks dental. Check each token.
+SV-NAS-091,Malayalam,Kerala,V2,"[""എന്നാൽ"", ""എന്നാൽ""]",sense_disambiguation_required,"[""എന്നാൽ"", ""എന്നാൽ""]",Use separate meaning prompts. No repeated spelling list.
+SV-NAS-092,Malayalam,Kerala,V1,"[""കനം"", ""കണം""]",partial_title_hit,"[""കനം"", ""കണം""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-093,Malayalam,Kerala,X,"[""കണി"", ""കണ്ണി""]",partial_title_hit,"[""കണി""]",Hold outside the strict recording queue. Retroflex on both sides. This is a quantity control.
+SV-NAS-094,Malayalam,Kerala,V1,"[""കനി"", ""കണി""]",partial_title_hit,"[""കനി"", ""കണി""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-095,Malayalam,Kerala,V1,"[""കന്നി"", ""കണ്ണി""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-096,Malayalam,Kerala,F,"[""പന്നി"", ""കണ്ണി""]",credited_set_decoded,[],Hold outside the strict recording queue. Initial p versus k supplies an independent answer cue.
+SV-NAS-097,Malayalam,Kerala,F,"[""പന്നി"", ""കന്നി"", ""കണ്ണി""]",credited_set_decoded,[],Hold outside the strict recording queue. Khan supplies these glosses. UCLA prints pin and first for 8 and 9. The p versus k onset defeats a strict triplet either way.
+SV-NAS-098,Malayalam,Kerala,V2,"[""കന്ന്"", ""കണ്ണ്""]",partial_title_hit,"[""കന്ന്"", ""കണ്ണ്""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-099,Malayalam,Kerala,F,"[""പന്നി"", ""കന്നി""]",credited_set_decoded,[],Hold outside the strict recording queue. Different onsets as well as anterior places.
+SV-NAS-100,Malayalam,Kerala,V1,"[""കാനം"", ""കാണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-101,Malayalam,Kerala,V1,"[""ചുന"", ""ചുണ""]",partial_title_hit,"[""ചുന"", ""ചുണ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-102,Malayalam,Kerala,V2,"[""തിന"", ""തിണ""]",partial_title_hit,"[""തിന"", ""തിണ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-103,Malayalam,Kerala,U,"[""തിന്ന"", ""തിണ്ണ""]",no_title_in_snapshot,"[""തിന്ന"", ""തിണ്ണ""]",Hold outside the strict recording queue. Verify whether the participle occurs alone with a matched ending. Require an attested first form.
+SV-NAS-104,Malayalam,Kerala,U,"[""തിന്ന്"", ""തിന്ന്""]",sense_disambiguation_required,"[""തിന്ന്"", ""തിന്ന്""]",Hold outside the strict recording queue. Only a dental imperative found here. Khan's variable future is a different form. Seek paired readings before contrast testing.
+SV-NAS-105,Malayalam,Kerala,V1,"[""തുനി"", ""തുണി""]",partial_title_hit,"[""തുനി"", ""തുണി""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-106,Malayalam,Kerala,V2,"[""നിന്നാൽ"", ""നിന്നാൽ""]",sense_disambiguation_required,"[""നിന്നാൽ"", ""നിന്നാൽ""]",Use separate meaning prompts. No repeated spelling list.
+SV-NAS-107,Malayalam,Kerala,V2,"[""പന"", ""പണ""]",all_titles_incomplete_decode,"[""പന"", ""പണ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-108,Malayalam,Kerala,U,"[""പനം"", ""പണം""]",partial_title_hit,"[""പനം"", ""പണം""]",Hold outside the strict recording queue. Search for a free first noun. A compound or a missing entry cannot settle the claim.
+SV-NAS-109,Malayalam,Kerala,V1,"[""പനി"", ""പണി""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-110,Malayalam,Kerala,V2,"[""പെന്ന്"", ""പെണ്ണ്""]",partial_title_hit,"[""പെന്ന്"", ""പെണ്ണ്""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-111,Malayalam,Kerala,F,"[""പൊന്ന്"", ""പെണ്ണ്""]",all_titles_incomplete_decode,"[""പൊന്ന്"", ""പെണ്ണ്""]",Hold outside the strict recording queue. Root o versus e gives an independent cue.
+SV-NAS-112,Malayalam,Kerala,V2,"[""പേൻ"", ""പേൺ""]",partial_title_hit,"[""പേൻ"", ""പേൺ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-113,Malayalam,Kerala,U,"[""മന"", ""മണ""]",all_titles_incomplete_decode,"[""മണ""]",Hold outside the strict recording queue. Ask for an independent second noun and guard against replacing it with മണി.
+SV-NAS-114,Malayalam,Kerala,V1,"[""മനം"", ""മണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-115,Malayalam,Kerala,F,"[""മന"", ""മണി""]",credited_set_decoded,[],Hold outside the strict recording queue. The second vowel changes from central to i.
+SV-NAS-116,Malayalam,Kerala,V2,"[""മന്ന്"", ""മണ്ണ്""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-117,Malayalam,Kerala,F,"[""വനം"", ""വേണം""]",credited_set_decoded,[],Hold outside the strict recording queue. Initial vowel quality and length differ. Avoid as a scored contrast.
+SV-NAS-118,Malayalam,Kerala,V1,"[""വാനം"", ""വാണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-119,Malayalam,Kerala,U,"[""വീന"", ""വീണ""]",partial_title_hit,"[""വീന"", ""വീണ""]",Hold outside the strict recording queue. Obtain a direct citation for the obstacle noun before showing the words.
+SV-NAS-120,Marathi,Standard Maharashtra,U,"[""आन"", ""आण""]",partial_title_hit,"[""आन"", ""आण""]","Hold outside the strict recording queue. Check आन and आण independently. Primary target-language lexicon verification incomplete (आन:unresolved, आण:confirmed)."
+SV-NAS-121,Marathi,Standard Maharashtra,F,"[""ऊन"", ""उणे""]",partial_title_hit,"[""ऊन"", ""उणे""]",Hold outside the strict recording queue. The second citation adds an ending. Check the complete forms separately from a nasal-only comparison.
+SV-NAS-122,Marathi,Standard Maharashtra,U,"[""कन"", ""कण""]",partial_title_hit,"[""कन"", ""कण""]","Hold outside the strict recording queue. Check कन and कण independently. Primary target-language lexicon verification incomplete (कन:unresolved, कण:confirmed)."
+SV-NAS-123,Marathi,Standard Maharashtra,V1,"[""काना"", ""काणा""]",no_title_in_snapshot,"[""काना"", ""काणा""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-124,Marathi,Standard Maharashtra,V1,"[""कोन"", ""कोण""]",all_titles_incomplete_decode,"[""कोन"", ""कोण""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-NAS-125,Marathi,Standard Maharashtra,U,"[""खन"", ""खण""]",no_title_in_snapshot,"[""खन"", ""खण""]","Hold outside the strict recording queue. Check खन and खण independently. Primary target-language lexicon verification incomplete (खन:unresolved, खण:unresolved)."
+SV-NAS-126,Marathi,Standard Maharashtra,U,"[""खान"", ""खाण""]",partial_title_hit,"[""खान"", ""खाण""]","Hold outside the strict recording queue. Check खान and खाण independently. Primary target-language lexicon verification incomplete (खान:unresolved, खाण:confirmed)."
+SV-NAS-127,Marathi,Standard Maharashtra,V1,"[""खून"", ""खूण""]",partial_title_hit,"[""खून"", ""खूण""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-128,Marathi,Standard Maharashtra,U,"[""गन"", ""गण""]",no_title_in_snapshot,"[""गन"", ""गण""]","Hold outside the strict recording queue. Check गन and गण independently. Primary target-language lexicon verification incomplete (गन:unresolved, गण:confirmed)."
+SV-NAS-129,Marathi,Standard Maharashtra,V1,"[""घन"", ""घण""]",partial_title_hit,"[""घन"", ""घण""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-130,Marathi,Standard Maharashtra,V2,"[""जन"", ""जण""]",no_title_in_snapshot,"[""जन"", ""जण""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-131,Marathi,Standard Maharashtra,V1,"[""तन"", ""तण""]",no_title_in_snapshot,"[""तन"", ""तण""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-132,Marathi,Standard Maharashtra,V1,"[""तान"", ""ताण""]",no_title_in_snapshot,"[""तान"", ""ताण""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-133,Marathi,Standard Maharashtra,U,"[""दाना"", ""दाणा""]",no_title_in_snapshot,"[""दाना"", ""दाणा""]","Hold outside the strict recording queue. Check दाना and दाणा independently. Primary target-language lexicon verification incomplete (दाना:unresolved, दाणा:confirmed)."
+SV-NAS-134,Marathi,Standard Maharashtra,U,"[""धनी"", ""धणी""]",no_title_in_snapshot,"[""धनी"", ""धणी""]","Hold outside the strict recording queue. Check धनी and धणी independently. Primary target-language lexicon verification incomplete (धनी:confirmed, धणी:unresolved)."
+SV-NAS-135,Marathi,Standard Maharashtra,U,"[""नानी"", ""नाणी""]",no_title_in_snapshot,"[""नानी"", ""नाणी""]","Hold outside the strict recording queue. Check नानी and नाणी independently. Primary target-language lexicon verification incomplete (नानी:unresolved, नाणी:unresolved)."
+SV-NAS-136,Marathi,Standard Maharashtra,U,"[""पण"", ""पन""]",partial_title_hit,"[""पण"", ""पन""]",Hold outside the strict recording queue. Verify a separate Marathi noun पन before treating a spelling correction as a categorical rejection.
+SV-NAS-137,Marathi,Standard Maharashtra,U,"[""पान"", ""पाण""]",partial_title_hit,"[""पान"", ""पाण""]",Hold outside the strict recording queue. Find an independent पाण token outside a compound. Bound-only status remains unresolved.
+SV-NAS-138,Marathi,Standard Maharashtra,V2,"[""पाणी"", ""पानी""]",partial_title_hit,"[""पाणी"", ""पानी""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-139,Marathi,Standard Maharashtra,V2,"[""पेन"", ""पेण""]",partial_title_hit,"[""पेन"", ""पेण""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-140,Marathi,Standard Maharashtra,U,"[""फना"", ""फणा""]",no_title_in_snapshot,"[""फना"", ""फणा""]","Hold outside the strict recording queue. Check फना and फणा independently. Primary target-language lexicon verification incomplete (फना:unresolved, फणा:unresolved)."
+SV-NAS-141,Marathi,Standard Maharashtra,V1,"[""मन"", ""मण""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-NAS-142,Marathi,Standard Maharashtra,U,"[""मनी"", ""मणी""]",no_title_in_snapshot,"[""मनी"", ""मणी""]","Hold outside the strict recording queue. Check मनी and मणी independently. Primary target-language lexicon verification incomplete (मनी:unresolved, मणी:unresolved)."
+SV-NAS-143,Marathi,Standard Maharashtra,U,"[""मान"", ""माण""]",partial_title_hit,"[""मान"", ""माण""]","Hold outside the strict recording queue. Check मान and माण independently. Primary target-language lexicon verification incomplete (मान:confirmed, माण:unresolved)."
+SV-NAS-144,Marathi,Standard Maharashtra,U,"[""रानी"", ""राणी""]",partial_title_hit,"[""रानी"", ""राणी""]","Hold outside the strict recording queue. Check रानी and राणी independently. Primary target-language lexicon verification incomplete (रानी:unresolved, राणी:confirmed)."
+SV-NAS-145,Marathi,Standard Maharashtra,V2,"[""वन"", ""वण""]",partial_title_hit,"[""वन"", ""वण""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-146,Marathi,Standard Maharashtra,U,"[""वान"", ""वाण""]",no_title_in_snapshot,"[""वान"", ""वाण""]","Hold outside the strict recording queue. Check वान and वाण independently. Primary target-language lexicon verification incomplete (वान:unresolved, वाण:unresolved)."
+SV-NAS-147,Marathi,Standard Maharashtra,V2,"[""सन"", ""सण""]",partial_title_hit,"[""सन"", ""सण""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-148,Marathi,Standard Maharashtra,U,"[""हीन"", ""हीण""]",no_title_in_snapshot,"[""हीन"", ""हीण""]","Hold outside the strict recording queue. Check हीन and हीण independently. Primary target-language lexicon verification incomplete (हीन:confirmed, हीण:unresolved)."
+SV-NAS-149,Sri Lankan Tamil,Colombo,U,"[""வானம்"", ""வாணம்""]",region_unverified,"[""வானம்"", ""வாணம்""]",Hold outside the strict recording queue. A child assessment reports merger observations and an onset variant. It does not establish these two words as homophones for every Colombo adult.
+SV-NAS-150,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""அன்னம்"", ""அண்ணம்""]",region_unverified,"[""அன்னம்"", ""அண்ணம்""]",Check local forms and district provenance before any local recording.
+SV-NAS-151,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""ஆனை"", ""ஆணை""]",region_unverified,"[""ஆனை"", ""ஆணை""]",Check local forms and district provenance before any local recording.
+SV-NAS-152,Sri Lankan Tamil,Sri Lanka • district unresolved,U,"[""இந்நாள்"", ""இன்னாள்""]",region_unverified,"[""இந்நாள்"", ""இன்னாள்""]",Hold outside the strict recording queue. No district-specific dental versus alveolar demonstration. Request retention or merger evidence locally.
+SV-NAS-153,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""உன்"", ""உண்""]",region_unverified,"[""உன்"", ""உண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-154,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""ஊன்"", ""ஊண்""]",region_unverified,"[""ஊன்"", ""ஊண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-155,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""என்"", ""எண்""]",region_unverified,"[""என்"", ""எண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-156,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""கனம்"", ""கணம்""]",region_unverified,"[""கனம்"", ""கணம்""]",Check local forms and district provenance before any local recording.
+SV-NAS-157,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""கனி"", ""கணி""]",region_unverified,"[""கனி"", ""கணி""]",Check local forms and district provenance before any local recording.
+SV-NAS-158,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""கனை"", ""கணை""]",region_unverified,"[""கனை"", ""கணை""]",Check local forms and district provenance before any local recording.
+SV-NAS-159,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""கன்னி"", ""கண்ணி""]",region_unverified,"[""கன்னி"", ""கண்ணி""]",Check local forms and district provenance before any local recording.
+SV-NAS-160,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""கான்"", ""காண்""]",region_unverified,"[""கான்"", ""காண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-161,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""தனி"", ""தணி""]",region_unverified,"[""தனி"", ""தணி""]",Check local forms and district provenance before any local recording.
+SV-NAS-162,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""தன்மை"", ""தண்மை""]",region_unverified,"[""தன்மை"", ""தண்மை""]",Check local forms and district provenance before any local recording.
+SV-NAS-163,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""தினை"", ""திணை""]",region_unverified,"[""தினை"", ""திணை""]",Check local forms and district provenance before any local recording.
+SV-NAS-164,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""நான்"", ""நாண்""]",region_unverified,"[""நான்"", ""நாண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-165,Sri Lankan Tamil,Sri Lanka • district unresolved,F,"[""பட்டணம்"", ""பட்டினம்""]",region_unverified,"[""பட்டணம்"", ""பட்டினம்""]",Hold outside the strict recording queue. The written second syllables differ in vowel. Check local forms before any regional inference.
+SV-NAS-166,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""பனம்"", ""பணம்""]",region_unverified,"[""பனம்"", ""பணம்""]",Check local forms and district provenance before any local recording.
+SV-NAS-167,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""பனி"", ""பணி""]",region_unverified,"[""பனி"", ""பணி""]",Check local forms and district provenance before any local recording.
+SV-NAS-168,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""பனை"", ""பணை""]",region_unverified,"[""பனை"", ""பணை""]",Check local forms and district provenance before any local recording.
+SV-NAS-169,Sri Lankan Tamil,Sri Lanka • district unresolved,U,"[""பன்மை"", ""பண்மை""]",region_unverified,"[""பன்மை"", ""பண்மை""]",Hold outside the strict recording queue. No direct district-level evidence for this reading. Elicit meanings and citation endings separately in Jaffna and Batticaloa.
+SV-NAS-170,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""பானம்"", ""பாணம்""]",region_unverified,"[""பானம்"", ""பாணம்""]",Check local forms and district provenance before any local recording.
+SV-NAS-171,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""பேன்"", ""பேண்""]",region_unverified,"[""பேன்"", ""பேண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-172,Sri Lankan Tamil,Jaffna,V1,"[""மனம்"", ""மணம்""]",region_unverified,"[""மனம்"", ""மணம்""]",Check local forms and district provenance before any local recording.
+SV-NAS-173,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""மனை"", ""மணை""]",region_unverified,"[""மனை"", ""மணை""]",Check local forms and district provenance before any local recording.
+SV-NAS-174,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""மன்"", ""மண்""]",region_unverified,"[""மன்"", ""மண்""]",Check local forms and district provenance before any local recording.
+SV-NAS-175,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""வன்மை"", ""வண்மை""]",region_unverified,"[""வன்மை"", ""வண்மை""]",Check local forms and district provenance before any local recording.
+SV-NAS-176,Sri Lankan Tamil,Sri Lanka • district unresolved,V2,"[""வானம்"", ""வாணம்""]",region_unverified,"[""வானம்"", ""வாணம்""]",Check local forms and district provenance before any local recording.
+SV-SEC-001,Indian Tamil,Tamil Nadu,V1,"[""அலகு"", ""அழகு""]",all_titles_incomplete_decode,"[""அலகு"", ""அழகு""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-002,Indian Tamil,Tamil Nadu,V2,"[""அலை"", ""அளை"", ""அழை""]",partial_title_hit,"[""அளை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-003,Indian Tamil,Tamil Nadu,V1,"[""ஒலி"", ""ஒளி"", ""ஒழி""]",partial_title_hit,"[""ஒலி"", ""ஒளி"", ""ஒழி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-004,Indian Tamil,Tamil Nadu,V1,"[""கலம்"", ""களம்""]",all_titles_incomplete_decode,"[""கலம்"", ""களம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-005,Indian Tamil,Tamil Nadu,V2,"[""கலி"", ""களி"", ""கழி""]",all_titles_incomplete_decode,"[""களி""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-006,Indian Tamil,Tamil Nadu,V1,"[""கலை"", ""களை""]",partial_title_hit,"[""கலை"", ""களை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-007,Indian Tamil,Tamil Nadu,V1,"[""கல்"", ""கள்""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-SEC-008,Indian Tamil,Tamil Nadu,V2,"[""களை"", ""கழை""]",partial_title_hit,"[""களை"", ""கழை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-009,Indian Tamil,Tamil Nadu,V1,"[""காலை"", ""காளை""]",all_titles_incomplete_decode,"[""காலை"", ""காளை""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-010,Indian Tamil,Tamil Nadu,V1,"[""குலம்"", ""குளம்""]",all_titles_incomplete_decode,"[""குலம்"", ""குளம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-011,Indian Tamil,Tamil Nadu,V1,"[""குலை"", ""குழை""]",partial_title_hit,"[""குலை"", ""குழை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-012,Indian Tamil,Tamil Nadu,V1,"[""கோல்"", ""கோள்""]",all_titles_incomplete_decode,"[""கோல்"", ""கோள்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-013,Indian Tamil,Tamil Nadu,V1,"[""தலை"", ""தளை"", ""தழை""]",all_titles_incomplete_decode,"[""தலை""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-014,Indian Tamil,Tamil Nadu,V1,"[""தாலி"", ""தாளி""]",partial_title_hit,"[""தாலி"", ""தாளி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-015,Indian Tamil,Tamil Nadu,V1,"[""தோல்"", ""தோள்""]",all_titles_incomplete_decode,"[""தோல்"", ""தோள்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-016,Indian Tamil,Tamil Nadu,V1,"[""நீலம்"", ""நீளம்""]",all_titles_incomplete_decode,"[""நீளம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-017,Indian Tamil,Tamil Nadu,V1,"[""பலம்"", ""பழம்""]",all_titles_incomplete_decode,"[""பலம்"", ""பழம்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-018,Indian Tamil,Tamil Nadu,V1,"[""பல்லி"", ""பள்ளி""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-SEC-019,Indian Tamil,Tamil Nadu,V2,"[""பாலம்"", ""பாளம்""]",partial_title_hit,"[""பாலம்"", ""பாளம்""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-020,Indian Tamil,Tamil Nadu,V1,"[""மலை"", ""மழை""]",all_titles_incomplete_decode,"[""மலை"", ""மழை""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-021,Indian Tamil,Tamil Nadu,V1,"[""வலி"", ""வளி""]",partial_title_hit,"[""வலி"", ""வளி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-022,Indian Tamil,Tamil Nadu,V1,"[""வலி"", ""வளி"", ""வழி""]",partial_title_hit,"[""வலி"", ""வளி"", ""வழி""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-023,Indian Tamil,Tamil Nadu,V2,"[""வலை"", ""வளை""]",partial_title_hit,"[""வலை"", ""வளை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-024,Indian Tamil,Tamil Nadu,V1,"[""வால்"", ""வாள்""]",author_only_or_unresolved,[],Resolve speaker credit or replace with matched tokens.
+SV-SEC-025,Indian Tamil,Tamil Nadu,V1,"[""வாளை"", ""வாழை""]",no_title_in_snapshot,"[""வாளை"", ""வாழை""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-026,Indian Tamil,Tamil Nadu,V1,"[""விலை"", ""விளை""]",no_title_in_snapshot,"[""விலை"", ""விளை""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-027,Indian Tamil,Tamil Nadu,V1,"[""வேலை"", ""வேளை""]",partial_title_hit,"[""வேலை"", ""வேளை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-028,Indian Tamil,Tamil Nadu,V2,"[""வேல்"", ""வேள்""]",no_title_in_snapshot,"[""வேல்"", ""வேள்""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-029,Kannada,Standard Karnataka,V1,"[""ಅಲೆ"", ""ಅಳೆ""]",no_title_in_snapshot,"[""ಅಲೆ"", ""ಅಳೆ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-030,Kannada,Standard Karnataka,V1,"[""ಇಲಿ"", ""ಇಳಿ""]",partial_title_hit,"[""ಇಲಿ"", ""ಇಳಿ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-031,Kannada,Standard Karnataka,V1,"[""ಎಲೆ"", ""ಎಳೆ""]",partial_title_hit,"[""ಎಲೆ"", ""ಎಳೆ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-032,Kannada,Standard Karnataka,V1,"[""ಕಲ"", ""ಕಳ""]",no_title_in_snapshot,"[""ಕಲ"", ""ಕಳ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-033,Kannada,Standard Karnataka,V2,"[""ಕಲಿ"", ""ಕಳಿ""]",no_title_in_snapshot,"[""ಕಲಿ"", ""ಕಳಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-034,Kannada,Standard Karnataka,V1,"[""ಕಲೆ"", ""ಕಳೆ""]",no_title_in_snapshot,"[""ಕಲೆ"", ""ಕಳೆ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-035,Kannada,Standard Karnataka,V1,"[""ಕಲ್ಲು"", ""ಕಳ್ಳು""]",partial_title_hit,"[""ಕಲ್ಲು"", ""ಕಳ್ಳು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-036,Kannada,Standard Karnataka,V1,"[""ಕಾಲು"", ""ಕಾಳು""]",partial_title_hit,"[""ಕಾಲು"", ""ಕಾಳು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-037,Kannada,Standard Karnataka,V1,"[""ಕೋಲು"", ""ಕೋಳು""]",no_title_in_snapshot,"[""ಕೋಲು"", ""ಕೋಳು""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-038,Kannada,Standard Karnataka,V1,"[""ತಲೆ"", ""ತಳೆ""]",partial_title_hit,"[""ತಲೆ"", ""ತಳೆ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-039,Kannada,Standard Karnataka,V1,"[""ನೀಲ"", ""ನೀಳ""]",no_title_in_snapshot,"[""ನೀಲ"", ""ನೀಳ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-040,Kannada,Standard Karnataka,V2,"[""ಬಲಿ"", ""ಬಳಿ""]",partial_title_hit,"[""ಬಲಿ"", ""ಬಳಿ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-041,Kannada,Standard Karnataka,V1,"[""ಬಲೆ"", ""ಬಳೆ""]",no_title_in_snapshot,"[""ಬಲೆ"", ""ಬಳೆ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-042,Kannada,Standard Karnataka,V1,"[""ಬಾಲು"", ""ಬಾಳು""]",no_title_in_snapshot,"[""ಬಾಲು"", ""ಬಾಳು""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-043,Kannada,Standard Karnataka,V1,"[""ಬೆಲೆ"", ""ಬೆಳೆ""]",partial_title_hit,"[""ಬೆಲೆ"", ""ಬೆಳೆ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-044,Kannada,Standard Karnataka,V1,"[""ಬೆಲ್ಲ"", ""ಬೆಳ್ಳ""]",no_title_in_snapshot,"[""ಬೆಲ್ಲ"", ""ಬೆಳ್ಳ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-045,Kannada,Standard Karnataka,V1,"[""ಮಲೆ"", ""ಮಳೆ""]",all_titles_incomplete_decode,"[""ಮಲೆ"", ""ಮಳೆ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-046,Kannada,Standard Karnataka,V1,"[""ಸುಲಿ"", ""ಸುಳಿ""]",no_title_in_snapshot,"[""ಸುಲಿ"", ""ಸುಳಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-047,Kannada,Standard Karnataka,V1,"[""ಹಾಲು"", ""ಹಾಳು""]",partial_title_hit,"[""ಹಾಲು"", ""ಹಾಳು""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-048,Kannada,Standard Karnataka,V1,"[""ಹುಲಿ"", ""ಹುಳಿ""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-SEC-049,Kannada,Standard Karnataka,V1,"[""ಹೊಲೆ"", ""ಹೊಳೆ""]",partial_title_hit,"[""ಹೊಲೆ"", ""ಹೊಳೆ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-050,Malayalam,Kerala,V1,"[""അല"", ""അള""]",all_titles_incomplete_decode,"[""അല"", ""അള""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-051,Malayalam,Kerala,U,"[""അലക്കാം"", ""അളക്കാം""]",no_title_in_snapshot,"[""അലക്കാം"", ""അളക്കാം""]",Hold outside the strict recording queue. Check അലക്കാം and അളക്കാം independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-052,Malayalam,Kerala,V1,"[""അവൽ"", ""അവൾ""]",all_titles_incomplete_decode,"[""അവൽ"", ""അവൾ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-053,Malayalam,Kerala,V1,"[""കല"", ""കള""]",partial_title_hit,"[""കല"", ""കള""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-054,Malayalam,Kerala,V1,"[""കലി"", ""കളി""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-SEC-055,Malayalam,Kerala,V2,"[""കലി"", ""കളി"", ""കഴി""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+SV-SEC-056,Malayalam,Kerala,V1,"[""കല്ല്"", ""കള്ള്""]",all_titles_incomplete_decode,"[""കല്ല്"", ""കള്ള്""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-057,Malayalam,Kerala,V1,"[""കിളി"", ""കിഴി""]",all_titles_incomplete_decode,"[""കിളി"", ""കിഴി""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-058,Malayalam,Kerala,V1,"[""കുലം"", ""കുളം""]",all_titles_incomplete_decode,"[""കുലം"", ""കുളം""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-059,Malayalam,Kerala,V1,"[""കുളി"", ""കുഴി""]",all_titles_incomplete_decode,"[""കുളി"", ""കുഴി""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-060,Malayalam,Kerala,V2,"[""തോൽ"", ""തോൾ""]",partial_title_hit,"[""തോൽ"", ""തോൾ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-061,Malayalam,Kerala,V1,"[""നീലം"", ""നീളം""]",all_titles_incomplete_decode,"[""നീലം"", ""നീളം""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-062,Malayalam,Kerala,V1,"[""പല്ലി"", ""പള്ളി""]",all_titles_incomplete_decode,"[""പല്ലി"", ""പള്ളി""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-063,Malayalam,Kerala,V2,"[""പല്ല്"", ""പള്ള്""]",partial_title_hit,"[""പല്ല്"", ""പള്ള്""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-064,Malayalam,Kerala,V1,"[""പാലം"", ""പാളം""]",partial_title_hit,"[""പാലം"", ""പാളം""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-065,Malayalam,Kerala,V1,"[""മല"", ""മഴ""]",all_titles_incomplete_decode,"[""മല"", ""മഴ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-066,Malayalam,Kerala,F,"[""മുകിൽ"", ""മുകൾ""]",partial_title_hit,"[""മുകിൽ"", ""മുകൾ""]",Hold outside the strict recording queue. Check മുകിൽ and മുകൾ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-067,Malayalam,Kerala,V1,"[""വല"", ""വള""]",all_titles_incomplete_decode,"[""വല"", ""വള""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-068,Malayalam,Kerala,V2,"[""വലി"", ""വളി"", ""വഴി""]",partial_title_hit,"[""വലി"", ""വളി"", ""വഴി""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-069,Malayalam,Kerala,V2,"[""വളി"", ""വഴി""]",all_titles_incomplete_decode,"[""വളി"", ""വഴി""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-070,Malayalam,Kerala,V1,"[""വാള"", ""വാഴ""]",partial_title_hit,"[""വാള"", ""വാഴ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-071,Malayalam,Kerala,V1,"[""വാൽ"", ""വാൾ""]",all_titles_incomplete_decode,"[""വാൽ"", ""വാൾ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-072,Malayalam,Kerala,V2,"[""വില"", ""വിള""]",partial_title_hit,"[""വില"", ""വിള""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-073,Marathi,Standard Maharashtra,U,"[""कल"", ""कळ""]",partial_title_hit,"[""कल"", ""कळ""]",Hold outside the strict recording queue. Check कल and कळ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-074,Marathi,Standard Maharashtra,U,"[""कला"", ""कळा""]",partial_title_hit,"[""कला"", ""कळा""]",Hold outside the strict recording queue. Check कला and कळा independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-075,Marathi,Standard Maharashtra,V1,"[""काल"", ""काळ""]",all_titles_incomplete_decode,"[""काल"", ""काळ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-076,Marathi,Standard Maharashtra,U,"[""काला"", ""काळा""]",partial_title_hit,"[""काला"", ""काळा""]",Hold outside the strict recording queue. Check काला and काळा independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-077,Marathi,Standard Maharashtra,U,"[""गाल"", ""गाळ""]",partial_title_hit,"[""गाल"", ""गाळ""]",Hold outside the strict recording queue. Check गाल and गाळ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-078,Marathi,Standard Maharashtra,V1,"[""चाल"", ""चाळ""]",all_titles_incomplete_decode,"[""चाल"", ""चाळ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+SV-SEC-079,Marathi,Standard Maharashtra,U,"[""तल"", ""तळ""]",no_title_in_snapshot,"[""तल"", ""तळ""]",Hold outside the strict recording queue. Check तल and तळ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-080,Marathi,Standard Maharashtra,U,"[""पल"", ""पळ""]",no_title_in_snapshot,"[""पल"", ""पळ""]",Hold outside the strict recording queue. Check पल and पळ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-081,Marathi,Standard Maharashtra,U,"[""पायली"", ""पायळी""]",partial_title_hit,"[""पायली"", ""पायळी""]",Hold outside the strict recording queue. Check पायली and पायळी independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-082,Marathi,Standard Maharashtra,U,"[""पाली"", ""पाळी""]",partial_title_hit,"[""पाली"", ""पाळी""]",Hold outside the strict recording queue. Check पाली and पाळी independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-083,Marathi,Standard Maharashtra,V1,"[""बल"", ""बळ""]",no_title_in_snapshot,"[""बल"", ""बळ""]",No indexed hit. Validate the forms before requesting both.
+SV-SEC-084,Marathi,Standard Maharashtra,V2,"[""बाल"", ""बाळ""]",partial_title_hit,"[""बाल"", ""बाळ""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-085,Marathi,Standard Maharashtra,U,"[""मला"", ""मळा""]",partial_title_hit,"[""मला"", ""मळा""]",Hold outside the strict recording queue. Check मला and मळा independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-086,Marathi,Standard Maharashtra,U,"[""माल"", ""माळ""]",partial_title_hit,"[""माल"", ""माळ""]",Hold outside the strict recording queue. Check माल and माळ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-087,Marathi,Standard Maharashtra,U,"[""वेल"", ""वेळ""]",partial_title_hit,"[""वेल"", ""वेळ""]",Hold outside the strict recording queue. Check वेल and वेळ independently. Confirm all members are natural standalone words in your variety and verify retroflex lateral [ɭ] vs approximant [ɻ] distinction.
+SV-SEC-088,Sri Lankan Tamil,Jaffna,V1,"[""நீலம்"", ""நீளம்""]",region_unverified,"[""நீலம்"", ""நீளம்""]",Check local forms and district provenance before any local recording.
+IN-N01,Indian Tamil,Tamil Nadu,V2,"[""அனை"", ""அணை""]",all_titles_incomplete_decode,"[""அனை"", ""அணை""]","Verify remaining rights, voice, and downloads before requesting a new session."
+IN-N02,Indian Tamil,Tamil Nadu,V2,"[""என்பது"", ""எண்பது""]",all_titles_incomplete_decode,"[""என்பது"", ""எண்பது""]","Verify remaining rights, voice, and downloads before requesting a new session."
+IN-L01,Indian Tamil,Tamil Nadu,V2,"[""அவல்"", ""அவள்""]",all_titles_incomplete_decode,"[""அவல்"", ""அவள்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+IN-L02,Indian Tamil,Tamil Nadu,V1,"[""ஆல்"", ""ஆள்""]",all_titles_incomplete_decode,"[""ஆல்"", ""ஆள்""]","Verify remaining rights, voice, and downloads before requesting a new session."
+KN-L01,Kannada,Standard Karnataka,V2,"[""ಹಲ್ಲಿ"", ""ಹಳ್ಳಿ""]",all_titles_incomplete_decode,"[""ಹಲ್ಲಿ"", ""ಹಳ್ಳಿ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+MR-L01,Marathi,Standard Maharashtra,V2,"[""केले"", ""केळे""]",all_titles_incomplete_decode,"[""केले"", ""केळे""]","Verify remaining rights, voice, and downloads before requesting a new session."
+MR-L02,Marathi,Standard Maharashtra,V2,"[""बोला"", ""बोळा""]",all_titles_incomplete_decode,"[""बोला"", ""बोळा""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N01,Malayalam,Kerala,V1,"[""എന്നുക"", ""എണ്ണുക""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N02,Malayalam,Kerala,V1,"[""ലവനം"", ""ലവണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N03,Malayalam,Kerala,V1,"[""വനം"", ""വണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N04,Malayalam,Kerala,V1,"[""ആപനം"", ""ആപണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N05,Malayalam,Kerala,V1,"[""കാന"", ""കാണ""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N06,Malayalam,Kerala,V2,"[""ഞാൻ"", ""ഞാൺ""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N07,Malayalam,Kerala,V2,"[""കൂൻ"", ""കൂൺ""]",all_titles_incomplete_decode,"[""കൂൻ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N08,Malayalam,Kerala,V2,"[""അനു"", ""അണു""]",all_titles_incomplete_decode,"[""അണു""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N09,Malayalam,Kerala,V2,"[""ഉന്നുക"", ""ഉണ്ണുക""]",partial_title_hit,"[""ഉന്നുക"", ""ഉണ്ണുക""]","Seek missing member under same credit, then request a matched session if needed."
+ML-N10,Malayalam,Kerala,V2,"[""അനുമതി"", ""അണുമതി""]",partial_title_hit,"[""അനുമതി"", ""അണുമതി""]","Seek missing member under same credit, then request a matched session if needed."
+ML-N11,Malayalam,Kerala,V1,"[""ആനി"", ""ആണി""]",all_titles_incomplete_decode,"[""ആനി""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N12,Malayalam,Kerala,V1,"[""തനിക്കുക"", ""തണിക്കുക""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N13,Malayalam,Kerala,V1,"[""വയനം"", ""വയണം""]",all_titles_incomplete_decode,"[""വയനം"", ""വയണം""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N14,Malayalam,Kerala,V1,"[""ഭാനം"", ""ഭാണം""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-N15,Malayalam,Kerala,V2,"[""മന്നൻ"", ""മണ്ണൻ""]",all_titles_incomplete_decode,"[""മന്നൻ"", ""മണ്ണൻ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N16,Malayalam,Kerala,V2,"[""ഇംഗനം"", ""ഇംഗണം""]",all_titles_incomplete_decode,"[""ഇംഗനം"", ""ഇംഗണം""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-N17,Malayalam,Kerala,V2,"[""പനിക്കുക"", ""പണിക്കുക""]",all_titles_incomplete_decode,"[""പനിക്കുക"", ""പണിക്കുക""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-L01,Malayalam,Kerala,V1,"[""ഒലിക്കുക"", ""ഒളിക്കുക"", ""ഒഴിക്കുക""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-L02,Malayalam,Kerala,V1,"[""അല"", ""അള"", ""അഴ""]",all_titles_incomplete_decode,"[""അല"", ""അള"", ""അഴ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-L03,Malayalam,Kerala,V1,"[""അലിയുക"", ""അളിയുക"", ""അഴിയുക""]",all_titles_incomplete_decode,"[""അലിയുക"", ""അളിയുക"", ""അഴിയുക""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-L04,Malayalam,Kerala,V1,"[""എല്ല്"", ""എള്ള്""]",credited_set_decoded,[],Blind review first. Seek matched repetitions only after verifying defects or session needs.
+ML-L05,Malayalam,Kerala,V1,"[""തല്ലുക"", ""തള്ളുക""]",all_titles_incomplete_decode,"[""തല്ലുക"", ""തള്ളുക""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-L06,Malayalam,Kerala,V1,"[""കുളിക്കുക"", ""കുഴിക്കുക""]",all_titles_incomplete_decode,"[""കുഴിക്കുക""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-L07,Malayalam,Kerala,V1,"[""ആൽ"", ""ആൾ""]",all_titles_incomplete_decode,"[""ആൽ""]","Verify remaining rights, voice, and downloads before requesting a new session."
+ML-L08,Malayalam,Kerala,V1,"[""പൊലിയുക"", ""പൊളിയുക"", ""പൊഴിയുക""]",partial_title_hit,"[""പൊലിയുക"", ""പൊളിയുക"", ""പൊഴിയുക""]","Seek missing member under same credit, then request a matched session if needed."
+ML-L09,Malayalam,Kerala,V1,"[""പൊലിക്കുക"", ""പൊളിക്കുക"", ""പൊഴിക്കുക""]",partial_title_hit,"[""പൊലിക്കുക"", ""പൊളിക്കുക"", ""പൊഴിക്കുക""]","Seek missing member under same credit, then request a matched session if needed."
+SV-NAS-061-B,Kannada,Standard Karnataka,V2,"[""ತಾನ"", ""ತಾಣ""]",no_title_in_snapshot,"[""ತಾನ"", ""ತಾಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-049-B,Kannada,Standard Karnataka,V2,"[""ಕನಿ"", ""ಕಣಿ""]",no_title_in_snapshot,"[""ಕನಿ"", ""ಕಣಿ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-048-B,Kannada,Standard Karnataka,V2,"[""ಕನ"", ""ಕಣ""]",no_title_in_snapshot,"[""ಕನ"", ""ಕಣ""]",No indexed hit. Validate the forms before requesting both.
+SV-NAS-030-B,Indian Tamil,Tamil Nadu,V2,"[""பனை"", ""பணை""]",partial_title_hit,"[""பனை"", ""பணை""]","Seek missing member under same credit, then request a matched session if needed."
+SV-SEC-040-B,Kannada,Standard Karnataka,V2,"[""ಬಲಿ"", ""ಬಳಿ""]",partial_title_hit,"[""ಬಲಿ"", ""ಬಳಿ""]","Seek missing member under same credit, then request a matched session if needed."

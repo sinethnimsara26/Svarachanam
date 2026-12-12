@@ -1,0 +1,56 @@
+{
+  "Marathi": {
+    "entries": 5970,
+    "unique_native_forms": 5165,
+    "groups": {
+      "nasal": 6,
+      "secondary": 19
+    },
+    "sha256": "df9f1fd806f228cc7d07716998c3cee8f927fc90957706cdba8b0b43743b5733"
+  },
+  "Malayalam": {
+    "entries": 11688,
+    "unique_native_forms": 10786,
+    "groups": {
+      "nasal": 29,
+      "secondary": 96
+    },
+    "sha256": "75eac89a26bf247b865dcca5d98fd44b688489c5a1d0b29e24a9951d42f64c73"
+  },
+  "datuk": {
+    "entries": 148326,
+    "unique_native_forms": 76351,
+    "groups": {
+      "nasal": 146,
+      "secondary": 473
+    },
+    "sha256": "24f170991569627cb18301bd74ef13e91d1b941b9d1a3ca9d257ee20510d32b4"
+  },
+  "enml": {
+    "entries": 192309,
+    "unique_native_forms": 73121,
+    "groups": {
+      "nasal": 20,
+      "secondary": 135
+    },
+    "sha256": "a28bedd971176ab519f2dd255aede912d624fccb70858d4bc93982c06ba6bd23"
+  },
+  "ekkurup": {
+    "entries": 1018055,
+    "unique_native_forms": 183136,
+    "groups": {
+      "nasal": 194,
+      "secondary": 755
+    },
+    "sha256": "1ec637041846a81c8a3623f30c1e41acbc52953321f4d1f85a288767685e66ed"
+  },
+  "alar": {
+    "entries": 156672,
+    "unique_native_forms": 139408,
+    "groups": {
+      "nasal": 447,
+      "secondary": 2297
+    },
+    "sha256": "9242a255d166736b81eec1035fddcaa6f5a4af76fdaf33e53784ff2aba891294"
+  }
+}

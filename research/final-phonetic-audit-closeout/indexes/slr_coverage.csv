@@ -1,0 +1,8 @@
+tsv,sha256,lines,malformed,single_word,distinct_id_prefixes
+63-line_index_female.tsv,91ce83abf894d5204f1b254bb664dcaf8f21e4c82c8734b91f6874f83e6effb8,2103,0,2,24
+63-line_index_male.tsv,c234b93d17b6e954e394f1ef3a260f428b1f2018eefb5c7c2512c86ad2740fd3,2023,0,1,18
+64-line_index.tsv,7f07c56ee7f18afe5832b67fe9efdeef7c0b6cc8816bbca8e01eb86f44d88217,1569,0,0,9
+65-line_index_female.tsv,533be052af53b1c52028a15dd4e41896d274de21bd84bb59e8bf6bbfe535be22,2335,0,2,25
+65-line_index_male.tsv,1a0c01afbc8f53538f860903e70461c494bdfb94a0ab8c379324cec0cb4e6a2e,1956,0,2,25
+79-line_index_female.tsv,59ea8e38478589733c5b287d0ea922cd2087c2627000278675e19fa31c2fff28,2186,0,56,23
+79-line_index_male.tsv,8608efbbe7432bfb9e5dee5d683891c59bf85b6e9fe9d53a4a0a667803d6813e,2214,0,75,36

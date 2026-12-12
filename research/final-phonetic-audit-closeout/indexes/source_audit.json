@@ -1,0 +1,58 @@
+{
+  "gemini_csv_columns": 28,
+  "gemini_master": 83,
+  "gemini_compact": 83,
+  "compact_word_grade_deltas": {},
+  "gemini_other": 74,
+  "gemini_secondary": 63,
+  "gemini_audio": 21,
+  "gpt_master": 65,
+  "gpt_secondary": 43,
+  "gpt_rejected": 91,
+  "duplicate_field_conflicts": {},
+  "gpt_csv_json_exact": true,
+  "word_rendering_differences": [
+    "ML-D01",
+    "TA-LK-D02"
+  ],
+  "old_group_size": {
+    "1": 200,
+    "2": 64
+  },
+  "old_join": {
+    "D / -": 17,
+    "A / B": 18,
+    "- / B": 12,
+    "A / C": 2,
+    "A / A": 17,
+    "B / -": 43,
+    "A / -": 46,
+    "B / B": 7,
+    "C / -": 5,
+    "D / D": 1,
+    "- / C": 6,
+    "- / D": 1,
+    "C / B": 1
+  },
+  "source_grade_counts": {
+    "GPT_Future_Laterals": {
+      "B": 42,
+      "C": 1
+    },
+    "GPT_Work_Mode": {
+      "A": 17,
+      "B": 38,
+      "C": 8,
+      "D": 2
+    },
+    "Gemini": {
+      "A": 83,
+      "B": 50,
+      "C": 6,
+      "D": 18
+    },
+    "Gemini_Secondary": {
+      "A": 63
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "old": 264,
+  "oldV": 146,
+  "V": 119,
+  "records": 302,
+  "new": 33,
+  "newV": 19,
+  "assets": 100,
+  "edges": 54,
+  "groups": 64,
+  "credited_people_labels": [
+    "AnshulBhagwat",
+    "BhagyaMohan",
+    "Netha Hussain",
+    "Sriveenkat",
+    "Vis M",
+    "नंदिनी रानडे"
+  ],
+  "confirmed_sessions": 0,
+  "confirmed_voices": 0,
+  "production": 0,
+  "definitions": "Records are sense/variety sets. Edges are unordered shared-credit or uploader file pairs. Groups are complete explicit-credit file combinations. V counts V1 only.",
+  "previous": {
+    "primary": {
+      "tiers": {
+        "F": 11,
+        "U": 26,
+        "V1": 71,
+        "V2": 49,
+        "X": 19
+      },
+      "review_flag": {
+        "F": 5,
+        "V1": 12,
+        "V2": 3
+      },
+      "minimality": {
+        "conditional": 49,
+        "documented_strict": 1,
+        "near_minimal": 11,
+        "not_contrastive": 19,
+        "supported_inference": 70,
+        "unresolved": 26
+      }
+    },
+    "secondary": {
+      "tiers": {
+        "F": 1,
+        "U": 12,
+        "V1": 75
+      },
+      "review_flag": {
+        "V1": 8
+      },
+      "minimality": {
+        "near_minimal": 1,
+        "supported_inference": 75,
+        "unresolved": 12
+      }
+    }
+  },
+  "corrected": {
+    "primary": {
+      "tiers": {
+        "F": 14,
+        "U": 37,
+        "V1": 40,
+        "V2": 87,
+        "X": 2
+      },
+      "review_flag": {
+        "F": 7,
+        "V1": 8,
+        "V2": 2
+      },
+      "minimality": {
+        "conditional": 87,
+        "documented_strict": 3,
+        "near_minimal": 14,
+        "not_contrastive": 2,
+        "supported_inference": 37,
+        "unresolved": 37
+      }
+    },
+    "secondary": {
+      "tiers": {
+        "F": 1,
+        "U": 12,
+        "V1": 60,
+        "V2": 16
+      },
+      "review_flag": {
+        "V1": 2,
+        "V2": 1
+      },
+      "minimality": {
+        "conditional": 16,
+        "documented_strict": 1,
+        "near_minimal": 1,
+        "supported_inference": 59,
+        "unresolved": 12
+      }
+    }
+  },
+  "expanded": {
+    "primary": {
+      "tiers": {
+        "F": 14,
+        "U": 37,
+        "V1": 49,
+        "V2": 97,
+        "X": 2
+      },
+      "review_flag": {
+        "F": 7,
+        "V1": 16,
+        "V2": 4
+      },
+      "minimality": {
+        "conditional": 97,
+        "documented_strict": 3,
+        "near_minimal": 14,
+        "not_contrastive": 2,
+        "supported_inference": 46,
+        "unresolved": 37
+      }
+    },
+    "secondary": {
+      "tiers": {
+        "F": 1,
+        "U": 12,
+        "V1": 70,
+        "V2": 20
+      },
+      "review_flag": {
+        "V1": 5,
+        "V2": 1
+      },
+      "minimality": {
+        "conditional": 20,
+        "documented_strict": 1,
+        "near_minimal": 1,
+        "supported_inference": 69,
+        "unresolved": 12
+      }
+    }
+  }
+}

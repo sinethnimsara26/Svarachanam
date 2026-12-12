@@ -1,0 +1,40 @@
+# Listen before commissioning
+
+Start with V1 within-credit contrasts. Compare each anonymous token alone, then paired. Repeat with the gain copy. Check whether guesses follow duration, room, clipping, level or voice. Cross-credit trials test plausibility only. Keep F as demonstrations of differences and V2 as questions. File titles cannot resolve homographs. The file registry supplies original links and terms. Join AUDIO_QC by asset_id for both versions. AUDIO_SEARCH_OUTCOMES covers every partial hit.
+ 
+Set | Forms | Senses | Tier | Within credit | Files by member
+--- | --- | --- | --- | --- | ---
+ML-L01 | ഒലിക്കുക / ഒളിക്കുക / ഒഴിക്കുക | flow / hide / pour | V1 | True | [['WC-182217602'], ['WC-182217630'], ['WC-182217658']]
+ML-L04 | എല്ല് / എള്ള് | bone / sesame | V1 | True | [['WC-182183409'], ['WC-182183655', 'WC-129753044']]
+ML-N01 | എന്നുക / എണ്ണുക | to say / to count | V1 | True | [['WC-182186977'], ['WC-181898270']]
+ML-N02 | ലവനം / ലവണം | harvest / salt | V1 | True | [['WC-181439838'], ['WC-181439366']]
+ML-N03 | വനം / വണം | forest / sound | V1 | True | [['AUD-020'], ['WC-181949097']]
+ML-N04 | ആപനം / ആപണം | attainment / market | V1 | True | [['WC-183754180'], ['WC-183753995']]
+ML-N05 | കാന / കാണ | drain / broken | V1 | True | [['WC-131703661'], ['WC-131703640']]
+ML-N12 | തനിക്കുക / തണിക്കുക | become alone / cool something | V1 | True | [['WC-183007685'], ['WC-181109581']]
+ML-N14 | ഭാനം / ഭാണം | radiance / dramatic monologue | V1 | True | [['WC-183219100'], ['WC-183219001']]
+SV-NAS-087 | എന്ന / എണ്ണ | so-called / oil | V1 | True | [['AUD-010', 'AUD-031'], ['AUD-009', 'AUD-030']]
+SV-NAS-095 | കന്നി / കണ്ണി | Kanni month / chain link | V1 | True | [['AUD-034'], ['AUD-033']]
+SV-NAS-100 | കാനം / കാണം | forest / land tenure payment | V1 | True | [['AUD-039'], ['AUD-038']]
+SV-NAS-109 | പനി / പണി | fever / work | V1 | True | [['AUD-013', 'AUD-041'], ['AUD-012', 'AUD-040']]
+SV-NAS-114 | മനം / മണം | mind / smell | V1 | True | [['AUD-018', 'AUD-026', 'AUD-044'], ['AUD-014', 'AUD-022', 'AUD-043']]
+SV-NAS-118 | വാനം / വാണം | sky / skyrocket | V1 | True | [['AUD-029'], ['AUD-028']]
+SV-SEC-054 | കലി / കളി | anger / game | V1 | True | [['AUD-035'], ['AUD-036']]
+SV-NAS-028 | பனி / பணி | dew / work | V1 | True | [['WC-138575626'], ['WC-135875539']]
+SV-NAS-044 | ಅನ್ನ / ಅಣ್ಣ | cooked rice / elder brother | V1 | True | [['AUD-006'], ['AUD-005']]
+SV-NAS-141 | मन / मण | mind / maund | V1 | True | [['AUD-004'], ['AUD-003']]
+SV-SEC-018 | பல்லி / பள்ளி | house lizard / school; place of worship | V1 | True | [['WC-135875475'], ['WC-138575531']]
+SV-SEC-048 | ಹುಲಿ / ಹುಳಿ | tiger / sour, tamarind, sambar | V1 | True | [['AUD-001', 'AUD-007'], ['AUD-002', 'AUD-008']]
+ML-N06 | ഞാൻ / ഞാൺ | I / bowstring | V2 | True | [['WC-128983236'], ['WC-130147037']]
+SV-NAS-082 | ആന / ആണ | elephant / oath | V2 | True | [['WC-185186712'], ['WC-182423038']]
+SV-NAS-088 | എന്ന / എന്നെ / എണ്ണ | so-called / me / oil | F | True | [['AUD-010', 'AUD-031'], ['AUD-011', 'AUD-032'], ['AUD-009', 'AUD-030']]
+SV-NAS-090 | എന്നെ / എന്ന | me / so-called | F | True | [['AUD-011', 'AUD-032'], ['AUD-010', 'AUD-031']]
+SV-NAS-096 | പന്നി / കണ്ണി | pig / chain link | F | True | [['AUD-042'], ['AUD-033']]
+SV-NAS-097 | പന്നി / കന്നി / കണ്ണി | pig / Kanni month / chain link | F | True | [['AUD-042'], ['AUD-034'], ['AUD-033']]
+SV-NAS-099 | പന്നി / കന്നി | pig / Kanni month | F | True | [['AUD-042'], ['AUD-034']]
+SV-NAS-115 | മന / മണി | traditional house / bell | F | True | [['AUD-017', 'AUD-025'], ['AUD-015', 'AUD-023']]
+SV-NAS-116 | മന്ന് / മണ്ണ് | maund / earth | V2 | True | [['AUD-019', 'AUD-027'], ['AUD-016', 'AUD-024']]
+SV-NAS-117 | വനം / വേണം | forest / is needed | F | True | [['AUD-020'], ['AUD-021']]
+SV-SEC-055 | കലി / കളി / കഴി | anger / game / eat! | V2 | True | [['AUD-035'], ['AUD-036'], ['AUD-037']]
+SV-NAS-011 | என் / எண் | my / number | V2 | True | [['AUD-048'], ['AUD-047']]
+
