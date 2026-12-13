@@ -1,0 +1,239 @@
+{
+  "generated_utc": "2026-12-12T13:12:06.111952+00:00",
+  "outer_archive": {
+    "filename": "Svarachanam_GPT_and_Gemini.zip",
+    "size_bytes": 775816,
+    "sha256": "fd7afdd6a6b5ec668c1b5b7f3954d4b2e032be68259cc0259a18e0f0f0a66a07",
+    "sha256sums_verified": true
+  },
+  "mandate_document": {
+    "filename": "Svarachanam_Codex_Final_Research_Mandate.md",
+    "size_bytes": 59535,
+    "sha256": "0b57bd6a778c33766aef60983639417282772e7bf48a4170ad9f63298c843b28"
+  },
+  "nested_gpt_archive": {
+    "relative_path": "GPT_Work_Mode/Original_Package/Svarachanam.zip",
+    "size_bytes": 100227,
+    "sha256": "588b2dee5e35821bba49f1d928bd49345572ab190585f3b19891d45d79519015",
+    "file_count": 26,
+    "standalone_duplicates_verified_identical": [
+      "MASTER_MINIMAL_PAIRS.csv",
+      "NATIVE_SPEAKER_VALIDATION.md",
+      "Svarachanam.html"
+    ]
+  },
+  "outer_extracted_files": [
+    {
+      "relative_path": "README.md",
+      "size_bytes": 892,
+      "sha256": "58ded25238e80139b2754a651bbe8cceae7a382e30b0dec1da74dcf16efadfe8"
+    },
+    {
+      "relative_path": "SHA256SUMS.txt",
+      "size_bytes": 1453,
+      "sha256": "21509bf1220ecccfe16d20df55cc15284c583f446f84c4ea13c0de75f315404f"
+    },
+    {
+      "relative_path": "GPT_Work_Mode/MASTER_MINIMAL_PAIRS.csv",
+      "size_bytes": 79011,
+      "sha256": "fc20261a08fe767b69de6ec71bf75d11e81567573686a5b3eeae91690d9d8b0e"
+    },
+    {
+      "relative_path": "GPT_Work_Mode/NATIVE_SPEAKER_VALIDATION.md",
+      "size_bytes": 6969,
+      "sha256": "bbd7dc048acc3419fcdbfc9c86768b6c2cad236c234a7e27c4177770371db95c"
+    },
+    {
+      "relative_path": "GPT_Work_Mode/Svarachanam.html",
+      "size_bytes": 72355,
+      "sha256": "d8941279bbb54e00b87d977510dede5aa7dabfc760cd548c564f7c4ef0612f47"
+    },
+    {
+      "relative_path": "GPT_Work_Mode/Original_Package/Svarachanam.zip",
+      "size_bytes": 100227,
+      "sha256": "588b2dee5e35821bba49f1d928bd49345572ab190585f3b19891d45d79519015"
+    },
+    {
+      "relative_path": "Gemini/Original_Rendered_Text.txt",
+      "size_bytes": 317363,
+      "sha256": "e764ee4aabf755280cf1b969dcf8567915d02b4c6f00fbedf5e06af284d5f651"
+    },
+    {
+      "relative_path": "Gemini/Svarachanam_Gemini.md",
+      "size_bytes": 340053,
+      "sha256": "feab2a7c7d22df33a65ce98d2178ee5ae58a21bac66f459b8c6fc6f873e95766"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-0-0.jpg",
+      "size_bytes": 78549,
+      "sha256": "ea39e1daed016259ab69fb33ae1c6084454543d9186fcf1132259028525c7d9d"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-0-1.jpg",
+      "size_bytes": 72823,
+      "sha256": "681eeaa44804c5cea41e7442d85f2aba45ffd6682c18d1e4e302cbfd83a642ba"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-0-2.jpg",
+      "size_bytes": 58166,
+      "sha256": "984abe5ded7a118cecfa174e1bcf9d2942386a278fa4905fd43f6a25ef990e3c"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-1.jpg",
+      "size_bytes": 41395,
+      "sha256": "c5b5729cec8af7d411ce51e9b5230993bec0347508bdd864c691642d9341d125"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-2-0.jpg",
+      "size_bytes": 66728,
+      "sha256": "010c88d49809c72ae347cc12b137dab7b8c3f3a74b705f8117fa26281e06ef1f"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-2-1.jpg",
+      "size_bytes": 64156,
+      "sha256": "48a924f973d60650072cf27e0e12c7e1fb280acfcb0aa8377a1be444ec4986bf"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-3-0.jpg",
+      "size_bytes": 65958,
+      "sha256": "cad82279b81b035be6c46319ad4a981d88401af0f2983e6fbf0b800198490592"
+    },
+    {
+      "relative_path": "Gemini/figures/Panel-3-1.jpg",
+      "size_bytes": 74424,
+      "sha256": "9edc2f7514d154f1ccf0a9c6b87f3b649b3a55a82354a02d826a129c7e1f5aa4"
+    }
+  ],
+  "gpt_nested_extracted_files": [
+    {
+      "relative_path": "AUDIO_MATRIX.csv",
+      "size_bytes": 4970,
+      "sha256": "d2dfce60232f8f1e9993d323ca4436dadffff960a000ce5d9d23286f491f38bd"
+    },
+    {
+      "relative_path": "AUDIT.csv",
+      "size_bytes": 592,
+      "sha256": "0299a76f70cfdde1e0756904e8468480f0f4bbbb78566d1a9bafc3d66108841e"
+    },
+    {
+      "relative_path": "DISTRICT_REVIEW.csv",
+      "size_bytes": 1210,
+      "sha256": "77d4994849496f70e0dc2c005594663ad0268c3ae23bd28c832ccd99207b99ea"
+    },
+    {
+      "relative_path": "EXISTING_AUDIO_INVENTORY.csv",
+      "size_bytes": 7430,
+      "sha256": "f207479b5749d8180ea17aa46d66db05f1b99a46622bc83cde492d955af533fb"
+    },
+    {
+      "relative_path": "EXPANDED_BACKLOG.md",
+      "size_bytes": 6280,
+      "sha256": "9dcde026c015cd9db0875efb38d0eb318e2baed7bd92e7a0f0123b912442d60f"
+    },
+    {
+      "relative_path": "FUTURE_AUDIT.csv",
+      "size_bytes": 575,
+      "sha256": "a8587f9d4ab43ec502a5f934c1472ae0bebf1e755a9b2e7a7355ea7defe11812"
+    },
+    {
+      "relative_path": "FUTURE_LATERALS.csv",
+      "size_bytes": 42893,
+      "sha256": "8959a3bc298ce2c1faf34d5ef2dec92f2bed4eb3505b5aaf7dd60b04c2218e1a"
+    },
+    {
+      "relative_path": "INDIAN_TAMIL_PILOT.txt",
+      "size_bytes": 92,
+      "sha256": "8f264be62f536fa7b3f5493aa617989f0419872ca25b6860c641a3c78b525a1e"
+    },
+    {
+      "relative_path": "INDIAN_TAMIL_PILOT_RANDOM.txt",
+      "size_bytes": 92,
+      "sha256": "4899709e6333a92a047ef0f2770f66e8a84a1329216bf665171db055ae0def40"
+    },
+    {
+      "relative_path": "ITEM_MAP.csv",
+      "size_bytes": 2024,
+      "sha256": "f4ae3af91ddd1e54ee98a66f6ec9eb2f514a2406f24c80550142654de528d5c3"
+    },
+    {
+      "relative_path": "KANNADA_PILOT.txt",
+      "size_bytes": 66,
+      "sha256": "a74cb5b3df7b6705b7b4d0589df0a2a1b925661b82b97f956299ad27cc0bfaeb"
+    },
+    {
+      "relative_path": "KANNADA_PILOT_RANDOM.txt",
+      "size_bytes": 66,
+      "sha256": "4860e2966c74c0e0a7525d3a1dc908a6c3d2fecb4656964a3755bc094ff07345"
+    },
+    {
+      "relative_path": "MALAYALAM_PILOT.txt",
+      "size_bytes": 118,
+      "sha256": "98ec0b381a3e03f39eb725336d1828121d1f60e0c3e6490121dcda9c0b269d29"
+    },
+    {
+      "relative_path": "MALAYALAM_PILOT_RANDOM.txt",
+      "size_bytes": 118,
+      "sha256": "fa7284f95fde9a1c2b35b632c6fb28e970e9607341046d49942ed9483076383a"
+    },
+    {
+      "relative_path": "MARATHI_PILOT.txt",
+      "size_bytes": 68,
+      "sha256": "c33b3ea9da56de229ac7f6207acae625c8facddf3baff7c8bdbaa92a65ed4a8f"
+    },
+    {
+      "relative_path": "MARATHI_PILOT_RANDOM.txt",
+      "size_bytes": 68,
+      "sha256": "4cfee68b6bd0afc24c743d1bff3325710fe8b1547ffedd05259ac70ee000d06e"
+    },
+    {
+      "relative_path": "MASTER_MINIMAL_PAIRS.csv",
+      "size_bytes": 79011,
+      "sha256": "fc20261a08fe767b69de6ec71bf75d11e81567573686a5b3eeae91690d9d8b0e"
+    },
+    {
+      "relative_path": "MASTER_MINIMAL_PAIRS.json",
+      "size_bytes": 120380,
+      "sha256": "862ac83689ed40fface649fc27da8e91ff65ec4fa2631cf23661b241a929984e"
+    },
+    {
+      "relative_path": "NATIVE_SPEAKER_VALIDATION.md",
+      "size_bytes": 6969,
+      "sha256": "bbd7dc048acc3419fcdbfc9c86768b6c2cad236c234a7e27c4177770371db95c"
+    },
+    {
+      "relative_path": "REJECTED_AND_UNCERTAIN.csv",
+      "size_bytes": 97792,
+      "sha256": "7623760cfae472d4befc2bfc2abddc7ce1bfb6665db0742d5b1bc307ab9f56a7"
+    },
+    {
+      "relative_path": "REPORT.md",
+      "size_bytes": 55643,
+      "sha256": "5245d00dab968c30ce509446c0b091364382385352d10dd44ea3ca9603da0ceb"
+    },
+    {
+      "relative_path": "SOURCES.md",
+      "size_bytes": 21119,
+      "sha256": "5646fa7f4a72246832859bc96e44b4f8fa02de6e27ab789147aa1f1ceb59613e"
+    },
+    {
+      "relative_path": "SRI_LANKAN_TAMIL_PILOT.txt",
+      "size_bytes": 26,
+      "sha256": "b0cda80106fd0e265b6a6b1b09ba630ffb795601f51eb7398a57fed5090e3a41"
+    },
+    {
+      "relative_path": "SRI_LANKAN_TAMIL_PILOT_RANDOM.txt",
+      "size_bytes": 26,
+      "sha256": "037f7919ac1f85707651c5db38fcc1a52c8dbf2bd3f334d369981324b31ac862"
+    },
+    {
+      "relative_path": "Svarachanam.html",
+      "size_bytes": 72355,
+      "sha256": "d8941279bbb54e00b87d977510dede5aa7dabfc760cd548c564f7c4ef0612f47"
+    },
+    {
+      "relative_path": "VOLUNTEER_RECORDING_GUIDE.md",
+      "size_bytes": 12273,
+      "sha256": "6f4e04120adf75b0b78f5529c0142820c9d31cafc2e63ef0ba8fbd15817522d5"
+    }
+  ]
+}

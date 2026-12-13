@@ -1,0 +1,33 @@
+{
+  "base_commons_titles_rows": 89014,
+  "unique_single_word_forms_scanned": 55490,
+  "beyond_queue_stats": {
+    "('mal', 'nasal', 'raw_skeleton_groups')": 64,
+    "('mal', 'nasal', 'in_base')": 26,
+    "('mal', 'nasal', 'in_queue')": 32,
+    "('mal', 'nasal', 'novel_total')": 6,
+    "('mal', 'secondary', 'raw_skeleton_groups')": 163,
+    "('mal', 'secondary', 'in_base')": 20,
+    "('mal', 'secondary', 'in_queue')": 122,
+    "('mal', 'secondary', 'novel_total')": 21,
+    "('kan', 'nasal', 'raw_skeleton_groups')": 1,
+    "('kan', 'nasal', 'in_base')": 1,
+    "('kan', 'secondary', 'raw_skeleton_groups')": 3,
+    "('kan', 'secondary', 'in_base')": 3,
+    "('mar', 'nasal', 'raw_skeleton_groups')": 16,
+    "('mar', 'nasal', 'in_queue')": 10,
+    "('mar', 'nasal', 'novel_total')": 4,
+    "('mar', 'nasal', 'in_base')": 2,
+    "('mar', 'secondary', 'raw_skeleton_groups')": 19,
+    "('mar', 'secondary', 'novel_total')": 4,
+    "('mar', 'secondary', 'in_queue')": 11,
+    "('mar', 'secondary', 'in_base')": 4,
+    "('tam', 'nasal', 'raw_skeleton_groups')": 5,
+    "('tam', 'nasal', 'in_queue')": 3,
+    "('tam', 'nasal', 'in_base')": 2,
+    "('tam', 'secondary', 'raw_skeleton_groups')": 13,
+    "('tam', 'secondary', 'in_base')": 8,
+    "('tam', 'secondary', 'in_queue')": 5
+  },
+  "new_audio_assets_count": 53
+}

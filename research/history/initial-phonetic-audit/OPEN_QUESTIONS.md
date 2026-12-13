@@ -1,0 +1,8 @@
+# Open Questions Requiring Native-Speaker Validation or Future Acquisition
+
+1. **Zero Project Native-Speaker Confirmations (`native_status = pending`):** All **71 V1** nasal candidates and **75 V1** secondary candidates require real native-speaker review via `volunteer/VALIDATION/` before moving to `volunteer/APPROVED/`.
+2. **Sri Lankan Tamil Audio Gap (0 open-license pairs):** Jaffna and Batticaloa speakers must validate the 14 V1 Tamil pairs (`SRI_LANKAN_TAMIL_JAFFNA_V1_VALIDATION.md`, `SRI_LANKAN_TAMIL_BATTICALOA_V1_VALIDATION.md`) and record new same-session pairs.
+3. **Perceptual & Dialect QC of the 66 Downloaded Commons Clips:** Technical QC (`AUDIO_QC.csv`) passed/flagged signal metrics, and `AUD-018` (`BhagyaMohan-മനം.wav`, 0.299 s) was flagged for short duration, while `Booradleyp` OGG clips (`AUD-051` to `AUD-066`) were flagged for edge/padding characteristics. **Blind native listener perceptual checks** are still required before any clip can set `production_scored_ready = true`.
+4. **Speaker Identity on `Booradleyp` Tamil Files:** Commons metadata credits `Booradleyp` as uploader/author on 5 same-day Tamil nasal pairs, but does not independently certify that a single consistent native voice spoke all files; verify perceptually.
+5. **Unresolved (`U` = 26 primary nasal, 12 secondary) Lexical Items:** Mostly Marathi/Kannada/Malayalam/Tamil words absent from English & native Wiktionaries and not yet checked in full print dictionaries (e.g., Marathi regional words beyond the 22 checked in Molesworth DSAL).
+6. **V2 Disputed Forms (49 primary nasal):** Including Marathi `जन/जण`, Indian Tamil final-nasal pairs (`என்/எண்`, `உன்/உண்`, `நான்/நாண்`), and Malayalam homographs (`എന്നാൽ`, `നിന്നാൽ`).

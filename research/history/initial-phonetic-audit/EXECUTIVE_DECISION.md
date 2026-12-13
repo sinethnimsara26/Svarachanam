@@ -1,0 +1,13 @@
+# Executive Decision — Svarachanam Phonetic Dataset Reconciliation
+
+## Bottom-Line Verdict
+1. **Documentary Audit Complete (`COMPLETE_DOCUMENTARY_AUDIT`), Production Data Not Yet Ready (`PRODUCTION_DATA_READY = false`).**
+2. **Why Gemini (83 A) and GPT (17 A) disagreed:** Every single one of GPT's 17 A-category pairs is ALSO Grade A in Gemini (100% inclusion). The 66-pair gap comes from **46 Gemini-only pairs never searched by GPT** (coverage difference), **18 pairs where Gemini graded A and GPT graded B** (register/dialect/final-nasal conservatism), and **2 Indian Tamil final-nasal pairs (`என்/எண்`, `உன்/உண்`) where Gemini graded A and GPT graded C**.
+3. **Corrected Canonical Counts (Primary Nasal Track):** **176** canonical entries across 5 tracks -> **71 V1** (strong validation candidates), **49 V2** (exploratory/disputed), **11 F** (familiarization only), **19 X** (excluded), **26 U** (unresolved lexical/source verification).
+4. **Audio Breakthrough (Both Models Were Incomplete):** Gemini reported **0** cleared open-license same-contributor nasal pairs; GPT found a handful of file-page leads. Our live Wikimedia Commons API audit verified **199** files and **downloaded, decoded, and QC'd 66 open-license (CC0 / CC BY-SA) files forming 37 complete same-contributor pairs** (28 primary nasal + 9 secondary lateral/approximant, including a complete 3-way Malayalam triplet `കലി/കളി/കഴി` by `Vis M`), including **new discoveries in Marathi (`मन/मण` by `नंदिनी रानडे`) and Kannada (`ಅನ್ನ/ಅಣ್ಣ` by `AnshulBhagwat`, CC0, same day)** that neither model found.
+5. **Strict Release Gates:** `recording_ready = 0` (pending native-speaker validation of word lists); `existing_audio_reuse_ready = 20` primary nasal pairs + `6` secondary pairs (lawfully downloaded, decoded, attributed); `production_scored_ready = 0` (all existing clips require blind native perceptual & dialect QC before entering scored training).
+
+## Immediate Next Actions for the User
+1. **Send `volunteer/VALIDATION/*_V1_VALIDATION.md` (NOT `PENDING_VALIDATION/` lists)** to your Marathi, Malayalam, Kannada, Indian Tamil, Jaffna Tamil, and Batticaloa Tamil contacts.
+2. **Do NOT treat Indian Tamil audio (`Booradleyp` / `Sriveenkat`) as Sri Lankan Tamil.** Sri Lankan Tamil has **0** open-license reusable recordings today; Jaffna/Batticaloa outreach is your highest-leverage recording priority.
+3. **Pilot blind perceptual QC** on the 66 downloaded CC0/CC BY-SA clips (especially Malayalam `Vis M` / `Netha Hussain` / `BhagyaMohan`, Kannada `AnshulBhagwat`, Marathi `नंदिनी रानडे`, and Tamil `Booradleyp`) using native listeners before promoting any clip to scored training.

@@ -1,0 +1,434 @@
+{
+  "stats": {
+    "('mal', 'nasal', 'raw_skeleton_groups')": 64,
+    "('mal', 'nasal', 'in_base')": 26,
+    "('mal', 'nasal', 'in_queue')": 32,
+    "('mal', 'nasal', 'novel_total')": 6,
+    "('mal', 'secondary', 'raw_skeleton_groups')": 163,
+    "('mal', 'secondary', 'in_base')": 20,
+    "('mal', 'secondary', 'in_queue')": 122,
+    "('mal', 'secondary', 'novel_total')": 21,
+    "('kan', 'nasal', 'raw_skeleton_groups')": 1,
+    "('kan', 'nasal', 'in_base')": 1,
+    "('kan', 'secondary', 'raw_skeleton_groups')": 3,
+    "('kan', 'secondary', 'in_base')": 3,
+    "('mar', 'nasal', 'raw_skeleton_groups')": 16,
+    "('mar', 'nasal', 'in_queue')": 10,
+    "('mar', 'nasal', 'novel_total')": 4,
+    "('mar', 'nasal', 'in_base')": 2,
+    "('mar', 'secondary', 'raw_skeleton_groups')": 19,
+    "('mar', 'secondary', 'novel_total')": 4,
+    "('mar', 'secondary', 'in_queue')": 11,
+    "('mar', 'secondary', 'in_base')": 4,
+    "('tam', 'nasal', 'raw_skeleton_groups')": 5,
+    "('tam', 'nasal', 'in_queue')": 3,
+    "('tam', 'nasal', 'in_base')": 2,
+    "('tam', 'secondary', 'raw_skeleton_groups')": 13,
+    "('tam', 'secondary', 'in_base')": 8,
+    "('tam', 'secondary', 'in_queue')": 5
+  },
+  "total_novel_groups": 35,
+  "priority_novel_count": 4,
+  "verified_novel_count": 1,
+  "verified_novel": [
+    {
+      "code": "mar",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "आणंद",
+        "आनंद"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 4,
+      "members_files": {
+        "आणंद": [
+          {
+            "pageid": "101027971",
+            "title": "File:LL-Q1571 (mar)-Aparna Gondhalekar-आणंद.wav",
+            "credit": "Aparna Gondhalekar"
+          },
+          {
+            "pageid": "100755275",
+            "title": "File:LL-Q1571 (mar)-Neelima64-आणंद.wav",
+            "credit": "Neelima64"
+          },
+          {
+            "pageid": "126817828",
+            "title": "File:LL-Q1571 (mar)-Vj18081991-आणंद.wav",
+            "credit": "Vj18081991"
+          }
+        ],
+        "आनंद": [
+          {
+            "pageid": "99932412",
+            "title": "File:LL-Q1571 (mar)-विनया लुकतुके-आनंद.wav",
+            "credit": "विनया लुकतुके"
+          }
+        ]
+      },
+      "en_wikt": {
+        "आणंद": {
+          "exists": true,
+          "gloss": "joy, happiness"
+        },
+        "आनंद": {
+          "exists": true,
+          "gloss": "bliss, pleasure, happiness, joy; enjoyment, fun"
+        }
+      },
+      "all_en_verified": true
+    }
+  ],
+  "all_nasal_novel": [
+    {
+      "code": "mal",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "ആണം",
+        "ആനം"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "ആണം": [
+          {
+            "pageid": "182423041",
+            "title": "File:LL-Q36236 (mal)-BhagyaMohan-ആണം.wav",
+            "credit": "BhagyaMohan"
+          }
+        ],
+        "ആനം": [
+          {
+            "pageid": "158128685",
+            "title": "File:LL-Q36236 (mal)-Netha Hussain-ആനം.wav",
+            "credit": "Netha Hussain"
+          }
+        ]
+      }
+    },
+    {
+      "code": "mal",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "സോണിപത്",
+        "സോനിപത്"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "സോണിപത്": [
+          {
+            "pageid": "136664886",
+            "title": "File:LL-Q36236 (mal)-Adithyak1997-സോണിപത്.wav",
+            "credit": "Adithyak1997"
+          }
+        ],
+        "സോനിപത്": [
+          {
+            "pageid": "158094227",
+            "title": "File:LL-Q36236 (mal)-Netha Hussain-സോനിപത്.wav",
+            "credit": "Netha Hussain"
+          }
+        ]
+      }
+    },
+    {
+      "code": "mal",
+      "track": "nasal",
+      "quantity": "chillu",
+      "forms": [
+        "കോൺ",
+        "കോൻ"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "കോൺ": [
+          {
+            "pageid": "184545173",
+            "title": "File:LL-Q36236 (mal)-Akhilan-കോൺ.wav",
+            "credit": "Akhilan"
+          }
+        ],
+        "കോൻ": [
+          {
+            "pageid": "132846978",
+            "title": "File:LL-Q36236 (mal)-Vis M-കോൻ.wav",
+            "credit": "Vis M"
+          }
+        ]
+      }
+    },
+    {
+      "code": "mal",
+      "track": "nasal",
+      "quantity": "chillu",
+      "forms": [
+        "ചാൺ",
+        "ചാൻ"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 6,
+      "members_files": {
+        "ചാൺ": [
+          {
+            "pageid": "179261274",
+            "title": "File:LL-Q36236 (mal)-Akhilan-ചാൺ.wav",
+            "credit": "Akhilan"
+          },
+          {
+            "pageid": "179261403",
+            "title": "File:LL-Q36236 (mal)-BhagyaMohan-ചാൺ.wav",
+            "credit": "BhagyaMohan"
+          },
+          {
+            "pageid": "131570873",
+            "title": "File:LL-Q36236 (mal)-Netha Hussain-ചാൺ.wav",
+            "credit": "Netha Hussain"
+          },
+          {
+            "pageid": "130252014",
+            "title": "File:LL-Q36236 (mal)-Vis M-ചാൺ.wav",
+            "credit": "Vis M"
+          }
+        ],
+        "ചാൻ": [
+          {
+            "pageid": "184554335",
+            "title": "File:LL-Q36236 (mal)-Akhilan-ടോട്ടോ-ചാൻ.wav",
+            "credit": "Akhilan-ടോട്ടോ"
+          },
+          {
+            "pageid": "185082162",
+            "title": "File:LL-Q36236 (mal)-BhagyaMohan-ടോട്ടോ-ചാൻ.wav",
+            "credit": "BhagyaMohan-ടോട്ടോ"
+          }
+        ]
+      }
+    },
+    {
+      "code": "mal",
+      "track": "nasal",
+      "quantity": "chillu",
+      "forms": [
+        "തൺ",
+        "തൻ"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 3,
+      "members_files": {
+        "തൺ": [
+          {
+            "pageid": "133779459",
+            "title": "File:LL-Q36236 (mal)-Netha Hussain-തൺ.wav",
+            "credit": "Netha Hussain"
+          }
+        ],
+        "തൻ": [
+          {
+            "pageid": "179263584",
+            "title": "File:LL-Q36236 (mal)-Akhilan-തൻ.wav",
+            "credit": "Akhilan"
+          },
+          {
+            "pageid": "181866562",
+            "title": "File:LL-Q36236 (mal)-BhagyaMohan-തൻ.wav",
+            "credit": "BhagyaMohan"
+          }
+        ]
+      }
+    },
+    {
+      "code": "mal",
+      "track": "nasal",
+      "quantity": "chillu",
+      "forms": [
+        "നാരായൺ",
+        "നാരായൻ"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "നാരായൺ": [
+          {
+            "pageid": "183421287",
+            "title": "File:LL-Q36236 (mal)-BhagyaMohan-നാരായൺ.wav",
+            "credit": "BhagyaMohan"
+          }
+        ],
+        "നാരായൻ": [
+          {
+            "pageid": "184337436",
+            "title": "File:LL-Q36236 (mal)-Akhilan-നാരായൻ.wav",
+            "credit": "Akhilan"
+          }
+        ]
+      }
+    },
+    {
+      "code": "mar",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "आणंद",
+        "आनंद"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 4,
+      "members_files": {
+        "आणंद": [
+          {
+            "pageid": "101027971",
+            "title": "File:LL-Q1571 (mar)-Aparna Gondhalekar-आणंद.wav",
+            "credit": "Aparna Gondhalekar"
+          },
+          {
+            "pageid": "100755275",
+            "title": "File:LL-Q1571 (mar)-Neelima64-आणंद.wav",
+            "credit": "Neelima64"
+          },
+          {
+            "pageid": "126817828",
+            "title": "File:LL-Q1571 (mar)-Vj18081991-आणंद.wav",
+            "credit": "Vj18081991"
+          }
+        ],
+        "आनंद": [
+          {
+            "pageid": "99932412",
+            "title": "File:LL-Q1571 (mar)-विनया लुकतुके-आनंद.wav",
+            "credit": "विनया लुकतुके"
+          }
+        ]
+      },
+      "en_wikt": {
+        "आणंद": {
+          "exists": true,
+          "gloss": "joy, happiness"
+        },
+        "आनंद": {
+          "exists": true,
+          "gloss": "bliss, pleasure, happiness, joy; enjoyment, fun"
+        }
+      },
+      "all_en_verified": true
+    },
+    {
+      "code": "mar",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "घराणे",
+        "घराने"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "घराणे": [
+          {
+            "pageid": "104960896",
+            "title": "File:LL-Q1571 (mar)-Manjusha Gore-घराणे.wav",
+            "credit": "Manjusha Gore"
+          }
+        ],
+        "घराने": [
+          {
+            "pageid": "99639845",
+            "title": "File:LL-Q1571 (mar)-SangeetaRH-घराने.wav",
+            "credit": "SangeetaRH"
+          }
+        ]
+      },
+      "en_wikt": {
+        "घराणे": {
+          "exists": true,
+          "gloss": "family, lineage; gharana, tradition, school"
+        },
+        "घराने": {
+          "exists": true,
+          "gloss": ""
+        }
+      },
+      "all_en_verified": false
+    },
+    {
+      "code": "mar",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "रेणू",
+        "रेनू"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "रेणू": [
+          {
+            "pageid": "100374806",
+            "title": "File:LL-Q1571 (mar)-नंदिनी रानडे-रेणू.wav",
+            "credit": "नंदिनी रानडे"
+          }
+        ],
+        "रेनू": [
+          {
+            "pageid": "106296544",
+            "title": "File:LL-Q1571 (mar)-Manjusha Gore-रेनू.wav",
+            "credit": "Manjusha Gore"
+          }
+        ]
+      },
+      "en_wikt": {
+        "रेणू": {
+          "exists": false,
+          "gloss": ""
+        },
+        "रेनू": {
+          "exists": false,
+          "gloss": ""
+        }
+      },
+      "all_en_verified": false
+    },
+    {
+      "code": "mar",
+      "track": "nasal",
+      "quantity": "singleton",
+      "forms": [
+        "वरुण",
+        "वरुन"
+      ],
+      "shared_credits": [],
+      "total_commons_files": 2,
+      "members_files": {
+        "वरुण": [
+          {
+            "pageid": "99724998",
+            "title": "File:LL-Q1571 (mar)-Neelima64-वरुण.wav",
+            "credit": "Neelima64"
+          }
+        ],
+        "वरुन": [
+          {
+            "pageid": "101019188",
+            "title": "File:LL-Q1571 (mar)-Vaishali Kotwal-वरुन.wav",
+            "credit": "Vaishali Kotwal"
+          }
+        ]
+      },
+      "en_wikt": {
+        "वरुण": {
+          "exists": true,
+          "gloss": "ocean; water"
+        },
+        "वरुन": {
+          "exists": false,
+          "gloss": ""
+        }
+      },
+      "all_en_verified": false
+    }
+  ]
+}

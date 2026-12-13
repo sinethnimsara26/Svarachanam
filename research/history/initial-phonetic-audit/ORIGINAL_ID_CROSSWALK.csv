@@ -1,0 +1,329 @@
+original_model,original_id,original_grade,original_track,original_words,canonical_id,final_tier,mapping_status,notes
+Gemini,TA-IN-D03,D,Indian Tamil,அணி / அனி,SV-NAS-001,X,mapped,direct_match
+Gemini,TA-IN-A09,A,Indian Tamil,அன்னம் / அண்ணம்,SV-NAS-002,V1,mapped,direct_match
+GPT_Work_Mode,INN14,B,Indian Tamil,அன்னம் / அண்ணம்,SV-NAS-002,V1,mapped,direct_match
+GPT_Work_Mode,INN15,B,Indian Tamil,அரன் / அரண்,SV-NAS-003,V2,mapped,direct_match
+GPT_Work_Mode,INN06,B,Indian Tamil,ஆனி / ஆணி,SV-NAS-004,V2,mapped,direct_match
+Gemini,TA-IN-A05,A,Indian Tamil,ஆனை / ஆணை,SV-NAS-005,V1,mapped,direct_match
+GPT_Work_Mode,INN11,B,Indian Tamil,ஆனை / ஆணை,SV-NAS-005,V1,mapped,direct_match
+GPT_Work_Mode,INN16,B,Indian Tamil,ஆன் / ஆண்,SV-NAS-006,V2,mapped,direct_match
+Gemini,TA-IN-D02,D,Indian Tamil,இந்நாள் / இன்னாள்,SV-NAS-007,X,mapped,direct_match
+Gemini,TA-IN-A18,A,Indian Tamil,உன் / உண்,SV-NAS-008,V2,mapped,direct_match
+GPT_Work_Mode,INN17,C,Indian Tamil,உன் / உண்,SV-NAS-008,V2,mapped,direct_match
+GPT_Work_Mode,INN18,B,Indian Tamil,உன்னு / உண்ணு,SV-NAS-009,U,mapped,direct_match
+Gemini,TA-IN-A16,A,Indian Tamil,ஊன் / ஊண்,SV-NAS-010,V2,mapped,direct_match
+GPT_Work_Mode,INN19,B,Indian Tamil,ஊன் / ஊண்,SV-NAS-010,V2,mapped,direct_match
+Gemini,TA-IN-A17,A,Indian Tamil,என் / எண்,SV-NAS-011,V2,mapped,direct_match
+GPT_Work_Mode,INN20,C,Indian Tamil,என் / எண்,SV-NAS-011,V2,mapped,direct_match
+GPT_Work_Mode,INN21,B,Indian Tamil,என்ன / எண்ண,SV-NAS-012,U,mapped,direct_match
+Gemini,TA-IN-A12,A,Indian Tamil,கனம் / கணம்,SV-NAS-013,V1,mapped,direct_match
+GPT_Work_Mode,INN02,A,Indian Tamil,கனம் / கணம்,SV-NAS-013,V1,mapped,direct_match
+Gemini,TA-IN-A04,A,Indian Tamil,கனி / கணி,SV-NAS-014,V1,mapped,direct_match
+GPT_Work_Mode,INN07,B,Indian Tamil,கனி / கணி,SV-NAS-014,V1,mapped,direct_match
+GPT_Work_Mode,INN12,B,Indian Tamil,கனை / கணை,SV-NAS-015,V2,mapped,direct_match
+Gemini,TA-IN-B04,B,Indian Tamil,கன்னன் / கண்ணன்,SV-NAS-016,V2,mapped,direct_match
+Gemini,TA-IN-A10,A,Indian Tamil,கன்னி / கண்ணி,SV-NAS-017,V1,mapped,direct_match
+Gemini,TA-IN-A19,A,Indian Tamil,கான் / காண்,SV-NAS-018,V2,mapped,direct_match
+GPT_Work_Mode,INN22,B,Indian Tamil,கான் / காண்,SV-NAS-018,V2,mapped,direct_match
+Gemini,TA-IN-A13,A,Indian Tamil,தனி / தணி,SV-NAS-019,V1,mapped,direct_match
+GPT_Work_Mode,INN08,B,Indian Tamil,தனி / தணி,SV-NAS-019,V1,mapped,direct_match
+Gemini,TA-IN-A21,A,Indian Tamil,தன்மை / தண்மை,SV-NAS-020,V1,mapped,direct_match
+Gemini,TA-IN-A03,A,Indian Tamil,தினை / திணை,SV-NAS-021,V1,mapped,direct_match
+GPT_Work_Mode,INN09,B,Indian Tamil,தினை / திணை,SV-NAS-021,V1,mapped,direct_match
+Gemini,TA-IN-B05,B,Indian Tamil,தின்மை / திண்மை,SV-NAS-022,V2,mapped,direct_match
+Gemini,TA-IN-B03,B,Indian Tamil,துனி / துணி,SV-NAS-023,V2,mapped,direct_match
+GPT_Work_Mode,INN10,B,Indian Tamil,துனி / துணி,SV-NAS-023,V2,mapped,direct_match
+Gemini,TA-IN-B01,B,Indian Tamil,நானம் / நாணம்,SV-NAS-024,V2,mapped,direct_match
+Gemini,TA-IN-A14,A,Indian Tamil,நான் / நாண்,SV-NAS-025,V2,mapped,direct_match
+GPT_Work_Mode,INN23,B,Indian Tamil,நான் / நாண்,SV-NAS-025,V2,mapped,direct_match
+Gemini,TA-IN-C01,C,Indian Tamil,பட்டணம் / பட்டினம்,SV-NAS-026,F,mapped,direct_match
+Gemini,TA-IN-D01,D,Indian Tamil,பனம் / பணம்,SV-NAS-027,X,mapped,direct_match
+GPT_Work_Mode,INN26,D,Indian Tamil,பனம் / பணம்,SV-NAS-027,X,mapped,direct_match
+Gemini,TA-IN-A02,A,Indian Tamil,பனி / பணி,SV-NAS-028,V1,mapped,direct_match
+GPT_Work_Mode,INN03,A,Indian Tamil,பனி / பணி,SV-NAS-028,V1,mapped,direct_match
+Gemini,TA-IN-B06,B,Indian Tamil,பனித்தல் / பணித்தல்,SV-NAS-029,V2,mapped,direct_match
+Gemini,TA-IN-A11,A,Indian Tamil,பனை / பணை,SV-NAS-030,V1,mapped,direct_match
+GPT_Work_Mode,INN13,B,Indian Tamil,பனை / பணை,SV-NAS-030,V1,mapped,direct_match
+Gemini,TA-IN-B07,B,Indian Tamil,பன் / பண்,SV-NAS-031,V2,mapped,direct_match
+Gemini,TA-IN-B02,B,Indian Tamil,பன்னி / பண்ணி,SV-NAS-032,U,mapped,direct_match
+Gemini,TA-IN-A23,A,Indian Tamil,பன்மை / பண்மை,SV-NAS-033,U,mapped,direct_match
+Gemini,TA-IN-A08,A,Indian Tamil,பானம் / பாணம்,SV-NAS-034,V1,mapped,direct_match
+GPT_Work_Mode,INN05,B,Indian Tamil,பானம் / பாணம்,SV-NAS-034,V1,mapped,direct_match
+Gemini,TA-IN-A15,A,Indian Tamil,பேன் / பேண்,SV-NAS-035,V1,mapped,direct_match
+Gemini,TA-IN-A01,A,Indian Tamil,மனம் / மணம்,SV-NAS-036,V1,mapped,direct_match
+GPT_Work_Mode,INN01,A,Indian Tamil,மனம் / மணம்,SV-NAS-036,V1,mapped,direct_match
+Gemini,TA-IN-A06,A,Indian Tamil,மனை / மணை,SV-NAS-037,V1,mapped,direct_match
+GPT_Work_Mode,INN04,A,Indian Tamil,மனை / மணை,SV-NAS-037,V1,mapped,direct_match
+Gemini,TA-IN-A20,A,Indian Tamil,மன் / மண்,SV-NAS-038,V1,mapped,direct_match
+GPT_Work_Mode,INN24,B,Indian Tamil,மான் / மாண்,SV-NAS-039,V2,mapped,direct_match
+Gemini,TA-IN-A22,A,Indian Tamil,வன்மை / வண்மை,SV-NAS-040,V1,mapped,direct_match
+GPT_Work_Mode,INN25,B,Indian Tamil,வன்மை / வண்மை,SV-NAS-040,V1,mapped,direct_match
+Gemini,TA-IN-A07,A,Indian Tamil,வானம் / வாணம்,SV-NAS-041,V1,mapped,direct_match
+Gemini,KN-A09,A,Kannada,ಅನು / ಅಣು,SV-NAS-042,V1,mapped,direct_match
+Gemini,KN-D04,D,Kannada,ಅನೆ / ಅಣೆ,SV-NAS-043,X,mapped,direct_match
+Gemini,KN-A01,A,Kannada,ಅನ್ನ / ಅಣ್ಣ,SV-NAS-044,V1,mapped,direct_match
+GPT_Work_Mode,KNN01,A,Kannada,ಅನ್ನ / ಅಣ್ಣ,SV-NAS-044,V1,mapped,direct_match
+Gemini,KN-A03,A,Kannada,ಆನೆ / ಆಣೆ,SV-NAS-045,V1,mapped,direct_match
+GPT_Work_Mode,KNN02,A,Kannada,ಆನೆ / ಆಣೆ,SV-NAS-045,V1,mapped,direct_match
+Gemini,KN-D03,D,Kannada,ಎನೆ / ಎಣೆ,SV-NAS-046,X,mapped,direct_match
+Gemini,KN-A12,A,Kannada,ಏನು / ಏಣು,SV-NAS-047,V1,mapped,direct_match
+Gemini,KN-A15,A,Kannada,ಕನ / ಕಣ,SV-NAS-048,V1,mapped,direct_match
+GPT_Work_Mode,KNN05,B,Kannada,ಕನ / ಕಣ,SV-NAS-048,V1,mapped,direct_match
+Gemini,KN-B02,B,Kannada,ಕನಿ / ಕಣಿ,SV-NAS-049,V2,mapped,direct_match
+GPT_Work_Mode,KNN06,B,Kannada,ಕನಿ / ಕಣಿ,SV-NAS-049,V2,mapped,direct_match
+Gemini,KN-A16,A,Kannada,ಕನೆ / ಕಣೆ,SV-NAS-050,V1,mapped,direct_match
+Gemini,KN-A20,A,Kannada,ಕನ್ನ / ಕಣ್ಣ,SV-NAS-051,V1,mapped,direct_match
+Gemini,KN-B10,B,Kannada,ಕನ್ನಿ / ಕಣ್ಣಿ,SV-NAS-052,V2,mapped,direct_match
+Gemini,KN-A18,A,Kannada,ಕಾನು / ಕಾಣು,SV-NAS-053,V1,mapped,direct_match
+Gemini,KN-A07,A,Kannada,ಕೋನ / ಕೋಣ,SV-NAS-054,V1,mapped,direct_match
+Gemini,KN-A06,A,Kannada,ಗಾನ / ಗಾಣ,SV-NAS-055,V1,mapped,direct_match
+Gemini,KN-B04,B,Kannada,ಗುನಿ / ಗುಣಿ,SV-NAS-056,V2,mapped,direct_match
+Gemini,KN-B03,B,Kannada,ಚಿನ್ನ / ಚಿಣ್ಣ,SV-NAS-057,V2,mapped,direct_match
+Gemini,KN-B05,B,Kannada,ಜಾನ / ಜಾಣ,SV-NAS-058,V2,mapped,direct_match
+Gemini,KN-A14,A,Kannada,ತನಿ / ತಣಿ,SV-NAS-059,V1,mapped,direct_match
+Gemini,KN-A11,A,Kannada,ತನು / ತಣು,SV-NAS-060,V1,mapped,direct_match
+Gemini,KN-B01,B,Kannada,ತಾನ / ತಾಣ,SV-NAS-061,V2,mapped,direct_match
+GPT_Work_Mode,KNN09,B,Kannada,ತಾನ / ತಾಣ,SV-NAS-061,V2,mapped,direct_match
+Gemini,KN-A08,A,Kannada,ನಾನು / ನಾಣು,SV-NAS-062,V1,mapped,direct_match
+Gemini,KN-A17,A,Kannada,ಪನೆ / ಪಣೆ,SV-NAS-063,V1,mapped,direct_match
+Gemini,KN-A04,A,Kannada,ಬನ / ಬಣ,SV-NAS-064,V1,mapped,direct_match
+Gemini,KN-A10,A,Kannada,ಬನ್ನ / ಬಣ್ಣ,SV-NAS-065,V1,mapped,direct_match
+Gemini,KN-A05,A,Kannada,ಬಾನ / ಬಾಣ,SV-NAS-066,V1,mapped,direct_match
+Gemini,KN-A21,A,Kannada,ಮನ / ಮಣ,SV-NAS-067,V1,mapped,direct_match
+GPT_Work_Mode,KNN04,B,Kannada,ಮನ / ಮಣ,SV-NAS-067,V1,mapped,direct_match
+Gemini,KN-B09,B,Kannada,ಮನಿ / ಮಣಿ,SV-NAS-068,V2,mapped,direct_match
+Gemini,KN-C01,C,Kannada,ಮನೆ / ಮಣಿ,SV-NAS-069,F,mapped,direct_match
+Gemini,KN-A02,A,Kannada,ಮನೆ / ಮಣೆ,SV-NAS-070,V1,mapped,direct_match
+GPT_Work_Mode,KNN03,A,Kannada,ಮನೆ / ಮಣೆ,SV-NAS-070,V1,mapped,direct_match
+Gemini,KN-D02,D,Kannada,ಮಾನ / ಮಾಣ,SV-NAS-071,X,mapped,direct_match
+Gemini,KN-B08,B,Kannada,ಮುನಿ / ಮುಣಿ,SV-NAS-072,V2,mapped,direct_match
+Gemini,KN-B06,B,Kannada,ಮೇನ / ಮೇಣ,SV-NAS-073,U,mapped,direct_match
+Gemini,KN-A19,A,Kannada,ಸುನ್ನ / ಸುಣ್ಣ,SV-NAS-074,U,mapped,direct_match
+Gemini,KN-D01,D,Kannada,ಹನ / ಹಣ,SV-NAS-075,X,mapped,direct_match
+Gemini,KN-A13,A,Kannada,ಹನಿ / ಹಣಿ,SV-NAS-076,V1,mapped,direct_match
+GPT_Work_Mode,KNN08,B,Kannada,ಹನಿ / ಹಣಿ,SV-NAS-076,V1,mapped,direct_match
+GPT_Work_Mode,KNN07,B,Kannada,ಹನೆ / ಹಣೆ,SV-NAS-077,V2,mapped,direct_match
+Gemini,KN-B07,B,Kannada,ಹೇನು / ಹೇಣು,SV-NAS-078,U,mapped,direct_match
+Gemini,ML-D01,D,Malayalam,na / ṇa,SV-NAS-079,X,mapped,direct_match
+Gemini,ML-B10,B,Malayalam,അന്നം / അണ്ണം,SV-NAS-080,V2,mapped,direct_match
+Gemini,ML-A06,A,Malayalam,അനൽ / അണൽ,SV-NAS-081,V1,mapped,direct_match
+Gemini,ML-A04,A,Malayalam,ആന / ആണ,SV-NAS-082,V2,mapped,direct_match
+Gemini,ML-D03,D,Malayalam,ആന / ആണു്,SV-NAS-083,X,mapped,direct_match
+GPT_Work_Mode,MLN12,C,Malayalam,ആന / ആണ്,SV-NAS-084,F,mapped,direct_match
+Gemini,ML-B06,B,Malayalam,ഇന / ഇണ,SV-NAS-085,U,mapped,direct_match
+Gemini,ML-B07,B,Malayalam,ഊൻ / ഊൺ,SV-NAS-086,V2,mapped,direct_match
+Gemini,ML-A11,A,Malayalam,എന്ന / എണ്ണ,SV-NAS-087,V1,mapped,direct_match
+GPT_Work_Mode,MLN05,A,Malayalam,എന്ന / എണ്ണ,SV-NAS-087,V1,mapped,direct_match
+Gemini,ML-C02,C,Malayalam,എന്ന / എന്നെ / എണ്ണ,SV-NAS-088,F,mapped,direct_match
+Gemini,ML-B09,B,Malayalam,എന്ന് / എണ്ണ്,SV-NAS-089,V2,mapped,direct_match
+GPT_Work_Mode,MLN15,C,Malayalam,എന്നെ / എന്ന,SV-NAS-090,F,mapped,direct_match
+Gemini,ML-A14,A,Malayalam,എന്നാൽ / എന്നാൽ,SV-NAS-091,V2,mapped,direct_match
+Gemini,ML-B01,B,Malayalam,കനം / കണം,SV-NAS-092,V2,mapped,direct_match
+GPT_Work_Mode,MLN07,B,Malayalam,കനം / കണം,SV-NAS-092,V2,mapped,direct_match
+GPT_Work_Mode,MLN16,D,Malayalam,കണി / കണ്ണി,SV-NAS-093,X,mapped,direct_match
+Gemini,ML-A03,A,Malayalam,കനി / കണി,SV-NAS-094,V1,mapped,direct_match
+GPT_Work_Mode,MLN02,A,Malayalam,കനി / കണി,SV-NAS-094,V1,mapped,direct_match
+Gemini,ML-A08,A,Malayalam,കന്നി / കണ്ണി,SV-NAS-095,V1,mapped,direct_match
+GPT_Work_Mode,MLN03,A,Malayalam,കന്നി / കണ്ണി,SV-NAS-095,V1,mapped,direct_match
+GPT_Work_Mode,MLN11,C,Malayalam,പന്നി / കണ്ണി,SV-NAS-096,F,mapped,direct_match
+Gemini,ML-C01,C,Malayalam,പന്നി / കന്നി / കണ്ണി,SV-NAS-097,F,mapped,direct_match
+Gemini,ML-A10,A,Malayalam,കന്ന് / കണ്ണ്,SV-NAS-098,V1,mapped,direct_match
+GPT_Work_Mode,MLN10,C,Malayalam,പന്നി / കന്നി,SV-NAS-099,F,mapped,direct_match
+Gemini,ML-A07,A,Malayalam,കാനം / കാണം,SV-NAS-100,V1,mapped,direct_match
+Gemini,ML-B03,B,Malayalam,ചുന / ചുണ,SV-NAS-101,V2,mapped,direct_match
+Gemini,ML-A05,A,Malayalam,തിന / തിണ,SV-NAS-102,V1,mapped,direct_match
+Gemini,ML-A12,A,Malayalam,തിന്ന / തിണ്ണ,SV-NAS-103,U,mapped,direct_match
+Gemini,ML-B11,B,Malayalam,തിന്ന് / തിന്ന്,SV-NAS-104,V2,mapped,direct_match
+Gemini,ML-B02,B,Malayalam,തുനി / തുണി,SV-NAS-105,V2,mapped,direct_match
+Gemini,ML-B12,B,Malayalam,നിന്നാൽ / നിന്നാൽ,SV-NAS-106,V2,mapped,direct_match
+GPT_Work_Mode,MLN09,B,Malayalam,നിന്നാൽ / നിന്നാൽ,SV-NAS-106,V2,mapped,direct_match
+Gemini,ML-B04,B,Malayalam,പന / പണ,SV-NAS-107,V2,mapped,direct_match
+Gemini,ML-D02,D,Malayalam,പനം / പണം,SV-NAS-108,X,mapped,direct_match
+Gemini,ML-A02,A,Malayalam,പനി / പണി,SV-NAS-109,V1,mapped,direct_match
+GPT_Work_Mode,MLN01,A,Malayalam,പനി / പണി,SV-NAS-109,V1,mapped,direct_match
+Gemini,ML-A09,A,Malayalam,പെന്ന് / പെണ്ണ്,SV-NAS-110,U,mapped,direct_match
+Gemini,ML-D04,D,Malayalam,പൊന്ന് / പെണ്ണ്,SV-NAS-111,X,mapped,direct_match
+Gemini,ML-B08,B,Malayalam,പേൻ / പേൺ,SV-NAS-112,V2,mapped,direct_match
+Gemini,ML-B05,B,Malayalam,മന / മണ,SV-NAS-113,V2,mapped,direct_match
+Gemini,ML-A01,A,Malayalam,മനം / മണം,SV-NAS-114,V1,mapped,direct_match
+GPT_Work_Mode,MLN04,A,Malayalam,മനം / മണം,SV-NAS-114,V1,mapped,direct_match
+GPT_Work_Mode,MLN13,C,Malayalam,മന / മണി,SV-NAS-115,F,mapped,direct_match
+GPT_Work_Mode,MLN08,B,Malayalam,മന്ന് / മണ്ണ്,SV-NAS-116,V2,mapped,direct_match
+GPT_Work_Mode,MLN14,C,Malayalam,വനം / വേണം,SV-NAS-117,F,mapped,direct_match
+Gemini,ML-A13,A,Malayalam,വാനം / വാണം,SV-NAS-118,V1,mapped,direct_match
+GPT_Work_Mode,MLN06,B,Malayalam,വീന / വീണ,SV-NAS-119,U,mapped,direct_match
+Gemini,MR-B07,B,Marathi,आन / आण,SV-NAS-120,U,mapped,direct_match
+Gemini,MR-D03,D,Marathi,ऊन / उणे,SV-NAS-121,X,mapped,direct_match
+Gemini,MR-B04,B,Marathi,कन / कण,SV-NAS-122,U,mapped,direct_match
+Gemini,MR-A04,A,Marathi,काना / काणा,SV-NAS-123,V1,mapped,direct_match
+GPT_Work_Mode,MRN04,A,Marathi,काना / काणा,SV-NAS-123,V1,mapped,direct_match
+Gemini,MR-A05,A,Marathi,कोन / कोण,SV-NAS-124,V1,mapped,direct_match
+Gemini,MR-B05,B,Marathi,खन / खण,SV-NAS-125,U,mapped,direct_match
+Gemini,MR-B01,B,Marathi,खान / खाण,SV-NAS-126,U,mapped,direct_match
+Gemini,MR-A06,A,Marathi,खून / खूण,SV-NAS-127,V1,mapped,direct_match
+Gemini,MR-B06,B,Marathi,गन / गण,SV-NAS-128,U,mapped,direct_match
+Gemini,MR-A02,A,Marathi,घन / घण,SV-NAS-129,V1,mapped,direct_match
+GPT_Work_Mode,MRN02,A,Marathi,घन / घण,SV-NAS-129,V1,mapped,direct_match
+Gemini,MR-C01,C,Marathi,जन / जण,SV-NAS-130,V2,mapped,direct_match
+GPT_Work_Mode,MRN05,B,Marathi,जन / जण,SV-NAS-130,V2,mapped,direct_match
+Gemini,MR-A03,A,Marathi,तन / तण,SV-NAS-131,V1,mapped,direct_match
+GPT_Work_Mode,MRN03,A,Marathi,तन / तण,SV-NAS-131,V1,mapped,direct_match
+Gemini,MR-A08,A,Marathi,तान / ताण,SV-NAS-132,V1,mapped,direct_match
+Gemini,MR-B09,B,Marathi,दाना / दाणा,SV-NAS-133,U,mapped,direct_match
+Gemini,MR-B08,B,Marathi,धनी / धणी,SV-NAS-134,U,mapped,direct_match
+Gemini,MR-B03,B,Marathi,नानी / नाणी,SV-NAS-135,U,mapped,direct_match
+Gemini,MR-D02,D,Marathi,पण / पन,SV-NAS-136,X,mapped,direct_match
+Gemini,MR-D04,D,Marathi,पान / पाण,SV-NAS-137,X,mapped,direct_match
+Gemini,MR-D01,D,Marathi,पाणी / पानी,SV-NAS-138,X,mapped,direct_match
+Gemini,MR-A10,A,Marathi,पेन / पेण,SV-NAS-139,V1,mapped,direct_match
+Gemini,MR-B12,B,Marathi,फना / फणा,SV-NAS-140,U,mapped,direct_match
+Gemini,MR-A01,A,Marathi,मन / मण,SV-NAS-141,V1,mapped,direct_match
+GPT_Work_Mode,MRN01,A,Marathi,मन / मण,SV-NAS-141,V1,mapped,direct_match
+Gemini,MR-A11,A,Marathi,मनी / मणी,SV-NAS-142,U,mapped,direct_match
+GPT_Work_Mode,MRN07,B,Marathi,मान / माण,SV-NAS-143,U,mapped,direct_match
+Gemini,MR-B10,B,Marathi,रानी / राणी,SV-NAS-144,U,mapped,direct_match
+Gemini,MR-A09,A,Marathi,वन / वण,SV-NAS-145,V1,mapped,direct_match
+Gemini,MR-B02,B,Marathi,वान / वाण,SV-NAS-146,U,mapped,direct_match
+GPT_Work_Mode,MRN06,B,Marathi,वान / वाण,SV-NAS-146,U,mapped,direct_match
+Gemini,MR-A07,A,Marathi,सन / सण,SV-NAS-147,V1,mapped,direct_match
+Gemini,MR-B11,B,Marathi,हीन / हीण,SV-NAS-148,U,mapped,direct_match
+Gemini,TA-LK-D02,D,Sri Lankan Tamil,வானம் / வாணம்,SV-NAS-149,X,mapped,direct_match
+Gemini,TA-LK-A09,A,Sri Lankan Tamil,அன்னம் / அண்ணம்,SV-NAS-150,V1,mapped,direct_match
+GPT_Work_Mode,SLN04,B,Sri Lankan Tamil,அன்னம் / அண்ணம்,SV-NAS-150,V1,mapped,direct_match
+Gemini,TA-LK-B01,B,Sri Lankan Tamil,ஆனை / ஆணை,SV-NAS-151,V2,mapped,direct_match
+Gemini,TA-LK-D03,D,Sri Lankan Tamil,இந்நாள் / இன்னாள்,SV-NAS-152,X,mapped,direct_match
+Gemini,TA-LK-B05,B,Sri Lankan Tamil,உன் / உண்,SV-NAS-153,V2,mapped,direct_match
+Gemini,TA-LK-A12,A,Sri Lankan Tamil,ஊன் / ஊண்,SV-NAS-154,V1,mapped,direct_match
+Gemini,TA-LK-A06,A,Sri Lankan Tamil,என் / எண்,SV-NAS-155,V1,mapped,direct_match
+Gemini,TA-LK-B04,B,Sri Lankan Tamil,கனம் / கணம்,SV-NAS-156,V2,mapped,direct_match
+Gemini,TA-LK-A04,A,Sri Lankan Tamil,கனி / கணி,SV-NAS-157,V1,mapped,direct_match
+GPT_Work_Mode,SLN07,B,Sri Lankan Tamil,கனி / கணி,SV-NAS-157,V1,mapped,direct_match
+GPT_Work_Mode,SLN05,B,Sri Lankan Tamil,கனை / கணை,SV-NAS-158,V2,mapped,direct_match
+Gemini,TA-LK-A10,A,Sri Lankan Tamil,கன்னி / கண்ணி,SV-NAS-159,V1,mapped,direct_match
+Gemini,TA-LK-B06,B,Sri Lankan Tamil,கான் / காண்,SV-NAS-160,V2,mapped,direct_match
+Gemini,TA-LK-A14,A,Sri Lankan Tamil,தனி / தணி,SV-NAS-161,V1,mapped,direct_match
+Gemini,TA-LK-B07,B,Sri Lankan Tamil,தன்மை / தண்மை,SV-NAS-162,V2,mapped,direct_match
+Gemini,TA-LK-A03,A,Sri Lankan Tamil,தினை / திணை,SV-NAS-163,V1,mapped,direct_match
+GPT_Work_Mode,SLN06,B,Sri Lankan Tamil,தினை / திணை,SV-NAS-163,V1,mapped,direct_match
+Gemini,TA-LK-A07,A,Sri Lankan Tamil,நான் / நாண்,SV-NAS-164,V1,mapped,direct_match
+Gemini,TA-LK-C01,C,Sri Lankan Tamil,பட்டணம் / பட்டினம்,SV-NAS-165,F,mapped,direct_match
+Gemini,TA-LK-D01,D,Sri Lankan Tamil,பனம் / பணம்,SV-NAS-166,X,mapped,direct_match
+Gemini,TA-LK-A02,A,Sri Lankan Tamil,பனி / பணி,SV-NAS-167,V1,mapped,direct_match
+GPT_Work_Mode,SLN02,B,Sri Lankan Tamil,பனி / பணி,SV-NAS-167,V1,mapped,direct_match
+Gemini,TA-LK-A11,A,Sri Lankan Tamil,பனை / பணை,SV-NAS-168,V1,mapped,direct_match
+Gemini,TA-LK-B09,B,Sri Lankan Tamil,பன்மை / பண்மை,SV-NAS-169,U,mapped,direct_match
+Gemini,TA-LK-B03,B,Sri Lankan Tamil,பானம் / பாணம்,SV-NAS-170,V2,mapped,direct_match
+GPT_Work_Mode,SLN03,B,Sri Lankan Tamil,பானம் / பாணம்,SV-NAS-170,V2,mapped,direct_match
+Gemini,TA-LK-A08,A,Sri Lankan Tamil,பேன் / பேண்,SV-NAS-171,V1,mapped,direct_match
+Gemini,TA-LK-A01,A,Sri Lankan Tamil,மனம் / மணம்,SV-NAS-172,V1,mapped,direct_match
+GPT_Work_Mode,SLN01,A,Sri Lankan Tamil,மனம் / மணம்,SV-NAS-172,V1,mapped,direct_match
+Gemini,TA-LK-A05,A,Sri Lankan Tamil,மனை / மணை,SV-NAS-173,V1,mapped,direct_match
+Gemini,TA-LK-A13,A,Sri Lankan Tamil,மன் / மண்,SV-NAS-174,V1,mapped,direct_match
+Gemini,TA-LK-B08,B,Sri Lankan Tamil,வன்மை / வண்மை,SV-NAS-175,V2,mapped,direct_match
+Gemini,TA-LK-B02,B,Sri Lankan Tamil,வானம் / வாணம்,SV-NAS-176,V2,mapped,direct_match
+Gemini_Secondary,TA-LAT-13,A,Indian Tamil,அலகு / அழகு,SV-SEC-001,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-T03,A,Indian Tamil,அலை / அளை / அழை,SV-SEC-002,V1,mapped,secondary_triplet
+Gemini_Secondary,TA-LAT-T02,A,Indian Tamil,ஒலி / ஒளி / ஒழி,SV-SEC-003,V1,mapped,secondary_triplet
+GPT_Future_Laterals,INL07,B,Indian Tamil,கலம் / களம்,SV-SEC-004,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-T05,A,Indian Tamil,கலி / களி / கழி,SV-SEC-005,V1,mapped,secondary_triplet
+Gemini_Secondary,TA-LAT-02,A,Indian Tamil,கலை / களை,SV-SEC-006,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL03,B,Indian Tamil,கலை / களை,SV-SEC-006,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-01,A,Indian Tamil,கல் / கள்,SV-SEC-007,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL02,B,Indian Tamil,கல் / கள்,SV-SEC-007,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL12,B,Indian Tamil,களை / கழை,SV-SEC-008,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL11,B,Indian Tamil,காலை / காளை,SV-SEC-009,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-07,A,Indian Tamil,குலம் / குளம்,SV-SEC-010,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL08,B,Indian Tamil,குலம் / குளம்,SV-SEC-010,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-14,A,Indian Tamil,குலை / குழை,SV-SEC-011,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-09,A,Indian Tamil,கோல் / கோள்,SV-SEC-012,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-T04,A,Indian Tamil,தலை / தளை / தழை,SV-SEC-013,V1,mapped,secondary_triplet
+Gemini_Secondary,TA-LAT-15,A,Indian Tamil,தாலி / தாளி,SV-SEC-014,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-08,A,Indian Tamil,தோல் / தோள்,SV-SEC-015,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-05,A,Indian Tamil,நீலம் / நீளம்,SV-SEC-016,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL06,B,Indian Tamil,நீலம் / நீளம்,SV-SEC-016,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-11,A,Indian Tamil,பலம் / பழம்,SV-SEC-017,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-04,A,Indian Tamil,பல்லி / பள்ளி,SV-SEC-018,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL05,B,Indian Tamil,பல்லி / பள்ளி,SV-SEC-018,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL09,B,Indian Tamil,பாலம் / பாளம்,SV-SEC-019,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-12,A,Indian Tamil,மலை / மழை,SV-SEC-020,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL14,B,Indian Tamil,மலை / மழை,SV-SEC-020,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL01,B,Indian Tamil,வலி / வளி,SV-SEC-021,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-T01,A,Indian Tamil,வலி / வளி / வழி,SV-SEC-022,V1,mapped,secondary_triplet
+Gemini_Secondary,TA-LAT-10,A,Indian Tamil,வலை / வளை,SV-SEC-023,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-03,A,Indian Tamil,வால் / வாள்,SV-SEC-024,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL04,B,Indian Tamil,வால் / வாள்,SV-SEC-024,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL13,B,Indian Tamil,வாளை / வாழை,SV-SEC-025,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-06,A,Indian Tamil,விலை / விளை,SV-SEC-026,V1,mapped,secondary_pair
+GPT_Future_Laterals,INL10,B,Indian Tamil,வேலை / வேளை,SV-SEC-027,V1,mapped,secondary_pair
+Gemini_Secondary,TA-LAT-16,A,Indian Tamil,வேல் / வேள்,SV-SEC-028,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-07,A,Kannada,ಅಲೆ / ಅಳೆ,SV-SEC-029,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-12,A,Kannada,ಇಲಿ / ಇಳಿ,SV-SEC-030,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-06,A,Kannada,ಎಲೆ / ಎಳೆ,SV-SEC-031,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL06,B,Kannada,ಕಲ / ಕಳ,SV-SEC-032,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-08,A,Kannada,ಕಲಿ / ಕಳಿ,SV-SEC-033,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-04,A,Kannada,ಕಲೆ / ಕಳೆ,SV-SEC-034,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-09,A,Kannada,ಕಲ್ಲು / ಕಳ್ಳು,SV-SEC-035,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL02,B,Kannada,ಕಲ್ಲು / ಕಳ್ಳು,SV-SEC-035,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL01,B,Kannada,ಕಾಲು / ಕಾಳು,SV-SEC-036,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-14,A,Kannada,ಕೋಲು / ಕೋಳು,SV-SEC-037,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-16,A,Kannada,ತಲೆ / ತಳೆ,SV-SEC-038,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-13,A,Kannada,ನೀಲ / ನೀಳ,SV-SEC-039,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-10,A,Kannada,ಬಲಿ / ಬಳಿ,SV-SEC-040,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL08,B,Kannada,ಬಲಿ / ಬಳಿ,SV-SEC-040,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-02,A,Kannada,ಬಲೆ / ಬಳೆ,SV-SEC-041,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL05,B,Kannada,ಬಲೆ / ಬಳೆ,SV-SEC-041,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-17,A,Kannada,ಬಾಲು / ಬಾಳು,SV-SEC-042,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-03,A,Kannada,ಬೆಲೆ / ಬೆಳೆ,SV-SEC-043,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL03,B,Kannada,ಬೆಲೆ / ಬೆಳೆ,SV-SEC-043,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-15,A,Kannada,ಬೆಲ್ಲ / ಬೆಳ್ಳ,SV-SEC-044,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-05,A,Kannada,ಮಲೆ / ಮಳೆ,SV-SEC-045,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL07,B,Kannada,ಮಲೆ / ಮಳೆ,SV-SEC-045,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-11,A,Kannada,ಸುಲಿ / ಸುಳಿ,SV-SEC-046,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL04,B,Kannada,ಹಾಲು / ಹಾಳು,SV-SEC-047,V1,mapped,secondary_pair
+Gemini_Secondary,KN-LAT-01,A,Kannada,ಹುಲಿ / ಹುಳಿ,SV-SEC-048,V1,mapped,secondary_pair
+GPT_Future_Laterals,KNL09,B,Kannada,ಹೊಲೆ / ಹೊಳೆ,SV-SEC-049,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL07,B,Malayalam,അല / അള,SV-SEC-050,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL04,B,Malayalam,അലക്കാം / അളക്കാം,SV-SEC-051,U,mapped,secondary_pair
+GPT_Future_Laterals,MLL02,B,Malayalam,അവൽ / അവൾ,SV-SEC-052,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-02,A,Malayalam,കല / കള,SV-SEC-053,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL06,B,Malayalam,കല / കള,SV-SEC-053,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL01,B,Malayalam,കലി / കളി,SV-SEC-054,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-T01,A,Malayalam,കലി / കളി / കഴി,SV-SEC-055,V1,mapped,secondary_triplet
+Gemini_Secondary,ML-LAT-05,A,Malayalam,കല്ല് / കള്ള്,SV-SEC-056,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-11,A,Malayalam,കിളി / കിഴി,SV-SEC-057,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-07,A,Malayalam,കുലം / കുളം,SV-SEC-058,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL08,B,Malayalam,കുലം / കുളം,SV-SEC-058,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-12,A,Malayalam,കുളി / കുഴി,SV-SEC-059,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-09,A,Malayalam,തോൽ / തോൾ,SV-SEC-060,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-10,A,Malayalam,നീലം / നീളം,SV-SEC-061,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-06,A,Malayalam,പല്ലി / പള്ളി,SV-SEC-062,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL09,B,Malayalam,പല്ല് / പള്ള്,SV-SEC-063,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-08,A,Malayalam,പാലം / പാളം,SV-SEC-064,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL10,B,Malayalam,മല / മഴ,SV-SEC-065,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL12,C,Malayalam,മുകിൽ / മുകൾ,SV-SEC-066,F,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-01,A,Malayalam,വല / വള,SV-SEC-067,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL05,B,Malayalam,വല / വള,SV-SEC-067,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-T02,A,Malayalam,വലി / വളി / വഴി,SV-SEC-068,V1,mapped,secondary_triplet
+GPT_Future_Laterals,MLL11,B,Malayalam,വളി / വഴി,SV-SEC-069,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-13,A,Malayalam,വാള / വാഴ,SV-SEC-070,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-04,A,Malayalam,വാൽ / വാൾ,SV-SEC-071,V1,mapped,secondary_pair
+GPT_Future_Laterals,MLL03,B,Malayalam,വാൽ / വാൾ,SV-SEC-071,V1,mapped,secondary_pair
+Gemini_Secondary,ML-LAT-03,A,Malayalam,വില / വിള,SV-SEC-072,V1,mapped,secondary_pair
+GPT_Future_Laterals,MRL06,B,Marathi,कल / कळ,SV-SEC-073,U,mapped,secondary_pair
+GPT_Future_Laterals,MRL04,B,Marathi,कला / कळा,SV-SEC-074,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-01,A,Marathi,काल / काळ,SV-SEC-075,V1,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-02,A,Marathi,काला / काळा,SV-SEC-076,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-04,A,Marathi,गाल / गाळ,SV-SEC-077,U,mapped,secondary_pair
+GPT_Future_Laterals,MRL02,B,Marathi,गाल / गाळ,SV-SEC-077,U,mapped,secondary_pair
+GPT_Future_Laterals,MRL01,B,Marathi,चाल / चाळ,SV-SEC-078,V1,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-08,A,Marathi,तल / तळ,SV-SEC-079,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-10,A,Marathi,पल / पळ,SV-SEC-080,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-09,A,Marathi,पायली / पायळी,SV-SEC-081,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-07,A,Marathi,पाली / पाळी,SV-SEC-082,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-05,A,Marathi,बल / बळ,SV-SEC-083,V1,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-06,A,Marathi,बाल / बाळ,SV-SEC-084,V1,mapped,secondary_pair
+GPT_Future_Laterals,MRL07,B,Marathi,बाल / बाळ,SV-SEC-084,V1,mapped,secondary_pair
+GPT_Future_Laterals,MRL03,B,Marathi,मला / मळा,SV-SEC-085,U,mapped,secondary_pair
+Gemini_Secondary,MR-LAT-03,A,Marathi,माल / माळ,SV-SEC-086,U,mapped,secondary_pair
+GPT_Future_Laterals,MRL05,B,Marathi,वेल / वेळ,SV-SEC-087,U,mapped,secondary_pair
+GPT_Future_Laterals,SLL01,B,Sri Lankan Tamil,நீலம் / நீளம்,SV-SEC-088,V1,mapped,secondary_pair

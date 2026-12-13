@@ -1,0 +1,9 @@
+language,family,contrast_potential,open_audio_leads,verdict,notes
+Telugu,Dravidian,న/ణ [n]/[ɳ] & ల/ళ [l]/[ɭ] (living contrast in standard & coastal Telugu),Wikimedia Commons Lingua Libre Telugu + OpenSLR 66,high_value_future_track,Strong nasal/lateral inventory; excluded from core 5 to avoid scope creep.
+Tulu,Dravidian,Dental/alveolar vs retroflex nasals & laterals in Karavali region,Sparse Wikimedia Commons Tulu; separate from Kannada!,medium_value_future_track,Never conflate Tulu recordings with Coastal/Karavali Kannada.
+Konkani,Indo-Aryan,न/ण and ल/ळ contrasts across Goan/Mangalorean varieties,Very sparse open isolated-word audio,medium_value_future_track,Keep strictly separate from Marathi and Kannada.
+Punjabi,Indo-Aryan,ਨ/ਣ [n]/[ɳ] & ਲ/ਲ਼ [l]/[ɭ] (strong living contrast),Lingua Libre Punjabi + Common Voice,high_value_future_track,Strongest Indo-Aryan nasal/lateral addition after Marathi.
+Gujarati,Indo-Aryan,ન/ણ [n]/[ɳ] & લ/ળ [l]/[ɭ] (robust living contrast),OpenSLR 78 + Lingua Libre Gujarati,high_value_future_track,High lexical functional load for both nasals and laterals.
+Odia,Indo-Aryan,ନ/ଣ & ଲ/ଳ living contrasts in standard Odia,Sparse Lingua Libre Odia,medium_value_future_track,Worth future evaluation once core 5 tracks have native validation.
+Hindi,Indo-Aryan,Limited/merged ण -> न in many colloquial varieties (except formal Sanskrit loans & Western/Haryanvi/Rajasthani contact),Large Commons/OpenSLR Hindi corpora,low_priority_merger_risk,High risk of retroflex merger in everyday speech; not recommended as gold retroflex trainer.
+Sanskrit,Indo-Aryan (classical),"न/ण orthographic/recitational contrast, L2/regional pronunciation variance",Commons Sanskrit recordings (non-native L2 variance),reference_only_not_native_hvpt,Lacks uniform native L1 speech community for HVPT; classical reference only.

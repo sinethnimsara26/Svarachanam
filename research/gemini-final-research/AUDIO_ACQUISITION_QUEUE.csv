@@ -1,0 +1,92 @@
+candidate_id,language,track_kind,words,current_status,missing_local,priority,recommended_route
+SV-NAS-013,Indian Tamil,primary_nasal,"[""கனம்"", ""கணம்""]",author_only_or_unresolved,[],P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-014,Indian Tamil,primary_nasal,"[""கனி"", ""கணி""]",author_only_or_unresolved,[],P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-017,Indian Tamil,primary_nasal,"[""கன்னி"", ""கண்ணி""]",partial_title_hit,"[""கன்னி"", ""கண்ணி""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-019,Indian Tamil,primary_nasal,"[""தனி"", ""தணி""]",partial_title_hit,"[""தனி"", ""தணி""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-021,Indian Tamil,primary_nasal,"[""தினை"", ""திணை""]",author_only_or_unresolved,[],P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-034,Indian Tamil,primary_nasal,"[""பானம்"", ""பாணம்""]",author_only_or_unresolved,[],P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-037,Indian Tamil,primary_nasal,"[""மனை"", ""மணை""]",partial_title_hit,"[""மனை"", ""மணை""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-045,Kannada,primary_nasal,"[""ಆನೆ"", ""ಆಣೆ""]",partial_title_hit,"[""ಆನೆ"", ""ಆಣೆ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-047,Kannada,primary_nasal,"[""ಏನು"", ""ಏಣು""]",partial_title_hit,"[""ಏನು"", ""ಏಣು""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-050,Kannada,primary_nasal,"[""ಕನೆ"", ""ಕಣೆ""]",no_title_in_snapshot,"[""ಕನೆ"", ""ಕಣೆ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-054,Kannada,primary_nasal,"[""ಕೋನ"", ""ಕೋಣ""]",no_title_in_snapshot,"[""ಕೋನ"", ""ಕೋಣ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-055,Kannada,primary_nasal,"[""ಗಾನ"", ""ಗಾಣ""]",no_title_in_snapshot,"[""ಗಾನ"", ""ಗಾಣ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-062,Kannada,primary_nasal,"[""ನಾನು"", ""ನಾಣು""]",partial_title_hit,"[""ನಾನು"", ""ನಾಣು""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-063,Kannada,primary_nasal,"[""ಪನೆ"", ""ಪಣೆ""]",no_title_in_snapshot,"[""ಪನೆ"", ""ಪಣೆ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-065,Kannada,primary_nasal,"[""ಬನ್ನ"", ""ಬಣ್ಣ""]",partial_title_hit,"[""ಬನ್ನ"", ""ಬಣ್ಣ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-067,Kannada,primary_nasal,"[""ಮನ"", ""ಮಣ""]",no_title_in_snapshot,"[""ಮನ"", ""ಮಣ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-070,Kannada,primary_nasal,"[""ಮನೆ"", ""ಮಣೆ""]",partial_title_hit,"[""ಮನೆ"", ""ಮಣೆ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-081,Malayalam,primary_nasal,"[""അനൽ"", ""അണൽ""]",partial_title_hit,"[""അനൽ"", ""അണൽ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-092,Malayalam,primary_nasal,"[""കനം"", ""കണം""]",partial_title_hit,"[""കനം"", ""കണം""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-094,Malayalam,primary_nasal,"[""കനി"", ""കണി""]",partial_title_hit,"[""കനി"", ""കണി""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-101,Malayalam,primary_nasal,"[""ചുന"", ""ചുണ""]",partial_title_hit,"[""ചുന"", ""ചുണ""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-105,Malayalam,primary_nasal,"[""തുനി"", ""തുണി""]",partial_title_hit,"[""തുനി"", ""തുണി""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-123,Marathi,primary_nasal,"[""काना"", ""काणा""]",no_title_in_snapshot,"[""काना"", ""काणा""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-127,Marathi,primary_nasal,"[""खून"", ""खूण""]",partial_title_hit,"[""खून"", ""खूण""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-129,Marathi,primary_nasal,"[""घन"", ""घण""]",partial_title_hit,"[""घन"", ""घण""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-131,Marathi,primary_nasal,"[""तन"", ""तण""]",no_title_in_snapshot,"[""तन"", ""तण""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-132,Marathi,primary_nasal,"[""तान"", ""ताण""]",no_title_in_snapshot,"[""तान"", ""ताण""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-NAS-172,Sri Lankan Tamil,primary_nasal,"[""மனம்"", ""மணம்""]",region_unverified,"[""மனம்"", ""மணம்""]",P1_primary_nasal,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-003,Indian Tamil,secondary_lateral_approximant,"[""ஒலி"", ""ஒளி"", ""ஒழி""]",partial_title_hit,"[""ஒலி"", ""ஒளி"", ""ஒழி""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-004,Indian Tamil,secondary_lateral_approximant,"[""கலம்"", ""களம்""]",all_titles_incomplete_decode,"[""கலம்"", ""களம்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-006,Indian Tamil,secondary_lateral_approximant,"[""கலை"", ""களை""]",partial_title_hit,"[""கலை"", ""களை""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-007,Indian Tamil,secondary_lateral_approximant,"[""கல்"", ""கள்""]",author_only_or_unresolved,[],P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-010,Indian Tamil,secondary_lateral_approximant,"[""குலம்"", ""குளம்""]",all_titles_incomplete_decode,"[""குலம்"", ""குளம்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-011,Indian Tamil,secondary_lateral_approximant,"[""குலை"", ""குழை""]",partial_title_hit,"[""குலை"", ""குழை""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-012,Indian Tamil,secondary_lateral_approximant,"[""கோல்"", ""கோள்""]",all_titles_incomplete_decode,"[""கோல்"", ""கோள்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-014,Indian Tamil,secondary_lateral_approximant,"[""தாலி"", ""தாளி""]",partial_title_hit,"[""தாலி"", ""தாளி""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-015,Indian Tamil,secondary_lateral_approximant,"[""தோல்"", ""தோள்""]",all_titles_incomplete_decode,"[""தோல்"", ""தோள்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-016,Indian Tamil,secondary_lateral_approximant,"[""நீலம்"", ""நீளம்""]",all_titles_incomplete_decode,"[""நீளம்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-021,Indian Tamil,secondary_lateral_approximant,"[""வலி"", ""வளி""]",partial_title_hit,"[""வலி"", ""வளி""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-022,Indian Tamil,secondary_lateral_approximant,"[""வலி"", ""வளி"", ""வழி""]",partial_title_hit,"[""வலி"", ""வளி"", ""வழி""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-024,Indian Tamil,secondary_lateral_approximant,"[""வால்"", ""வாள்""]",author_only_or_unresolved,[],P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-025,Indian Tamil,secondary_lateral_approximant,"[""வாளை"", ""வாழை""]",no_title_in_snapshot,"[""வாளை"", ""வாழை""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-026,Indian Tamil,secondary_lateral_approximant,"[""விலை"", ""விளை""]",no_title_in_snapshot,"[""விலை"", ""விளை""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-027,Indian Tamil,secondary_lateral_approximant,"[""வேலை"", ""வேளை""]",partial_title_hit,"[""வேலை"", ""வேளை""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-029,Kannada,secondary_lateral_approximant,"[""ಅಲೆ"", ""ಅಳೆ""]",no_title_in_snapshot,"[""ಅಲೆ"", ""ಅಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-030,Kannada,secondary_lateral_approximant,"[""ಇಲಿ"", ""ಇಳಿ""]",partial_title_hit,"[""ಇಲಿ"", ""ಇಳಿ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-031,Kannada,secondary_lateral_approximant,"[""ಎಲೆ"", ""ಎಳೆ""]",partial_title_hit,"[""ಎಲೆ"", ""ಎಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-032,Kannada,secondary_lateral_approximant,"[""ಕಲ"", ""ಕಳ""]",no_title_in_snapshot,"[""ಕಲ"", ""ಕಳ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-034,Kannada,secondary_lateral_approximant,"[""ಕಲೆ"", ""ಕಳೆ""]",no_title_in_snapshot,"[""ಕಲೆ"", ""ಕಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-035,Kannada,secondary_lateral_approximant,"[""ಕಲ್ಲು"", ""ಕಳ್ಳು""]",partial_title_hit,"[""ಕಲ್ಲು"", ""ಕಳ್ಳು""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-036,Kannada,secondary_lateral_approximant,"[""ಕಾಲು"", ""ಕಾಳು""]",partial_title_hit,"[""ಕಾಲು"", ""ಕಾಳು""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-037,Kannada,secondary_lateral_approximant,"[""ಕೋಲು"", ""ಕೋಳು""]",no_title_in_snapshot,"[""ಕೋಲು"", ""ಕೋಳು""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-038,Kannada,secondary_lateral_approximant,"[""ತಲೆ"", ""ತಳೆ""]",partial_title_hit,"[""ತಲೆ"", ""ತಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-039,Kannada,secondary_lateral_approximant,"[""ನೀಲ"", ""ನೀಳ""]",no_title_in_snapshot,"[""ನೀಲ"", ""ನೀಳ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-041,Kannada,secondary_lateral_approximant,"[""ಬಲೆ"", ""ಬಳೆ""]",no_title_in_snapshot,"[""ಬಲೆ"", ""ಬಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-042,Kannada,secondary_lateral_approximant,"[""ಬಾಲು"", ""ಬಾಳು""]",no_title_in_snapshot,"[""ಬಾಲು"", ""ಬಾಳು""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-043,Kannada,secondary_lateral_approximant,"[""ಬೆಲೆ"", ""ಬೆಳೆ""]",partial_title_hit,"[""ಬೆಲೆ"", ""ಬೆಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-044,Kannada,secondary_lateral_approximant,"[""ಬೆಲ್ಲ"", ""ಬೆಳ್ಳ""]",no_title_in_snapshot,"[""ಬೆಲ್ಲ"", ""ಬೆಳ್ಳ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-046,Kannada,secondary_lateral_approximant,"[""ಸುಲಿ"", ""ಸುಳಿ""]",no_title_in_snapshot,"[""ಸುಲಿ"", ""ಸುಳಿ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-047,Kannada,secondary_lateral_approximant,"[""ಹಾಲು"", ""ಹಾಳು""]",partial_title_hit,"[""ಹಾಲು"", ""ಹಾಳು""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-049,Kannada,secondary_lateral_approximant,"[""ಹೊಲೆ"", ""ಹೊಳೆ""]",partial_title_hit,"[""ಹೊಲೆ"", ""ಹೊಳೆ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-050,Malayalam,secondary_lateral_approximant,"[""അല"", ""അള""]",all_titles_incomplete_decode,"[""അല"", ""അള""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-052,Malayalam,secondary_lateral_approximant,"[""അവൽ"", ""അവൾ""]",all_titles_incomplete_decode,"[""അവൽ"", ""അവൾ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-053,Malayalam,secondary_lateral_approximant,"[""കല"", ""കള""]",partial_title_hit,"[""കല"", ""കള""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-062,Malayalam,secondary_lateral_approximant,"[""പല്ലി"", ""പള്ളി""]",all_titles_incomplete_decode,"[""പല്ലി"", ""പള്ളി""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-064,Malayalam,secondary_lateral_approximant,"[""പാലം"", ""പാളം""]",partial_title_hit,"[""പാലം"", ""പാളം""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-065,Malayalam,secondary_lateral_approximant,"[""മല"", ""മഴ""]",all_titles_incomplete_decode,"[""മല"", ""മഴ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-067,Malayalam,secondary_lateral_approximant,"[""വല"", ""വള""]",all_titles_incomplete_decode,"[""വല"", ""വള""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-070,Malayalam,secondary_lateral_approximant,"[""വാള"", ""വാഴ""]",partial_title_hit,"[""വാള"", ""വാഴ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-071,Malayalam,secondary_lateral_approximant,"[""വാൽ"", ""വാൾ""]",all_titles_incomplete_decode,"[""വാൽ"", ""വാൾ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-078,Marathi,secondary_lateral_approximant,"[""चाल"", ""चाळ""]",all_titles_incomplete_decode,"[""चाल"", ""चाळ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-083,Marathi,secondary_lateral_approximant,"[""बल"", ""बळ""]",no_title_in_snapshot,"[""बल"", ""बळ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+SV-SEC-088,Sri Lankan Tamil,secondary_lateral_approximant,"[""நீலம்"", ""நீளம்""]",region_unverified,"[""நீலம்"", ""நீளம்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+ML-L02,Malayalam,secondary_lateral_approximant,"[""അല"", ""അള"", ""അഴ""]",all_titles_incomplete_decode,"[""അല"", ""അള"", ""അഴ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+ML-L03,Malayalam,secondary_lateral_approximant,"[""അലിയുക"", ""അളിയുക"", ""അഴിയുക""]",all_titles_incomplete_decode,"[""അലിയുക"", ""അളിയുക"", ""അഴിയുക""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+ML-L05,Malayalam,secondary_lateral_approximant,"[""തല്ലുക"", ""തള്ളുക""]",all_titles_incomplete_decode,"[""തല്ലുക"", ""തള്ളുക""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+ML-L08,Malayalam,secondary_lateral_approximant,"[""പൊലിയുക"", ""പൊളിയുക"", ""പൊഴിയുക""]",partial_title_hit,"[""പൊലിയുക"", ""പൊളിയുക"", ""പൊഴിയുക""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+ML-L09,Malayalam,secondary_lateral_approximant,"[""പൊലിക്കുക"", ""പൊളിക്കുക"", ""പൊഴിക്കുക""]",partial_title_hit,"[""പൊലിക്കുക"", ""പൊളിക്കുക"", ""പൊഴിക്കുക""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S003,Malayalam,secondary_lateral_approximant,"[""അമ്പലം"", ""അമ്പഴം""]",all_titles_incomplete_decode,"[""അമ്പലം"", ""അമ്പഴം""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S006,Malayalam,secondary_lateral_approximant,"[""ആലം"", ""ആഴം""]",all_titles_incomplete_decode,"[""ആലം"", ""ആഴം""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S013,Malayalam,secondary_lateral_approximant,"[""ഉലുവ"", ""ഉഴുവ""]",all_titles_incomplete_decode,"[""ഉലുവ"", ""ഉഴുവ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S032,Malayalam,secondary_lateral_approximant,"[""കാലൻ"", ""കാളൻ""]",all_titles_incomplete_decode,"[""കാലൻ"", ""കാളൻ""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S033,Malayalam,secondary_lateral_approximant,"[""കുളമ്പ്"", ""കുഴമ്പ്""]",all_titles_incomplete_decode,"[""കുളമ്പ്"", ""കുഴമ്പ്""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S060,Malayalam,secondary_lateral_approximant,"[""തലം"", ""തളം""]",all_titles_incomplete_decode,"[""തലം"", ""തളം""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S066,Malayalam,secondary_lateral_approximant,"[""തുലയുക"", ""തുഴയുക""]",all_titles_incomplete_decode,"[""തുലയുക"", ""തുഴയുക""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S068,Malayalam,secondary_lateral_approximant,"[""തൊലി"", ""തൊഴി""]",all_titles_incomplete_decode,"[""തൊലി"", ""തൊഴി""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S078,Malayalam,secondary_lateral_approximant,"[""നാളി"", ""നാഴി""]",all_titles_incomplete_decode,"[""നാളി"", ""നാഴി""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S092,Malayalam,secondary_lateral_approximant,"[""വലയം"", ""വളയം""]",all_titles_incomplete_decode,"[""വലയം"", ""വളയം""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S105,Indian Tamil,secondary_lateral_approximant,"[""அகல்"", ""அகழ்""]",all_titles_incomplete_decode,"[""அகல்"", ""அகழ்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S106,Indian Tamil,secondary_lateral_approximant,"[""அலி"", ""அளி""]",all_titles_incomplete_decode,"[""அலி"", ""அளி""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session
+GEM-S108,Indian Tamil,secondary_lateral_approximant,"[""வால்"", ""வாழ்""]",all_titles_incomplete_decode,"[""வால்"", ""வாழ்""]",P2_secondary,commons_counterpart_retry_or_volunteer_matched_session

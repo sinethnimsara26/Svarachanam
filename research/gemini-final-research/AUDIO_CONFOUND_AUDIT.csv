@@ -1,0 +1,93 @@
+group_id,candidate_id,tier,words,asset_ids,same_credited_speaker,session_confirmed,duration_span_s,active_rms_span_db,lead_silence_span_s,confound_flags,review_priority,production_scored_ready
+SV-NAS-011+AUD-048+AUD-047,SV-NAS-011,V2,என் / எண்,AUD-048;AUD-047,true,false,0.279,0.65,0.04,duration_cue_risk_0.279s,medium,false
+SV-NAS-028+WC-138575626+WC-135875539,SV-NAS-028,V1,பனி / பணி,WC-138575626;WC-135875539,true,false,0.165,6.56,0.08,loudness_leak_risk_6.56dB,high,false
+SV-NAS-044+AUD-006+AUD-005,SV-NAS-044,V1,ಅನ್ನ / ಅಣ್ಣ,AUD-006;AUD-005,true,false,0.08,0.67,0.0,low_objective_confound_risk,high,false
+SV-NAS-082+WC-185186712+WC-182423038,SV-NAS-082,V2,ആന / ആണ,WC-185186712;WC-182423038,true,false,0.029,3.73,0.0,low_objective_confound_risk,medium,false
+SV-NAS-087+AUD-010+AUD-009,SV-NAS-087,V1,എന്ന / എണ്ണ,AUD-010;AUD-009,true,false,0.027,2.72,0.02,low_objective_confound_risk,high,false
+SV-NAS-087+AUD-010+AUD-030,SV-NAS-087,V1,എന്ന / എണ്ണ,AUD-010;AUD-030,false,false,0.172,6.47,0.1,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_6.47dB,medium,false
+SV-NAS-087+AUD-031+AUD-009,SV-NAS-087,V1,എന്ന / എണ്ണ,AUD-031;AUD-009,false,false,0.17,3.19,0.08,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-087+AUD-031+AUD-030,SV-NAS-087,V1,എന്ന / എണ്ണ,AUD-031;AUD-030,true,false,0.025,6.94,0.0,loudness_leak_risk_6.94dB,high,false
+SV-NAS-088+AUD-010+AUD-011+AUD-009,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-010;AUD-011;AUD-009,true,false,0.032,2.72,0.06,low_objective_confound_risk,medium,false
+SV-NAS-088+AUD-010+AUD-011+AUD-030,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-010;AUD-011;AUD-030,false,false,0.177,6.47,0.1,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_6.47dB,medium,false
+SV-NAS-088+AUD-010+AUD-032+AUD-009,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-010;AUD-032;AUD-009,false,false,0.282,3.29,0.16,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.282s;lead_silence_cue_0.16s,medium,false
+SV-NAS-088+AUD-010+AUD-032+AUD-030,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-010;AUD-032;AUD-030,false,false,0.282,7.04,0.16,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_7.04dB;duration_cue_risk_0.282s;lead_silence_cue_0.16s,medium,false
+SV-NAS-088+AUD-031+AUD-011+AUD-009,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-031;AUD-011;AUD-009,false,false,0.202,3.19,0.08,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-088+AUD-031+AUD-011+AUD-030,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-031;AUD-011;AUD-030,false,false,0.202,6.94,0.04,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_6.94dB,medium,false
+SV-NAS-088+AUD-031+AUD-032+AUD-009,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-031;AUD-032;AUD-009,false,false,0.255,3.29,0.14,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.255s,medium,false
+SV-NAS-088+AUD-031+AUD-032+AUD-030,SV-NAS-088,F,എന്ന / എന്നെ / എണ്ണ,AUD-031;AUD-032;AUD-030,true,false,0.11,7.04,0.06,loudness_leak_risk_7.04dB,medium,false
+SV-NAS-090+AUD-011+AUD-010,SV-NAS-090,F,എന്നെ / എന്ന,AUD-011;AUD-010,true,false,0.005,2.56,0.06,low_objective_confound_risk,medium,false
+SV-NAS-090+AUD-011+AUD-031,SV-NAS-090,F,എന്നെ / എന്ന,AUD-011;AUD-031,false,false,0.202,3.03,0.04,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-090+AUD-032+AUD-010,SV-NAS-090,F,എന്നെ / എന്ന,AUD-032;AUD-010,false,false,0.282,0.57,0.16,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.282s;lead_silence_cue_0.16s,medium,false
+SV-NAS-090+AUD-032+AUD-031,SV-NAS-090,F,എന്നെ / എന്ന,AUD-032;AUD-031,true,false,0.085,0.1,0.06,low_objective_confound_risk,medium,false
+SV-NAS-095+AUD-034+AUD-033,SV-NAS-095,V1,കന്നി / കണ്ണി,AUD-034;AUD-033,true,false,0.017,3.11,0.0,low_objective_confound_risk,high,false
+SV-NAS-096+AUD-042+AUD-033,SV-NAS-096,F,പന്നി / കണ്ണി,AUD-042;AUD-033,true,false,0.085,2.74,0.0,low_objective_confound_risk,medium,false
+SV-NAS-097+AUD-042+AUD-034+AUD-033,SV-NAS-097,F,പന്നി / കന്നി / കണ്ണി,AUD-042;AUD-034;AUD-033,true,false,0.103,5.85,0.0,loudness_leak_risk_5.85dB,medium,false
+SV-NAS-099+AUD-042+AUD-034,SV-NAS-099,F,പന്നി / കന്നി,AUD-042;AUD-034,true,false,0.103,5.85,0.0,loudness_leak_risk_5.85dB,medium,false
+SV-NAS-100+AUD-039+AUD-038,SV-NAS-100,V1,കാനം / കാണം,AUD-039;AUD-038,true,false,0.017,0.16,0.0,low_objective_confound_risk,high,false
+SV-NAS-109+AUD-013+AUD-012,SV-NAS-109,V1,പനി / പണി,AUD-013;AUD-012,true,false,0.011,0.4,0.0,low_objective_confound_risk,high,false
+SV-NAS-109+AUD-013+AUD-040,SV-NAS-109,V1,പനി / പണി,AUD-013;AUD-040,false,false,0.18,2.31,0.02,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-109+AUD-041+AUD-012,SV-NAS-109,V1,പനി / പണി,AUD-041;AUD-012,false,false,0.263,1.77,0.08,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.263s,medium,false
+SV-NAS-109+AUD-041+AUD-040,SV-NAS-109,V1,പനി / പണി,AUD-041;AUD-040,true,false,0.093,4.48,0.06,loudness_leak_risk_4.48dB,high,false
+SV-NAS-114+AUD-018+AUD-014,SV-NAS-114,V1,മനം / മണം,AUD-018;AUD-014,true,false,0.469,5.73,0.0,loudness_leak_risk_5.73dB;duration_cue_risk_0.469s;AUD-018:abrupt_onset,high,false
+SV-NAS-114+AUD-018+AUD-022,SV-NAS-114,V1,മനം / മണം,AUD-018;AUD-022,false,false,0.535,5.17,0.0,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_5.17dB;duration_cue_risk_0.535s;AUD-018:abrupt_onset,medium,false
+SV-NAS-114+AUD-018+AUD-043,SV-NAS-114,V1,മനം / മണം,AUD-018;AUD-043,false,false,0.669,3.99,0.0,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.669s;AUD-018:abrupt_onset,medium,false
+SV-NAS-114+AUD-026+AUD-014,SV-NAS-114,V1,മനം / മണം,AUD-026;AUD-014,false,false,0.077,2.6,0.04,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-114+AUD-026+AUD-022,SV-NAS-114,V1,മനം / മണം,AUD-026;AUD-022,true,false,0.011,2.04,0.0,low_objective_confound_risk,high,false
+SV-NAS-114+AUD-026+AUD-043,SV-NAS-114,V1,മനം / മണം,AUD-026;AUD-043,false,false,0.123,0.86,0.02,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-114+AUD-044+AUD-014,SV-NAS-114,V1,മനം / മണം,AUD-044;AUD-014,false,false,0.115,3.43,0.02,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-114+AUD-044+AUD-022,SV-NAS-114,V1,മനം / മണം,AUD-044;AUD-022,false,false,0.048,2.87,0.02,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-114+AUD-044+AUD-043,SV-NAS-114,V1,മനം / മണം,AUD-044;AUD-043,true,false,0.085,1.69,0.0,low_objective_confound_risk,high,false
+SV-NAS-115+AUD-017+AUD-015,SV-NAS-115,F,മന / മണി,AUD-017;AUD-015,true,false,0.001,3.39,0.02,low_objective_confound_risk,medium,false
+SV-NAS-115+AUD-017+AUD-023,SV-NAS-115,F,മന / മണി,AUD-017;AUD-023,false,false,0.086,7.44,0.02,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_7.44dB,medium,false
+SV-NAS-115+AUD-025+AUD-015,SV-NAS-115,F,മന / മണി,AUD-025;AUD-015,false,false,0.045,0.67,0.04,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-115+AUD-025+AUD-023,SV-NAS-115,F,മന / മണി,AUD-025;AUD-023,true,false,0.131,3.38,0.0,low_objective_confound_risk,medium,false
+SV-NAS-116+AUD-019+AUD-016,SV-NAS-116,V2,മന്ന് / മണ്ണ്,AUD-019;AUD-016,true,false,0.107,1.18,0.0,low_objective_confound_risk,medium,false
+SV-NAS-116+AUD-019+AUD-024,SV-NAS-116,V2,മന്ന് / മണ്ണ്,AUD-019;AUD-024,false,false,0.032,0.42,0.0,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-116+AUD-027+AUD-016,SV-NAS-116,V2,മന്ന് / മണ്ണ്,AUD-027;AUD-016,false,false,0.109,1.65,0.0,mixed_or_unconfirmed_speaker_credit,medium,false
+SV-NAS-116+AUD-027+AUD-024,SV-NAS-116,V2,മന്ന് / മണ്ണ്,AUD-027;AUD-024,true,false,0.029,0.05,0.0,low_objective_confound_risk,medium,false
+SV-NAS-117+AUD-020+AUD-021,SV-NAS-117,F,വനം / വേണം,AUD-020;AUD-021,true,false,0.197,1.21,0.02,low_objective_confound_risk,medium,false
+SV-NAS-118+AUD-029+AUD-028,SV-NAS-118,V1,വാനം / വാണം,AUD-029;AUD-028,true,false,0.0,0.24,0.0,low_objective_confound_risk,high,false
+SV-NAS-141+AUD-004+AUD-003,SV-NAS-141,V1,मन / मण,AUD-004;AUD-003,true,false,0.0,1.78,0.0,low_objective_confound_risk,high,false
+SV-SEC-018+WC-135875475+WC-138575531,SV-SEC-018,V1,பல்லி / பள்ளி,WC-135875475;WC-138575531,true,false,0.139,9.29,0.08,loudness_leak_risk_9.29dB,high,false
+SV-SEC-048+AUD-007+AUD-008,SV-SEC-048,V1,ಹುಲಿ / ಹುಳಿ,AUD-007;AUD-008,true,false,0.149,0.58,0.0,low_objective_confound_risk,high,false
+SV-SEC-054+AUD-035+AUD-036,SV-SEC-054,V1,കലി / കളി,AUD-035;AUD-036,true,false,0.06,4.74,0.04,loudness_leak_risk_4.74dB,high,false
+SV-SEC-055+AUD-035+AUD-036+AUD-037,SV-SEC-055,V2,കലി / കളി / കഴി,AUD-035;AUD-036;AUD-037,true,false,0.085,6.57,0.04,loudness_leak_risk_6.57dB,medium,false
+ML-N01+WC-182186977+WC-181898270,ML-N01,V1,എന്നുക / എണ്ണുക,WC-182186977;WC-181898270,true,false,0.099,0.28,0.0,low_objective_confound_risk,high,false
+ML-N02+WC-181439838+WC-181439366,ML-N02,V1,ലവനം / ലവണം,WC-181439838;WC-181439366,true,false,0.04,2.25,0.0,low_objective_confound_risk,high,false
+ML-N03+AUD-020+WC-181949097,ML-N03,V1,വനം / വണം,AUD-020;WC-181949097,true,false,0.021,3.04,0.0,low_objective_confound_risk,high,false
+ML-N04+WC-183754180+WC-183753995,ML-N04,V1,ആപനം / ആപണം,WC-183754180;WC-183753995,true,false,0.008,5.47,0.0,loudness_leak_risk_5.47dB,high,false
+ML-N05+WC-131703661+WC-131703640,ML-N05,V1,കാന / കാണ,WC-131703661;WC-131703640,true,false,0.0,2.17,0.02,low_objective_confound_risk,high,false
+ML-N06+WC-128983236+WC-130147037,ML-N06,V2,ഞാൻ / ഞാൺ,WC-128983236;WC-130147037,true,false,0.171,7.84,0.08,loudness_leak_risk_7.84dB,medium,false
+ML-N12+WC-183007685+WC-181109581,ML-N12,V1,തനിക്കുക / തണിക്കുക,WC-183007685;WC-181109581,true,false,0.067,0.21,0.0,low_objective_confound_risk,high,false
+ML-N14+WC-183219100+WC-183219001,ML-N14,V1,ഭാനം / ഭാണം,WC-183219100;WC-183219001,true,false,0.016,2.45,0.0,low_objective_confound_risk,high,false
+ML-L01+WC-182217602+WC-182217630+WC-182217658,ML-L01,V1,ഒലിക്കുക / ഒളിക്കുക / ഒഴിക്കുക,WC-182217602;WC-182217630;WC-182217658,true,false,0.045,3.81,0.04,low_objective_confound_risk,high,false
+ML-L04+WC-182183409+WC-182183655,ML-L04,V1,എല്ല് / എള്ള്,WC-182183409;WC-182183655,true,false,0.096,2.37,0.0,low_objective_confound_risk,high,false
+ML-L04+WC-182183409+WC-129753044,ML-L04,V1,എല്ല് / എള്ള്,WC-182183409;WC-129753044,false,false,0.24,0.47,0.0,mixed_or_unconfirmed_speaker_credit,medium,false
+GEM-GRP-065,SV-NAS-005,V1,ஆனை / ஆணை,GEM-A101;GEM-A102,false,false,0.28,0.95,0.08,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.28s,medium,false
+GEM-GRP-066,SV-NAS-036,V1,மனம் / மணம்,GEM-A103;WC-135875519,false,false,0.664,10.51,0.68,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_10.51dB;duration_cue_risk_0.664s;lead_silence_cue_0.68s;GEM-A103:clipping,medium,false
+GEM-GRP-067,SV-NAS-124,V1,कोन / कोण,GEM-A104;GEM-A105,false,false,0.085,4.13,0.0,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_4.13dB,medium,false
+GEM-GRP-068,ML-N11,V1,ആനി / ആണി,GEM-A106;WC-182423124,true,false,0.016,1.71,0.02,low_objective_confound_risk,high,false
+GEM-GRP-069,ML-N13,V1,വയനം / വയണം,GEM-A107;GEM-A108,true,false,0.056,1.27,0.0,low_objective_confound_risk,high,false
+GEM-GRP-070,SV-SEC-045,V1,ಮಲೆ / ಮಳೆ,GEM-A109;GEM-A110,true,false,0.072,6.5,0.02,loudness_leak_risk_6.5dB,high,false
+GEM-GRP-071,SV-SEC-013,V1,தலை / தளை / தழை,GEM-A111;AUD-057;AUD-058,false,false,0.376,5.19,0.38,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_5.19dB;duration_cue_risk_0.376s;lead_silence_cue_0.38s;AUD-057:clipping,medium,false
+GEM-GRP-072,SV-SEC-001,V1,அலகு / அழகு,GEM-A112;GEM-A113,true,false,0.168,6.35,0.08,loudness_leak_risk_6.35dB,high,false
+GEM-GRP-073,SV-SEC-009,V1,காலை / காளை,GEM-A114;GEM-A115,true,false,0.0,4.25,0.02,loudness_leak_risk_4.25dB,high,false
+GEM-GRP-074,SV-SEC-017,V1,பலம் / பழம்,GEM-A116;GEM-A117,true,false,0.151,5.33,0.08,loudness_leak_risk_5.33dB,high,false
+GEM-GRP-075,SV-SEC-020,V1,மலை / மழை,GEM-A118;GEM-A119,true,false,0.068,0.12,0.02,low_objective_confound_risk,high,false
+GEM-GRP-076,IN-L02,V1,ஆல் / ஆள்,GEM-A120;GEM-A121,true,false,0.026,4.07,0.0,loudness_leak_risk_4.07dB,high,false
+GEM-GRP-077,SV-SEC-056,V1,കല്ല് / കള്ള്,GEM-A122;GEM-A123,true,false,0.017,4.28,0.04,loudness_leak_risk_4.28dB,high,false
+GEM-GRP-078,SV-SEC-057,V1,കിളി / കിഴി,GEM-A124;GEM-A125,true,false,0.0,2.96,0.08,low_objective_confound_risk,high,false
+GEM-GRP-079,SV-SEC-058,V1,കുലം / കുളം,GEM-A126;GEM-A127,true,false,0.033,6.48,0.0,loudness_leak_risk_6.48dB,high,false
+GEM-GRP-080,SV-SEC-059,V1,കുളി / കുഴി,GEM-A128;GEM-A129,true,false,0.186,2.86,0.02,low_objective_confound_risk,high,false
+GEM-GRP-081,SV-SEC-061,V1,നീലം / നീളം,GEM-A130;GEM-A131,true,false,0.103,6.6,0.04,loudness_leak_risk_6.6dB,high,false
+GEM-GRP-082,ML-L06,V1,കുളിക്കുക / കുഴിക്കുക,WC-132828674;GEM-A132,true,false,0.085,1.63,0.0,low_objective_confound_risk,high,false
+GEM-GRP-083,ML-L07,V1,ആൽ / ആൾ,GEM-A133;WC-129008558,false,false,0.281,0.11,0.04,mixed_or_unconfirmed_speaker_credit;duration_cue_risk_0.281s,medium,false
+GEM-GRP-084,SV-SEC-075,V1,काल / काळ,GEM-A134;GEM-A135,false,false,0.085,7.26,0.0,mixed_or_unconfirmed_speaker_credit;loudness_leak_risk_7.26dB,medium,false
+GEM-GRP-085,GEM-N004,V1,ഈനം / ഈണം,GEM-A136;GEM-A137,true,false,0.011,1.98,0.02,low_objective_confound_risk,high,false
+GEM-GRP-086,GEM-N008,V1,കൂന് / കൂണ്,GEM-A138;GEM-A139,true,false,0.085,1.11,0.04,low_objective_confound_risk,high,false
+GEM-GRP-087,GEM-S007,V1,ആലി / ആളി / ആഴി,GEM-A140;GEM-A141;GEM-A142,true,false,0.091,2.41,0.02,low_objective_confound_risk,high,false
+GEM-GRP-088,GEM-S029,V1,കലം / കളം,GEM-A146;GEM-A147,true,false,0.025,2.22,0.02,low_objective_confound_risk,high,false
+GEM-GRP-089,GEM-S030,V1,കളിക്കുക / കഴിക്കുക,GEM-A148;GEM-A149,true,false,0.0,2.19,0.04,low_objective_confound_risk,high,false
+GEM-GRP-090,GEM-S034,V1,കൊല്ലുക / കൊള്ളുക,GEM-A150;GEM-A151,true,false,0.085,1.98,0.02,low_objective_confound_risk,high,false
+GEM-GRP-091,GEM-S081,V1,പുല്ല് / പുള്ള്,GEM-A152;GEM-A153,true,false,0.068,1.6,0.0,low_objective_confound_risk,high,false
+GEM-GRP-092,GEM-S085,V1,മുല / മുള / മുഴ,GEM-A143;GEM-A144;GEM-A145,true,false,0.025,1.0,0.06,low_objective_confound_risk,high,false

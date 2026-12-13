@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/sinethnimsara26/Svarachanam",
+  "branch": "research/gemini-handoff",
+  "pinned_commit": "1d56555c86835fcb295eef753672b715991af2c9",
+  "immutable_baseline_path": "research/final-phonetic-audit-closeout",
+  "continuation_output_path": "research/gemini-final-research",
+  "baseline_sha256sums_entries": 302,
+  "baseline_audio_originals": 100,
+  "baseline_audio_review_derivatives": 100,
+  "note": "Baseline treated as immutable; all continuation updates are emitted as mergeable delta + merged canonical views."
+}

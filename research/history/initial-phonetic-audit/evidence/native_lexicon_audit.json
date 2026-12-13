@@ -1,0 +1,897 @@
+{
+  "generated_utc": "2026-12-12T13:20:22.849294+00:00",
+  "native_wiktionary": {
+    "kn": {
+      "ಅನೆ": {
+        "exists": false
+      },
+      "ಎನೆ": {
+        "exists": false
+      },
+      "ಕನೆ": {
+        "exists": false
+      },
+      "ಕನ್ನಿ": {
+        "exists": false
+      },
+      "ಗುನಿ": {
+        "exists": false
+      },
+      "ತಾನ": {
+        "exists": false
+      },
+      "ಅಣು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಅಣು",
+        "excerpt": ""
+      },
+      "ಅಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಅಣೆ",
+        "excerpt": ""
+      },
+      "ಅನು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಅನು",
+        "excerpt": ""
+      },
+      "ಆಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಆಣೆ",
+        "excerpt": ""
+      },
+      "ಎಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಎಣೆ",
+        "excerpt": ""
+      },
+      "ಎಳೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಎಳೆ",
+        "excerpt": ""
+      },
+      "ಏಣು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಏಣು",
+        "excerpt": ""
+      },
+      "ಕಣಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಣಿ",
+        "excerpt": ""
+      },
+      "ಕಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಣೆ",
+        "excerpt": ""
+      },
+      "ಕಣ್ಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಣ್ಣ",
+        "excerpt": ""
+      },
+      "ಕಣ್ಣಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಣ್ಣಿ",
+        "excerpt": ""
+      },
+      "ಕನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕನ",
+        "excerpt": ""
+      },
+      "ಕನಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕನಿ",
+        "excerpt": ""
+      },
+      "ಕನ್ನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕನ್ನ",
+        "excerpt": ""
+      },
+      "ಕಲ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಲ",
+        "excerpt": ""
+      },
+      "ಕಲೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಲೆ",
+        "excerpt": ""
+      },
+      "ಕಳ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಳ",
+        "excerpt": ""
+      },
+      "ಕಳಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಳಿ",
+        "excerpt": ""
+      },
+      "ಕಳೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಳೆ",
+        "excerpt": ""
+      },
+      "ಕಾಳು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕಾಳು",
+        "excerpt": ""
+      },
+      "ಕೋನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕೋನ",
+        "excerpt": ""
+      },
+      "ಕೋಳು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಕೋಳು",
+        "excerpt": ""
+      },
+      "ಗಾಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಗಾಣ",
+        "excerpt": ""
+      },
+      "ಗಾನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಗಾನ",
+        "excerpt": ""
+      },
+      "ಗುಣಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಗುಣಿ",
+        "excerpt": ""
+      },
+      "ಚಿಣ್ಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಚಿಣ್ಣ",
+        "excerpt": ""
+      },
+      "ಜಾಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಜಾಣ",
+        "excerpt": ""
+      },
+      "ಜಾನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಜಾನ",
+        "excerpt": ""
+      },
+      "ತಣಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ತಣಿ",
+        "excerpt": ""
+      },
+      "ತಣು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ತಣು",
+        "excerpt": ""
+      },
+      "ತನಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ತನಿ",
+        "excerpt": ""
+      },
+      "ತನು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ತನು",
+        "excerpt": ""
+      },
+      "ತಳೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ತಳೆ",
+        "excerpt": ""
+      },
+      "ತಾಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ತಾಣ",
+        "excerpt": ""
+      },
+      "ನಾಣು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ನಾಣು",
+        "excerpt": ""
+      },
+      "ನೀಲ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ನೀಲ",
+        "excerpt": ""
+      },
+      "ನೀಳ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ನೀಳ",
+        "excerpt": ""
+      },
+      "ಪಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಪಣೆ",
+        "excerpt": ""
+      },
+      "ಪನೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಪನೆ",
+        "excerpt": ""
+      },
+      "ಬಾಲು": {
+        "exists": false
+      },
+      "ಮಾಣ": {
+        "exists": false
+      },
+      "ಮುಣಿ": {
+        "exists": false
+      },
+      "ಮೇನ": {
+        "exists": false
+      },
+      "ಸುನ್ನ": {
+        "exists": false
+      },
+      "ಹನ": {
+        "exists": false
+      },
+      "ಹೇಣು": {
+        "exists": false
+      },
+      "ಬಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಣ",
+        "excerpt": ""
+      },
+      "ಬನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬನ",
+        "excerpt": ""
+      },
+      "ಬನ್ನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬನ್ನ",
+        "excerpt": ""
+      },
+      "ಬಲಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಲಿ",
+        "excerpt": ""
+      },
+      "ಬಲೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಲೆ",
+        "excerpt": ""
+      },
+      "ಬಳಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಳಿ",
+        "excerpt": ""
+      },
+      "ಬಳೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಳೆ",
+        "excerpt": ""
+      },
+      "ಬಾಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಾಣ",
+        "excerpt": ""
+      },
+      "ಬಾನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಬಾನ",
+        "excerpt": ""
+      },
+      "ಮಣ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಮಣ",
+        "excerpt": ""
+      },
+      "ಮಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಮಣೆ",
+        "excerpt": ""
+      },
+      "ಮನಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಮನಿ",
+        "excerpt": ""
+      },
+      "ಮಾನ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಮಾನ",
+        "excerpt": ""
+      },
+      "ಮುನಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಮುನಿ",
+        "excerpt": ""
+      },
+      "ಸುಲಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಸುಲಿ",
+        "excerpt": ""
+      },
+      "ಸುಳಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಸುಳಿ",
+        "excerpt": "ಸುಲಿ"
+      },
+      "ಹಣಿ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಹಣಿ",
+        "excerpt": ""
+      },
+      "ಹಣೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಹಣೆ",
+        "excerpt": "ಚಿತ್ರ:ಹಣೆ'"
+      },
+      "ಹನೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಹನೆ",
+        "excerpt": ""
+      },
+      "ಹಾಳು": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಹಾಳು",
+        "excerpt": ""
+      },
+      "ಹೊಲೆ": {
+        "exists": true,
+        "url": "https://kn.wiktionary.org/wiki/ಹೊಲೆ",
+        "excerpt": ""
+      }
+    },
+    "ml": {
+      "അലക്കാം": {
+        "exists": false
+      },
+      "അളക്കാം": {
+        "exists": false
+      },
+      "ആണു്": {
+        "exists": false
+      },
+      "ഇന": {
+        "exists": false
+      },
+      "തിന്ന": {
+        "exists": false
+      },
+      "നിന്നാൽ": {
+        "exists": false
+      },
+      "പനം": {
+        "exists": false
+      },
+      "പെന്ന്": {
+        "exists": false
+      },
+      "വീന": {
+        "exists": false
+      },
+      "അണ്ണം": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/അണ്ണം",
+        "excerpt": ""
+      },
+      "അണൽ": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/അണൽ",
+        "excerpt": ""
+      },
+      "ആണ": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/ആണ",
+        "excerpt": ""
+      },
+      "ഊൻ": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/ഊൻ",
+        "excerpt": ""
+      },
+      "കണം": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/കണം",
+        "excerpt": ""
+      },
+      "കന്ന്": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/കന്ന്",
+        "excerpt": ""
+      },
+      "കാണം": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/കാണം",
+        "excerpt": ""
+      },
+      "കാനം": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/കാനം",
+        "excerpt": ""
+      },
+      "ചുന": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/ചുന",
+        "excerpt": ""
+      },
+      "പണ": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/പണ",
+        "excerpt": ""
+      },
+      "പാളം": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/പാളം",
+        "excerpt": ""
+      },
+      "പേൺ": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/പേൺ",
+        "excerpt": ""
+      },
+      "മണ": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/മണ",
+        "excerpt": ""
+      },
+      "മനം": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/മനം",
+        "excerpt": ""
+      },
+      "വിള": {
+        "exists": true,
+        "url": "https://ml.wiktionary.org/wiki/വിള",
+        "excerpt": ""
+      }
+    },
+    "mr": {
+      "आन": {
+        "exists": false
+      },
+      "कन": {
+        "exists": false
+      },
+      "कल": {
+        "exists": false
+      },
+      "कळा": {
+        "exists": false
+      },
+      "काना": {
+        "exists": false
+      },
+      "काला": {
+        "exists": false
+      },
+      "खण": {
+        "exists": false
+      },
+      "खन": {
+        "exists": false
+      },
+      "खान": {
+        "exists": false
+      },
+      "गन": {
+        "exists": false
+      },
+      "गाळ": {
+        "exists": false
+      },
+      "घण": {
+        "exists": false
+      },
+      "घन": {
+        "exists": false
+      },
+      "जण": {
+        "exists": false
+      },
+      "तण": {
+        "exists": false
+      },
+      "तन": {
+        "exists": false
+      },
+      "तल": {
+        "exists": false
+      },
+      "तळ": {
+        "exists": false
+      },
+      "तान": {
+        "exists": false
+      },
+      "दाना": {
+        "exists": false
+      },
+      "धणी": {
+        "exists": false
+      },
+      "नाणी": {
+        "exists": false
+      },
+      "नानी": {
+        "exists": false
+      },
+      "पन": {
+        "exists": false
+      },
+      "पल": {
+        "exists": false
+      },
+      "पळ": {
+        "exists": false
+      },
+      "पाण": {
+        "exists": false
+      },
+      "पानी": {
+        "exists": false
+      },
+      "पायली": {
+        "exists": false
+      },
+      "पायळी": {
+        "exists": false
+      },
+      "पाली": {
+        "exists": false
+      },
+      "फणा": {
+        "exists": false
+      },
+      "फना": {
+        "exists": false
+      },
+      "मण": {
+        "exists": false
+      },
+      "मणी": {
+        "exists": false
+      },
+      "मनी": {
+        "exists": false
+      },
+      "मळा": {
+        "exists": false
+      },
+      "माण": {
+        "exists": false
+      },
+      "माल": {
+        "exists": false
+      },
+      "रानी": {
+        "exists": false
+      },
+      "वण": {
+        "exists": false
+      },
+      "वन": {
+        "exists": false
+      },
+      "वाण": {
+        "exists": false
+      },
+      "गण": {
+        "exists": true,
+        "url": "https://mr.wiktionary.org/wiki/गण",
+        "excerpt": "शब्दार्थ :जात, वर्ग, सेवक, भक्त‌ इ. समुदाय अधिक माहिती : पद्य रचनेत तीन तीन अक्षरांचे किंवा चार चार मात्रांचे जे गठ केलेले आहेत ते उदा. मालिनी वृत्तांत नगण,मगण,यगण, असे गण.(फलज्योतिषांत) जन्मनक्षत्रानुरोधाने देव, मनुष्य,"
+      },
+      "जन": {
+        "exists": true,
+        "url": "https://mr.wiktionary.org/wiki/जन",
+        "excerpt": "शब्दार्थ : लोक,मनुष्य अधिक माहिती : समानार्थी शब्द : इतर भाषेत उच्चार :इंग्रजी -People ,हिंदी -जन"
+      },
+      "वान": {
+        "exists": false
+      },
+      "वेल": {
+        "exists": false
+      },
+      "सन": {
+        "exists": false
+      },
+      "हीण": {
+        "exists": false
+      }
+    },
+    "ta": {
+      "இன்னாள்": {
+        "exists": false
+      },
+      "உண்ணு": {
+        "exists": false
+      },
+      "எண்ண": {
+        "exists": false
+      },
+      "பண்ணி": {
+        "exists": false
+      },
+      "பண்மை": {
+        "exists": false
+      },
+      "அண்ணம்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/அண்ணம்",
+        "excerpt": ""
+      },
+      "அனி": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/அனி",
+        "excerpt": "கனி என்பதன் பொருள் பழம் ஆகும் நாம் உண்ணும் உணவு பழம்"
+      },
+      "அளை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/அளை",
+        "excerpt": "அளை (பெ)  தயிர். (பிங். ) மோர் செம்புற் றீயலி னின்னளைப்புளித்து (புறநா. 119, 3). வெண்ணெய் புற்று அளைப்பிரியா வரவு (தேவா. 990, 4) பொந்து குகை புலி சேர்ந்து போகிய கல் அளை போல (புறநா. 86) அளைச்செறி யிரும்புலி (சீவக. 1851). "
+      },
+      "இந்நாள்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/இந்நாள்",
+        "excerpt": "இந்நாள், பெயர்ச்சொல்.  இன்று, இந்த நாள்  ஆங்கிலம்  today  இந்நாள் = இ + நாள்  இந்நாள் ஒரு பொன்னாள் எனும் மொழியுடன் - திரைப்பாடல் உன்னைக் கண்டேன் இந்நாள் பொன்னாள் - திரைப்பாடல் (இலக்கியப் பயன்பாடு)  (இலக்கணப் பயன்பாடு)   "
+      },
+      "கணை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/கணை",
+        "excerpt": "கணை(பெ)  அம்பு -  கனை பேழை - கணை   ஏவுகணை  {}}:"
+      },
+      "கலி": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/கலி",
+        "excerpt": "கலி(பெ)  கடல் கலித்தொகை என்னும் நூல் கலிகாலம் (உ)  ஆரவாரமான (வி)  உருவாக்கு  ஆங்கிலம்: sea Kali yuga clamourous create, produce  ...  (இலக்கியப் பயன்பாடு) பழமழைக் கலித்த புதுப்புன வரகின் (பொருள்: கலித்த=உருவாக்கிய, குறுந"
+      },
+      "கழை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/கழை",
+        "excerpt": "பெயர்ச்சொல்  நட்பினால், பிறரின் வருத்தத்தைத் தாங்குதல் மூங்கில். (திவா.) மூங்கில் குழாய் பெய் தீந்தயிர் (மலை படு. 523) வேய்ங்குழல், புல்லாங்குழல் கண்ணன் மலர்வாய்க் கழையெறிந்து (சிவப். பிரபந். வெங்கையு. 98) ஓடக்கோல் கழைநி"
+      },
+      "தண்மை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/தண்மை",
+        "excerpt": "தண்மை(பெ)  குளிர்ச்சி  ஆங்கிலம்: coolness  : தன்மை - தண்மை"
+      },
+      "திண்மை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/திண்மை",
+        "excerpt": "திண்மை(பெ)  வலிமை, உறுதி  strength, rigidity, hardness ஆங்கிலம்  ஆதாரம் ---> தமிழக அரசு பாடப்புத்தகம் - (8ம் வகுப்பு - பக்கம் 369-372 = மின்நூல் வடிவம்) - திண்மை"
+      },
+      "தின்மை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/தின்மை",
+        "excerpt": ""
+      },
+      "துனி": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/துனி",
+        "excerpt": "துனி, பெயர்ச்சொல்.  பிணக்கு ஊடல் ஒரு வித சண்டை"
+      },
+      "நானம்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/நானம்",
+        "excerpt": "நானம் (பெ)  ஞானம் ஸ்நானம்; சுத்தி செய்தற்கு நீரில் மூழ்குகை வாசனைப்பண்டம் நானங் கலந்திழியு நன்மலைமேல்வாலருவி (ஐந். ஐம். 13). வாசனைப்பொடி நலத்தகு நானநின் றிடிக்கு நல்லவர்(சீவக. 92). கஸ்தூரி நானங்கமழுங் கதுப்பினாய் (நாலடி,"
+      },
+      "பட்டினம்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/பட்டினம்",
+        "excerpt": ""
+      },
+      "பணித்தல்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/பணித்தல்",
+        "excerpt": ""
+      },
+      "பணை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/பணை",
+        "excerpt": "பருத்தல் பிழைத்தல் பழனம் முரசு மரக்கோடு வரிசை  புரவியின் பந்தி (குதிரை அணிவகுப்பு) பணை, பெயர்ச்சொல்.  குதிரை கட்டும் முளை (\"பணை முனிந்து கால் இயல் புரவி ஆலும்\" -புறநானூறு 178) கொல்லன் பட்டடை பணை, (உரிச்சொல்).  பிழைத்தல் "
+      },
+      "பனம்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/பனம்",
+        "excerpt": "பனம் (பெ)   (ஆங்கி)  -  the fruit of a palm  {ஆதாரம்} --->  சென்னை இணையப் பேரகரமுதலி     (பணம்) - (பனம்)"
+      },
+      "பனித்தல்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/பனித்தல்",
+        "excerpt": ""
+      },
+      "பாளம்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/பாளம்",
+        "excerpt": ""
+      },
+      "வண்மை": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/வண்மை",
+        "excerpt": "வண்மை(பெ)  ஈகை குணம் அழகு வாய்மை வளமை; வளப்பம் வலிமை புகழ் வாகைமரம்"
+      },
+      "வாணம்": {
+        "exists": true,
+        "url": "https://ta.wiktionary.org/wiki/வாணம்",
+        "excerpt": "(பெ)- வாணம் வானிற் சென்று  வெடிக்கும் வெடி அம்பு கடைகால் தீ  ஆங்கிலம் rocket fireworks arrow excavation for laying foundation fire  இரவு நேரத்தில்  வண்ணமிகு வாண வேடிக்கை (colorful fireworks show at night) தீபாவளியின் போத"
+      }
+    }
+  },
+  "alar_kannada": {
+    "ಅಣು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಅಣು",
+      "excerpt": "entry_present"
+    },
+    "ಅಣ್ಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಅಣ್ಣ",
+      "excerpt": "entry_present"
+    },
+    "ಅನು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಅನು",
+      "excerpt": "entry_present"
+    },
+    "ಅನೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಅನೆ",
+      "excerpt": "entry_present"
+    },
+    "ಅನ್ನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಅನ್ನ",
+      "excerpt": "entry_present"
+    },
+    "ಆಣೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಆಣೆ",
+      "excerpt": "entry_present"
+    },
+    "ಆನೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಆನೆ",
+      "excerpt": "entry_present"
+    },
+    "ಎನೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಎನೆ",
+      "excerpt": "entry_present"
+    },
+    "ಏಣು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಏಣು",
+      "excerpt": "entry_present"
+    },
+    "ಏನು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಏನು",
+      "excerpt": "entry_present"
+    },
+    "ಕಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಕಣ",
+      "excerpt": "entry_present"
+    },
+    "ಕನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಕನ",
+      "excerpt": "entry_present"
+    },
+    "ಕನೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಕನೆ",
+      "excerpt": "entry_present"
+    },
+    "ಕನ್ನಿ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಕನ್ನಿ",
+      "excerpt": "entry_present"
+    },
+    "ಕೋಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಕೋಣ",
+      "excerpt": "entry_present"
+    },
+    "ಕೋನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಕೋನ",
+      "excerpt": "entry_present"
+    },
+    "ಗಾಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಗಾಣ",
+      "excerpt": "entry_present"
+    },
+    "ಗಾನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಗಾನ",
+      "excerpt": "entry_present"
+    },
+    "ಗುನಿ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಗುನಿ",
+      "excerpt": "entry_present"
+    },
+    "ತಾನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ತಾನ",
+      "excerpt": "entry_present"
+    },
+    "ನಾಣು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ನಾಣು",
+      "excerpt": "entry_present"
+    },
+    "ನಾನು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ನಾನು",
+      "excerpt": "entry_present"
+    },
+    "ಬಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬಣ",
+      "excerpt": "entry_present"
+    },
+    "ಬಣ್ಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬಣ್ಣ",
+      "excerpt": "entry_present"
+    },
+    "ಬನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬನ",
+      "excerpt": "entry_present"
+    },
+    "ಬನ್ನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬನ್ನ",
+      "excerpt": "entry_present"
+    },
+    "ಬಾಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬಾಣ",
+      "excerpt": "entry_present"
+    },
+    "ಬಾನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬಾನ",
+      "excerpt": "entry_present"
+    },
+    "ಬಾಲು": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಬಾಲು",
+      "excerpt": "entry_present"
+    },
+    "ಮಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಮಣ",
+      "excerpt": "entry_present"
+    },
+    "ಮಣೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಮಣೆ",
+      "excerpt": "entry_present"
+    },
+    "ಮನ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಮನ",
+      "excerpt": "entry_present"
+    },
+    "ಮನೆ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಮನೆ",
+      "excerpt": "entry_present"
+    },
+    "ಮಾಣ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಮಾಣ",
+      "excerpt": "entry_present"
+    },
+    "ಮುಣಿ": {
+      "exists": true,
+      "url": "https://alar.ink/dictionary/kannada/english/ಮುಣಿ",
+      "excerpt": "entry_present"
+    }
+  }
+}

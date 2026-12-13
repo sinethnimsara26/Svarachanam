@@ -1,0 +1,67 @@
+asset_id,source_file_title,codec_orig,sample_rate_orig,channels_orig,duration_s,speech_dur_ms,lead_sil_ms,trail_sil_ms,dc_offset,peak_dbfs,active_rms_dbfs,noise_floor_dbfs,snr_est_db,clip_samples,max_sample_jump,technical_qc_status,technical_qc_flags
+AUD-001,File:Kn-ಹುಲಿ.ogg,vorbis,16000,1,1.32,780,250,280,-1e-05,-11.8,-28.16,-96.76,68.6,0,0.1574,pass,none
+AUD-002,File:Kn-ಹುಳಿ.ogg,vorbis,16000,1,1.28,270,290,710,0.0,-14.7,-25.88,-111.86,85.98,0,0.0992,pass,none
+AUD-003,File:LL-Q1571 (mar)-नंदिनी रानडे-मण.wav,pcm_s16le,48000,1,1.139,580,260,280,-0.0,-5.87,-15.44,-121.72,106.28,0,0.1304,pass,none
+AUD-004,File:LL-Q1571 (mar)-नंदिनी रानडे-मन.wav,pcm_s16le,48000,1,1.139,550,250,320,1e-05,-3.39,-13.74,-97.21,83.47,0,0.1769,pass,none
+AUD-005,File:LL-Q33673 (kan)-AnshulBhagwat-ಅಣ್ಣ.wav,pcm_s16le,48000,1,0.885,480,230,160,1e-05,-7.8,-20.79,-64.93,44.14,0,0.2075,pass,none
+AUD-006,File:LL-Q33673 (kan)-AnshulBhagwat-ಅನ್ನ.wav,pcm_s16le,48000,1,0.965,540,230,180,8e-05,-8.01,-21.03,-62.87,41.84,0,0.1788,pass,none
+AUD-007,File:LL-Q33673 (kan)-AnshulBhagwat-ಹುಲಿ.wav,pcm_s16le,48000,1,0.92,500,240,170,-8e-05,-8.1,-20.63,-57.6,36.97,0,0.2072,pass,none
+AUD-008,File:LL-Q33673 (kan)-AnshulBhagwat-ಹುಳಿ.wav,pcm_s16le,48000,1,0.771,340,230,190,7e-05,-7.44,-21.85,-55.6,33.75,0,0.2421,pass,none
+AUD-009,File:LL-Q36236 (mal)-BhagyaMohan-എണ്ണ.wav,pcm_s16le,48000,1,0.798,550,150,80,2e-05,-7.6,-20.32,-63.69,43.36,0,0.0968,pass,none
+AUD-010,File:LL-Q36236 (mal)-BhagyaMohan-എന്ന.wav,pcm_s16le,48000,1,0.771,430,130,200,0.0,-14.04,-22.44,-75.32,52.88,0,0.0781,pass,none
+AUD-011,File:LL-Q36236 (mal)-BhagyaMohan-എന്നെ.wav,pcm_s16le,48000,1,0.766,380,200,170,-0.0,-11.49,-20.08,-77.78,57.7,0,0.103,pass,none
+AUD-012,File:LL-Q36236 (mal)-BhagyaMohan-പണി.wav,pcm_s16le,48000,1,0.773,450,230,80,-0.0,-6.76,-20.95,-67.59,46.63,0,0.1924,pass,none
+AUD-013,File:LL-Q36236 (mal)-BhagyaMohan-പനി.wav,pcm_s16le,48000,1,0.763,370,230,150,-0.0,-7.28,-21.11,-79.83,58.72,0,0.1158,pass,none
+AUD-014,File:LL-Q36236 (mal)-BhagyaMohan-മണം.wav,pcm_s16le,48000,1,0.768,360,230,160,-1e-05,-8.1,-21.56,-73.7,52.15,0,0.1502,pass,none
+AUD-015,File:LL-Q36236 (mal)-BhagyaMohan-മണി.wav,pcm_s16le,48000,1,0.805,450,230,110,-1e-05,-12.15,-23.61,-69.94,46.33,0,0.1074,pass,none
+AUD-016,File:LL-Q36236 (mal)-BhagyaMohan-മണ്ണ്.wav,pcm_s16le,48000,1,0.816,410,230,160,1e-05,-10.22,-19.71,-76.56,56.85,0,0.07,pass,none
+AUD-017,File:LL-Q36236 (mal)-BhagyaMohan-മന.wav,pcm_s16le,48000,1,0.806,380,220,190,1e-05,-7.82,-20.03,-63.59,43.56,0,0.196,pass,none
+AUD-018,File:LL-Q36236 (mal)-BhagyaMohan-മനം.wav,pcm_s16le,48000,1,0.299,140,0,140,0.00021,-16.26,-29.18,-60.89,31.71,0,0.016,pass_with_warnings,possible_edge_truncation
+AUD-019,File:LL-Q36236 (mal)-BhagyaMohan-മന്ന്.wav,pcm_s16le,48000,1,0.923,530,230,150,0.0,-10.55,-21.22,-54.8,33.58,0,0.0519,pass,none
+AUD-020,File:LL-Q36236 (mal)-BhagyaMohan-വനം.wav,pcm_s16le,48000,1,0.741,300,230,200,-0.0,-6.87,-21.03,-71.51,50.48,0,0.0985,pass,none
+AUD-021,File:LL-Q36236 (mal)-BhagyaMohan-വേണം.wav,pcm_s16le,48000,1,0.939,570,210,140,-4e-05,-10.36,-22.19,-60.67,38.48,0,0.1051,pass,none
+AUD-022,File:LL-Q36236 (mal)-Netha Hussain-മണം.wav,pcm_s16le,48000,1,0.835,420,190,210,0.0,-8.26,-21.82,-95.72,73.91,0,0.2305,pass,none
+AUD-023,File:LL-Q36236 (mal)-Netha Hussain-മണി.wav,pcm_s16le,48000,1,0.72,320,200,190,0.0,-12.88,-27.0,-99.67,72.67,0,0.098,pass,none
+AUD-024,File:LL-Q36236 (mal)-Netha Hussain-മണ്ണ്.wav,pcm_s16le,48000,1,0.955,530,230,180,0.0,-6.05,-21.26,-92.28,71.02,0,0.236,pass,none
+AUD-025,File:LL-Q36236 (mal)-Netha Hussain-മന.wav,pcm_s16le,48000,1,0.851,470,200,170,-0.0,-11.95,-24.1,-92.83,68.72,0,0.1591,pass,none
+AUD-026,File:LL-Q36236 (mal)-Netha Hussain-മനം.wav,pcm_s16le,48000,1,0.845,470,190,170,-0.0,-11.0,-24.13,-85.12,60.98,0,0.1475,pass,none
+AUD-027,File:LL-Q36236 (mal)-Netha Hussain-മന്ന്.wav,pcm_s16le,48000,1,0.925,500,230,180,1e-05,-9.69,-21.06,-90.87,69.81,0,0.1398,pass,none
+AUD-028,File:LL-Q36236 (mal)-Netha Hussain-വാണം.wav,pcm_s16le,48000,1,1.053,550,190,300,-3e-05,-7.03,-20.95,-71.25,50.3,0,0.16,pass,none
+AUD-029,File:LL-Q36236 (mal)-Netha Hussain-വാനം.wav,pcm_s16le,48000,1,1.053,500,190,350,0.0,-7.37,-20.8,-89.73,68.93,0,0.1843,pass,none
+AUD-030,File:LL-Q36236 (mal)-Vis M-എണ്ണ.wav,pcm_s16le,44100,1,0.943,370,240,320,1e-05,-4.45,-15.78,-77.66,61.89,0,0.2336,pass,none
+AUD-031,File:LL-Q36236 (mal)-Vis M-എന്ന.wav,pcm_s16le,48000,1,0.968,440,240,270,-0.0,-11.82,-22.61,-85.26,62.65,0,0.1217,pass,none
+AUD-032,File:LL-Q36236 (mal)-Vis M-എന്നെ.wav,pcm_s16le,48000,1,1.053,450,290,300,-0.0,-10.99,-22.8,-78.7,55.9,0,0.1551,pass,none
+AUD-033,File:LL-Q36236 (mal)-Vis M-കണ്ണി.wav,pcm_s16le,48000,1,1.053,460,280,300,0.0,-5.89,-20.76,-81.42,60.66,0,0.2688,pass,none
+AUD-034,File:LL-Q36236 (mal)-Vis M-കന്നി.wav,pcm_s16le,44100,1,1.036,410,290,320,-0.0,-9.31,-23.8,-85.53,61.73,0,0.1562,pass,none
+AUD-035,File:LL-Q36236 (mal)-Vis M-കലി.wav,pcm_s16le,48000,1,0.883,350,240,280,1e-05,-7.62,-21.11,-81.46,60.35,0,0.1948,pass,none
+AUD-036,File:LL-Q36236 (mal)-Vis M-കളി.wav,pcm_s16le,44100,1,0.943,330,260,340,0.0,-5.57,-16.42,-81.83,65.41,0,0.1642,pass,none
+AUD-037,File:LL-Q36236 (mal)-Vis M-കഴി.wav,pcm_s16le,48000,1,0.968,420,290,240,-0.0,-6.98,-22.49,-77.91,55.42,0,0.3279,pass,none
+AUD-038,File:LL-Q36236 (mal)-Vis M-കാണം.wav,pcm_s16le,48000,1,1.053,570,210,260,0.0,-7.65,-21.8,-84.67,62.87,0,0.1638,pass,none
+AUD-039,File:LL-Q36236 (mal)-Vis M-കാനം.wav,pcm_s16le,44100,1,1.036,510,210,300,-1e-05,-9.37,-21.9,-83.41,61.51,0,0.1301,pass,none
+AUD-040,File:LL-Q36236 (mal)-Vis M-പണി.wav,pcm_s16le,44100,1,0.943,340,240,350,-1e-05,-11.94,-23.02,-83.16,60.13,0,0.1032,pass,none
+AUD-041,File:LL-Q36236 (mal)-Vis M-പനി.wav,pcm_s16le,44100,1,1.036,360,320,340,-1e-05,-3.31,-18.53,-82.21,63.68,0,0.1821,pass,none
+AUD-042,File:LL-Q36236 (mal)-Vis M-പന്നി.wav,pcm_s16le,48000,1,1.139,510,290,320,1e-05,-3.23,-17.91,-85.0,67.09,0,0.2884,pass,none
+AUD-043,File:LL-Q36236 (mal)-Vis M-മണം.wav,pcm_s16le,48000,1,0.968,450,210,290,0.0,-9.69,-23.08,-90.62,67.54,0,0.1247,pass,none
+AUD-044,File:LL-Q36236 (mal)-Vis M-മനം.wav,pcm_s16le,48000,1,0.883,410,170,290,-0.0,-12.43,-25.29,-93.69,68.4,0,0.1366,pass,none
+AUD-045,File:LL-Q5885 (tam)-Sriveenkat-அலை.wav,pcm_s16le,44100,1,1.222,530,320,360,0.00016,-3.42,-17.08,-58.37,41.29,0,0.3576,pass,none
+AUD-046,File:LL-Q5885 (tam)-Sriveenkat-அழை.wav,pcm_s16le,44100,1,0.952,460,240,240,-1e-05,-0.65,-13.33,-63.44,50.11,0,0.45,pass_with_warnings,transient_spike
+AUD-047,File:LL-Q5885 (tam)-Sriveenkat-எண்.wav,pcm_s16le,44100,1,0.943,450,240,240,0.0,-1.24,-13.08,-57.94,44.87,0,0.3417,pass,none
+AUD-048,File:LL-Q5885 (tam)-Sriveenkat-என்.wav,pcm_s16le,44100,1,1.222,610,260,340,0.00018,-2.51,-13.96,-47.14,33.18,0,0.3453,pass,none
+AUD-049,File:LL-Q5885 (tam)-Sriveenkat-கலி.wav,pcm_s16le,44100,1,0.873,450,230,180,2e-05,-8.58,-20.14,-59.84,39.71,0,0.2992,pass,none
+AUD-050,File:LL-Q5885 (tam)-Sriveenkat-கழி.wav,pcm_s16le,44100,1,1.129,470,310,330,0.00022,-4.38,-17.03,-60.27,43.24,0,0.2368,pass,none
+AUD-051,File:Ta-கணம்.ogg,vorbis,44100,2,2.7,490,760,1440,-0.00288,0.02,-12.8,-52.55,39.74,7,0.6711,pass_with_warnings,clipping(7);transient_spike
+AUD-052,File:Ta-கணி.ogg,vorbis,44100,2,3.3,460,970,1860,-0.00278,-1.77,-12.04,-53.29,41.26,0,0.6049,pass_with_warnings,transient_spike
+AUD-053,File:Ta-கனம்.ogg,vorbis,44100,2,2.3,1880,0,410,-0.00266,-3.97,-18.55,-54.73,36.18,0,0.4655,pass_with_warnings,possible_edge_truncation;transient_spike
+AUD-054,File:Ta-கனி.ogg,vorbis,44100,2,1.7,1420,200,70,-0.00256,-4.52,-16.96,-54.95,37.99,0,0.5139,pass_with_warnings,transient_spike
+AUD-055,File:Ta-கல்.ogg,vorbis,44100,2,2.7,340,670,1680,-0.00284,0.02,-13.98,-48.62,34.64,1,0.7325,pass_with_warnings,clipping(1);transient_spike
+AUD-056,File:Ta-கள்.ogg,vorbis,44100,2,2.3,260,590,1440,-0.00281,0.02,-11.12,-53.52,42.4,12,0.9639,pass_with_warnings,clipping(12);transient_spike
+AUD-057,File:Ta-தளை.ogg,vorbis,16000,1,0.984,280,420,270,-3e-05,0.0,-12.77,-49.89,37.12,1,0.2363,pass_with_warnings,clipping(1)
+AUD-058,File:Ta-தழை.ogg,vorbis,16000,1,1.36,410,670,270,-2e-05,-2.07,-12.82,-51.72,38.9,0,0.3076,pass,none
+AUD-059,File:Ta-திணை.ogg,vorbis,44100,2,1.8,490,680,620,-0.0028,-0.73,-12.43,-53.17,40.74,0,0.925,pass_with_warnings,transient_spike
+AUD-060,File:Ta-தினை.ogg,vorbis,44100,2,1.4,470,600,320,-0.00272,-3.44,-15.24,-54.21,38.98,0,0.6047,pass_with_warnings,transient_spike
+AUD-061,File:Ta-நாண்.ogg,vorbis,44100,2,2.0,1230,640,120,-0.00276,0.02,-12.12,-52.95,40.82,11,0.6502,pass_with_warnings,clipping(11);transient_spike
+AUD-062,File:Ta-நான்.ogg,vorbis,44100,2,2.2,1200,570,420,-0.00281,0.02,-13.08,-52.84,39.76,4,0.5669,pass_with_warnings,clipping(4);transient_spike
+AUD-063,File:Ta-பாணம்.ogg,vorbis,44100,2,2.0,640,450,900,-0.00302,0.03,-8.98,-52.11,43.13,130,0.9569,pass_with_warnings,clipping(130);transient_spike
+AUD-064,File:Ta-பானம்.ogg,vorbis,44100,2,1.9,640,480,770,-0.00359,0.03,-10.3,-50.64,40.35,79,0.7549,pass_with_warnings,clipping(79);transient_spike
+AUD-065,File:Ta-வால்.ogg,vorbis,8000,1,1.418,420,510,470,-0.00025,0.0,-11.14,-71.52,60.38,65,0.4328,pass_with_warnings,clipping(65)
+AUD-066,File:Ta-வாள்.ogg,vorbis,8000,1,1.296,490,430,360,-0.00023,0.0,-11.66,-72.18,60.52,60,0.4409,pass_with_warnings,clipping(60)

@@ -1,0 +1,18 @@
+
+test_01_baseline_integrity_and_negative (__main__.TestGeminiResearch.test_01_baseline_integrity_and_negative) ... ok
+test_02_registry_uniqueness_and_csv_json_parity (__main__.TestGeminiResearch.test_02_registry_uniqueness_and_csv_json_parity) ... ok
+test_03_v1_evidence_and_negative (__main__.TestGeminiResearch.test_03_v1_evidence_and_negative) ... ok
+test_04_unicode_normalization_and_minimality (__main__.TestGeminiResearch.test_04_unicode_normalization_and_minimality) ... ok
+test_05_queue_211_completeness_and_negative (__main__.TestGeminiResearch.test_05_queue_211_completeness_and_negative) ... ok
+test_06_media_joins_licenses_and_negative (__main__.TestGeminiResearch.test_06_media_joins_licenses_and_negative) ... ok
+test_07_audio_qc_and_new_files_on_disk (__main__.TestGeminiResearch.test_07_audio_qc_and_new_files_on_disk) ... ok
+test_08_release_gates_and_negative_bypasses (__main__.TestGeminiResearch.test_08_release_gates_and_negative_bypasses) ... ok
+test_09_portability_no_windows_paths (__main__.TestGeminiResearch.test_09_portability_no_windows_paths) ... ok
+test_10_offline_dashboard_checks (__main__.TestGeminiResearch.test_10_offline_dashboard_checks) ... ok
+test_11_privacy_and_approved_empty (__main__.TestGeminiResearch.test_11_privacy_and_approved_empty) ... ok
+test_12_counts_reconciliation (__main__.TestGeminiResearch.test_12_counts_reconciliation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.177s
+
+OK

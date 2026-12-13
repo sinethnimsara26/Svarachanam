@@ -1,0 +1,13 @@
+{
+  "total_assets_qc": 153,
+  "all_decodable": true,
+  "flag_distribution": {
+    "clean": 139,
+    "abrupt_onset": 1,
+    "clipping": 13
+  },
+  "confound_groups_audited": 92,
+  "high_priority_v1_same_credit_groups": 47,
+  "min_duration_s": 0.2993,
+  "max_duration_s": 3.3
+}

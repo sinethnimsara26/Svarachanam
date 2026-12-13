@@ -1,0 +1,11 @@
+language,track_kind,base_total,merged_total,delta_total,base_v1,merged_v1,delta_v1,merged_v1_with_complete_local_audio,production_scored_ready
+Malayalam,primary_nasal,58,80,22,20,22,2,17,0
+Malayalam,secondary_lateral_approximant,32,136,104,24,40,16,16,0
+Kannada,primary_nasal,40,40,0,11,11,0,1,0
+Kannada,secondary_lateral_approximant,23,23,0,19,19,0,2,0
+Indian Tamil,primary_nasal,44,44,0,10,10,0,3,0
+Indian Tamil,secondary_lateral_approximant,30,34,4,23,26,3,7,0
+Marathi,primary_nasal,29,30,1,7,7,0,2,0
+Marathi,secondary_lateral_approximant,17,20,3,3,3,0,1,0
+Sri Lankan Tamil,primary_nasal,28,28,0,1,1,0,0,0
+Sri Lankan Tamil,secondary_lateral_approximant,1,1,0,1,1,0,0,0

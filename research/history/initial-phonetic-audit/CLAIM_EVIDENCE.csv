@@ -1,0 +1,423 @@
+evidence_rel_id,candidate_id,source_id,claim_type,support_status,evidence_kind,locator,note
+CE-0001,SV-NAS-001,SRC-001,lexical_w1,supported,direct_observation,அணி,"en.wikt(Tamil): embellishment, decoration"
+CE-0002,SV-NAS-001,SRC-002,lexical_w2,supported,direct_observation,அனி,ta.wikt: entry_present
+CE-0003,SV-NAS-002,SRC-001,lexical_w1,supported,direct_observation,அன்னம்,en.wikt(Tamil): swan
+CE-0004,SV-NAS-002,SRC-002,lexical_w2,supported,direct_observation,அண்ணம்,ta.wikt: entry_present
+CE-0005,SV-NAS-003,SRC-001,lexical_w1,supported,direct_observation,அரன்,en.wikt(Tamil): [Hindu god] Shiva
+CE-0006,SV-NAS-003,SRC-001,lexical_w2,supported,direct_observation,அரண்,"en.wikt(Tamil): stronghold, defence, fortification"
+CE-0007,SV-NAS-004,SRC-001,lexical_w1,supported,direct_observation,ஆனி,"en.wikt(Tamil): Aani, the third month of the Tamil year, occurring in June-July in the"
+CE-0008,SV-NAS-004,SRC-001,lexical_w2,supported,direct_observation,ஆணி,"en.wikt(Tamil): hook, peg, nail"
+CE-0009,SV-NAS-005,SRC-001,lexical_w1,supported,direct_observation,ஆனை,en.wikt(Tamil): elephant ()
+CE-0010,SV-NAS-005,SRC-001,lexical_w2,supported,direct_observation,ஆணை,"en.wikt(Tamil): order, command, mandate, injunction, edict"
+CE-0011,SV-NAS-006,SRC-001,lexical_w1,supported,direct_observation,ஆன்,"en.wikt(Tamil): female of the buffalo, ox, or deer"
+CE-0012,SV-NAS-006,SRC-001,lexical_w2,supported,direct_observation,ஆண்,en.wikt(Tamil): male
+CE-0013,SV-NAS-007,SRC-002,lexical_w1,supported,direct_observation,இந்நாள்,ta.wikt: entry_present
+CE-0014,SV-NAS-007,SRC-001,lexical_w2,limited,direct_observation,இன்னாள்,Not found in en/native Wiktionary API batch
+CE-0015,SV-NAS-007,SRC-002,lexical_w2,limited,direct_observation,இன்னாள்,Not found in en/native Wiktionary API batch
+CE-0016,SV-NAS-008,SRC-001,lexical_w1,supported,direct_observation,உன்,en.wikt(Tamil): your
+CE-0017,SV-NAS-008,SRC-001,lexical_w2,supported,direct_observation,உண்,en.wikt(Tamil): to eat
+CE-0018,SV-NAS-009,SRC-001,lexical_w1,supported,direct_observation,உன்னு,"en.wikt(Tamil): [transitive] to think, consider"
+CE-0019,SV-NAS-009,SRC-001,lexical_w2,limited,direct_observation,உண்ணு,Not found in en/native Wiktionary API batch
+CE-0020,SV-NAS-009,SRC-002,lexical_w2,limited,direct_observation,உண்ணு,Not found in en/native Wiktionary API batch
+CE-0021,SV-NAS-010,SRC-001,lexical_w1,supported,direct_observation,ஊன்,"en.wikt(Tamil): [formal] flesh, muscle"
+CE-0022,SV-NAS-010,SRC-001,lexical_w2,supported,direct_observation,ஊண்,en.wikt(Tamil): food
+CE-0023,SV-NAS-011,SRC-001,lexical_w1,supported,direct_observation,என்,en.wikt(Tamil): my
+CE-0024,SV-NAS-011,SRC-001,lexical_w2,supported,direct_observation,எண்,en.wikt(Tamil): number
+CE-0025,SV-NAS-012,SRC-001,lexical_w1,supported,direct_observation,என்ன,en.wikt(Tamil): what
+CE-0026,SV-NAS-012,SRC-001,lexical_w2,limited,direct_observation,எண்ண,Not found in en/native Wiktionary API batch
+CE-0027,SV-NAS-012,SRC-002,lexical_w2,limited,direct_observation,எண்ண,Not found in en/native Wiktionary API batch
+CE-0028,SV-NAS-013,SRC-001,lexical_w1,supported,direct_observation,கனம்,"en.wikt(Tamil): heaviness, weight"
+CE-0029,SV-NAS-013,SRC-001,lexical_w2,supported,direct_observation,கணம்,en.wikt(Tamil): demon
+CE-0030,SV-NAS-014,SRC-001,lexical_w1,supported,direct_observation,கனி,en.wikt(Tamil): ripe fruit
+CE-0031,SV-NAS-014,SRC-001,lexical_w2,supported,direct_observation,கணி,"en.wikt(Tamil): to compute, reckon, calculate, count"
+CE-0032,SV-NAS-015,SRC-001,lexical_w1,supported,direct_observation,கனை,"en.wikt(Tamil): to sound, as a drum; to bellow, as a buffalo"
+CE-0033,SV-NAS-015,SRC-002,lexical_w2,supported,direct_observation,கணை,ta.wikt: entry_present
+CE-0034,SV-NAS-016,SRC-001,lexical_w1,supported,direct_observation,கன்னன்,en.wikt(Tamil): [Hinduism] Karna
+CE-0035,SV-NAS-016,SRC-001,lexical_w2,supported,direct_observation,கண்ணன்,en.wikt(Tamil): [Hindu god] Krishna
+CE-0036,SV-NAS-017,SRC-001,lexical_w1,supported,direct_observation,கன்னி,en.wikt(Tamil): [zodiac] the Zodiac sign Virgo
+CE-0037,SV-NAS-017,SRC-001,lexical_w2,supported,direct_observation,கண்ணி,en.wikt(Tamil): landmine
+CE-0038,SV-NAS-018,SRC-001,lexical_w1,supported,direct_observation,கான்,en.wikt(Tamil): forest
+CE-0039,SV-NAS-018,SRC-001,lexical_w2,supported,direct_observation,காண்,"en.wikt(Tamil): [transitive] to see, look, perceive, view, descry"
+CE-0040,SV-NAS-019,SRC-001,lexical_w1,supported,direct_observation,தனி,"en.wikt(Tamil): lone, single, solitary"
+CE-0041,SV-NAS-019,SRC-001,lexical_w2,supported,direct_observation,தணி,"en.wikt(Tamil): to be allayed, mitigated, alleviated, softened, appeased, pacified, so"
+CE-0042,SV-NAS-020,SRC-001,lexical_w1,supported,direct_observation,தன்மை,"en.wikt(Tamil): nature, property, essence"
+CE-0043,SV-NAS-020,SRC-002,lexical_w2,supported,direct_observation,தண்மை,ta.wikt: entry_present
+CE-0044,SV-NAS-021,SRC-001,lexical_w1,supported,direct_observation,தினை,en.wikt(Tamil): foxtail millet ()
+CE-0045,SV-NAS-021,SRC-001,lexical_w2,supported,direct_observation,திணை,en.wikt(Tamil): [grammar]  '''' and ''.''
+CE-0046,SV-NAS-022,SRC-002,lexical_w1,supported,direct_observation,தின்மை,ta.wikt: entry_present
+CE-0047,SV-NAS-022,SRC-002,lexical_w2,supported,direct_observation,திண்மை,ta.wikt: entry_present
+CE-0048,SV-NAS-023,SRC-002,lexical_w1,supported,direct_observation,துனி,ta.wikt: entry_present
+CE-0049,SV-NAS-023,SRC-001,lexical_w2,supported,direct_observation,துணி,"en.wikt(Tamil): to be cut, torn, broken, to be in pieces, to be ripped"
+CE-0050,SV-NAS-024,SRC-002,lexical_w1,supported,direct_observation,நானம்,ta.wikt: entry_present
+CE-0051,SV-NAS-024,SRC-001,lexical_w2,supported,direct_observation,நாணம்,"en.wikt(Tamil): shyness, coyness, as a feminine quality, one of four"
+CE-0052,SV-NAS-025,SRC-001,lexical_w1,supported,direct_observation,நான்,en.wikt(Tamil): I
+CE-0053,SV-NAS-025,SRC-001,lexical_w2,supported,direct_observation,நாண்,"en.wikt(Tamil): string, cord"
+CE-0054,SV-NAS-026,SRC-001,lexical_w1,supported,direct_observation,பட்டணம்,"en.wikt(Tamil): town, city"
+CE-0055,SV-NAS-026,SRC-002,lexical_w2,supported,direct_observation,பட்டினம்,ta.wikt: entry_present
+CE-0056,SV-NAS-027,SRC-001,lexical_w1,contradicted,direct_observation,பனம்,"Bound combining stem of பனை (palmyra), not standalone noun"
+CE-0057,SV-NAS-027,SRC-002,lexical_w1,contradicted,direct_observation,பனம்,"Bound combining stem of பனை (palmyra), not standalone noun"
+CE-0058,SV-NAS-027,SRC-001,lexical_w2,supported,direct_observation,பணம்,en.wikt(Tamil): money
+CE-0059,SV-NAS-028,SRC-001,lexical_w1,supported,direct_observation,பனி,"en.wikt(Tamil): [intransitive] to be bedewed, have dew on"
+CE-0060,SV-NAS-028,SRC-001,lexical_w2,supported,direct_observation,பணி,"en.wikt(Tamil): work, service, trade, art, pursuit"
+CE-0061,SV-NAS-029,SRC-002,lexical_w1,supported,direct_observation,பனித்தல்,ta.wikt: entry_present
+CE-0062,SV-NAS-029,SRC-002,lexical_w2,supported,direct_observation,பணித்தல்,ta.wikt: entry_present
+CE-0063,SV-NAS-030,SRC-001,lexical_w1,supported,direct_observation,பனை,"en.wikt(Tamil): palmyra,"
+CE-0064,SV-NAS-030,SRC-002,lexical_w2,supported,direct_observation,பணை,ta.wikt: entry_present
+CE-0065,SV-NAS-031,SRC-001,lexical_w1,supported,direct_observation,பன்,en.wikt(Tamil): cotton
+CE-0066,SV-NAS-031,SRC-001,lexical_w2,supported,direct_observation,பண்,"en.wikt(Tamil): service, work, business, employment"
+CE-0067,SV-NAS-032,SRC-001,lexical_w1,supported,direct_observation,பன்னி,
+CE-0068,SV-NAS-032,SRC-001,lexical_w2,limited,direct_observation,பண்ணி,Not found in en/native Wiktionary API batch
+CE-0069,SV-NAS-032,SRC-002,lexical_w2,limited,direct_observation,பண்ணி,Not found in en/native Wiktionary API batch
+CE-0070,SV-NAS-033,SRC-001,lexical_w1,supported,direct_observation,பன்மை,en.wikt(Tamil): [grammar] plural
+CE-0071,SV-NAS-033,SRC-001,lexical_w2,limited,direct_observation,பண்மை,Not found in en/native Wiktionary API batch
+CE-0072,SV-NAS-033,SRC-002,lexical_w2,limited,direct_observation,பண்மை,Not found in en/native Wiktionary API batch
+CE-0073,SV-NAS-034,SRC-001,lexical_w1,supported,direct_observation,பானம்,en.wikt(Tamil): drink
+CE-0074,SV-NAS-034,SRC-001,lexical_w2,supported,direct_observation,பாணம்,en.wikt(Tamil): arrow
+CE-0075,SV-NAS-035,SRC-001,lexical_w1,supported,direct_observation,பேன்,
+CE-0076,SV-NAS-035,SRC-001,lexical_w2,supported,direct_observation,பேண்,en.wikt(Tamil): protection
+CE-0077,SV-NAS-036,SRC-001,lexical_w1,supported,direct_observation,மனம்,"en.wikt(Tamil): mind, heart, will"
+CE-0078,SV-NAS-036,SRC-001,lexical_w2,supported,direct_observation,மணம்,"en.wikt(Tamil): odor, scent, ''(specifically)'' fragrance"
+CE-0079,SV-NAS-037,SRC-001,lexical_w1,supported,direct_observation,மனை,en.wikt(Tamil): A unit of land area equal to 24 square feet
+CE-0080,SV-NAS-037,SRC-001,lexical_w2,supported,direct_observation,மணை,"en.wikt(Tamil): a low, wooden seat"
+CE-0081,SV-NAS-038,SRC-001,lexical_w1,supported,direct_observation,மன்,en.wikt(Tamil): king
+CE-0082,SV-NAS-038,SRC-001,lexical_w2,supported,direct_observation,மண்,"en.wikt(Tamil): soil, earth"
+CE-0083,SV-NAS-039,SRC-001,lexical_w1,supported,direct_observation,மான்,"en.wikt(Tamil): deer, stag, hart, fawn, antelope"
+CE-0084,SV-NAS-039,SRC-001,lexical_w2,supported,direct_observation,மாண்,"en.wikt(Tamil): glory, splendor, excellence, dignity"
+CE-0085,SV-NAS-040,SRC-001,lexical_w1,supported,direct_observation,வன்மை,en.wikt(Tamil): forcefulness; violence; vehemence; firmness
+CE-0086,SV-NAS-040,SRC-002,lexical_w2,supported,direct_observation,வண்மை,ta.wikt: entry_present
+CE-0087,SV-NAS-041,SRC-001,lexical_w1,supported,direct_observation,வானம்,"en.wikt(Tamil): , firmament"
+CE-0088,SV-NAS-041,SRC-002,lexical_w2,supported,direct_observation,வாணம்,ta.wikt: entry_present
+CE-0089,SV-NAS-042,SRC-002,lexical_w1,supported,direct_observation,ಅನು,kn.wikt: entry_present; Alar: headword_verified
+CE-0090,SV-NAS-042,SRC-003,lexical_w1,supported,direct_observation,ಅನು,kn.wikt: entry_present; Alar: headword_verified
+CE-0091,SV-NAS-042,SRC-002,lexical_w2,supported,direct_observation,ಅಣು,kn.wikt: entry_present; Alar: headword_verified
+CE-0092,SV-NAS-042,SRC-003,lexical_w2,supported,direct_observation,ಅಣು,kn.wikt: entry_present; Alar: headword_verified
+CE-0093,SV-NAS-043,SRC-003,lexical_w1,supported,direct_observation,ಅನೆ,Alar: headword_verified
+CE-0094,SV-NAS-043,SRC-002,lexical_w2,supported,direct_observation,ಅಣೆ,kn.wikt: entry_present
+CE-0095,SV-NAS-044,SRC-001,lexical_w1,supported,direct_observation,ಅನ್ನ,en.wikt(Kannada): boiled rice; Alar: headword_verified
+CE-0096,SV-NAS-044,SRC-003,lexical_w1,supported,direct_observation,ಅನ್ನ,en.wikt(Kannada): boiled rice; Alar: headword_verified
+CE-0097,SV-NAS-044,SRC-001,lexical_w2,supported,direct_observation,ಅಣ್ಣ,"en.wikt(Kannada): elder brother, older brother; Alar: headword_verified"
+CE-0098,SV-NAS-044,SRC-003,lexical_w2,supported,direct_observation,ಅಣ್ಣ,"en.wikt(Kannada): elder brother, older brother; Alar: headword_verified"
+CE-0099,SV-NAS-045,SRC-001,lexical_w1,supported,direct_observation,ಆನೆ,en.wikt(Kannada): elephant; Alar: headword_verified
+CE-0100,SV-NAS-045,SRC-003,lexical_w1,supported,direct_observation,ಆನೆ,en.wikt(Kannada): elephant; Alar: headword_verified
+CE-0101,SV-NAS-045,SRC-002,lexical_w2,supported,direct_observation,ಆಣೆ,kn.wikt: entry_present; Alar: headword_verified
+CE-0102,SV-NAS-045,SRC-003,lexical_w2,supported,direct_observation,ಆಣೆ,kn.wikt: entry_present; Alar: headword_verified
+CE-0103,SV-NAS-046,SRC-003,lexical_w1,supported,direct_observation,ಎನೆ,Alar: headword_verified
+CE-0104,SV-NAS-046,SRC-002,lexical_w2,supported,direct_observation,ಎಣೆ,kn.wikt: entry_present
+CE-0105,SV-NAS-047,SRC-001,lexical_w1,supported,direct_observation,ಏನು,en.wikt(Kannada): what...?; Alar: headword_verified
+CE-0106,SV-NAS-047,SRC-003,lexical_w1,supported,direct_observation,ಏನು,en.wikt(Kannada): what...?; Alar: headword_verified
+CE-0107,SV-NAS-047,SRC-002,lexical_w2,supported,direct_observation,ಏಣು,kn.wikt: entry_present; Alar: headword_verified
+CE-0108,SV-NAS-047,SRC-003,lexical_w2,supported,direct_observation,ಏಣು,kn.wikt: entry_present; Alar: headword_verified
+CE-0109,SV-NAS-048,SRC-002,lexical_w1,supported,direct_observation,ಕನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0110,SV-NAS-048,SRC-003,lexical_w1,supported,direct_observation,ಕನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0111,SV-NAS-048,SRC-001,lexical_w2,supported,direct_observation,ಕಣ,"en.wikt(Kannada): [formal] a small particle, fragment; Alar: headword_verified"
+CE-0112,SV-NAS-048,SRC-003,lexical_w2,supported,direct_observation,ಕಣ,"en.wikt(Kannada): [formal] a small particle, fragment; Alar: headword_verified"
+CE-0113,SV-NAS-049,SRC-002,lexical_w1,supported,direct_observation,ಕನಿ,kn.wikt: entry_present
+CE-0114,SV-NAS-049,SRC-002,lexical_w2,supported,direct_observation,ಕಣಿ,kn.wikt: entry_present
+CE-0115,SV-NAS-050,SRC-003,lexical_w1,supported,direct_observation,ಕನೆ,Alar: headword_verified
+CE-0116,SV-NAS-050,SRC-002,lexical_w2,supported,direct_observation,ಕಣೆ,kn.wikt: entry_present
+CE-0117,SV-NAS-051,SRC-002,lexical_w1,supported,direct_observation,ಕನ್ನ,kn.wikt: entry_present
+CE-0118,SV-NAS-051,SRC-002,lexical_w2,supported,direct_observation,ಕಣ್ಣ,kn.wikt: entry_present
+CE-0119,SV-NAS-052,SRC-003,lexical_w1,supported,direct_observation,ಕನ್ನಿ,Alar: headword_verified
+CE-0120,SV-NAS-052,SRC-002,lexical_w2,supported,direct_observation,ಕಣ್ಣಿ,kn.wikt: entry_present
+CE-0121,SV-NAS-053,SRC-001,lexical_w1,supported,direct_observation,ಕಾನು,en.wikt(Kannada): forest
+CE-0122,SV-NAS-053,SRC-001,lexical_w2,supported,direct_observation,ಕಾಣು,"en.wikt(Kannada): to see, to look"
+CE-0123,SV-NAS-054,SRC-002,lexical_w1,supported,direct_observation,ಕೋನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0124,SV-NAS-054,SRC-003,lexical_w1,supported,direct_observation,ಕೋನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0125,SV-NAS-054,SRC-001,lexical_w2,supported,direct_observation,ಕೋಣ,en.wikt(Kannada): Buffalo; Alar: headword_verified
+CE-0126,SV-NAS-054,SRC-003,lexical_w2,supported,direct_observation,ಕೋಣ,en.wikt(Kannada): Buffalo; Alar: headword_verified
+CE-0127,SV-NAS-055,SRC-002,lexical_w1,supported,direct_observation,ಗಾನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0128,SV-NAS-055,SRC-003,lexical_w1,supported,direct_observation,ಗಾನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0129,SV-NAS-055,SRC-002,lexical_w2,supported,direct_observation,ಗಾಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0130,SV-NAS-055,SRC-003,lexical_w2,supported,direct_observation,ಗಾಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0131,SV-NAS-056,SRC-003,lexical_w1,supported,direct_observation,ಗುನಿ,Alar: headword_verified
+CE-0132,SV-NAS-056,SRC-002,lexical_w2,supported,direct_observation,ಗುಣಿ,kn.wikt: entry_present
+CE-0133,SV-NAS-057,SRC-001,lexical_w1,supported,direct_observation,ಚಿನ್ನ,en.wikt(Kannada): gold
+CE-0134,SV-NAS-057,SRC-002,lexical_w2,supported,direct_observation,ಚಿಣ್ಣ,kn.wikt: entry_present
+CE-0135,SV-NAS-058,SRC-002,lexical_w1,supported,direct_observation,ಜಾನ,kn.wikt: entry_present
+CE-0136,SV-NAS-058,SRC-002,lexical_w2,supported,direct_observation,ಜಾಣ,kn.wikt: entry_present
+CE-0137,SV-NAS-059,SRC-002,lexical_w1,supported,direct_observation,ತನಿ,kn.wikt: entry_present
+CE-0138,SV-NAS-059,SRC-002,lexical_w2,supported,direct_observation,ತಣಿ,kn.wikt: entry_present
+CE-0139,SV-NAS-060,SRC-002,lexical_w1,supported,direct_observation,ತನು,kn.wikt: entry_present
+CE-0140,SV-NAS-060,SRC-002,lexical_w2,supported,direct_observation,ತಣು,kn.wikt: entry_present
+CE-0141,SV-NAS-061,SRC-003,lexical_w1,supported,direct_observation,ತಾನ,Alar: headword_verified
+CE-0142,SV-NAS-061,SRC-002,lexical_w2,supported,direct_observation,ತಾಣ,kn.wikt: entry_present
+CE-0143,SV-NAS-062,SRC-001,lexical_w1,supported,direct_observation,ನಾನು,Alar: headword_verified
+CE-0144,SV-NAS-062,SRC-003,lexical_w1,supported,direct_observation,ನಾನು,Alar: headword_verified
+CE-0145,SV-NAS-062,SRC-002,lexical_w2,supported,direct_observation,ನಾಣು,kn.wikt: entry_present; Alar: headword_verified
+CE-0146,SV-NAS-062,SRC-003,lexical_w2,supported,direct_observation,ನಾಣು,kn.wikt: entry_present; Alar: headword_verified
+CE-0147,SV-NAS-063,SRC-002,lexical_w1,supported,direct_observation,ಪನೆ,kn.wikt: entry_present
+CE-0148,SV-NAS-063,SRC-002,lexical_w2,supported,direct_observation,ಪಣೆ,kn.wikt: entry_present
+CE-0149,SV-NAS-064,SRC-002,lexical_w1,supported,direct_observation,ಬನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0150,SV-NAS-064,SRC-003,lexical_w1,supported,direct_observation,ಬನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0151,SV-NAS-064,SRC-002,lexical_w2,supported,direct_observation,ಬಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0152,SV-NAS-064,SRC-003,lexical_w2,supported,direct_observation,ಬಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0153,SV-NAS-065,SRC-002,lexical_w1,supported,direct_observation,ಬನ್ನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0154,SV-NAS-065,SRC-003,lexical_w1,supported,direct_observation,ಬನ್ನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0155,SV-NAS-065,SRC-001,lexical_w2,supported,direct_observation,ಬಣ್ಣ,en.wikt(Kannada): color; Alar: headword_verified
+CE-0156,SV-NAS-065,SRC-003,lexical_w2,supported,direct_observation,ಬಣ್ಣ,en.wikt(Kannada): color; Alar: headword_verified
+CE-0157,SV-NAS-066,SRC-002,lexical_w1,supported,direct_observation,ಬಾನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0158,SV-NAS-066,SRC-003,lexical_w1,supported,direct_observation,ಬಾನ,kn.wikt: entry_present; Alar: headword_verified
+CE-0159,SV-NAS-066,SRC-002,lexical_w2,supported,direct_observation,ಬಾಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0160,SV-NAS-066,SRC-003,lexical_w2,supported,direct_observation,ಬಾಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0161,SV-NAS-067,SRC-001,lexical_w1,supported,direct_observation,ಮನ,en.wikt(Kannada): [poetic|literary] the mind; Alar: headword_verified
+CE-0162,SV-NAS-067,SRC-003,lexical_w1,supported,direct_observation,ಮನ,en.wikt(Kannada): [poetic|literary] the mind; Alar: headword_verified
+CE-0163,SV-NAS-067,SRC-002,lexical_w2,supported,direct_observation,ಮಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0164,SV-NAS-067,SRC-003,lexical_w2,supported,direct_observation,ಮಣ,kn.wikt: entry_present; Alar: headword_verified
+CE-0165,SV-NAS-068,SRC-002,lexical_w1,supported,direct_observation,ಮನಿ,kn.wikt: entry_present
+CE-0166,SV-NAS-068,SRC-001,lexical_w2,supported,direct_observation,ಮಣಿ,"en.wikt(Kannada): gem, jewel"
+CE-0167,SV-NAS-069,SRC-001,lexical_w1,supported,direct_observation,ಮನೆ,"en.wikt(Kannada): home, house; Alar: headword_verified"
+CE-0168,SV-NAS-069,SRC-003,lexical_w1,supported,direct_observation,ಮನೆ,"en.wikt(Kannada): home, house; Alar: headword_verified"
+CE-0169,SV-NAS-069,SRC-001,lexical_w2,supported,direct_observation,ಮಣಿ,"en.wikt(Kannada): gem, jewel"
+CE-0170,SV-NAS-070,SRC-001,lexical_w1,supported,direct_observation,ಮನೆ,"en.wikt(Kannada): home, house; Alar: headword_verified"
+CE-0171,SV-NAS-070,SRC-003,lexical_w1,supported,direct_observation,ಮನೆ,"en.wikt(Kannada): home, house; Alar: headword_verified"
+CE-0172,SV-NAS-070,SRC-002,lexical_w2,supported,direct_observation,ಮಣೆ,kn.wikt: entry_present; Alar: headword_verified
+CE-0173,SV-NAS-070,SRC-003,lexical_w2,supported,direct_observation,ಮಣೆ,kn.wikt: entry_present; Alar: headword_verified
+CE-0174,SV-NAS-071,SRC-002,lexical_w1,supported,direct_observation,ಮಾನ,kn.wikt: entry_present
+CE-0175,SV-NAS-071,SRC-003,lexical_w2,supported,direct_observation,ಮಾಣ,Alar: headword_verified
+CE-0176,SV-NAS-072,SRC-002,lexical_w1,supported,direct_observation,ಮುನಿ,kn.wikt: entry_present
+CE-0177,SV-NAS-072,SRC-003,lexical_w2,supported,direct_observation,ಮುಣಿ,Alar: headword_verified
+CE-0178,SV-NAS-073,SRC-001,lexical_w1,limited,direct_observation,ಮೇನ,Not found in en/native Wiktionary API batch
+CE-0179,SV-NAS-073,SRC-002,lexical_w1,limited,direct_observation,ಮೇನ,Not found in en/native Wiktionary API batch
+CE-0180,SV-NAS-073,SRC-001,lexical_w2,supported,direct_observation,ಮೇಣ,en.wikt(Kannada): paraffin
+CE-0181,SV-NAS-074,SRC-001,lexical_w1,limited,direct_observation,ಸುನ್ನ,Not found in en/native Wiktionary API batch
+CE-0182,SV-NAS-074,SRC-002,lexical_w1,limited,direct_observation,ಸುನ್ನ,Not found in en/native Wiktionary API batch
+CE-0183,SV-NAS-074,SRC-001,lexical_w2,supported,direct_observation,ಸುಣ್ಣ,en.wikt(Kannada): slaked lime
+CE-0184,SV-NAS-075,SRC-001,lexical_w1,limited,direct_observation,ಹನ,Not found in en/native Wiktionary API batch
+CE-0185,SV-NAS-075,SRC-002,lexical_w1,limited,direct_observation,ಹನ,Not found in en/native Wiktionary API batch
+CE-0186,SV-NAS-075,SRC-001,lexical_w2,supported,direct_observation,ಹಣ,en.wikt(Kannada): money
+CE-0187,SV-NAS-076,SRC-001,lexical_w1,supported,direct_observation,ಹನಿ,"en.wikt(Kannada): drop (of water, dew, etc.)"
+CE-0188,SV-NAS-076,SRC-002,lexical_w2,supported,direct_observation,ಹಣಿ,kn.wikt: entry_present
+CE-0189,SV-NAS-077,SRC-002,lexical_w1,supported,direct_observation,ಹನೆ,kn.wikt: entry_present
+CE-0190,SV-NAS-077,SRC-002,lexical_w2,supported,direct_observation,ಹಣೆ,kn.wikt: entry_present
+CE-0191,SV-NAS-078,SRC-001,lexical_w1,supported,direct_observation,ಹೇನು,en.wikt(Kannada): louse
+CE-0192,SV-NAS-078,SRC-001,lexical_w2,limited,direct_observation,ಹೇಣು,Not found in en/native Wiktionary API batch
+CE-0193,SV-NAS-078,SRC-002,lexical_w2,limited,direct_observation,ಹೇಣು,Not found in en/native Wiktionary API batch
+CE-0194,SV-NAS-079,SRC-001,lexical_w1,limited,direct_observation,na,Not found in en/native Wiktionary API batch
+CE-0195,SV-NAS-079,SRC-002,lexical_w1,limited,direct_observation,na,Not found in en/native Wiktionary API batch
+CE-0196,SV-NAS-079,SRC-001,lexical_w2,limited,direct_observation,ṇa,Not found in en/native Wiktionary API batch
+CE-0197,SV-NAS-079,SRC-002,lexical_w2,limited,direct_observation,ṇa,Not found in en/native Wiktionary API batch
+CE-0198,SV-NAS-080,SRC-001,lexical_w1,supported,direct_observation,അന്നം,en.wikt(Malayalam): food
+CE-0199,SV-NAS-080,SRC-002,lexical_w2,supported,direct_observation,അണ്ണം,ml.wikt: entry_present
+CE-0200,SV-NAS-081,SRC-001,lexical_w1,supported,direct_observation,അനൽ,en.wikt(Malayalam): fire
+CE-0201,SV-NAS-081,SRC-002,lexical_w2,supported,direct_observation,അണൽ,ml.wikt: entry_present
+CE-0202,SV-NAS-082,SRC-001,lexical_w1,supported,direct_observation,ആന,en.wikt(Malayalam): elephant
+CE-0203,SV-NAS-082,SRC-002,lexical_w2,limited,direct_observation,ആണ,"Attested in ml.wiktionary (oath/swear), literary/less common vs colloquial ആണ്"
+CE-0204,SV-NAS-083,SRC-001,lexical_w1,supported,direct_observation,ആന,en.wikt(Malayalam): elephant
+CE-0205,SV-NAS-083,SRC-001,lexical_w2,limited,direct_observation,ആണു്,Not found in en/native Wiktionary API batch
+CE-0206,SV-NAS-083,SRC-002,lexical_w2,limited,direct_observation,ആണു്,Not found in en/native Wiktionary API batch
+CE-0207,SV-NAS-084,SRC-001,lexical_w1,supported,direct_observation,ആന,en.wikt(Malayalam): elephant
+CE-0208,SV-NAS-084,SRC-001,lexical_w2,supported,direct_observation,ആണ്,en.wikt(Malayalam): male
+CE-0209,SV-NAS-085,SRC-001,lexical_w1,limited,direct_observation,ഇന,Not found in en/native Wiktionary API batch
+CE-0210,SV-NAS-085,SRC-002,lexical_w1,limited,direct_observation,ഇന,Not found in en/native Wiktionary API batch
+CE-0211,SV-NAS-085,SRC-001,lexical_w2,supported,direct_observation,ഇണ,en.wikt(Malayalam): mate; a breeding partner
+CE-0212,SV-NAS-086,SRC-002,lexical_w1,supported,direct_observation,ഊൻ,ml.wikt: entry_present
+CE-0213,SV-NAS-086,SRC-001,lexical_w2,supported,direct_observation,ഊൺ,
+CE-0214,SV-NAS-087,SRC-001,lexical_w1,supported,direct_observation,എന്ന,"en.wikt(Malayalam): which, the mentioned one"
+CE-0215,SV-NAS-087,SRC-001,lexical_w2,supported,direct_observation,എണ്ണ,en.wikt(Malayalam): oil
+CE-0216,SV-NAS-088,SRC-001,lexical_w1,limited,direct_observation,എന്ന / എന്നെ,Not found in en/native Wiktionary API batch
+CE-0217,SV-NAS-088,SRC-002,lexical_w1,limited,direct_observation,എന്ന / എന്നെ,Not found in en/native Wiktionary API batch
+CE-0218,SV-NAS-088,SRC-001,lexical_w2,supported,direct_observation,എണ്ണ,en.wikt(Malayalam): oil
+CE-0219,SV-NAS-089,SRC-001,lexical_w1,supported,direct_observation,എന്ന്,"en.wikt(Malayalam): A quotative marker, used to introduce quotes and names."
+CE-0220,SV-NAS-089,SRC-001,lexical_w2,supported,direct_observation,എണ്ണ്,
+CE-0221,SV-NAS-090,SRC-001,lexical_w1,supported,direct_observation,എന്നെ,
+CE-0222,SV-NAS-090,SRC-001,lexical_w2,supported,direct_observation,എന്ന,"en.wikt(Malayalam): which, the mentioned one"
+CE-0223,SV-NAS-091,SRC-001,lexical_w1,supported,direct_observation,എന്നാൽ,en.wikt(Malayalam): if that is the case
+CE-0224,SV-NAS-091,SRC-001,lexical_w2,supported,direct_observation,എന്നാൽ,en.wikt(Malayalam): if that is the case
+CE-0225,SV-NAS-092,SRC-001,lexical_w1,supported,direct_observation,കനം,en.wikt(Malayalam): weight
+CE-0226,SV-NAS-092,SRC-002,lexical_w2,supported,direct_observation,കണം,ml.wikt: entry_present
+CE-0227,SV-NAS-093,SRC-001,lexical_w1,supported,direct_observation,കണി,"en.wikt(Malayalam): sight, the first sight in the morning."
+CE-0228,SV-NAS-093,SRC-001,lexical_w2,supported,direct_observation,കണ്ണി,en.wikt(Malayalam): link of a chain; unit component
+CE-0229,SV-NAS-094,SRC-001,lexical_w1,supported,direct_observation,കനി,"en.wikt(Malayalam): fruit, ripe fruit"
+CE-0230,SV-NAS-094,SRC-001,lexical_w2,supported,direct_observation,കണി,"en.wikt(Malayalam): sight, the first sight in the morning."
+CE-0231,SV-NAS-095,SRC-001,lexical_w1,supported,direct_observation,കന്നി,en.wikt(Malayalam): A traditional month roughly corresponding to September-October
+CE-0232,SV-NAS-095,SRC-001,lexical_w2,supported,direct_observation,കണ്ണി,en.wikt(Malayalam): link of a chain; unit component
+CE-0233,SV-NAS-096,SRC-001,lexical_w1,supported,direct_observation,പന്നി,en.wikt(Malayalam): pig
+CE-0234,SV-NAS-096,SRC-001,lexical_w2,supported,direct_observation,കണ്ണി,en.wikt(Malayalam): link of a chain; unit component
+CE-0235,SV-NAS-097,SRC-001,lexical_w1,limited,direct_observation,പന്നി / കന്നി,Not found in en/native Wiktionary API batch
+CE-0236,SV-NAS-097,SRC-002,lexical_w1,limited,direct_observation,പന്നി / കന്നി,Not found in en/native Wiktionary API batch
+CE-0237,SV-NAS-097,SRC-001,lexical_w2,supported,direct_observation,കണ്ണി,en.wikt(Malayalam): link of a chain; unit component
+CE-0238,SV-NAS-098,SRC-002,lexical_w1,supported,direct_observation,കന്ന്,ml.wikt: entry_present
+CE-0239,SV-NAS-098,SRC-001,lexical_w2,supported,direct_observation,കണ്ണ്,en.wikt(Malayalam): [anatomy] eye
+CE-0240,SV-NAS-099,SRC-001,lexical_w1,supported,direct_observation,പന്നി,en.wikt(Malayalam): pig
+CE-0241,SV-NAS-099,SRC-001,lexical_w2,supported,direct_observation,കന്നി,en.wikt(Malayalam): A traditional month roughly corresponding to September-October
+CE-0242,SV-NAS-100,SRC-002,lexical_w1,supported,direct_observation,കാനം,ml.wikt: entry_present
+CE-0243,SV-NAS-100,SRC-002,lexical_w2,supported,direct_observation,കാണം,ml.wikt: entry_present
+CE-0244,SV-NAS-101,SRC-002,lexical_w1,supported,direct_observation,ചുന,ml.wikt: entry_present
+CE-0245,SV-NAS-101,SRC-001,lexical_w2,supported,direct_observation,ചുണ,en.wikt(Malayalam): bravery
+CE-0246,SV-NAS-102,SRC-001,lexical_w1,supported,direct_observation,തിന,en.wikt(Malayalam): foxtail millet ()
+CE-0247,SV-NAS-102,SRC-001,lexical_w2,supported,direct_observation,തിണ,
+CE-0248,SV-NAS-103,SRC-001,lexical_w1,limited,direct_observation,തിന്ന,Not found in en/native Wiktionary API batch
+CE-0249,SV-NAS-103,SRC-002,lexical_w1,limited,direct_observation,തിന്ന,Not found in en/native Wiktionary API batch
+CE-0250,SV-NAS-103,SRC-001,lexical_w2,supported,direct_observation,തിണ്ണ,en.wikt(Malayalam): outside resting place in front of shops
+CE-0251,SV-NAS-104,SRC-001,lexical_w1,supported,direct_observation,തിന്ന്,
+CE-0252,SV-NAS-104,SRC-001,lexical_w2,supported,direct_observation,തിന്ന്,
+CE-0253,SV-NAS-105,SRC-001,lexical_w1,supported,direct_observation,തുനി,en.wikt(Malayalam): kidney
+CE-0254,SV-NAS-105,SRC-001,lexical_w2,supported,direct_observation,തുണി,"en.wikt(Malayalam): cloth, textiles"
+CE-0255,SV-NAS-106,SRC-001,lexical_w1,limited,direct_observation,നിന്നാൽ,Not found in en/native Wiktionary API batch
+CE-0256,SV-NAS-106,SRC-002,lexical_w1,limited,direct_observation,നിന്നാൽ,Not found in en/native Wiktionary API batch
+CE-0257,SV-NAS-106,SRC-001,lexical_w2,limited,direct_observation,നിന്നാൽ,Not found in en/native Wiktionary API batch
+CE-0258,SV-NAS-106,SRC-002,lexical_w2,limited,direct_observation,നിന്നാൽ,Not found in en/native Wiktionary API batch
+CE-0259,SV-NAS-107,SRC-001,lexical_w1,supported,direct_observation,പന,"en.wikt(Malayalam): palm tree, of family Palmae or Arecaceae."
+CE-0260,SV-NAS-107,SRC-002,lexical_w2,supported,direct_observation,പണ,ml.wikt: entry_present
+CE-0261,SV-NAS-108,SRC-001,lexical_w1,limited,direct_observation,പനം,Not found in en/native Wiktionary API batch
+CE-0262,SV-NAS-108,SRC-002,lexical_w1,limited,direct_observation,പനം,Not found in en/native Wiktionary API batch
+CE-0263,SV-NAS-108,SRC-001,lexical_w2,supported,direct_observation,പണം,en.wikt(Malayalam): money
+CE-0264,SV-NAS-109,SRC-001,lexical_w1,supported,direct_observation,പനി,"en.wikt(Malayalam): fever, influenza, flu"
+CE-0265,SV-NAS-109,SRC-001,lexical_w2,supported,direct_observation,പണി,en.wikt(Malayalam): work; job; occupation;.
+CE-0266,SV-NAS-110,SRC-001,lexical_w1,limited,direct_observation,പെന്ന്,Not found in en/native Wiktionary API batch
+CE-0267,SV-NAS-110,SRC-002,lexical_w1,limited,direct_observation,പെന്ന്,Not found in en/native Wiktionary API batch
+CE-0268,SV-NAS-110,SRC-001,lexical_w2,supported,direct_observation,പെണ്ണ്,en.wikt(Malayalam): woman
+CE-0269,SV-NAS-111,SRC-001,lexical_w1,supported,direct_observation,പൊന്ന്,en.wikt(Malayalam): gold
+CE-0270,SV-NAS-111,SRC-001,lexical_w2,supported,direct_observation,പെണ്ണ്,en.wikt(Malayalam): woman
+CE-0271,SV-NAS-112,SRC-001,lexical_w1,supported,direct_observation,പേൻ,en.wikt(Malayalam): louse; Any of the small wingless blood-suckimg insects in the clade  w
+CE-0272,SV-NAS-112,SRC-002,lexical_w2,supported,direct_observation,പേൺ,ml.wikt: entry_present
+CE-0273,SV-NAS-113,SRC-001,lexical_w1,supported,direct_observation,മന,"en.wikt(Malayalam): A house, particularly the house of a Brahmin"
+CE-0274,SV-NAS-113,SRC-002,lexical_w2,supported,direct_observation,മണ,ml.wikt: entry_present
+CE-0275,SV-NAS-114,SRC-002,lexical_w1,supported,direct_observation,മനം,ml.wikt: entry_present
+CE-0276,SV-NAS-114,SRC-001,lexical_w2,supported,direct_observation,മണം,en.wikt(Malayalam): smell
+CE-0277,SV-NAS-115,SRC-001,lexical_w1,supported,direct_observation,മന,"en.wikt(Malayalam): A house, particularly the house of a Brahmin"
+CE-0278,SV-NAS-115,SRC-001,lexical_w2,supported,direct_observation,മണി,en.wikt(Malayalam): bell
+CE-0279,SV-NAS-116,SRC-001,lexical_w1,supported,direct_observation,മന്ന്,en.wikt(Malayalam): maund
+CE-0280,SV-NAS-116,SRC-001,lexical_w2,supported,direct_observation,മണ്ണ്,"en.wikt(Malayalam): soil, earth"
+CE-0281,SV-NAS-117,SRC-001,lexical_w1,supported,direct_observation,വനം,en.wikt(Malayalam): forest
+CE-0282,SV-NAS-117,SRC-001,lexical_w2,supported,direct_observation,വേണം,"en.wikt(Malayalam): wanted, needed"
+CE-0283,SV-NAS-118,SRC-001,lexical_w1,supported,direct_observation,വാനം,en.wikt(Malayalam): sky
+CE-0284,SV-NAS-118,SRC-001,lexical_w2,supported,direct_observation,വാണം,"en.wikt(Malayalam): skyrocket (a type of firework that launches into the air, often withou"
+CE-0285,SV-NAS-119,SRC-001,lexical_w1,limited,direct_observation,വീന,Not found in en/native Wiktionary API batch
+CE-0286,SV-NAS-119,SRC-002,lexical_w1,limited,direct_observation,വീന,Not found in en/native Wiktionary API batch
+CE-0287,SV-NAS-119,SRC-001,lexical_w2,supported,direct_observation,വീണ,"en.wikt(Malayalam): [music] veena, a musical instrument of India"
+CE-0288,SV-NAS-120,SRC-001,lexical_w1,limited,direct_observation,आन,"Only found under ['Hindi'] on en.wikt, not Marathi"
+CE-0289,SV-NAS-120,SRC-001,lexical_w2,supported,direct_observation,आण,en.wikt(Marathi): oath
+CE-0290,SV-NAS-121,SRC-001,lexical_w1,supported,direct_observation,ऊन,"en.wikt(Marathi): warm; pleasantly hot; heated (as of food, water, weather etc.)"
+CE-0291,SV-NAS-121,SRC-001,lexical_w2,supported,direct_observation,उणे,"en.wikt(Marathi): less, short"
+CE-0292,SV-NAS-122,SRC-001,lexical_w1,limited,direct_observation,कन,"Only found under ['Braj', 'Kashmiri'] on en.wikt, not Marathi"
+CE-0293,SV-NAS-122,SRC-001,lexical_w2,supported,direct_observation,कण,en.wikt(Marathi): particle
+CE-0294,SV-NAS-123,SRC-004,lexical_w1,supported,direct_observation,काना,Molesworth(DSAL): headword_verified
+CE-0295,SV-NAS-123,SRC-001,lexical_w2,supported,direct_observation,काणा,"en.wikt(Marathi): blind of one eye, monoculous; Molesworth(DSAL): headword_verified"
+CE-0296,SV-NAS-123,SRC-004,lexical_w2,supported,direct_observation,काणा,"en.wikt(Marathi): blind of one eye, monoculous; Molesworth(DSAL): headword_verified"
+CE-0297,SV-NAS-124,SRC-001,lexical_w1,supported,direct_observation,कोन,en.wikt(Marathi): [mathematics] angle; Molesworth(DSAL): headword_verified
+CE-0298,SV-NAS-124,SRC-004,lexical_w1,supported,direct_observation,कोन,en.wikt(Marathi): [mathematics] angle; Molesworth(DSAL): headword_verified
+CE-0299,SV-NAS-124,SRC-001,lexical_w2,supported,direct_observation,कोण,en.wikt(Marathi): [interrogative] who; Molesworth(DSAL): headword_verified
+CE-0300,SV-NAS-124,SRC-004,lexical_w2,supported,direct_observation,कोण,en.wikt(Marathi): [interrogative] who; Molesworth(DSAL): headword_verified
+CE-0301,SV-NAS-125,SRC-001,lexical_w1,limited,direct_observation,खन,Not found in en/native Wiktionary API batch
+CE-0302,SV-NAS-125,SRC-002,lexical_w1,limited,direct_observation,खन,Not found in en/native Wiktionary API batch
+CE-0303,SV-NAS-125,SRC-001,lexical_w2,limited,direct_observation,खण,"Only found under ['Pali', 'Shina'] on en.wikt, not Marathi"
+CE-0304,SV-NAS-126,SRC-001,lexical_w1,limited,direct_observation,खान,"Only found under ['Hindi', 'Sanskrit'] on en.wikt, not Marathi"
+CE-0305,SV-NAS-126,SRC-001,lexical_w2,supported,direct_observation,खाण,en.wikt(Marathi): a mine
+CE-0306,SV-NAS-127,SRC-001,lexical_w1,supported,direct_observation,खून,"en.wikt(Marathi): murder, killing; Molesworth(DSAL): headword_verified"
+CE-0307,SV-NAS-127,SRC-004,lexical_w1,supported,direct_observation,खून,"en.wikt(Marathi): murder, killing; Molesworth(DSAL): headword_verified"
+CE-0308,SV-NAS-127,SRC-001,lexical_w2,supported,direct_observation,खूण,"en.wikt(Marathi): sign, mark; Molesworth(DSAL): headword_verified"
+CE-0309,SV-NAS-127,SRC-004,lexical_w2,supported,direct_observation,खूण,"en.wikt(Marathi): sign, mark; Molesworth(DSAL): headword_verified"
+CE-0310,SV-NAS-128,SRC-001,lexical_w1,limited,direct_observation,गन,Not found in en/native Wiktionary API batch
+CE-0311,SV-NAS-128,SRC-002,lexical_w1,limited,direct_observation,गन,Not found in en/native Wiktionary API batch
+CE-0312,SV-NAS-128,SRC-002,lexical_w2,supported,direct_observation,गण,mr.wikt: entry_present
+CE-0313,SV-NAS-129,SRC-004,lexical_w1,supported,direct_observation,घन,Molesworth(DSAL): headword_verified
+CE-0314,SV-NAS-129,SRC-004,lexical_w2,supported,direct_observation,घण,Molesworth(DSAL): headword_verified
+CE-0315,SV-NAS-130,SRC-002,lexical_w1,supported,direct_observation,जन,mr.wikt: entry_present; Molesworth(DSAL): headword_verified
+CE-0316,SV-NAS-130,SRC-004,lexical_w1,supported,direct_observation,जन,mr.wikt: entry_present; Molesworth(DSAL): headword_verified
+CE-0317,SV-NAS-130,SRC-004,lexical_w2,supported,direct_observation,जण,Molesworth(DSAL): headword_verified
+CE-0318,SV-NAS-131,SRC-004,lexical_w1,supported,direct_observation,तन,Molesworth(DSAL): headword_verified
+CE-0319,SV-NAS-131,SRC-004,lexical_w2,supported,direct_observation,तण,Molesworth(DSAL): headword_verified
+CE-0320,SV-NAS-132,SRC-004,lexical_w1,supported,direct_observation,तान,Molesworth(DSAL): headword_verified
+CE-0321,SV-NAS-132,SRC-001,lexical_w2,supported,direct_observation,ताण,en.wikt(Marathi): stress; Molesworth(DSAL): headword_verified
+CE-0322,SV-NAS-132,SRC-004,lexical_w2,supported,direct_observation,ताण,en.wikt(Marathi): stress; Molesworth(DSAL): headword_verified
+CE-0323,SV-NAS-133,SRC-001,lexical_w1,limited,direct_observation,दाना,"Only found under ['Hindi', 'Nepali', 'Pali'] on en.wikt, not Marathi"
+CE-0324,SV-NAS-133,SRC-001,lexical_w2,supported,direct_observation,दाणा,en.wikt(Marathi): grain
+CE-0325,SV-NAS-134,SRC-001,lexical_w1,supported,direct_observation,धनी,"en.wikt(Marathi): endowed, rich or abundant in a particular quality"
+CE-0326,SV-NAS-134,SRC-001,lexical_w2,limited,direct_observation,धणी,"Only found under ['Marwari', 'Old Gujarati'] on en.wikt, not Marathi"
+CE-0327,SV-NAS-135,SRC-001,lexical_w1,limited,direct_observation,नानी,"Only found under ['Hindi', 'Nepali', 'Sindhi'] on en.wikt, not Marathi"
+CE-0328,SV-NAS-135,SRC-001,lexical_w2,limited,direct_observation,नाणी,Not found in en/native Wiktionary API batch
+CE-0329,SV-NAS-135,SRC-002,lexical_w2,limited,direct_observation,नाणी,Not found in en/native Wiktionary API batch
+CE-0330,SV-NAS-136,SRC-001,lexical_w1,supported,direct_observation,पण,"en.wikt(Marathi): but, however"
+CE-0331,SV-NAS-136,SRC-001,lexical_w2,limited,direct_observation,पन,"Only found under ['Pali'] on en.wikt, not Marathi"
+CE-0332,SV-NAS-137,SRC-001,lexical_w1,supported,direct_observation,पान,en.wikt(Marathi): leaf
+CE-0333,SV-NAS-137,SRC-001,lexical_w2,limited,direct_observation,पाण,"Only found under ['Sindhi'] on en.wikt, not Marathi"
+CE-0334,SV-NAS-138,SRC-001,lexical_w1,supported,direct_observation,पाणी,en.wikt(Marathi): water
+CE-0335,SV-NAS-138,SRC-001,lexical_w2,limited,direct_observation,पानी,"Only found under ['Awadhi', 'Bhojpuri', 'Chhattisgarhi'] on en.wikt, not Marathi"
+CE-0336,SV-NAS-139,SRC-001,lexical_w1,supported,direct_observation,पेन,en.wikt(Marathi): pen
+CE-0337,SV-NAS-139,SRC-001,lexical_w2,supported,direct_observation,पेण,en.wikt(Marathi): pelican; Molesworth(DSAL): headword_verified
+CE-0338,SV-NAS-139,SRC-004,lexical_w2,supported,direct_observation,पेण,en.wikt(Marathi): pelican; Molesworth(DSAL): headword_verified
+CE-0339,SV-NAS-140,SRC-001,lexical_w1,limited,direct_observation,फना,"Only found under ['Hindi'] on en.wikt, not Marathi"
+CE-0340,SV-NAS-140,SRC-001,lexical_w2,limited,direct_observation,फणा,"Only found under ['Sanskrit'] on en.wikt, not Marathi"
+CE-0341,SV-NAS-141,SRC-001,lexical_w1,supported,direct_observation,मन,"en.wikt(Marathi): mind, intellect; Molesworth(DSAL): headword_verified"
+CE-0342,SV-NAS-141,SRC-004,lexical_w1,supported,direct_observation,मन,"en.wikt(Marathi): mind, intellect; Molesworth(DSAL): headword_verified"
+CE-0343,SV-NAS-141,SRC-004,lexical_w2,supported,direct_observation,मण,Molesworth(DSAL): headword_verified
+CE-0344,SV-NAS-142,SRC-001,lexical_w1,limited,direct_observation,मनी,Not found in en/native Wiktionary API batch
+CE-0345,SV-NAS-142,SRC-002,lexical_w1,limited,direct_observation,मनी,Not found in en/native Wiktionary API batch
+CE-0346,SV-NAS-142,SRC-001,lexical_w2,limited,direct_observation,मणी,Not found in en/native Wiktionary API batch
+CE-0347,SV-NAS-142,SRC-002,lexical_w2,limited,direct_observation,मणी,Not found in en/native Wiktionary API batch
+CE-0348,SV-NAS-143,SRC-001,lexical_w1,supported,direct_observation,मान,en.wikt(Marathi): [anatomy] the back of the neck
+CE-0349,SV-NAS-143,SRC-001,lexical_w2,limited,direct_observation,माण,Not found in en/native Wiktionary API batch
+CE-0350,SV-NAS-143,SRC-002,lexical_w2,limited,direct_observation,माण,Not found in en/native Wiktionary API batch
+CE-0351,SV-NAS-144,SRC-001,lexical_w1,limited,direct_observation,रानी,"Only found under ['Hindi', 'Nepali'] on en.wikt, not Marathi"
+CE-0352,SV-NAS-144,SRC-001,lexical_w2,supported,direct_observation,राणी,en.wikt(Marathi): queen
+CE-0353,SV-NAS-145,SRC-004,lexical_w1,supported,direct_observation,वन,Molesworth(DSAL): headword_verified
+CE-0354,SV-NAS-145,SRC-004,lexical_w2,supported,direct_observation,वण,Molesworth(DSAL): headword_verified
+CE-0355,SV-NAS-146,SRC-001,lexical_w1,limited,direct_observation,वान,"Only found under ['Sanskrit'] on en.wikt, not Marathi"
+CE-0356,SV-NAS-146,SRC-001,lexical_w2,limited,direct_observation,वाण,"Only found under ['Sanskrit'] on en.wikt, not Marathi"
+CE-0357,SV-NAS-147,SRC-004,lexical_w1,supported,direct_observation,सन,Molesworth(DSAL): headword_verified
+CE-0358,SV-NAS-147,SRC-001,lexical_w2,supported,direct_observation,सण,en.wikt(Marathi): festival; Molesworth(DSAL): headword_verified
+CE-0359,SV-NAS-147,SRC-004,lexical_w2,supported,direct_observation,सण,en.wikt(Marathi): festival; Molesworth(DSAL): headword_verified
+CE-0360,SV-NAS-148,SRC-001,lexical_w1,supported,direct_observation,हीन,"en.wikt(Marathi): bad, low, lesser; inferior"
+CE-0361,SV-NAS-148,SRC-001,lexical_w2,limited,direct_observation,हीण,Not found in en/native Wiktionary API batch
+CE-0362,SV-NAS-148,SRC-002,lexical_w2,limited,direct_observation,हीण,Not found in en/native Wiktionary API batch
+CE-0363,SV-NAS-149,SRC-001,lexical_w1,supported,direct_observation,வானம்,"en.wikt(Tamil): , firmament"
+CE-0364,SV-NAS-149,SRC-002,lexical_w2,supported,direct_observation,வாணம்,ta.wikt: entry_present
+CE-0365,SV-NAS-150,SRC-001,lexical_w1,supported,direct_observation,அன்னம்,en.wikt(Tamil): swan
+CE-0366,SV-NAS-150,SRC-002,lexical_w2,supported,direct_observation,அண்ணம்,ta.wikt: entry_present
+CE-0367,SV-NAS-151,SRC-001,lexical_w1,supported,direct_observation,ஆனை,en.wikt(Tamil): elephant ()
+CE-0368,SV-NAS-151,SRC-001,lexical_w2,supported,direct_observation,ஆணை,"en.wikt(Tamil): order, command, mandate, injunction, edict"
+CE-0369,SV-NAS-152,SRC-002,lexical_w1,supported,direct_observation,இந்நாள்,ta.wikt: entry_present
+CE-0370,SV-NAS-152,SRC-001,lexical_w2,limited,direct_observation,இன்னாள்,Not found in en/native Wiktionary API batch
+CE-0371,SV-NAS-152,SRC-002,lexical_w2,limited,direct_observation,இன்னாள்,Not found in en/native Wiktionary API batch
+CE-0372,SV-NAS-153,SRC-001,lexical_w1,supported,direct_observation,உன்,en.wikt(Tamil): your
+CE-0373,SV-NAS-153,SRC-001,lexical_w2,supported,direct_observation,உண்,en.wikt(Tamil): to eat
+CE-0374,SV-NAS-154,SRC-001,lexical_w1,supported,direct_observation,ஊன்,"en.wikt(Tamil): [formal] flesh, muscle"
+CE-0375,SV-NAS-154,SRC-001,lexical_w2,supported,direct_observation,ஊண்,en.wikt(Tamil): food
+CE-0376,SV-NAS-155,SRC-001,lexical_w1,supported,direct_observation,என்,en.wikt(Tamil): my
+CE-0377,SV-NAS-155,SRC-001,lexical_w2,supported,direct_observation,எண்,en.wikt(Tamil): number
+CE-0378,SV-NAS-156,SRC-001,lexical_w1,supported,direct_observation,கனம்,"en.wikt(Tamil): heaviness, weight"
+CE-0379,SV-NAS-156,SRC-001,lexical_w2,supported,direct_observation,கணம்,en.wikt(Tamil): demon
+CE-0380,SV-NAS-157,SRC-001,lexical_w1,supported,direct_observation,கனி,en.wikt(Tamil): ripe fruit
+CE-0381,SV-NAS-157,SRC-001,lexical_w2,supported,direct_observation,கணி,"en.wikt(Tamil): to compute, reckon, calculate, count"
+CE-0382,SV-NAS-158,SRC-001,lexical_w1,supported,direct_observation,கனை,"en.wikt(Tamil): to sound, as a drum; to bellow, as a buffalo"
+CE-0383,SV-NAS-158,SRC-002,lexical_w2,supported,direct_observation,கணை,ta.wikt: entry_present
+CE-0384,SV-NAS-159,SRC-001,lexical_w1,supported,direct_observation,கன்னி,en.wikt(Tamil): [zodiac] the Zodiac sign Virgo
+CE-0385,SV-NAS-159,SRC-001,lexical_w2,supported,direct_observation,கண்ணி,en.wikt(Tamil): landmine
+CE-0386,SV-NAS-160,SRC-001,lexical_w1,supported,direct_observation,கான்,en.wikt(Tamil): forest
+CE-0387,SV-NAS-160,SRC-001,lexical_w2,supported,direct_observation,காண்,"en.wikt(Tamil): [transitive] to see, look, perceive, view, descry"
+CE-0388,SV-NAS-161,SRC-001,lexical_w1,supported,direct_observation,தனி,"en.wikt(Tamil): lone, single, solitary"
+CE-0389,SV-NAS-161,SRC-001,lexical_w2,supported,direct_observation,தணி,"en.wikt(Tamil): to be allayed, mitigated, alleviated, softened, appeased, pacified, so"
+CE-0390,SV-NAS-162,SRC-001,lexical_w1,supported,direct_observation,தன்மை,"en.wikt(Tamil): nature, property, essence"
+CE-0391,SV-NAS-162,SRC-002,lexical_w2,supported,direct_observation,தண்மை,ta.wikt: entry_present
+CE-0392,SV-NAS-163,SRC-001,lexical_w1,supported,direct_observation,தினை,en.wikt(Tamil): foxtail millet ()
+CE-0393,SV-NAS-163,SRC-001,lexical_w2,supported,direct_observation,திணை,en.wikt(Tamil): [grammar]  '''' and ''.''
+CE-0394,SV-NAS-164,SRC-001,lexical_w1,supported,direct_observation,நான்,en.wikt(Tamil): I
+CE-0395,SV-NAS-164,SRC-001,lexical_w2,supported,direct_observation,நாண்,"en.wikt(Tamil): string, cord"
+CE-0396,SV-NAS-165,SRC-001,lexical_w1,supported,direct_observation,பட்டணம்,"en.wikt(Tamil): town, city"
+CE-0397,SV-NAS-165,SRC-002,lexical_w2,supported,direct_observation,பட்டினம்,ta.wikt: entry_present
+CE-0398,SV-NAS-166,SRC-001,lexical_w1,contradicted,direct_observation,பனம்,"Bound combining stem of பனை (palmyra), not standalone noun"
+CE-0399,SV-NAS-166,SRC-002,lexical_w1,contradicted,direct_observation,பனம்,"Bound combining stem of பனை (palmyra), not standalone noun"
+CE-0400,SV-NAS-166,SRC-001,lexical_w2,supported,direct_observation,பணம்,en.wikt(Tamil): money
+CE-0401,SV-NAS-167,SRC-001,lexical_w1,supported,direct_observation,பனி,"en.wikt(Tamil): [intransitive] to be bedewed, have dew on"
+CE-0402,SV-NAS-167,SRC-001,lexical_w2,supported,direct_observation,பணி,"en.wikt(Tamil): work, service, trade, art, pursuit"
+CE-0403,SV-NAS-168,SRC-001,lexical_w1,supported,direct_observation,பனை,"en.wikt(Tamil): palmyra,"
+CE-0404,SV-NAS-168,SRC-002,lexical_w2,supported,direct_observation,பணை,ta.wikt: entry_present
+CE-0405,SV-NAS-169,SRC-001,lexical_w1,supported,direct_observation,பன்மை,en.wikt(Tamil): [grammar] plural
+CE-0406,SV-NAS-169,SRC-001,lexical_w2,limited,direct_observation,பண்மை,Not found in en/native Wiktionary API batch
+CE-0407,SV-NAS-169,SRC-002,lexical_w2,limited,direct_observation,பண்மை,Not found in en/native Wiktionary API batch
+CE-0408,SV-NAS-170,SRC-001,lexical_w1,supported,direct_observation,பானம்,en.wikt(Tamil): drink
+CE-0409,SV-NAS-170,SRC-001,lexical_w2,supported,direct_observation,பாணம்,en.wikt(Tamil): arrow
+CE-0410,SV-NAS-171,SRC-001,lexical_w1,supported,direct_observation,பேன்,
+CE-0411,SV-NAS-171,SRC-001,lexical_w2,supported,direct_observation,பேண்,en.wikt(Tamil): protection
+CE-0412,SV-NAS-172,SRC-001,lexical_w1,supported,direct_observation,மனம்,"en.wikt(Tamil): mind, heart, will"
+CE-0413,SV-NAS-172,SRC-001,lexical_w2,supported,direct_observation,மணம்,"en.wikt(Tamil): odor, scent, ''(specifically)'' fragrance"
+CE-0414,SV-NAS-172,SRC-007,dialect_phonetics,supported,direct_observation,Funetics J3,Jaffna Tamil மனம் [manəm] vs மணம் [mɐɳəm] directly documented.
+CE-0415,SV-NAS-173,SRC-001,lexical_w1,supported,direct_observation,மனை,en.wikt(Tamil): A unit of land area equal to 24 square feet
+CE-0416,SV-NAS-173,SRC-001,lexical_w2,supported,direct_observation,மணை,"en.wikt(Tamil): a low, wooden seat"
+CE-0417,SV-NAS-174,SRC-001,lexical_w1,supported,direct_observation,மன்,en.wikt(Tamil): king
+CE-0418,SV-NAS-174,SRC-001,lexical_w2,supported,direct_observation,மண்,"en.wikt(Tamil): soil, earth"
+CE-0419,SV-NAS-175,SRC-001,lexical_w1,supported,direct_observation,வன்மை,en.wikt(Tamil): forcefulness; violence; vehemence; firmness
+CE-0420,SV-NAS-175,SRC-002,lexical_w2,supported,direct_observation,வண்மை,ta.wikt: entry_present
+CE-0421,SV-NAS-176,SRC-001,lexical_w1,supported,direct_observation,வானம்,"en.wikt(Tamil): , firmament"
+CE-0422,SV-NAS-176,SRC-002,lexical_w2,supported,direct_observation,வாணம்,ta.wikt: entry_present

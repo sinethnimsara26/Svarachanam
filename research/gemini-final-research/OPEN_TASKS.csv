@@ -1,0 +1,6 @@
+task_id,owner,priority,status,scope,blocking_gate
+TASK-01,Human_Native_Reviewers,P1,ready_for_human_review,Blind listening review of V1 same-credit decoded groups via offline index.html,production_scored_ready
+TASK-02,Human_Native_Reviewers_Sri_Lanka,P1,awaiting_native_validation,Verify Jaffna vs Batticaloa Tamil lexical naturalness & district pronunciation for 13 downgraded V2/U pairs,sri_lankan_tamil_v1_expansion
+TASK-03,Human_Native_Reviewers_Malayalam,P1,awaiting_native_validation,"Controlled elicitation of Malayalam dental vs alveolar geminate homographs (എന്നാൽ, നിന്നാൽ) and final-chillu samvruthokaram check (കൂന്/കൂണ്, ആൻ/ആൺ)",dental_alveolar_bin
+TASK-04,Human_Native_Reviewers_Marathi_Kannada,P2,awaiting_native_validation,Confirm modern spoken Marathi register (vs 1857 Molesworth) and Coastal/Karavali Kannada vs standard Kannada realizations,regional_variety_confirmation
+TASK-05,Project_Maintainer,P2,pending_git_merge,Merge Svarachanam_Gemini_Research_Delta.zip into research/gemini-final-research branch on GitHub (no credentials in sandbox),remote_git_sync

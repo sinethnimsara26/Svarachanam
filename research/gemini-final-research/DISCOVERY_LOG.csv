@@ -1,0 +1,4 @@
+pass_id,date,scope,method,raw_input,promoted_v1,promoted_v2,familiarization_f,excluded_x,duplicate_linked,unresolved_u,notes
+PASS-01,2026-12-12,211-lead baseline corpus follow-up queue,Batched en.wikt + native wikt + DSAL Molesworth + Commons page_id verification,211,21,107,6,8,4,65,100% of 211 leads dispositioned (0 unscreened remaining).
+PASS-02,2026-12-12,"Beyond-queue masked-skeleton scan of 89,014 Commons titles",Unicode-NFC + atomic-chillu skeleton grouping across Mal/Mar/Tam/Kan,69844,0,0,0,0,0,35,"89,014 total rows -> 69,844 single-word title rows -> 55,490 unique single-word written forms; diminishing returns for masked-skeleton matching on this snapshot (35 non-shared-credit raw novel groups logged)."
+PASS-03,2026-12-12,Lawful native audio acquisition (BASE V1 gaps + new queue V1 sets),Commons imageinfo license check + paced 2.2s download + SHA-1/SHA-256 + FFmpeg 16kHz review QC,53,53,0,0,0,0,0,"53/53 acquired, decoded, and QC-verified; 0 failures."

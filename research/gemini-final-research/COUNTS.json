@@ -1,0 +1,81 @@
+{
+  "assignment_id": "SV-RD-GEMINI-03",
+  "date": "2026-12-12",
+  "pinned_base_commit": "1d56555c86835fcb295eef753672b715991af2c9",
+  "completion_statuses": {
+    "DOCUMENTARY_CONTINUATION_COMPLETE": true,
+    "PORTABLE_CONTINUATION_READY": true,
+    "PRODUCTION_DATA_READY": false
+  },
+  "baseline_reproduced": {
+    "historical_original_ids": 328,
+    "original_canonical_sets": 264,
+    "corrected_records_before_new": 269,
+    "base_expanded_records": 302,
+    "base_v1_total": 119,
+    "base_v1_primary_nasal": 49,
+    "base_v1_secondary": 70,
+    "base_audio_originals": 100,
+    "base_audio_groups": 64,
+    "base_audio_edges": 54,
+    "base_queue_total": 211,
+    "base_queue_prior_screened": 6,
+    "base_queue_prior_pending": 205
+  },
+  "queue_211_resolution": {
+    "total_leads": 211,
+    "unscreened_remaining": 0,
+    "dispositions": {
+      "new_V2": 107,
+      "excluded_X": 8,
+      "new_V1": 21,
+      "familiarization_F": 6,
+      "unresolved_U": 65,
+      "duplicate_linked": 4
+    }
+  },
+  "merged_final": {
+    "total_records": 436,
+    "new_records_added": 134,
+    "primary_nasal_total": 222,
+    "secondary_total": 214,
+    "v1_total": 140,
+    "v1_primary_nasal": 51,
+    "v1_secondary": 89,
+    "v2_total": 224,
+    "f_total": 21,
+    "x_total": 2,
+    "u_total": 49,
+    "v1_by_language_primary_nasal": {
+      "Malayalam": 22,
+      "Kannada": 11,
+      "Indian Tamil": 10,
+      "Marathi": 7,
+      "Sri Lankan Tamil": 1
+    },
+    "v1_by_language_secondary": {
+      "Malayalam": 40,
+      "Kannada": 19,
+      "Indian Tamil": 26,
+      "Marathi": 3,
+      "Sri Lankan Tamil": 1
+    }
+  },
+  "audio_final": {
+    "total_originals": 153,
+    "inherited_base_originals": 100,
+    "newly_acquired_originals": 53,
+    "failed_downloads": 0,
+    "unique_original_sha256": 153,
+    "unique_review_sha256": 153,
+    "unique_decoded_pcm_sha256": 153,
+    "total_groups": 92,
+    "total_edges": 88,
+    "v1_records_with_complete_local_audio": 49,
+    "v1_records_with_same_credit_local_audio": 43,
+    "credited_speaker_labels_count": 11,
+    "confirmed_actual_voices": 0,
+    "confirmed_recording_sessions": 0,
+    "production_scored_approvals": 0
+  }
+}

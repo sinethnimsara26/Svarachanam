@@ -1,0 +1,48 @@
+{
+  "LMU_Malayalam": {
+    "url": "https://www.phonetik.uni-muenchen.de/studium/skripten/languagedemos/Demos/malayalam.html",
+    "http_status": 200,
+    "bytes": 10346,
+    "audio_links_found": 10,
+    "sample_audio": [
+      "https://ips-lmu.github.io/EMU-webApp/?audioGetUrl=https://www.phonetik.uni-muenchen.de/studium/skripten/languagedemos/Demos/Malayalam/SoWL/bilabial_nasal.wav",
+      "https://ips-lmu.github.io/EMU-webApp/?audioGetUrl=https://www.phonetik.uni-muenchen.de/studium/skripten/languagedemos/Demos/Malayalam/SoWL/dental_nasal.wav",
+      "https://ips-lmu.github.io/EMU-webApp/?audioGetUrl=https://www.phonetik.uni-muenchen.de/studium/skripten/languagedemos/Demos/Malayalam/SoWL/alveolar_nasal.wav",
+      "https://ips-lmu.github.io/EMU-webApp/?audioGetUrl=https://www.phonetik.uni-muenchen.de/studium/skripten/languagedemos/Demos/Malayalam/SoWL/retroflex_nasal.wav",
+      "https://ips-lmu.github.io/EMU-webApp/?audioGetUrl=https://www.phonetik.uni-muenchen.de/studium/skripten/languagedemos/Demos/Malayalam/SoWL/palatal_nasal.wav"
+    ]
+  },
+  "UCLA_Malayalam": {
+    "url": "https://archive.phonetics.ucla.edu/Language/MAL/mal.html",
+    "http_status": 200,
+    "bytes": 3599,
+    "audio_links_found": 6,
+    "sample_audio": [
+      "mal_word-list_1973_01.wav",
+      "mal_word-list_1973_01.mp3",
+      "mal_sounds_1979_01.wav",
+      "mal_sounds_1979_01.mp3",
+      "mal_song_1979_01.wav"
+    ]
+  },
+  "UCLA_Tamil": {
+    "url": "https://archive.phonetics.ucla.edu/Language/TAM/tam.html",
+    "http_status": 200,
+    "bytes": 8158,
+    "audio_links_found": 20,
+    "sample_audio": [
+      "tam_word-list_1981_01.wav",
+      "tam_word-list_1981_01.mp3",
+      "tam_word-list_1981_02.wav",
+      "tam_word-list_1981_02.mp3",
+      "tam_word-list_1981_03.wav"
+    ]
+  },
+  "Funetics_J3": {
+    "url": "https://www.funetics.com/topic/j3",
+    "http_status": 200,
+    "bytes": 35712,
+    "audio_links_found": 0,
+    "sample_audio": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "generated_utc": "2026-12-12T16:17:01.816752+00:00",
+  "repository": "https://github.com/sinethnimsara26/Svarachanam",
+  "branch": "research/gemini-handoff",
+  "pinned_commit": "1d56555c86835fcb295eef753672b715991af2c9",
+  "checked_out_head": "1d56555c86835fcb295eef753672b715991af2c9",
+  "sha256sums_audit": {
+    "total_entries": 302,
+    "exact_byte_match": 226,
+    "audio_binary_exact_match": 200,
+    "git_crlf_to_lf_only": 70,
+    "post_manifest_text_mismatches": [
+      {
+        "file": "AUDIO_FILE_REGISTRY.csv",
+        "expected_sha256": "90fa3088be8bf78e8ce161f70b8a6f2eaedae898e3ca9023c01b723164daafad",
+        "actual_sha256": "b8bc44df05b1ce17247e2b5fe9c502599ad5b37122716c18e88cac8be9dd66a5"
+      },
+      {
+        "file": "scripts/commons.ps1",
+        "expected_sha256": "d5eb728d3444e342198a5499da20359f8c7deba879fde076eedb5a1fbc40b1e6",
+        "actual_sha256": "a18c556e7fcf70e19eeb41c588730802ece5649484b3bbccb8474116b77c0aac"
+      },
+      {
+        "file": "scripts/fetch.ps1",
+        "expected_sha256": "9f072330f1d4d1eca9481dea15c5c3bc25f1ef456482196eac2e2debfb5d1d44",
+        "actual_sha256": "82034e2c2bd19f27a86a25f6f951d66692d42c9613ca6d9c37bce5d4c8ed9d92"
+      },
+      {
+        "file": "scripts/lexicons.ps1",
+        "expected_sha256": "4570586782cf398e7440e3af3d66cdc06f9190eabf3c0bb93076236c8f5113da",
+        "actual_sha256": "2412df1a5690eab807e59f0d4fbcab9e715ff6282712452e9dc92e4aa80836ce"
+      },
+      {
+        "file": "scripts/lines.ps1",
+        "expected_sha256": "67471f2dab260f06ff300a75bf8a3710a0175bcd8840f5908825a3e64cd6e940",
+        "actual_sha256": "46ddf0d62d852594beece41befd35bfbde8fb95b7a82d2b9c7fb6fd1e56cbcec"
+      },
+      {
+        "file": "scripts/metadata.ps1",
+        "expected_sha256": "af43303c34e11939f98b76cd07f244764af41849724b074a4e6e820b3df373c0",
+        "actual_sha256": "1768499e9a75a91a8fa1dc3e972b3bbb40f437d43cf66cb1c4dd41eec7dfe1e2"
+      }
+    ],
+    "missing_files": []
+  },
+  "reproduced_counts": {
+    "historical_original_input_ids": 328,
+    "expanded_records": 302,
+    "primary_nasal_records": 199,
+    "secondary_records": 103,
+    "nasal_v1": 49,
+    "secondary_v1": 70,
+    "all_v1": 119,
+    "nasal_v1_by_language": {
+      "Indian Tamil": 10,
+      "Kannada": 11,
+      "Malayalam": 20,
+      "Marathi": 7,
+      "Sri Lankan Tamil": 1
+    },
+    "secondary_v1_by_language": {
+      "Indian Tamil": 23,
+      "Kannada": 19,
+      "Malayalam": 24,
+      "Marathi": 3,
+      "Sri Lankan Tamil": 1
+    },
+    "distinct_originals_registry": 100,
+    "distinct_original_sha256": 100,
+    "distinct_review_derivatives_qc": 100,
+    "distinct_review_sha256": 100,
+    "missing_audio_paths": [],
+    "edges_by_track": {
+      "primary_nasal": 39,
+      "secondary_lateral_approximant": 15
+    },
+    "total_edges": 54,
+    "total_groups": 64,
+    "records_with_media_flag": 33,
+    "v1_records_with_media_flag": 21,
+    "corpus_followup_queue_total": 211,
+    "corpus_followup_by_code": {
+      "mal": 167,
+      "mar": 30,
+      "tam": 14
+    },
+    "corpus_followup_by_track": {
+      "secondary": 159,
+      "nasal": 52
+    },
+    "production_scored_approvals": 0
+  },
+  "baseline_counts_json_match": {
+    "records_match": true,
+    "v1_match": true,
+    "assets_match": true,
+    "edges_match": true,
+    "groups_match": true
+  }
+}
